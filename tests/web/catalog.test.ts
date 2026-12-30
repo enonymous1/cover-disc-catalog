@@ -240,6 +240,27 @@ describe("repo guards", () => {
     expect(safeRels.length).toBe(blankTargets.length);
   });
 
+  it("app shell keeps header and footer frozen outside the scroller", () => {
+    const app = readFileSync(join(ROOT, "src", "App.tsx"), "utf8");
+    const css = readFileSync(join(ROOT, "src", "styles.css"), "utf8");
+    // Structure: header, then scroller (provenance inside it), then footer.
+    const headerAt = app.indexOf('className="top-bar"');
+    const scrollerAt = app.indexOf('className="app-scroll"');
+    const provenanceAt = app.indexOf('className="provenance"');
+    const footerAt = app.indexOf('className="site-footer"');
+    expect(headerAt).toBeGreaterThan(-1);
+    expect(scrollerAt).toBeGreaterThan(headerAt);
+    expect(provenanceAt).toBeGreaterThan(scrollerAt);
+    expect(footerAt).toBeGreaterThan(provenanceAt);
+    // CSS contract: viewport shell, main-only scrolling, print restore.
+    expect(css).toContain("height: 100dvh");
+    expect(css).toMatch(/\.app-scroll \{[^}]*overflow-y: auto;/);
+    expect(css).toMatch(/\.app-scroll \{[^}]*scrollbar-gutter: stable;/);
+    expect(css).toContain("@media print");
+    // The html-level gutter reservation ate into the navbar; it stays gone.
+    expect(css).not.toMatch(/^html \{[^}]*scrollbar-gutter/m);
+  });
+
   it("screenshot manifest entries exist on disk", () => {
     const manifestPath = join(ROOT, "screenshots", "manifest.json");
     expect(existsSync(manifestPath)).toBe(true);

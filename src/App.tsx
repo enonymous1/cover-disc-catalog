@@ -25,7 +25,7 @@ import {
   type ThemeMode,
 } from "./lib/theme";
 
-const CATALOG_URL = `${import.meta.env.BASE_URL}catalog.json?v=0.2.0`;
+const CATALOG_URL = `${import.meta.env.BASE_URL}catalog.json?v=0.2.1`;
 
 function ThemeIcon({ mode }: { mode: ThemeMode }) {
   if (mode === "light") {
@@ -309,6 +309,7 @@ export default function App() {
   const [contentType, setContentType] = useState<ContentType>("all");
   const [status, setStatus] = useState<StatusFilter>("all");
   const [sort, setSort] = useState<SortMode>("date-asc");
+  const scrollRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     let cancelled = false;
@@ -333,7 +334,7 @@ export default function App() {
   useEffect(() => {
     const onHashChange = () => {
       setRoute(parseRoute(window.location.hash));
-      window.scrollTo({ top: 0 });
+      scrollRef.current?.scrollTo({ top: 0 });
     };
     window.addEventListener("hashchange", onHashChange);
     return () => window.removeEventListener("hashchange", onHashChange);
@@ -360,198 +361,214 @@ export default function App() {
         <ThemeControl />
       </header>
 
-      {loadError && (
-        <main className="page">
-          <p className="empty-state" role="alert">
-            The catalog could not be loaded ({loadError}). If you are running this locally,
-            build it first with the indexer, then reload.
-          </p>
-        </main>
-      )}
-
-      {!catalog && !loadError && (
-        <main className="page">
-          <p className="empty-state">Loading the catalog...</p>
-        </main>
-      )}
-
-      {catalog && route.view === "disc" && detailDisc && <DiscDetail disc={detailDisc} />}
-
-      {catalog && route.view === "disc" && !detailDisc && (
-        <main className="page">
-          <p className="empty-state">
-            No disc with that id is in the catalog. <a href="#/">Back to all discs</a>
-          </p>
-        </main>
-      )}
-
-      {catalog && route.view === "home" && (
-        <main className="page">
-          <section className="hero">
-            <p className="hero-kicker">Magazine cover discs, indexed</p>
-            <h1>What was on that demo disc?</h1>
-            <p className="hero-copy">
-              A searchable catalog of a personal PC Gamer cover-disc stash: which discs are
-              owned, which are still missing, and what was on each one as contents get
-              cataloged. Downloads live on the Internet Archive; this site hosts metadata
-              and links only.
+      <div className="app-scroll" ref={scrollRef}>
+        {loadError && (
+          <main className="page">
+            <p className="empty-state" role="alert">
+              The catalog could not be loaded ({loadError}). If you are running this locally,
+              build it first with the indexer, then reload.
             </p>
-            <dl className="stats-row" aria-label="Catalog statistics">
-              <div>
-                <dt>Discs owned</dt>
-                <dd>{stats.owned}</dd>
-              </div>
-              <div>
-                <dt>Missing</dt>
-                <dd>{stats.missing}</dd>
-              </div>
-              <div>
-                <dt>Demos cataloged</dt>
-                <dd>{stats.demos}</dd>
-              </div>
-              <div>
-                <dt>Approx. total size</dt>
-                <dd>{formatApproxMb(stats.approxTotalMb)}</dd>
-              </div>
-            </dl>
-            {timeline.main.length > 0 && (
-              <div className="timeline" aria-label="Discs by year">
-                {timeline.main.map((entry) => (
-                  <button
-                    key={entry.year}
-                    type="button"
-                    className={year === entry.year ? "timeline-bar is-active" : "timeline-bar"}
-                    aria-pressed={year === entry.year}
-                    aria-label={`${entry.year} ${entry.count} disc${entry.count === 1 ? "" : "s"}, filter by this year`}
-                    onClick={() => setYear(year === entry.year ? "all" : entry.year)}
-                  >
-                    <span
-                      className="timeline-fill"
-                      style={{ height: `${0.7 + (entry.count / maxYearCount) * 2.1}rem` }}
-                    />
-                    <span className="timeline-year">{entry.year}</span>{" "}
-                    <span className="timeline-count">
-                      {entry.count} disc{entry.count === 1 ? "" : "s"}
-                    </span>
-                  </button>
-                ))}
-              </div>
-            )}
-            {timeline.outliers.length > 0 && (
-              <p className="timeline-outliers">
-                Later placeholder:{" "}
-                {timeline.outliers.map((entry) => (
-                  <button
-                    key={entry.year}
-                    type="button"
-                    className={year === entry.year ? "outlier-chip is-active" : "outlier-chip"}
-                    aria-pressed={year === entry.year}
-                    onClick={() => setYear(year === entry.year ? "all" : entry.year)}
-                  >
-                    {entry.year}: {entry.count} disc{entry.count === 1 ? "" : "s"}
-                  </button>
-                ))}
-              </p>
-            )}
-          </section>
+          </main>
+        )}
 
-          <section className="controls" aria-label="Search and filter">
-            <div className="control control-search">
-              <label htmlFor="search">Search discs, demos, extras, patches, file paths</label>
-              <input
-                id="search"
-                type="search"
-                value={search}
-                placeholder="Try: Fallout, DirectX, Coconut Monkey"
-                onChange={(event) => setSearch(event.target.value)}
-              />
-            </div>
-            <div className="control">
-              <label htmlFor="year">Year</label>
-              <select id="year" value={year} onChange={(event) => setYear(event.target.value)}>
-                <option value="all">All years</option>
-                {stats.years.map((entry) => (
-                  <option key={entry.year} value={entry.year}>
-                    {entry.year}
-                  </option>
-                ))}
-              </select>
-            </div>
-            <div className="control">
-              <label htmlFor="content-type">Content type</label>
-              <select
-                id="content-type"
-                value={contentType}
-                onChange={(event) => setContentType(event.target.value as ContentType)}
-              >
-                <option value="all">Everything</option>
-                <option value="demos">Demos</option>
-                <option value="extras">Extras</option>
-                <option value="patches">Patches</option>
-                <option value="files">Indexed file listings</option>
-              </select>
-            </div>
-            <div className="control">
-              <label htmlFor="status">Status</label>
-              <select
-                id="status"
-                value={status}
-                onChange={(event) => setStatus(event.target.value as StatusFilter)}
-              >
-                <option value="all">Owned and missing</option>
-                <option value="owned">Owned</option>
-                <option value="missing">Missing</option>
-              </select>
-            </div>
-            <div className="control">
-              <label htmlFor="sort">Sort</label>
-              <select
-                id="sort"
-                value={sort}
-                onChange={(event) => setSort(event.target.value as SortMode)}
-              >
-                <option value="date-asc">Date, oldest first</option>
-                <option value="date-desc">Date, newest first</option>
-                <option value="title">Title</option>
-              </select>
-            </div>
-          </section>
+        {!catalog && !loadError && (
+          <main className="page">
+            <p className="empty-state">Loading the catalog...</p>
+          </main>
+        )}
 
-          <p className="result-count" role="status">
-            {results.length} of {discs.length} discs
-          </p>
+        {catalog && route.view === "disc" && detailDisc && <DiscDetail disc={detailDisc} />}
 
-          {results.length === 0 ? (
+        {catalog && route.view === "disc" && !detailDisc && (
+          <main className="page">
             <p className="empty-state">
-              Nothing matches that search. Try fewer words, or clear the year, content
-              type, and status filters.
+              No disc with that id is in the catalog. <a href="#/">Back to all discs</a>
             </p>
-          ) : (
-            <div className="disc-grid">
-              {results.map((disc) => (
-                <DiscCard key={disc.id} disc={disc} />
-              ))}
-            </div>
-          )}
-        </main>
-      )}
+          </main>
+        )}
+
+        {catalog && route.view === "home" && (
+          <main className="page">
+            <section className="hero">
+              <p className="hero-kicker">Magazine cover discs, indexed</p>
+              <h1>What was on that demo disc?</h1>
+              <p className="hero-copy">
+                A searchable catalog of a personal PC Gamer cover-disc stash: which discs are
+                owned, which are still missing, and what was on each one as contents get
+                cataloged. Downloads live on the Internet Archive; this site hosts metadata
+                and links only.
+              </p>
+              <dl className="stats-row" aria-label="Catalog statistics">
+                <div>
+                  <dt>Discs owned</dt>
+                  <dd>{stats.owned}</dd>
+                </div>
+                <div>
+                  <dt>Missing</dt>
+                  <dd>{stats.missing}</dd>
+                </div>
+                <div>
+                  <dt>Demos cataloged</dt>
+                  <dd>{stats.demos}</dd>
+                </div>
+                <div>
+                  <dt>Approx. total size</dt>
+                  <dd>{formatApproxMb(stats.approxTotalMb)}</dd>
+                </div>
+              </dl>
+              {timeline.main.length > 0 && (
+                <div className="timeline" aria-label="Discs by year">
+                  {timeline.main.map((entry) => (
+                    <button
+                      key={entry.year}
+                      type="button"
+                      className={year === entry.year ? "timeline-bar is-active" : "timeline-bar"}
+                      aria-pressed={year === entry.year}
+                      aria-label={`${entry.year} ${entry.count} disc${entry.count === 1 ? "" : "s"}, filter by this year`}
+                      onClick={() => setYear(year === entry.year ? "all" : entry.year)}
+                    >
+                      <span
+                        className="timeline-fill"
+                        style={{ height: `${0.7 + (entry.count / maxYearCount) * 2.1}rem` }}
+                      />
+                      <span className="timeline-year">{entry.year}</span>{" "}
+                      <span className="timeline-count">
+                        {entry.count} disc{entry.count === 1 ? "" : "s"}
+                      </span>
+                    </button>
+                  ))}
+                </div>
+              )}
+              {timeline.outliers.length > 0 && (
+                <p className="timeline-outliers">
+                  Later placeholder:{" "}
+                  {timeline.outliers.map((entry) => (
+                    <button
+                      key={entry.year}
+                      type="button"
+                      className={year === entry.year ? "outlier-chip is-active" : "outlier-chip"}
+                      aria-pressed={year === entry.year}
+                      onClick={() => setYear(year === entry.year ? "all" : entry.year)}
+                    >
+                      {entry.year}: {entry.count} disc{entry.count === 1 ? "" : "s"}
+                    </button>
+                  ))}
+                </p>
+              )}
+            </section>
+
+            <section className="controls" aria-label="Search and filter">
+              <div className="control control-search">
+                <label htmlFor="search">Search discs, demos, extras, patches, file paths</label>
+                <input
+                  id="search"
+                  type="search"
+                  value={search}
+                  placeholder="Try: Fallout, DirectX, Coconut Monkey"
+                  onChange={(event) => setSearch(event.target.value)}
+                />
+              </div>
+              <div className="control">
+                <label htmlFor="year">Year</label>
+                <select id="year" value={year} onChange={(event) => setYear(event.target.value)}>
+                  <option value="all">All years</option>
+                  {stats.years.map((entry) => (
+                    <option key={entry.year} value={entry.year}>
+                      {entry.year}
+                    </option>
+                  ))}
+                </select>
+              </div>
+              <div className="control">
+                <label htmlFor="content-type">Content type</label>
+                <select
+                  id="content-type"
+                  value={contentType}
+                  onChange={(event) => setContentType(event.target.value as ContentType)}
+                >
+                  <option value="all">Everything</option>
+                  <option value="demos">Demos</option>
+                  <option value="extras">Extras</option>
+                  <option value="patches">Patches</option>
+                  <option value="files">Indexed file listings</option>
+                </select>
+              </div>
+              <div className="control">
+                <label htmlFor="status">Status</label>
+                <select
+                  id="status"
+                  value={status}
+                  onChange={(event) => setStatus(event.target.value as StatusFilter)}
+                >
+                  <option value="all">Owned and missing</option>
+                  <option value="owned">Owned</option>
+                  <option value="missing">Missing</option>
+                </select>
+              </div>
+              <div className="control">
+                <label htmlFor="sort">Sort</label>
+                <select
+                  id="sort"
+                  value={sort}
+                  onChange={(event) => setSort(event.target.value as SortMode)}
+                >
+                  <option value="date-asc">Date, oldest first</option>
+                  <option value="date-desc">Date, newest first</option>
+                  <option value="title">Title</option>
+                </select>
+              </div>
+            </section>
+
+            <p className="result-count" role="status">
+              {results.length} of {discs.length} discs
+            </p>
+
+            {results.length === 0 ? (
+              <p className="empty-state">
+                Nothing matches that search. Try fewer words, or clear the year, content
+                type, and status filters.
+              </p>
+            ) : (
+              <div className="disc-grid">
+                {results.map((disc) => (
+                  <DiscCard key={disc.id} disc={disc} />
+                ))}
+              </div>
+            )}
+          </main>
+        )}
+
+        <section className="provenance" aria-label="About this catalog">
+          <p>
+            {catalog?.source === "collection"
+              ? "Catalog transcribed from the owner archive listing on 2026-12-30: 40 discs owned, 5 empty folders treated as missing placeholders, sizes approximate. Contents are cataloged for two discs so far; the rest are pending an archive listing export or indexer run."
+              : "Catalog generated by the disc-catalog indexer from ISO files."}{" "}
+            No disc images are hosted here. Game and magazine names belong to their owners;
+            this is a personal index with links to the{" "}
+            <a
+              href="https://archive.org/details/pc-gamer-demo-disc-collection"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Internet Archive collection
+            </a>
+            .
+          </p>
+        </section>
+      </div>
 
       <footer className="site-footer">
-        <p>
-          {catalog?.source === "collection"
-            ? "Catalog transcribed from the owner archive listing on 2026-12-30: 40 discs owned, 5 empty folders treated as missing placeholders, sizes approximate. Contents are cataloged for two discs so far; the rest are pending an archive listing export or indexer run."
-            : "Catalog generated by the disc-catalog indexer from ISO files."}{" "}
-          No disc images are hosted here. Game and magazine names belong to their owners;
-          this is a personal index with links to the{" "}
-          <a
-            href="https://archive.org/details/pc-gamer-demo-disc-collection"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Internet Archive collection
-          </a>
-          .
-        </p>
+        <span className="footer-counts">
+          {catalog ? `${stats.owned} owned · ${stats.missing} missing` : "Cover disc catalog"}
+        </span>
+        <span className="footer-note">No disc images hosted here</span>
+        <a
+          href="https://archive.org/details/pc-gamer-demo-disc-collection"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Internet Archive collection ↗
+        </a>
       </footer>
     </div>
   );

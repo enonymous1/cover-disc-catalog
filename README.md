@@ -91,16 +91,18 @@ result.
 
 ## Proof
 
-Numbers from the gate run that produced v0.2.0, not aspirations:
+Numbers from the gate run that produced v0.2.1, not aspirations:
 
 - Python: Ruff lint and format check clean, 28 pytest tests passing,
   including a synthetic ISO 9660 fixture built in-test (no binary
   fixtures, no real disc images in the repo), merge-preservation,
   duplicate-hash, and schema validation tests.
-- Web: TypeScript strict typecheck clean, 19 Vitest tests passing
-  (search, filter, sort, stats, timeline, theme logic, external-link and
-  screenshot-manifest guards), Vite production build with
-  content-hashed JS and CSS assets.
+- Web: TypeScript strict typecheck clean, 20 Vitest tests passing
+  (search, filter, sort, stats, timeline, theme logic, external-link,
+  app-shell, and screenshot-manifest guards), Vite production build
+  with content-hashed JS and CSS assets. The app shell (frozen header
+  and slim footer, main content scrolls) was verified by browser
+  measurement on desktop and Pixel 7 viewports, not screenshots alone.
 - Accessibility: axe (WCAG 2.0/2.1 A and AA) reports zero violations
   across the five screenshot states, and the capture script fails if
   any request leaves localhost.

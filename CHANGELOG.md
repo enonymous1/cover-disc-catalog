@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.2.1 (2026-12-30)
+
+- App shell layout: header and a slim one-line footer are frozen edge
+  to edge and only the main content scrolls, so the scrollbar never
+  sits beside the navbar or footer. This fixes the reserved-gutter
+  strip that ate into the navbar top right. The full provenance text
+  moved to the end of the scrolling content, print styles restore
+  normal flow, and a guard test encodes the shell contract.
+
 ## 0.2.0 (2026-12-30)
 
 - Real collection catalog replaces the five-disc seed: 45 entries
