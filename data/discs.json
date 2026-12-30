@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "seed_note": "Seed dataset. Disc contents transcribed from the Internet Archive PC Gamer Demo Disc Collection page (https://archive.org/details/pc-gamer-demo-disc-collection). Replace or extend by running the indexer on real ISO files; hand-edited fields here are preserved on re-runs.",
+  "discs": [
+    {
+      "id": "pcg-2-10",
+      "issue": "2.10",
+      "title": "PC Gamer Demo Disc 2.10",
+      "date": "1996-11",
+      "demos": [
+        "M.A.X",
+        "Z",
+        "Hind",
+        "American Civil War",
+        "Battleground: Shiloh",
+        "Diablo",
+        "Marathon 2: Durandal",
+        "Virtua Fighter",
+        "Monster Trucks",
+        "Decathlon",
+        "Necrodome",
+        "G-Nome",
+        "War Wind",
+        "Lords of the Realm II",
+        "HyperBlade",
+        "Gubble",
+        "DeathDrome",
+        "Smart Games Challenge #1",
+        "Race the Monkey",
+        "Game Guru",
+        "Fantasy General Add-On Scenarios",
+        "Doom 2 (WADS)",
+        "WarCraft II (PUDS)",
+        "Hexen (WADS)",
+        "Duke Nukem 3D (MAPS)"
+      ],
+      "extras": [],
+      "patches": [],
+      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "notes": null,
+      "source_filename": null
+    },
+    {
+      "id": "pcg-2-12",
+      "issue": "2.12",
+      "title": "PC Gamer Demo Disc 2.12",
+      "date": "1997-01",
+      "demos": [
+        "Daggerfall",
+        "Syndicate Wars",
+        "Crusader: No Regret",
+        "Steel Panthers II",
+        "Screamer 2",
+        "SWIV 3D",
+        "Rex Blade",
+        "Skullcracker",
+        "Monkey Command",
+        "GEX",
+        "Ecstatica 2",
+        "FX Fighter Turbo",
+        "Obsidian",
+        "3D Ultra Pinball: Creep Night",
+        "Birthright",
+        "Baku Baku",
+        "Assassin 2015",
+        "Chessmaster Network",
+        "G-Nome",
+        "Doom2 (WADS)",
+        "WarCraft II (PUDS)",
+        "Duke Nukem 3D (MAPS)",
+        "Quake (BSP)",
+        "Dark Forces (GOB)",
+        "Civilization II (MOD)"
+      ],
+      "extras": [],
+      "patches": [],
+      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "notes": null,
+      "source_filename": null
+    },
+    {
+      "id": "pcg-7-1",
+      "issue": "7.1",
+      "title": "PC Gamer Demo Disc 7.1",
+      "date": "2001-04",
+      "demos": [
+        "No One Lives Forever",
+        "The Moon Project",
+        "Sheep",
+        "Gunman Chronicles",
+        "Fallout Tactics",
+        "Project IGI",
+        "Links 2001"
+      ],
+      "extras": [
+        "Endorfun",
+        "Galapagos",
+        "Bad Mojo",
+        "Dominion Wars",
+        "GameSpy",
+        "WinZip",
+        "DirectX 8.0",
+        "Coconut Monkey",
+        "Quake III Arena \"Padshop\" Exclusive Map"
+      ],
+      "patches": [
+        "Tiger Woods PGA Tour 2001",
+        "Homeworld Cataclysm",
+        "Kingdom Under Fire",
+        "NHL 2001",
+        "SWAT 3 Close Quarters",
+        "Tread Marks"
+      ],
+      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "notes": null,
+      "source_filename": null
+    },
+    {
+      "id": "pcg-7-3",
+      "issue": "7.3",
+      "title": "PC Gamer Demo Disc 7.3",
+      "date": "2001-06",
+      "demos": [
+        "Real War",
+        "Giants: Citizen Kabuto",
+        "Operation Flashpoint",
+        "Adventure Pinball",
+        "Kohan"
+      ],
+      "extras": [
+        "Coconut Monkey Reader Art",
+        "DirectX 8.0",
+        "GameSpy",
+        "WinZip",
+        "\"They Hunger Trilogy\" Half-Life mod",
+        "\"Firearms\" Half-Life mod",
+        "\"PC Gamer Olympics\" Unreal Tournament mod",
+        "3DMark2001"
+      ],
+      "patches": [
+        "Half-Life",
+        "MechWarrior 4",
+        "Summoner",
+        "Virtual Pool 3",
+        "Opposing Force"
+      ],
+      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "notes": null,
+      "source_filename": null
+    },
+    {
+      "id": "pcg-7-5",
+      "issue": "7.5",
+      "title": "PC Gamer Demo Disc 7.5",
+      "date": "2001-08",
+      "demos": [
+        "Tropico",
+        "Evil Islands",
+        "Even More Contraptions",
+        "Steel Soldiers",
+        "Echelon",
+        "The Settlers IV"
+      ],
+      "extras": [
+        "Coconut Monkey Reader Art",
+        "DirectX 8.0a",
+        "GameSpy",
+        "WinZip",
+        "\"PC Gamer Olympics\" Unreal Tournament mod",
+        "Links Course Winner mod",
+        "Padshop map for Quake",
+        "Black & White Creatures mod"
+      ],
+      "patches": [
+        "Elite Force",
+        "High Heat 2002",
+        "Myst III: Exile",
+        "StarCraft: Brood War",
+        "Tropico"
+      ],
+      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "notes": null,
+      "source_filename": null
+    }
+  ]
+}

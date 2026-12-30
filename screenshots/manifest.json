@@ -1,0 +1,85 @@
+{
+  "generated_from": "seed catalog (public/catalog.json)",
+  "shots": [
+    {
+      "file": "desktop-light.png",
+      "device": "Desktop Chrome",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "device_scale_factor": 1,
+      "is_mobile": false,
+      "has_touch": false,
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+      "theme": "light",
+      "route": "#/",
+      "axe_violations": [],
+      "external_requests": []
+    },
+    {
+      "file": "desktop-dark.png",
+      "device": "Desktop Chrome",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "device_scale_factor": 1,
+      "is_mobile": false,
+      "has_touch": false,
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+      "theme": "dark",
+      "route": "#/",
+      "axe_violations": [],
+      "external_requests": []
+    },
+    {
+      "file": "mobile-light.png",
+      "device": "Pixel 7",
+      "viewport": {
+        "width": 412,
+        "height": 839
+      },
+      "device_scale_factor": 2.625,
+      "is_mobile": true,
+      "has_touch": true,
+      "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Mobile Safari/537.36",
+      "theme": "light",
+      "route": "#/",
+      "axe_violations": [],
+      "external_requests": []
+    },
+    {
+      "file": "mobile-dark.png",
+      "device": "Pixel 7",
+      "viewport": {
+        "width": 412,
+        "height": 839
+      },
+      "device_scale_factor": 2.625,
+      "is_mobile": true,
+      "has_touch": true,
+      "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Mobile Safari/537.36",
+      "theme": "dark",
+      "route": "#/",
+      "axe_violations": [],
+      "external_requests": []
+    },
+    {
+      "file": "detail-desktop-dark.png",
+      "device": "Desktop Chrome",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "device_scale_factor": 1,
+      "is_mobile": false,
+      "has_touch": false,
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+      "theme": "dark",
+      "route": "#/disc/pcg-7-1",
+      "axe_violations": [],
+      "external_requests": []
+    }
+  ]
+}

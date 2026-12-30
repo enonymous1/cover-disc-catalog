@@ -1,0 +1,124 @@
+"""Command line interface: scan ISOs, or build a catalog from metadata."""
+
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+from pathlib import Path
+from typing import Any
+
+from .catalog import CatalogError, build_catalog, scan_iso, validate_catalog
+from .iso9660 import IsoError
+
+
+def _load_metadata(path: Path | None) -> list[dict[str, Any]]:
+    if path is None:
+        return []
+    data = json.loads(path.read_text(encoding="utf-8"))
+    discs = data.get("discs") if isinstance(data, dict) else None
+    if not isinstance(discs, list):
+        raise CatalogError(f"{path}: metadata must be an object with a discs list")
+    return discs
+
+
+def _write_catalog(catalog: dict[str, Any], out: Path) -> None:
+    out.parent.mkdir(parents=True, exist_ok=True)
+    text = json.dumps(catalog, indent=2, sort_keys=False, ensure_ascii=False) + "\n"
+    out.write_text(text, encoding="utf-8")
+
+
+def _report(catalog: dict[str, Any], warnings: list[str], out: Path) -> None:
+    discs = catalog["discs"]
+    indexed = sum(1 for disc in discs if disc.get("indexed"))
+    files = sum(len(disc.get("files", [])) for disc in discs)
+    print(f"catalog: {len(discs)} discs ({indexed} indexed), {files} files listed")
+    for warning in warnings:
+        print(f"warning: {warning}")
+    print(f"wrote {out}")
+
+
+def cmd_scan(args: argparse.Namespace) -> int:
+    iso_dir = Path(args.iso_dir)
+    if not iso_dir.is_dir():
+        print(f"error: {iso_dir} is not a directory", file=sys.stderr)
+        return 2
+    isos = sorted(
+        (p for p in iso_dir.iterdir() if p.is_file() and p.suffix.lower() == ".iso"),
+        key=lambda p: p.name.lower(),
+    )
+    print(f"scanning {len(isos)} ISO file(s) in {iso_dir}")
+    scanned: list[dict[str, Any]] = []
+    failures = 0
+    for index, iso_path in enumerate(isos, start=1):
+        print(f"[{index}/{len(isos)}] {iso_path.name} ({iso_path.stat().st_size} bytes)")
+        try:
+            record = scan_iso(iso_path, print)
+        except (IsoError, OSError) as exc:
+            failures += 1
+            print(f"    error: {exc}", file=sys.stderr)
+            continue
+        print(
+            f"    volume {record['volume_label']!r}, "
+            f"{len(record['files'])} entries, sha256 {record['sha256'][:12]}..."
+        )
+        scanned.append(record)
+    hand = _load_metadata(Path(args.metadata) if args.metadata else None)
+    catalog, warnings = build_catalog(hand, scanned, source="indexer")
+    out = Path(args.out)
+    _write_catalog(catalog, out)
+    _report(catalog, warnings, out)
+    return 1 if failures else 0
+
+
+def cmd_build(args: argparse.Namespace) -> int:
+    hand = _load_metadata(Path(args.metadata))
+    catalog, warnings = build_catalog(hand, [], source=args.source)
+    out = Path(args.out)
+    _write_catalog(catalog, out)
+    _report(catalog, warnings, out)
+    return 0
+
+
+def cmd_validate(args: argparse.Namespace) -> int:
+    catalog = json.loads(Path(args.catalog).read_text(encoding="utf-8"))
+    warnings = validate_catalog(catalog)
+    for warning in warnings:
+        print(f"warning: {warning}")
+    print(f"{args.catalog}: valid, {len(catalog['discs'])} discs")
+    return 0
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(
+        prog="disc-catalog",
+        description="Index cover-disc ISO images into a catalog JSON for the viewer.",
+    )
+    subparsers = parser.add_subparsers(dest="command", required=True)
+
+    scan = subparsers.add_parser("scan", help="scan a folder of .iso files")
+    scan.add_argument("iso_dir", help="folder containing .iso files")
+    scan.add_argument("--metadata", help="hand-edited metadata JSON to merge (fills blanks only)")
+    scan.add_argument("--out", default="public/catalog.json", help="catalog JSON to write")
+    scan.set_defaults(func=cmd_scan)
+
+    build = subparsers.add_parser("build", help="build a catalog from metadata only, no scan")
+    build.add_argument("--metadata", required=True, help="hand-edited metadata JSON")
+    build.add_argument("--out", default="public/catalog.json", help="catalog JSON to write")
+    build.add_argument("--source", default="seed", help="catalog source label")
+    build.set_defaults(func=cmd_build)
+
+    validate = subparsers.add_parser("validate", help="validate an existing catalog JSON")
+    validate.add_argument("catalog", help="catalog JSON to validate")
+    validate.set_defaults(func=cmd_validate)
+
+    args = parser.parse_args(argv)
+    try:
+        return args.func(args)
+    except (CatalogError, IsoError, OSError, json.JSONDecodeError) as exc:
+        print(f"error: {exc}", file=sys.stderr)
+        return 2
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -1,0 +1,198 @@
+import { readFileSync, existsSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+import { describe, expect, it } from "vitest";
+import {
+  catalogStats,
+  formatBytes,
+  formatDate,
+  groupFiles,
+  parseRoute,
+  queryCatalog,
+  type Disc,
+} from "../../src/lib/catalog";
+import { isThemeMode, loadThemeMode, resolveTheme } from "../../src/lib/theme";
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
+
+function disc(partial: Partial<Disc>): Disc {
+  return {
+    id: "disc",
+    issue: null,
+    title: "Disc",
+    date: null,
+    demos: [],
+    extras: [],
+    patches: [],
+    archive_url: null,
+    notes: null,
+    source_filename: null,
+    sha256: null,
+    size_bytes: null,
+    volume_label: null,
+    indexed: false,
+    files: [],
+    ...partial,
+  };
+}
+
+const DISCS: Disc[] = [
+  disc({
+    id: "pcg-2-10",
+    issue: "2.10",
+    title: "PC Gamer Demo Disc 2.10",
+    date: "1996-11",
+    demos: ["Diablo", "Marathon 2: Durandal"],
+  }),
+  disc({
+    id: "pcg-7-1",
+    issue: "7.1",
+    title: "PC Gamer Demo Disc 7.1",
+    date: "2001-04",
+    demos: ["Fallout Tactics", "Project IGI"],
+    extras: ["DirectX 8.0", "Coconut Monkey"],
+    patches: ["Tropico"],
+    indexed: true,
+    size_bytes: 700_000_000,
+    files: [
+      { path: "DEMOS/FALLOUT/SETUP.EXE", size_bytes: 10, modified: null, category: "installer", is_directory: false },
+      { path: "README.TXT", size_bytes: 5, modified: null, category: "docs", is_directory: false },
+      { path: "DEMOS", size_bytes: 2048, modified: null, category: "other", is_directory: true },
+    ],
+  }),
+  disc({
+    id: "pcg-7-5",
+    issue: "7.5",
+    title: "PC Gamer Demo Disc 7.5",
+    date: "2001-08",
+    demos: ["Tropico"],
+    extras: ["DirectX 8.0a"],
+    patches: ["Tropico"],
+  }),
+];
+
+describe("queryCatalog", () => {
+  it("searches demos across discs", () => {
+    const results = queryCatalog(DISCS, { search: "fallout", year: "all", contentType: "all", sort: "date-asc" });
+    expect(results.map((d) => d.id)).toEqual(["pcg-7-1"]);
+  });
+
+  it("requires every search term to match", () => {
+    const results = queryCatalog(DISCS, { search: "directx coconut", year: "all", contentType: "all", sort: "date-asc" });
+    expect(results.map((d) => d.id)).toEqual(["pcg-7-1"]);
+  });
+
+  it("searches file paths", () => {
+    const results = queryCatalog(DISCS, { search: "setup.exe", year: "all", contentType: "files", sort: "date-asc" });
+    expect(results.map((d) => d.id)).toEqual(["pcg-7-1"]);
+  });
+
+  it("filters by year and content type", () => {
+    expect(
+      queryCatalog(DISCS, { search: "", year: "2001", contentType: "all", sort: "date-asc" }).map((d) => d.id),
+    ).toEqual(["pcg-7-1", "pcg-7-5"]);
+    expect(
+      queryCatalog(DISCS, { search: "", year: "all", contentType: "patches", sort: "date-asc" }).map((d) => d.id),
+    ).toEqual(["pcg-7-1", "pcg-7-5"]);
+    expect(
+      queryCatalog(DISCS, { search: "tropico", year: "all", contentType: "demos", sort: "date-asc" }).map((d) => d.id),
+    ).toEqual(["pcg-7-5"]);
+  });
+
+  it("sorts by date and title", () => {
+    expect(
+      queryCatalog(DISCS, { search: "", year: "all", contentType: "all", sort: "date-desc" }).map((d) => d.id),
+    ).toEqual(["pcg-7-5", "pcg-7-1", "pcg-2-10"]);
+    expect(
+      queryCatalog(DISCS, { search: "", year: "all", contentType: "all", sort: "title" })[0]?.id,
+    ).toBe("pcg-2-10");
+  });
+
+  it("returns an empty list when nothing matches", () => {
+    expect(
+      queryCatalog(DISCS, { search: "halo", year: "all", contentType: "all", sort: "date-asc" }),
+    ).toEqual([]);
+  });
+});
+
+describe("catalogStats", () => {
+  it("counts discs, demos, files, sizes, and years from real data", () => {
+    const stats = catalogStats(DISCS);
+    expect(stats.discs).toBe(3);
+    expect(stats.demos).toBe(5);
+    expect(stats.filesIndexed).toBe(3);
+    expect(stats.indexedDiscs).toBe(1);
+    expect(stats.totalSizeBytes).toBe(700_000_000);
+    expect(stats.years).toEqual([
+      { year: "1996", count: 1 },
+      { year: "2001", count: 2 },
+    ]);
+  });
+
+  it("reports unknown total size instead of zero when nothing is indexed", () => {
+    expect(catalogStats([disc({})]).totalSizeBytes).toBeNull();
+    expect(formatBytes(null)).toBe("Not indexed yet");
+  });
+});
+
+describe("formatting and routing", () => {
+  it("formats dates and bytes", () => {
+    expect(formatDate("2001-04")).toBe("April 2001");
+    expect(formatDate(null)).toBe("Date unknown");
+    expect(formatBytes(700_000_000)).toBe("668 MB");
+  });
+
+  it("parses hash routes", () => {
+    expect(parseRoute("#/disc/pcg-7-1")).toEqual({ view: "disc", id: "pcg-7-1" });
+    expect(parseRoute("#/")).toEqual({ view: "home" });
+    expect(parseRoute("")).toEqual({ view: "home" });
+    expect(parseRoute("#/disc/Not A Slug")).toEqual({ view: "home" });
+  });
+
+  it("groups files by top-level directory and drops directory entries", () => {
+    const groups = groupFiles(DISCS[1]?.files ?? []);
+    expect(groups.map((g) => g.directory)).toEqual(["(disc root)", "DEMOS"]);
+    expect(groups[1]?.files).toHaveLength(1);
+  });
+});
+
+describe("theme mode logic", () => {
+  it("resolves auto from the system preference", () => {
+    expect(resolveTheme("auto", true)).toBe("dark");
+    expect(resolveTheme("auto", false)).toBe("light");
+    expect(resolveTheme("dark", false)).toBe("dark");
+    expect(resolveTheme("light", true)).toBe("light");
+  });
+
+  it("defaults to auto and rejects unknown stored values", () => {
+    expect(loadThemeMode({ getItem: () => null })).toBe("auto");
+    expect(loadThemeMode({ getItem: () => "sepia" })).toBe("auto");
+    expect(loadThemeMode({ getItem: () => "dark" })).toBe("dark");
+    expect(isThemeMode("auto")).toBe(true);
+    expect(isThemeMode("sepia")).toBe(false);
+  });
+});
+
+describe("repo guards", () => {
+  it("every external link opens in a new tab with noopener noreferrer", () => {
+    const app = readFileSync(join(ROOT, "src", "App.tsx"), "utf8");
+    const blankTargets = app.match(/target="_blank"/g) ?? [];
+    const safeRels = app.match(/rel="noopener noreferrer"/g) ?? [];
+    expect(blankTargets.length).toBeGreaterThan(0);
+    expect(safeRels.length).toBe(blankTargets.length);
+  });
+
+  it("screenshot manifest entries exist on disk", () => {
+    const manifestPath = join(ROOT, "screenshots", "manifest.json");
+    expect(existsSync(manifestPath)).toBe(true);
+    const manifest = JSON.parse(readFileSync(manifestPath, "utf8")) as {
+      shots: { file: string; device: string; viewport: { width: number; height: number } }[];
+    };
+    expect(manifest.shots.length).toBeGreaterThanOrEqual(5);
+    for (const shot of manifest.shots) {
+      expect(existsSync(join(ROOT, "screenshots", shot.file)), shot.file).toBe(true);
+      expect(shot.device.length).toBeGreaterThan(0);
+      expect(shot.viewport.width).toBeGreaterThan(0);
+    }
+  });
+});

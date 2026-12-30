@@ -1,0 +1,495 @@
+import { useEffect, useMemo, useRef, useState } from "react";
+import {
+  catalogStats,
+  discTitle,
+  formatBytes,
+  formatDate,
+  groupFiles,
+  parseRoute,
+  queryCatalog,
+  type Catalog,
+  type ContentType,
+  type Disc,
+  type SortMode,
+} from "./lib/catalog";
+import {
+  loadThemeMode,
+  resolveTheme,
+  saveThemeMode,
+  THEME_MODES,
+  type ThemeMode,
+} from "./lib/theme";
+
+const CATALOG_URL = `${import.meta.env.BASE_URL}catalog.json?v=0.1.0`;
+
+function ThemeIcon({ mode }: { mode: ThemeMode }) {
+  if (mode === "light") {
+    return (
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none"
+        stroke="currentColor" strokeWidth="2" strokeLinecap="round">
+        <circle cx="12" cy="12" r="4" />
+        <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+      </svg>
+    );
+  }
+  if (mode === "dark") {
+    return (
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none"
+        stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z" />
+      </svg>
+    );
+  }
+  return (
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none"
+      stroke="currentColor" strokeWidth="2" strokeLinecap="round">
+      <circle cx="12" cy="12" r="9" />
+      <path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor" stroke="none" />
+    </svg>
+  );
+}
+
+function ThemeControl() {
+  const [mode, setMode] = useState<ThemeMode>(() => loadThemeMode(window.localStorage));
+  const [open, setOpen] = useState(false);
+  const menuRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const media = window.matchMedia("(prefers-color-scheme: dark)");
+    const apply = () => {
+      document.documentElement.dataset.theme = resolveTheme(mode, media.matches);
+      document.documentElement.dataset.themeMode = mode;
+    };
+    apply();
+    saveThemeMode(window.localStorage, mode);
+    media.addEventListener("change", apply);
+    return () => media.removeEventListener("change", apply);
+  }, [mode]);
+
+  useEffect(() => {
+    if (!open) return;
+    const onPointerDown = (event: PointerEvent) => {
+      if (!menuRef.current?.contains(event.target as Node)) setOpen(false);
+    };
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setOpen(false);
+    };
+    document.addEventListener("pointerdown", onPointerDown);
+    document.addEventListener("keydown", onKeyDown);
+    return () => {
+      document.removeEventListener("pointerdown", onPointerDown);
+      document.removeEventListener("keydown", onKeyDown);
+    };
+  }, [open]);
+
+  const labels: Record<ThemeMode, string> = { light: "Light", dark: "Dark", auto: "Auto" };
+  return (
+    <div className="theme-control" ref={menuRef}>
+      <button
+        type="button"
+        className="theme-button"
+        aria-haspopup="menu"
+        aria-expanded={open}
+        aria-label={`Theme: ${labels[mode]}. Change theme`}
+        onClick={() => setOpen((value) => !value)}
+      >
+        <ThemeIcon mode={mode} />
+      </button>
+      {open && (
+        <div className="theme-menu" role="menu" aria-label="Theme">
+          {THEME_MODES.map((option) => (
+            <button
+              key={option}
+              type="button"
+              role="menuitemradio"
+              aria-checked={mode === option}
+              className="theme-option"
+              onClick={() => {
+                setMode(option);
+                setOpen(false);
+              }}
+            >
+              <ThemeIcon mode={option} />
+              <span>{labels[option]}</span>
+              {mode === option && (
+                <span className="theme-check" aria-hidden="true">
+                  ✓
+                </span>
+              )}
+            </button>
+          ))}
+        </div>
+      )}
+    </div>
+  );
+}
+
+function DiscCard({ disc }: { disc: Disc }) {
+  const preview = disc.demos.slice(0, 4);
+  const remaining = disc.demos.length - preview.length;
+  return (
+    <article className="disc-card">
+      <div className="disc-spine" aria-hidden="true">
+        <span>{disc.issue ?? "?"}</span>
+      </div>
+      <div className="disc-card-body">
+        <p className="disc-date">{formatDate(disc.date)}</p>
+        <h3>
+          <a href={`#/disc/${disc.id}`}>{discTitle(disc)}</a>
+        </h3>
+        <p className="disc-counts">
+          {disc.demos.length} demos · {disc.extras.length} extras · {disc.patches.length}{" "}
+          patches
+          {disc.indexed ? ` · ${disc.files.length} files indexed` : " · not indexed yet"}
+        </p>
+        {preview.length > 0 && (
+          <ul className="chip-list" aria-label="Some demos on this disc">
+            {preview.map((demo) => (
+              <li key={demo} className="chip">
+                {demo}
+              </li>
+            ))}
+            {remaining > 0 && <li className="chip chip-more">+{remaining} more</li>}
+          </ul>
+        )}
+      </div>
+    </article>
+  );
+}
+
+function ContentSection({ title, items }: { title: string; items: string[] }) {
+  if (items.length === 0) return null;
+  return (
+    <section className="detail-section" aria-label={title}>
+      <h3>
+        {title} <span className="section-count">({items.length})</span>
+      </h3>
+      <ul className="content-list">
+        {items.map((item) => (
+          <li key={item}>{item}</li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
+function DiscDetail({ disc }: { disc: Disc }) {
+  const groups = useMemo(() => groupFiles(disc.files), [disc.files]);
+  return (
+    <main className="page">
+      <p>
+        <a href="#/" className="back-link">
+          ← All discs
+        </a>
+      </p>
+      <header className="detail-header">
+        <p className="disc-date">
+          {formatDate(disc.date)}
+          {disc.issue ? ` · Issue ${disc.issue}` : ""}
+        </p>
+        <h2>{discTitle(disc)}</h2>
+        <dl className="fact-grid">
+          <div>
+            <dt>Disc size</dt>
+            <dd>{formatBytes(disc.size_bytes)}</dd>
+          </div>
+          <div>
+            <dt>Volume label</dt>
+            <dd>{disc.volume_label ?? "Not indexed yet"}</dd>
+          </div>
+          <div>
+            <dt>Files indexed</dt>
+            <dd>{disc.indexed ? disc.files.length : "Not indexed yet"}</dd>
+          </div>
+          <div>
+            <dt>SHA-256</dt>
+            <dd className="mono">{disc.sha256 ?? "Not indexed yet"}</dd>
+          </div>
+        </dl>
+        {disc.duplicate_hash && (
+          <p className="warning-note">
+            This disc has the same SHA-256 as another catalog entry. Both entries are kept;
+            one of them is likely a duplicate rip.
+          </p>
+        )}
+        {disc.notes && <p className="disc-notes">{disc.notes}</p>}
+        {disc.archive_url && (
+          <p>
+            <a
+              className="archive-link"
+              href={disc.archive_url}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Find this disc on the Internet Archive ↗
+            </a>
+          </p>
+        )}
+      </header>
+
+      <ContentSection title="Demos" items={disc.demos} />
+      <ContentSection title="Extras" items={disc.extras} />
+      <ContentSection title="Patches" items={disc.patches} />
+
+      <section className="detail-section" aria-label="File listing">
+        <h3>File listing</h3>
+        {groups.length === 0 ? (
+          <p className="empty-state">
+            No file listing yet. Run the indexer over the ISO copy of this disc and the full
+            directory tree will appear here, grouped by folder.
+          </p>
+        ) : (
+          <>
+            <p className="hint">
+              Categories are a heuristic guess from file names and extensions, not a
+              guarantee of what a file is.
+            </p>
+            {groups.map((group) => (
+              <details key={group.directory} className="file-group">
+                <summary>
+                  {group.directory} <span className="section-count">({group.files.length})</span>
+                </summary>
+                <ul className="file-list">
+                  {group.files.map((file) => (
+                    <li key={file.path}>
+                      <span className="mono">{file.path}</span>
+                      <span className="file-meta">
+                        {file.category} · {formatBytes(file.size_bytes)}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+              </details>
+            ))}
+          </>
+        )}
+      </section>
+    </main>
+  );
+}
+
+export default function App() {
+  const [catalog, setCatalog] = useState<Catalog | null>(null);
+  const [loadError, setLoadError] = useState<string | null>(null);
+  const [route, setRoute] = useState(() => parseRoute(window.location.hash));
+  const [search, setSearch] = useState("");
+  const [year, setYear] = useState("all");
+  const [contentType, setContentType] = useState<ContentType>("all");
+  const [sort, setSort] = useState<SortMode>("date-asc");
+
+  useEffect(() => {
+    let cancelled = false;
+    fetch(CATALOG_URL)
+      .then((response) => {
+        if (!response.ok) throw new Error(`catalog.json returned ${response.status}`);
+        return response.json() as Promise<Catalog>;
+      })
+      .then((data) => {
+        if (!cancelled) setCatalog(data);
+      })
+      .catch((error: unknown) => {
+        if (!cancelled) {
+          setLoadError(error instanceof Error ? error.message : "Could not load the catalog.");
+        }
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  useEffect(() => {
+    const onHashChange = () => {
+      setRoute(parseRoute(window.location.hash));
+      window.scrollTo({ top: 0 });
+    };
+    window.addEventListener("hashchange", onHashChange);
+    return () => window.removeEventListener("hashchange", onHashChange);
+  }, []);
+
+  const discs = useMemo(() => catalog?.discs ?? [], [catalog]);
+  const stats = useMemo(() => catalogStats(discs), [discs]);
+  const results = useMemo(
+    () => queryCatalog(discs, { search, year, contentType, sort }),
+    [discs, search, year, contentType, sort],
+  );
+  const maxYearCount = Math.max(1, ...stats.years.map((entry) => entry.count));
+
+  const detailDisc =
+    route.view === "disc" ? discs.find((disc) => disc.id === route.id) : undefined;
+
+  return (
+    <div className="app">
+      <header className="top-bar">
+        <a href="#/" className="brand">
+          Cover Disc Catalog
+        </a>
+        <ThemeControl />
+      </header>
+
+      {loadError && (
+        <main className="page">
+          <p className="empty-state" role="alert">
+            The catalog could not be loaded ({loadError}). If you are running this locally,
+            build it first with the indexer, then reload.
+          </p>
+        </main>
+      )}
+
+      {!catalog && !loadError && (
+        <main className="page">
+          <p className="empty-state">Loading the catalog...</p>
+        </main>
+      )}
+
+      {catalog && route.view === "disc" && detailDisc && <DiscDetail disc={detailDisc} />}
+
+      {catalog && route.view === "disc" && !detailDisc && (
+        <main className="page">
+          <p className="empty-state">
+            No disc with that id is in the catalog. <a href="#/">Back to all discs</a>
+          </p>
+        </main>
+      )}
+
+      {catalog && route.view === "home" && (
+        <main className="page">
+          <section className="hero">
+            <p className="hero-kicker">Magazine cover discs, indexed</p>
+            <h1>What was on that demo disc?</h1>
+            <p className="hero-copy">
+              A searchable catalog of cover-disc contents: demos, extras, patches, and, once
+              indexed, the full file listing of each disc. Downloads live on the Internet
+              Archive; this site hosts metadata and links only.
+            </p>
+            <dl className="stats-row" aria-label="Catalog statistics">
+              <div>
+                <dt>Discs</dt>
+                <dd>{stats.discs}</dd>
+              </div>
+              <div>
+                <dt>Demos</dt>
+                <dd>{stats.demos}</dd>
+              </div>
+              <div>
+                <dt>Files indexed</dt>
+                <dd>{stats.filesIndexed}</dd>
+              </div>
+              <div>
+                <dt>Total disc size</dt>
+                <dd>{formatBytes(stats.totalSizeBytes)}</dd>
+              </div>
+            </dl>
+            {stats.years.length > 0 && (
+              <div className="timeline" aria-label="Discs by year">
+                {stats.years.map((entry) => (
+                  <button
+                    key={entry.year}
+                    type="button"
+                    className={year === entry.year ? "timeline-bar is-active" : "timeline-bar"}
+                    aria-pressed={year === entry.year}
+                    aria-label={`${entry.year} ${entry.count} disc${entry.count === 1 ? "" : "s"}, filter by this year`}
+                    onClick={() => setYear(year === entry.year ? "all" : entry.year)}
+                  >
+                    <span
+                      className="timeline-fill"
+                      style={{ height: `${0.7 + (entry.count / maxYearCount) * 2.1}rem` }}
+                    />
+                    <span className="timeline-year">{entry.year}</span>{" "}
+                    <span className="timeline-count">
+                      {entry.count} disc{entry.count === 1 ? "" : "s"}
+                    </span>
+                  </button>
+                ))}
+              </div>
+            )}
+          </section>
+
+          <section className="controls" aria-label="Search and filter">
+            <div className="control control-search">
+              <label htmlFor="search">Search discs, demos, extras, patches, file paths</label>
+              <input
+                id="search"
+                type="search"
+                value={search}
+                placeholder="Try: Fallout, DirectX, Coconut Monkey"
+                onChange={(event) => setSearch(event.target.value)}
+              />
+            </div>
+            <div className="control">
+              <label htmlFor="year">Year</label>
+              <select id="year" value={year} onChange={(event) => setYear(event.target.value)}>
+                <option value="all">All years</option>
+                {stats.years.map((entry) => (
+                  <option key={entry.year} value={entry.year}>
+                    {entry.year}
+                  </option>
+                ))}
+              </select>
+            </div>
+            <div className="control">
+              <label htmlFor="content-type">Content type</label>
+              <select
+                id="content-type"
+                value={contentType}
+                onChange={(event) => setContentType(event.target.value as ContentType)}
+              >
+                <option value="all">Everything</option>
+                <option value="demos">Demos</option>
+                <option value="extras">Extras</option>
+                <option value="patches">Patches</option>
+                <option value="files">Indexed file listings</option>
+              </select>
+            </div>
+            <div className="control">
+              <label htmlFor="sort">Sort</label>
+              <select
+                id="sort"
+                value={sort}
+                onChange={(event) => setSort(event.target.value as SortMode)}
+              >
+                <option value="date-asc">Date, oldest first</option>
+                <option value="date-desc">Date, newest first</option>
+                <option value="title">Title</option>
+              </select>
+            </div>
+          </section>
+
+          <p className="result-count" role="status">
+            {results.length} of {discs.length} discs
+          </p>
+
+          {results.length === 0 ? (
+            <p className="empty-state">
+              Nothing matches that search. Try fewer words, or clear the year and content
+              type filters.
+            </p>
+          ) : (
+            <div className="disc-grid">
+              {results.map((disc) => (
+                <DiscCard key={disc.id} disc={disc} />
+              ))}
+            </div>
+          )}
+        </main>
+      )}
+
+      <footer className="site-footer">
+        <p>
+          {catalog?.source === "seed"
+            ? "Seed dataset: five discs transcribed from the Internet Archive collection page. Run the indexer on real ISO files to replace it with a full catalog."
+            : "Catalog generated by the disc-catalog indexer from ISO files."}{" "}
+          No disc images are hosted here. Game and magazine names belong to their owners;
+          this is a personal index with links to the{" "}
+          <a
+            href="https://archive.org/details/pc-gamer-demo-disc-collection"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Internet Archive collection
+          </a>
+          .
+        </p>
+      </footer>
+    </div>
+  );
+}

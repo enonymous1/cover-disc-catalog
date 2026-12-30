@@ -1,0 +1,59 @@
+# AGENTS.md
+
+Cover Disc Catalog: a Python ISO 9660 indexer plus a static Vite +
+React + TypeScript viewer for magazine cover discs. Metadata and
+archive links only; disc images are never hosted or committed.
+
+## Commands
+
+- Install Python: `python -m pip install -e ".[dev]"` (Python 3.12+)
+- Install web: `npm ci` (Node >= 20.19)
+- Index ISOs: `disc-catalog scan <iso-dir> --metadata data/discs.json --out public/catalog.json`
+- Rebuild seed catalog: `disc-catalog build --metadata data/discs.json --out public/catalog.json`
+- Dev: `npm run dev` · Preview build: `npm run preview`
+- Python gate: `python -m ruff check --no-cache .`, `python -m ruff format --check .`, `python -m pytest -q`
+- Web gate: `npm test`, `npm run typecheck`, `npm run build`
+- Screenshots: `npm run screenshots` (needs a build first; manifest in `screenshots/`)
+
+Done means: Ruff, pytest, Vitest, typecheck, and build all pass and
+are reported with real numbers. Never claim a gate passed without
+running it.
+
+## Boundaries
+
+Always:
+- Hand metadata in `data/discs.json` is never overwritten by a scan.
+  The indexer fills blanks only; the merge test guards this.
+- `public/catalog.json` is generated. Regenerate it with the indexer
+  or the build command; do not hand-edit it.
+- Seed data stays honest: no invented sizes, hashes, file listings,
+  or per-disc archive URLs. Unknown fields stay null.
+- External links open in a new tab with `rel="noopener noreferrer"`;
+  a guard test counts them.
+- Theme stored value is the mode (light, dark, auto), never the
+  resolved theme. Keep `public/theme-init.js` in sync with
+  `src/lib/theme.ts`.
+- Screenshots come from Playwright device descriptors with a fresh
+  context per shot, and the manifest is updated in the same change.
+
+Ask first:
+- Adding a dependency, a backend, a database, or any upload path.
+- Changing the catalog schema version or the data contract fields.
+- Hosting any disc content beyond metadata and external links.
+
+Never:
+- Commit a disc image or archive (`*.iso`, `*.bin`, `*.cue`, `*.7z`
+  and friends are gitignored; CI also fails on tracked ones).
+- Edit `dist/` or `node_modules/`; both are generated.
+- Weaken the merge, schema, axe, manifest, or em dash guards to go
+  green.
+- Commit secrets or `.env` files.
+
+## Further context
+
+- `README.md`: architecture, schema, and run instructions; keep it
+  truthful when behavior changes.
+- `docs/workflows.md`: workflow and action vendors; read before
+  touching CI or Pages.
+- `.github/workflows/`: validate, build, and deploy are separate
+  jobs; keep them split.

@@ -1,0 +1,559 @@
+/* One palette: warm paper, ink, one red accent. Dark mode is the same
+   palette after lights-out, not a second design. */
+:root {
+  --paper: #f6efe3;
+  --paper-raised: #fffaf0;
+  --ink: #211a13;
+  --ink-soft: #5c5042;
+  --accent: #b3261e;
+  --accent-ink: #ffffff;
+  --line: #d8c9ae;
+  --chip: #efe3cb;
+  --focus: #b3261e;
+  --shadow: 0 2px 0 rgba(33, 26, 19, 0.12), 0 10px 24px rgba(33, 26, 19, 0.1);
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  --paper: #171310;
+  --paper-raised: #221c17;
+  --ink: #f0e6d6;
+  --ink-soft: #b8a88f;
+  --accent: #e0574d;
+  --accent-ink: #1c0f0d;
+  --line: #453a2e;
+  --chip: #2e2620;
+  --focus: #e0574d;
+  --shadow: 0 2px 0 rgba(0, 0, 0, 0.4), 0 10px 24px rgba(0, 0, 0, 0.35);
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scrollbar-gutter: stable;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  line-height: 1.55;
+}
+
+/* Thin themed scrollbars, site-wide. */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
+}
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+*::-webkit-scrollbar-thumb {
+  background: var(--line);
+  border-radius: 4px;
+}
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+a {
+  color: var(--accent);
+}
+
+.mono {
+  font-family: Consolas, "Cascadia Mono", ui-monospace, monospace;
+  font-size: 0.85em;
+  overflow-wrap: anywhere;
+}
+
+.top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem clamp(1rem, 4vw, 2.5rem);
+  border-bottom: 3px double var(--line);
+  background: var(--paper-raised);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.brand {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 700;
+  font-size: 1.15rem;
+  letter-spacing: 0.02em;
+  color: var(--ink);
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.theme-control {
+  position: relative;
+}
+
+.theme-button {
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--paper);
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.theme-menu {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 0.4rem);
+  min-width: 10rem;
+  background: var(--paper-raised);
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  box-shadow: var(--shadow);
+  padding: 0.3rem;
+  display: grid;
+  gap: 0.15rem;
+}
+
+.theme-option {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.5rem 0.6rem;
+  border: 0;
+  border-radius: 0.35rem;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+  text-align: left;
+}
+
+.theme-option:hover {
+  background: var(--chip);
+}
+
+.theme-check {
+  margin-left: auto;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.page {
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: clamp(1rem, 4vw, 2.5rem);
+}
+
+.hero-kicker {
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--accent);
+  margin: 0 0 0.4rem;
+}
+
+.hero h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2rem, 5vw, 3rem);
+  line-height: 1.08;
+  margin: 0 0 0.75rem;
+}
+
+.hero-copy {
+  max-width: 44rem;
+  color: var(--ink-soft);
+  font-size: 1.05rem;
+  margin: 0 0 1.1rem;
+}
+
+.stats-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: clamp(1.25rem, 4vw, 3rem);
+  margin: 0 0 1.1rem;
+  padding: 0.8rem 1.25rem;
+  background: var(--paper-raised);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--accent);
+  border-radius: 0.5rem;
+  box-shadow: var(--shadow);
+}
+
+.stats-row dt {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--ink-soft);
+}
+
+.stats-row dd {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.7rem;
+  font-weight: 700;
+}
+
+.timeline {
+  display: flex;
+  align-items: flex-end;
+  gap: clamp(0.75rem, 3vw, 2rem);
+  height: 5.4rem;
+  margin-bottom: 1.1rem;
+  padding: 0 0.25rem;
+  border-bottom: 2px solid var(--line);
+}
+
+.timeline-bar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.2rem;
+  height: 100%;
+  min-width: 3.25rem;
+  border: 0;
+  background: transparent;
+  color: var(--ink-soft);
+  font: inherit;
+  cursor: pointer;
+  padding: 0;
+}
+
+.timeline-fill {
+  display: block;
+  width: 2.25rem;
+  min-height: 0.75rem;
+  background: color-mix(in srgb, var(--accent) 32%, var(--paper));
+  border: 1px solid var(--line);
+  border-bottom: 0;
+  border-radius: 0.3rem 0.3rem 0 0;
+}
+
+.timeline-bar:hover .timeline-fill,
+.timeline-bar.is-active .timeline-fill {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.timeline-year {
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.timeline-count {
+  font-size: 0.8rem;
+}
+
+.controls {
+  display: grid;
+  grid-template-columns: minmax(16rem, 1fr) repeat(3, minmax(9rem, auto));
+  gap: 1rem;
+  align-items: end;
+  margin-bottom: 0.75rem;
+}
+
+.control label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-soft);
+  margin-bottom: 0.3rem;
+}
+
+.control input,
+.control select {
+  width: 100%;
+  padding: 0.65rem 0.75rem;
+  font: inherit;
+  color: var(--ink);
+  background: var(--paper-raised);
+  border: 1px solid var(--line);
+  border-radius: 0.4rem;
+}
+
+.result-count {
+  color: var(--ink-soft);
+  margin: 0.5rem 0 1rem;
+}
+
+.disc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(21rem, 100%), 1fr));
+  gap: 1.1rem;
+}
+
+/* Jewel-case card: a spine strip on the left, like a disc case on a shelf. */
+.disc-card {
+  display: flex;
+  background: var(--paper-raised);
+  border: 1px solid var(--line);
+  border-radius: 0.4rem;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.disc-spine {
+  flex: 0 0 2.4rem;
+  display: grid;
+  place-items: center;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 700;
+}
+
+.disc-spine span {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  letter-spacing: 0.15em;
+  padding: 0.75rem 0;
+}
+
+.disc-card-body {
+  padding: 1rem 1.1rem;
+  min-width: 0;
+}
+
+.disc-date {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.disc-card h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.25rem;
+  margin: 0.25rem 0 0.4rem;
+}
+
+.disc-card h3 a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.disc-card h3 a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.disc-counts {
+  margin: 0 0 0.7rem;
+  color: var(--ink-soft);
+  font-size: 0.92rem;
+}
+
+.chip-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.chip {
+  background: color-mix(in srgb, var(--accent) 32%, var(--paper));
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.12rem 0.65rem;
+  font-size: 0.85rem;
+}
+
+.chip-more {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.empty-state {
+  border: 1px dashed var(--line);
+  border-radius: 0.5rem;
+  padding: 1.25rem;
+  color: var(--ink-soft);
+  background: var(--paper-raised);
+}
+
+.back-link {
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.detail-header h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.8rem, 4.5vw, 2.8rem);
+  margin: 0.3rem 0 1rem;
+}
+
+.fact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(13rem, 100%), 1fr));
+  gap: 1rem;
+  margin: 0 0 1rem;
+  padding: 1rem 1.25rem;
+  background: var(--paper-raised);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--accent);
+  border-radius: 0.5rem;
+}
+
+.fact-grid dt {
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--ink-soft);
+}
+
+.fact-grid dd {
+  margin: 0.15rem 0 0;
+  font-weight: 600;
+}
+
+.warning-note {
+  border-left: 4px solid var(--accent);
+  padding: 0.6rem 1rem;
+  background: var(--chip);
+}
+
+.archive-link {
+  display: inline-block;
+  padding: 0.65rem 1.1rem;
+  border-radius: 0.4rem;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.detail-section {
+  margin-top: 2rem;
+}
+
+.detail-section h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.4rem;
+  border-bottom: 3px double var(--line);
+  padding-bottom: 0.35rem;
+}
+
+.section-count {
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+}
+
+.content-list {
+  columns: 2;
+  column-gap: 2.5rem;
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.content-list li {
+  break-inside: avoid;
+  margin-bottom: 0.3rem;
+}
+
+.hint {
+  color: var(--ink-soft);
+}
+
+.file-group {
+  border: 1px solid var(--line);
+  border-radius: 0.4rem;
+  background: var(--paper-raised);
+  margin-bottom: 0.6rem;
+  padding: 0.6rem 1rem;
+}
+
+.file-group summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.file-list {
+  list-style: none;
+  margin: 0.6rem 0 0.2rem;
+  padding: 0;
+  display: grid;
+  gap: 0.35rem;
+}
+
+.file-list li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+}
+
+.file-meta {
+  color: var(--ink-soft);
+  font-size: 0.88rem;
+  white-space: nowrap;
+}
+
+.site-footer {
+  border-top: 3px double var(--line);
+  margin-top: 3rem;
+  padding: 1.25rem clamp(1rem, 4vw, 2.5rem) 2rem;
+  color: var(--ink-soft);
+  font-size: 0.92rem;
+}
+
+.site-footer p {
+  max-width: 72rem;
+  margin: 0 auto;
+}
+
+@media (max-width: 52rem) {
+  .controls {
+    grid-template-columns: 1fr 1fr;
+  }
+  .control-search {
+    grid-column: 1 / -1;
+  }
+  .content-list {
+    columns: 1;
+  }
+}
+
+@media (max-width: 30rem) {
+  .controls {
+    grid-template-columns: 1fr;
+  }
+  .stats-row {
+    gap: 1rem;
+  }
+  .stats-row dd {
+    font-size: 1.35rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

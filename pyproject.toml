@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cover-disc-catalog"
+version = "0.1.0"
+description = "Index cover-disc ISO images into a catalog JSON for the Cover Disc Catalog viewer."
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [{ name = "Justin Lyons" }]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.8"]
+
+[project.scripts]
+disc-catalog = "disc_catalog.cli:main"
+
+[tool.setuptools]
+packages = ["disc_catalog"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests/python"]
+pythonpath = [".", "tests/python"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
