@@ -1,5 +1,5 @@
 /**
- * Catalog data contract (schema_version 1) and the pure search, filter,
+ * Catalog data contract (schema_version 2) and the pure search, filter,
  * and sort logic the viewer runs over it. The Python indexer emits this
  * shape; the UI never invents fields the indexer did not provide.
  */
@@ -12,11 +12,15 @@ export interface CatalogFile {
   is_directory: boolean;
 }
 
+export type DiscStatus = "owned" | "missing";
+
 export interface Disc {
   id: string;
   issue: string | null;
   title: string | null;
   date: string | null;
+  status: DiscStatus;
+  approx_size_mb: number | null;
   demos: string[];
   extras: string[];
   patches: string[];
@@ -39,12 +43,14 @@ export interface Catalog {
 }
 
 export type ContentType = "all" | "demos" | "extras" | "patches" | "files";
+export type StatusFilter = "all" | DiscStatus;
 export type SortMode = "date-asc" | "date-desc" | "title";
 
 export interface CatalogQuery {
   search: string;
   year: string; // "all" or a four-digit year
   contentType: ContentType;
+  status: StatusFilter;
   sort: SortMode;
 }
 
@@ -81,8 +87,25 @@ export function formatBytes(bytes: number | null): string {
   return `${value >= 100 ? value.toFixed(0) : value.toFixed(1)} ${unit}`;
 }
 
+/** Approximate sizes transcribed from an archive listing, in MB (MiB). */
+export function formatApproxMb(mb: number | null): string {
+  if (mb === null) return "Size unknown";
+  if (mb < 1024) return `~${Math.round(mb)} MB`;
+  return `~${(mb / 1024).toFixed(1)} GB`;
+}
+
+export function discSizeLabel(disc: Disc): string {
+  if (disc.size_bytes !== null) return formatBytes(disc.size_bytes);
+  if (disc.approx_size_mb !== null) return formatApproxMb(disc.approx_size_mb);
+  return disc.status === "missing" ? "No copy yet" : "Size unknown";
+}
+
+export function hasCatalogedContents(disc: Disc): boolean {
+  return disc.demos.length + disc.extras.length + disc.patches.length > 0;
+}
+
 function searchableText(disc: Disc, contentType: ContentType): string {
-  const parts: string[] = [discTitle(disc), disc.issue ?? "", disc.date ?? ""];
+  const parts: string[] = [discTitle(disc), disc.issue ?? "", disc.date ?? "", disc.status];
   if (contentType === "all" || contentType === "demos") parts.push(...disc.demos);
   if (contentType === "all" || contentType === "extras") parts.push(...disc.extras);
   if (contentType === "all" || contentType === "patches") parts.push(...disc.patches);
@@ -111,6 +134,7 @@ export function queryCatalog(discs: Disc[], query: CatalogQuery): Disc[] {
   const terms = query.search.toLowerCase().split(/\s+/).filter(Boolean);
   const filtered = discs.filter((disc) => {
     if (query.year !== "all" && discYear(disc) !== query.year) return false;
+    if (query.status !== "all" && disc.status !== query.status) return false;
     if (!hasContentType(disc, query.contentType)) return false;
     if (terms.length === 0) return true;
     const haystack = searchableText(disc, query.contentType);
@@ -130,6 +154,9 @@ export function queryCatalog(discs: Disc[], query: CatalogQuery): Disc[] {
 
 export interface CatalogStats {
   discs: number;
+  owned: number;
+  missing: number;
+  approxTotalMb: number | null;
   demos: number;
   extras: number;
   patches: number;
@@ -148,8 +175,17 @@ export function catalogStats(discs: Disc[]): CatalogStats {
     const year = discYear(disc);
     if (year) yearCounts.set(year, (yearCounts.get(year) ?? 0) + 1);
   }
+  const approxSizes = discs
+    .filter((disc) => disc.status === "owned")
+    .map((disc) => disc.approx_size_mb)
+    .filter((size): size is number => size !== null);
   return {
     discs: discs.length,
+    owned: discs.filter((disc) => disc.status === "owned").length,
+    missing: discs.filter((disc) => disc.status === "missing").length,
+    approxTotalMb: approxSizes.length
+      ? approxSizes.reduce((sum, size) => sum + size, 0)
+      : null,
     demos: discs.reduce((sum, disc) => sum + disc.demos.length, 0),
     extras: discs.reduce((sum, disc) => sum + disc.extras.length, 0),
     patches: discs.reduce((sum, disc) => sum + disc.patches.length, 0),
@@ -162,6 +198,32 @@ export function catalogStats(discs: Disc[]): CatalogStats {
       .map(([year, count]) => ({ year, count }))
       .sort((a, b) => a.year.localeCompare(b.year)),
   };
+}
+
+export interface TimelineGroups {
+  main: { year: string; count: number }[];
+  outliers: { year: string; count: number }[];
+}
+
+/**
+ * Split year counts into the main contiguous run and far outliers, so a
+ * lone placeholder years after the collection ends (for example a 2005
+ * empty folder after a 1995 to 2001 run) does not stretch the timeline.
+ */
+export function timelineGroups(years: { year: string; count: number }[]): TimelineGroups {
+  if (years.length === 0) return { main: [], outliers: [] };
+  const sorted = [...years].sort((a, b) => a.year.localeCompare(b.year));
+  const main = [sorted[0] as { year: string; count: number }];
+  const outliers: { year: string; count: number }[] = [];
+  for (const entry of sorted.slice(1)) {
+    const previous = main[main.length - 1] as { year: string; count: number };
+    if (outliers.length === 0 && Number(entry.year) - Number(previous.year) <= 2) {
+      main.push(entry);
+    } else {
+      outliers.push(entry);
+    }
+  }
+  return { main, outliers };
 }
 
 export interface FileGroup {

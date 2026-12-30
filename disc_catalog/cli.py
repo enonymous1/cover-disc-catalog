@@ -105,7 +105,7 @@ def main(argv: list[str] | None = None) -> int:
     build = subparsers.add_parser("build", help="build a catalog from metadata only, no scan")
     build.add_argument("--metadata", required=True, help="hand-edited metadata JSON")
     build.add_argument("--out", default="public/catalog.json", help="catalog JSON to write")
-    build.add_argument("--source", default="seed", help="catalog source label")
+    build.add_argument("--source", default="collection", help="catalog source label")
     build.set_defaults(func=cmd_build)
 
     validate = subparsers.add_parser("validate", help="validate an existing catalog JSON")

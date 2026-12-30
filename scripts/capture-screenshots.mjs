@@ -116,7 +116,7 @@ const SHOT_PLAN = [
   { file: "desktop-dark.png", device: "Desktop Chrome", theme: "dark", route: "#/" },
   { file: "mobile-light.png", device: "Pixel 7", theme: "light", route: "#/" },
   { file: "mobile-dark.png", device: "Pixel 7", theme: "dark", route: "#/" },
-  { file: "detail-desktop-dark.png", device: "Desktop Chrome", theme: "dark", route: "#/disc/pcg-7-1" },
+  { file: "detail-desktop-dark.png", device: "Desktop Chrome", theme: "dark", route: "#/disc/pcg-2001-04" },
 ];
 
 async function main() {
@@ -129,7 +129,7 @@ async function main() {
     args: ["--no-sandbox"],
   });
   const axeSource = readFileSync(join(ROOT, "node_modules/axe-core/axe.min.js"), "utf8");
-  const manifest = { generated_from: "seed catalog (public/catalog.json)", shots: [] };
+  const manifest = { generated_from: "collection catalog (public/catalog.json)", shots: [] };
   let failures = 0;
 
   for (const shot of SHOT_PLAN) {

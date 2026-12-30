@@ -9,7 +9,7 @@ archive links only; disc images are never hosted or committed.
 - Install Python: `python -m pip install -e ".[dev]"` (Python 3.12+)
 - Install web: `npm ci` (Node >= 20.19)
 - Index ISOs: `disc-catalog scan <iso-dir> --metadata data/discs.json --out public/catalog.json`
-- Rebuild seed catalog: `disc-catalog build --metadata data/discs.json --out public/catalog.json`
+- Rebuild collection catalog: `disc-catalog build --metadata data/discs.json --out public/catalog.json`
 - Dev: `npm run dev` · Preview build: `npm run preview`
 - Python gate: `python -m ruff check --no-cache .`, `python -m ruff format --check .`, `python -m pytest -q`
 - Web gate: `npm test`, `npm run typecheck`, `npm run build`
@@ -26,8 +26,10 @@ Always:
   The indexer fills blanks only; the merge test guards this.
 - `public/catalog.json` is generated. Regenerate it with the indexer
   or the build command; do not hand-edit it.
-- Seed data stays honest: no invented sizes, hashes, file listings,
-  or per-disc archive URLs. Unknown fields stay null.
+- Catalog data stays honest: approximate sizes are labeled approximate
+  (`approx_size_mb`), never presented as exact. No invented hashes,
+  file listings, contents, or per-disc archive URLs. Unknown fields
+  stay null, and empty contents lists mean not cataloged yet.
 - External links open in a new tab with `rel="noopener noreferrer"`;
   a guard test counts them.
 - Theme stored value is the mode (light, dark, auto), never the

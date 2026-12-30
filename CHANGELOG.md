@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.2.0 (2026-12-30)
+
+- Real collection catalog replaces the five-disc seed: 45 entries
+  transcribed from the owner's `PC Gamer.7z` archive listing (40 discs
+  owned, July 1995 to April 2001, plus 5 empty folders treated as
+  missing placeholders). Contents are cataloged for November 1996 and
+  April 2001 only; the rest honestly read as not cataloged yet.
+- Schema version 2: new `status` (`owned` or `missing`) and
+  `approx_size_mb` (approximate, labeled as such) hand fields. The
+  indexer still fills blanks only, and an exact `size_bytes` from a
+  scan upgrades an approximate size in the UI.
+- Viewer: owned/missing status filter and badges, approximate size
+  labels, owned/missing/approx-total stats, and a timeline that keeps
+  the lone February 2005 placeholder out of the 1995 to 2001 run.
+
 ## 0.1.0 (2026-12-30)
 
 Initial release.

@@ -50,15 +50,35 @@ def test_disc_images_are_gitignored() -> None:
         assert pattern in gitignore, f".gitignore is missing {pattern}"
 
 
-def test_seed_catalog_is_honest() -> None:
+def test_collection_catalog_is_honest() -> None:
     import json
 
     catalog = json.loads((ROOT / "public" / "catalog.json").read_text(encoding="utf-8"))
-    assert catalog["source"] == "seed"
-    assert len(catalog["discs"]) == 5
-    for disc in catalog["discs"]:
-        # Seed discs carry no invented sizes, hashes, or file listings.
+    assert catalog["schema_version"] == 2
+    assert catalog["source"] == "collection"
+    discs = catalog["discs"]
+    assert len(discs) == 45
+    owned = [disc for disc in discs if disc["status"] == "owned"]
+    missing = [disc for disc in discs if disc["status"] == "missing"]
+    assert len(owned) == 40
+    assert len(missing) == 5
+    assert {disc["date"] for disc in missing} == {
+        "1998-01",
+        "1999-03",
+        "2000-06",
+        "2001-01",
+        "2005-02",
+    }
+    for disc in discs:
+        # No invented hashes or file listings before an indexer run.
         assert disc["sha256"] is None
         assert disc["size_bytes"] is None
         assert disc["files"] == []
         assert disc["archive_url"].startswith("https://archive.org/")
+    for disc in owned:
+        assert disc["approx_size_mb"] > 0
+    for disc in missing:
+        assert disc["approx_size_mb"] is None
+    # Contents are cataloged only where a source lists them.
+    cataloged = {disc["id"] for disc in discs if disc["demos"]}
+    assert cataloged == {"pcg-1996-11", "pcg-2001-04"}

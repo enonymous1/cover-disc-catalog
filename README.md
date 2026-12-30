@@ -16,7 +16,7 @@ suites, GitHub Actions CI/CD, accessibility checked with axe.
 
 ## Screenshots
 
-Desktop, light and dark, seed catalog loaded:
+Desktop, light and dark, collection catalog loaded:
 
 <p>
   <a href="screenshots/desktop-light.png"><img src="screenshots/desktop-light.png" alt="Cover Disc Catalog home page, desktop, light theme" width="49%"></a>
@@ -33,7 +33,7 @@ Mobile (Pixel 7 device descriptor), light and dark:
 Disc detail view, dark:
 
 <p>
-  <a href="screenshots/detail-desktop-dark.png"><img src="screenshots/detail-desktop-dark.png" alt="Disc detail page for PC Gamer Demo Disc 7.1, desktop, dark theme" width="80%"></a>
+  <a href="screenshots/detail-desktop-dark.png"><img src="screenshots/detail-desktop-dark.png" alt="Disc detail page for PC Gamer April 2001, desktop, dark theme" width="80%"></a>
 </p>
 
 Screenshot device, viewport, DPR, touch, and user agent details are
@@ -60,18 +60,19 @@ result.
   as it scans. Rock Ridge names are not parsed; discs that only carry
   Rock Ridge fall back to plain ISO 9660 names.
 - **Hand metadata is never overwritten.** `data/discs.json` holds the
-  human facts (issue, date, demos, extras, patches, archive link,
-  notes). The indexer matches scans to hand records by SHA-256, then by
+  human facts (issue, date, status, approximate size, demos, extras,
+  patches, archive link, notes). The indexer matches scans to hand records by SHA-256, then by
   filename, and fills blanks only. Re-running a scan preserves every
   hand-typed field exactly. This is tested, not just intended.
 - **One data contract.** The indexer emits `public/catalog.json`
-  (schema_version 1, deterministic sorted output, validated before it
+  (schema_version 2, deterministic sorted output, validated before it
   is written: bad dates and duplicate ids fail loud, duplicate hashes
   are flagged as warnings and kept as separate entries). The viewer
   reads only that file.
 - **Static React viewer** (Vite, TypeScript strict, plain CSS, no
   router or state library). Search across titles, demos, extras,
-  patches, and file paths; filter by year and content type; sort by
+  patches, and file paths; filter by year, content type, and
+  owned/missing status; sort by
   date or title; a year timeline built from the catalog data; hash
   routes (`#/disc/<id>`) so disc links are shareable on GitHub Pages.
   Light, Dark, and Auto themes follow the operating system live in
@@ -90,32 +91,54 @@ result.
 
 ## Proof
 
-Numbers from the gate run that produced v0.1.0, not aspirations:
+Numbers from the gate run that produced v0.2.0, not aspirations:
 
-- Python: Ruff lint and format check clean, 25 pytest tests passing,
+- Python: Ruff lint and format check clean, 28 pytest tests passing,
   including a synthetic ISO 9660 fixture built in-test (no binary
   fixtures, no real disc images in the repo), merge-preservation,
   duplicate-hash, and schema validation tests.
-- Web: TypeScript strict typecheck clean, 15 Vitest tests passing
-  (search, filter, sort, stats, theme logic, external-link and
+- Web: TypeScript strict typecheck clean, 19 Vitest tests passing
+  (search, filter, sort, stats, timeline, theme logic, external-link and
   screenshot-manifest guards), Vite production build with
   content-hashed JS and CSS assets.
 - Accessibility: axe (WCAG 2.0/2.1 A and AA) reports zero violations
   across the five screenshot states, and the capture script fails if
   any request leaves localhost.
-- Seed catalog: 5 discs, 68 demos, 0 files indexed. The zeros are
-  honest: seed discs carry no invented sizes, hashes, or file listings.
+- Collection catalog: 45 entries (40 owned, 5 missing), 32 demos
+  cataloged across two discs, 0 files indexed. The zeros are honest:
+  no invented hashes or file listings, and sizes are approximate
+  values labeled as such until a scan provides exact bytes.
 
-## Seed data honesty note
+## Collection data and provenance
 
-The shipped catalog is a seed dataset: five PC Gamer demo discs
-(2.10, 2.12, 7.1, 7.3, 7.5) with contents transcribed from the
-Internet Archive collection page,
+The shipped catalog is the owner's real stash, transcribed on
+2026-12-30 from a listing of one existing archive, `PC Gamer.7z`
+(LZMA2, 63 files, 26.1 GB uncompressed to 20.1 GB packed, 77%).
+Inside are 45 disc folders named by month and year: 40 with content,
+spanning July 1995 to April 2001, and 5 empty folders (January 1998,
+March 1999, June 2000, January 2001, February 2005) cataloged as
+missing placeholders. That reading of the empty folders is an
+interpretation, labeled as such in the UI.
+
+Sizes are the approximate rounded values from that listing, stored as
+`approx_size_mb` and displayed with a leading tilde. The largest
+folders are December 1997 (about 1.4 GB) and October 1998 (about
+1.0 GB); the smallest is November 1995 (about 271 MB). Exact
+filenames, hashes, and whether the archived files are ISO images or
+extracted contents are not known yet. The next data step is a 7-Zip
+listing export (`7z l -slt`) or, after extracting, an indexer run
+over the disc images, which upgrades approximate sizes to exact
+`size_bytes` and fills in file listings without touching hand
+metadata.
+
+Demo, extra, and patch lists are cataloged for two discs only,
+November 1996 (issue 2.10) and April 2001 (issue 7.1), transcribed
+from the Internet Archive collection page,
 https://archive.org/details/pc-gamer-demo-disc-collection
-Each disc links to that collection because individual item URLs were
-not verified. Running the indexer over real ISO files replaces the
-seed with a full catalog, and the UI footer says which one it is
-showing.
+Every disc links to that collection because individual item URLs
+were not verified. For the other discs an empty contents list means
+not cataloged yet, and the UI says so instead of implying an empty
+disc.
 
 ## Run the indexer
 
@@ -130,7 +153,7 @@ disc-catalog scan "D:\ISOs" --metadata data\discs.json --out public\catalog.json
 ```
 
 The scan prints each ISO as it hashes and parses it. To rebuild the
-seed catalog from hand metadata only:
+collection catalog from hand metadata only:
 
 ```powershell
 disc-catalog build --metadata data\discs.json --out public\catalog.json
@@ -168,15 +191,17 @@ npm run build
 npm run preview
 ```
 
-## Catalog schema (version 1)
+## Catalog schema (version 2)
 
-Top level: `schema_version`, `source` (`seed` or `indexer`), `discs`,
+Top level: `schema_version`, `source` (`collection` or `indexer`), `discs`,
 and `warnings`. Each disc:
 
 | Field | Meaning |
 | --- | --- |
 | `id` | Stable lowercase slug, used in `#/disc/<id>` links |
 | `issue`, `title`, `date` | Hand metadata; date is `YYYY-MM` or `YYYY-MM-DD` |
+| `status` | Hand metadata: `owned` or `missing` (empty placeholder) |
+| `approx_size_mb` | Approximate size in MB from an archive listing; displayed with a tilde, superseded by exact `size_bytes` after a scan |
 | `demos`, `extras`, `patches` | Hand-written content lists |
 | `archive_url` | External download or collection link, https only |
 | `notes` | Hand-written notes |

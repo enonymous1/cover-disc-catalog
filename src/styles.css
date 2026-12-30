@@ -213,9 +213,10 @@ a {
 
 .timeline {
   display: flex;
+  overflow-x: auto;
   align-items: flex-end;
   gap: clamp(0.75rem, 3vw, 2rem);
-  height: 5.4rem;
+  height: 4.7rem;
   margin-bottom: 1.1rem;
   padding: 0 0.25rem;
   border-bottom: 2px solid var(--line);
@@ -264,7 +265,7 @@ a {
 
 .controls {
   display: grid;
-  grid-template-columns: minmax(16rem, 1fr) repeat(3, minmax(9rem, auto));
+  grid-template-columns: minmax(16rem, 1fr) repeat(4, minmax(9rem, auto));
   gap: 1rem;
   align-items: end;
   margin-bottom: 0.75rem;
@@ -539,6 +540,18 @@ a {
 }
 
 @media (max-width: 30rem) {
+  .timeline {
+    gap: 0.35rem;
+  }
+  .timeline-bar {
+    min-width: 2.4rem;
+  }
+  .timeline-fill {
+    width: 1.6rem;
+  }
+  .timeline-count {
+    font-size: 0.7rem;
+  }
   .controls {
     grid-template-columns: 1fr;
   }
@@ -556,4 +569,53 @@ a {
     transition: none !important;
     scroll-behavior: auto !important;
   }
+}
+
+/* Missing discs: present in the catalog, visibly not on the shelf. */
+.disc-card.is-missing {
+  border-style: dashed;
+  background: transparent;
+  box-shadow: none;
+}
+
+.disc-card.is-missing .disc-spine {
+  background: var(--chip);
+  color: var(--ink-soft);
+}
+
+.status-badge {
+  display: inline-block;
+  margin-left: 0.6rem;
+  padding: 0.05rem 0.55rem;
+  border: 1px dashed var(--accent);
+  border-radius: 999px;
+  color: var(--accent);
+  letter-spacing: 0.08em;
+}
+
+.timeline-outliers {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--ink-soft);
+  margin: 0 0 1.1rem;
+}
+
+.outlier-chip {
+  font: inherit;
+  font-size: 0.88rem;
+  padding: 0.2rem 0.7rem;
+  border: 1px dashed var(--line);
+  border-radius: 999px;
+  background: var(--paper-raised);
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.outlier-chip.is-active {
+  border-style: solid;
+  border-color: var(--accent);
+  color: var(--accent);
+  font-weight: 700;
 }

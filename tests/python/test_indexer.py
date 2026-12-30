@@ -147,13 +147,13 @@ def test_duplicate_hash_flagged_not_merged() -> None:
 
 
 def test_schema_rejects_bad_date() -> None:
-    catalog = {"schema_version": 1, "discs": [{"id": "x", "date": "2001-13"}]}
+    catalog = {"schema_version": 2, "discs": [{"id": "x", "date": "2001-13"}]}
     with pytest.raises(CatalogError, match="invalid date"):
         validate_catalog(catalog)
 
 
 def test_schema_rejects_duplicate_ids() -> None:
-    catalog = {"schema_version": 1, "discs": [{"id": "x"}, {"id": "x"}]}
+    catalog = {"schema_version": 2, "discs": [{"id": "x"}, {"id": "x"}]}
     with pytest.raises(CatalogError, match="duplicate disc id"):
         validate_catalog(catalog)
 
@@ -181,6 +181,34 @@ def test_cli_scan_build_validate(tmp_path: Path, capsys: pytest.CaptureFixture) 
     assert disc["indexed"] is True
     assert any(item["path"] == "Demos/Game.exe" for item in disc["files"])
     assert main(["validate", str(out)]) == 0
-    seed_out = tmp_path / "seed.json"
-    assert main(["build", "--metadata", str(metadata), "--out", str(seed_out)]) == 0
-    assert json.loads(seed_out.read_text(encoding="utf-8"))["source"] == "seed"
+    built_out = tmp_path / "built.json"
+    assert main(["build", "--metadata", str(metadata), "--out", str(built_out)]) == 0
+    assert json.loads(built_out.read_text(encoding="utf-8"))["source"] == "collection"
+
+
+def test_schema_rejects_bad_status_and_approx_size() -> None:
+    with pytest.raises(CatalogError, match="status"):
+        validate_catalog({"schema_version": 2, "discs": [{"id": "x", "status": "lost"}]})
+    with pytest.raises(CatalogError, match="approx_size_mb"):
+        validate_catalog({"schema_version": 2, "discs": [{"id": "x", "approx_size_mb": 0}]})
+    with pytest.raises(CatalogError, match="approx_size_mb"):
+        validate_catalog({"schema_version": 2, "discs": [{"id": "x", "approx_size_mb": True}]})
+
+
+def test_merge_upgrades_approx_size_to_exact_and_keeps_status() -> None:
+    hand = _hand_disc()
+    hand["status"] = "owned"
+    hand["approx_size_mb"] = 700.0
+    merged = merge_discs([hand], [_scanned_disc()])
+    assert merged[0]["status"] == "owned"
+    assert merged[0]["approx_size_mb"] == 700.0
+    assert merged[0]["size_bytes"] == 700_000_000
+
+
+def test_missing_status_survives_merge_without_scan() -> None:
+    hand = _hand_disc()
+    hand["status"] = "missing"
+    hand["approx_size_mb"] = None
+    merged = merge_discs([hand], [])
+    assert merged[0]["status"] == "missing"
+    assert merged[0]["indexed"] is False

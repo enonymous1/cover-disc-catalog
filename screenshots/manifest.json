@@ -1,5 +1,5 @@
 {
-  "generated_from": "seed catalog (public/catalog.json)",
+  "generated_from": "collection catalog (public/catalog.json)",
   "shots": [
     {
       "file": "desktop-light.png",
@@ -77,7 +77,7 @@
       "has_touch": false,
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
       "theme": "dark",
-      "route": "#/disc/pcg-7-1",
+      "route": "#/disc/pcg-2001-04",
       "axe_violations": [],
       "external_requests": []
     }

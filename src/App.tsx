@@ -1,16 +1,21 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import {
   catalogStats,
+  discSizeLabel,
   discTitle,
+  formatApproxMb,
   formatBytes,
   formatDate,
   groupFiles,
+  hasCatalogedContents,
   parseRoute,
   queryCatalog,
+  timelineGroups,
   type Catalog,
   type ContentType,
   type Disc,
   type SortMode,
+  type StatusFilter,
 } from "./lib/catalog";
 import {
   loadThemeMode,
@@ -20,7 +25,7 @@ import {
   type ThemeMode,
 } from "./lib/theme";
 
-const CATALOG_URL = `${import.meta.env.BASE_URL}catalog.json?v=0.1.0`;
+const CATALOG_URL = `${import.meta.env.BASE_URL}catalog.json?v=0.2.0`;
 
 function ThemeIcon({ mode }: { mode: ThemeMode }) {
   if (mode === "light") {
@@ -127,20 +132,28 @@ function ThemeControl() {
 function DiscCard({ disc }: { disc: Disc }) {
   const preview = disc.demos.slice(0, 4);
   const remaining = disc.demos.length - preview.length;
+  const missing = disc.status === "missing";
   return (
-    <article className="disc-card">
+    <article className={missing ? "disc-card is-missing" : "disc-card"}>
       <div className="disc-spine" aria-hidden="true">
-        <span>{disc.issue ?? "?"}</span>
+        <span>{disc.issue ?? disc.date?.slice(0, 4) ?? "?"}</span>
       </div>
       <div className="disc-card-body">
-        <p className="disc-date">{formatDate(disc.date)}</p>
+        <p className="disc-date">
+          {formatDate(disc.date)}
+          {missing && <span className="status-badge">Missing</span>}
+        </p>
         <h3>
           <a href={`#/disc/${disc.id}`}>{discTitle(disc)}</a>
         </h3>
         <p className="disc-counts">
-          {disc.demos.length} demos · {disc.extras.length} extras · {disc.patches.length}{" "}
-          patches
-          {disc.indexed ? ` · ${disc.files.length} files indexed` : " · not indexed yet"}
+          {missing
+            ? "Empty archive folder: missing or wanted placeholder"
+            : hasCatalogedContents(disc)
+              ? `${disc.demos.length} demos · ${disc.extras.length} extras · ${disc.patches.length} patches · ${discSizeLabel(disc)}`
+              : `Contents not cataloged yet · ${discSizeLabel(disc)}`}
+          {!missing &&
+            (disc.indexed ? ` · ${disc.files.length} files indexed` : " · not indexed yet")}
         </p>
         {preview.length > 0 && (
           <ul className="chip-list" aria-label="Some demos on this disc">
@@ -190,8 +203,17 @@ function DiscDetail({ disc }: { disc: Disc }) {
         <h2>{discTitle(disc)}</h2>
         <dl className="fact-grid">
           <div>
+            <dt>Status</dt>
+            <dd>{disc.status === "missing" ? "Missing (empty folder)" : "Owned"}</dd>
+          </div>
+          <div>
             <dt>Disc size</dt>
-            <dd>{formatBytes(disc.size_bytes)}</dd>
+            <dd>
+              {discSizeLabel(disc)}
+              {disc.size_bytes === null && disc.approx_size_mb !== null
+                ? " (approximate, from archive listing)"
+                : ""}
+            </dd>
           </div>
           <div>
             <dt>Volume label</dt>
@@ -227,6 +249,16 @@ function DiscDetail({ disc }: { disc: Disc }) {
         )}
       </header>
 
+      {!hasCatalogedContents(disc) && (
+        <section className="detail-section" aria-label="Contents">
+          <h3>Contents</h3>
+          <p className="empty-state">
+            {disc.status === "missing"
+              ? "No copy of this disc in the archive yet, so there is nothing to catalog. The empty folder is kept as a placeholder."
+              : "Contents are not cataloged yet for this disc. An archive listing export or an indexer run over the disc image will fill this in. An empty list here means unknown, not an empty disc."}
+          </p>
+        </section>
+      )}
       <ContentSection title="Demos" items={disc.demos} />
       <ContentSection title="Extras" items={disc.extras} />
       <ContentSection title="Patches" items={disc.patches} />
@@ -275,6 +307,7 @@ export default function App() {
   const [search, setSearch] = useState("");
   const [year, setYear] = useState("all");
   const [contentType, setContentType] = useState<ContentType>("all");
+  const [status, setStatus] = useState<StatusFilter>("all");
   const [sort, setSort] = useState<SortMode>("date-asc");
 
   useEffect(() => {
@@ -309,10 +342,11 @@ export default function App() {
   const discs = useMemo(() => catalog?.discs ?? [], [catalog]);
   const stats = useMemo(() => catalogStats(discs), [discs]);
   const results = useMemo(
-    () => queryCatalog(discs, { search, year, contentType, sort }),
-    [discs, search, year, contentType, sort],
+    () => queryCatalog(discs, { search, year, contentType, status, sort }),
+    [discs, search, year, contentType, status, sort],
   );
-  const maxYearCount = Math.max(1, ...stats.years.map((entry) => entry.count));
+  const timeline = useMemo(() => timelineGroups(stats.years), [stats.years]);
+  const maxYearCount = Math.max(1, ...timeline.main.map((entry) => entry.count));
 
   const detailDisc =
     route.view === "disc" ? discs.find((disc) => disc.id === route.id) : undefined;
@@ -357,31 +391,32 @@ export default function App() {
             <p className="hero-kicker">Magazine cover discs, indexed</p>
             <h1>What was on that demo disc?</h1>
             <p className="hero-copy">
-              A searchable catalog of cover-disc contents: demos, extras, patches, and, once
-              indexed, the full file listing of each disc. Downloads live on the Internet
-              Archive; this site hosts metadata and links only.
+              A searchable catalog of a personal PC Gamer cover-disc stash: which discs are
+              owned, which are still missing, and what was on each one as contents get
+              cataloged. Downloads live on the Internet Archive; this site hosts metadata
+              and links only.
             </p>
             <dl className="stats-row" aria-label="Catalog statistics">
               <div>
-                <dt>Discs</dt>
-                <dd>{stats.discs}</dd>
+                <dt>Discs owned</dt>
+                <dd>{stats.owned}</dd>
               </div>
               <div>
-                <dt>Demos</dt>
+                <dt>Missing</dt>
+                <dd>{stats.missing}</dd>
+              </div>
+              <div>
+                <dt>Demos cataloged</dt>
                 <dd>{stats.demos}</dd>
               </div>
               <div>
-                <dt>Files indexed</dt>
-                <dd>{stats.filesIndexed}</dd>
-              </div>
-              <div>
-                <dt>Total disc size</dt>
-                <dd>{formatBytes(stats.totalSizeBytes)}</dd>
+                <dt>Approx. total size</dt>
+                <dd>{formatApproxMb(stats.approxTotalMb)}</dd>
               </div>
             </dl>
-            {stats.years.length > 0 && (
+            {timeline.main.length > 0 && (
               <div className="timeline" aria-label="Discs by year">
-                {stats.years.map((entry) => (
+                {timeline.main.map((entry) => (
                   <button
                     key={entry.year}
                     type="button"
@@ -401,6 +436,22 @@ export default function App() {
                   </button>
                 ))}
               </div>
+            )}
+            {timeline.outliers.length > 0 && (
+              <p className="timeline-outliers">
+                Later placeholder:{" "}
+                {timeline.outliers.map((entry) => (
+                  <button
+                    key={entry.year}
+                    type="button"
+                    className={year === entry.year ? "outlier-chip is-active" : "outlier-chip"}
+                    aria-pressed={year === entry.year}
+                    onClick={() => setYear(year === entry.year ? "all" : entry.year)}
+                  >
+                    {entry.year}: {entry.count} disc{entry.count === 1 ? "" : "s"}
+                  </button>
+                ))}
+              </p>
             )}
           </section>
 
@@ -441,6 +492,18 @@ export default function App() {
               </select>
             </div>
             <div className="control">
+              <label htmlFor="status">Status</label>
+              <select
+                id="status"
+                value={status}
+                onChange={(event) => setStatus(event.target.value as StatusFilter)}
+              >
+                <option value="all">Owned and missing</option>
+                <option value="owned">Owned</option>
+                <option value="missing">Missing</option>
+              </select>
+            </div>
+            <div className="control">
               <label htmlFor="sort">Sort</label>
               <select
                 id="sort"
@@ -460,8 +523,8 @@ export default function App() {
 
           {results.length === 0 ? (
             <p className="empty-state">
-              Nothing matches that search. Try fewer words, or clear the year and content
-              type filters.
+              Nothing matches that search. Try fewer words, or clear the year, content
+              type, and status filters.
             </p>
           ) : (
             <div className="disc-grid">
@@ -475,8 +538,8 @@ export default function App() {
 
       <footer className="site-footer">
         <p>
-          {catalog?.source === "seed"
-            ? "Seed dataset: five discs transcribed from the Internet Archive collection page. Run the indexer on real ISO files to replace it with a full catalog."
+          {catalog?.source === "collection"
+            ? "Catalog transcribed from the owner archive listing on 2026-12-30: 40 discs owned, 5 empty folders treated as missing placeholders, sizes approximate. Contents are cataloged for two discs so far; the rest are pending an archive listing export or indexer run."
             : "Catalog generated by the disc-catalog indexer from ISO files."}{" "}
           No disc images are hosted here. Game and magazine names belong to their owners;
           this is a personal index with links to the{" "}

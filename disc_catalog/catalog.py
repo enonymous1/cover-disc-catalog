@@ -18,12 +18,14 @@ from typing import Any
 from .classify import classify
 from .iso9660 import parse_iso
 
-SCHEMA_VERSION = 1
+SCHEMA_VERSION = 2
 
 HAND_FIELDS = (
     "issue",
     "title",
     "date",
+    "status",
+    "approx_size_mb",
     "demos",
     "extras",
     "patches",
@@ -77,6 +79,14 @@ def validate_disc(disc: dict[str, Any], where: str) -> None:
     size = disc.get("size_bytes")
     if size is not None and (not isinstance(size, int) or isinstance(size, bool) or size < 0):
         raise CatalogError(f"{where}: size_bytes must be a non-negative integer")
+    status = disc.get("status", "owned")
+    if status not in ("owned", "missing"):
+        raise CatalogError(f"{where}: status must be 'owned' or 'missing', got {status!r}")
+    approx = disc.get("approx_size_mb")
+    if approx is not None and (
+        isinstance(approx, bool) or not isinstance(approx, (int, float)) or approx <= 0
+    ):
+        raise CatalogError(f"{where}: approx_size_mb must be a positive number")
 
 
 def validate_catalog(catalog: dict[str, Any]) -> list[str]:
@@ -123,6 +133,8 @@ def normalize_disc(raw: dict[str, Any]) -> dict[str, Any]:
     for field_name in HAND_FIELDS:
         if field_name in LIST_FIELDS:
             disc[field_name] = list(raw.get(field_name) or [])
+        elif field_name == "status":
+            disc[field_name] = raw.get(field_name) or "owned"
         else:
             disc[field_name] = raw.get(field_name)
     disc["source_filename"] = raw.get("source_filename")

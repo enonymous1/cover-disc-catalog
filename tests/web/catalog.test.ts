@@ -4,11 +4,14 @@ import { fileURLToPath } from "node:url";
 import { describe, expect, it } from "vitest";
 import {
   catalogStats,
+  discSizeLabel,
+  formatApproxMb,
   formatBytes,
   formatDate,
   groupFiles,
   parseRoute,
   queryCatalog,
+  timelineGroups,
   type Disc,
 } from "../../src/lib/catalog";
 import { isThemeMode, loadThemeMode, resolveTheme } from "../../src/lib/theme";
@@ -21,6 +24,8 @@ function disc(partial: Partial<Disc>): Disc {
     issue: null,
     title: "Disc",
     date: null,
+    status: "owned",
+    approx_size_mb: null,
     demos: [],
     extras: [],
     patches: [],
@@ -65,6 +70,7 @@ const DISCS: Disc[] = [
     issue: "7.5",
     title: "PC Gamer Demo Disc 7.5",
     date: "2001-08",
+    status: "missing",
     demos: ["Tropico"],
     extras: ["DirectX 8.0a"],
     patches: ["Tropico"],
@@ -73,44 +79,56 @@ const DISCS: Disc[] = [
 
 describe("queryCatalog", () => {
   it("searches demos across discs", () => {
-    const results = queryCatalog(DISCS, { search: "fallout", year: "all", contentType: "all", sort: "date-asc" });
+    const results = queryCatalog(DISCS, { search: "fallout", year: "all", contentType: "all", status: "all", sort: "date-asc" });
     expect(results.map((d) => d.id)).toEqual(["pcg-7-1"]);
   });
 
   it("requires every search term to match", () => {
-    const results = queryCatalog(DISCS, { search: "directx coconut", year: "all", contentType: "all", sort: "date-asc" });
+    const results = queryCatalog(DISCS, { search: "directx coconut", year: "all", contentType: "all", status: "all", sort: "date-asc" });
     expect(results.map((d) => d.id)).toEqual(["pcg-7-1"]);
   });
 
   it("searches file paths", () => {
-    const results = queryCatalog(DISCS, { search: "setup.exe", year: "all", contentType: "files", sort: "date-asc" });
+    const results = queryCatalog(DISCS, { search: "setup.exe", year: "all", contentType: "files", status: "all", sort: "date-asc" });
     expect(results.map((d) => d.id)).toEqual(["pcg-7-1"]);
   });
 
   it("filters by year and content type", () => {
     expect(
-      queryCatalog(DISCS, { search: "", year: "2001", contentType: "all", sort: "date-asc" }).map((d) => d.id),
+      queryCatalog(DISCS, { search: "", year: "2001", contentType: "all", status: "all", sort: "date-asc" }).map((d) => d.id),
     ).toEqual(["pcg-7-1", "pcg-7-5"]);
     expect(
-      queryCatalog(DISCS, { search: "", year: "all", contentType: "patches", sort: "date-asc" }).map((d) => d.id),
+      queryCatalog(DISCS, { search: "", year: "all", contentType: "patches", status: "all", sort: "date-asc" }).map((d) => d.id),
     ).toEqual(["pcg-7-1", "pcg-7-5"]);
     expect(
-      queryCatalog(DISCS, { search: "tropico", year: "all", contentType: "demos", sort: "date-asc" }).map((d) => d.id),
+      queryCatalog(DISCS, { search: "tropico", year: "all", contentType: "demos", status: "all", sort: "date-asc" }).map((d) => d.id),
     ).toEqual(["pcg-7-5"]);
   });
 
   it("sorts by date and title", () => {
     expect(
-      queryCatalog(DISCS, { search: "", year: "all", contentType: "all", sort: "date-desc" }).map((d) => d.id),
+      queryCatalog(DISCS, { search: "", year: "all", contentType: "all", status: "all", sort: "date-desc" }).map((d) => d.id),
     ).toEqual(["pcg-7-5", "pcg-7-1", "pcg-2-10"]);
     expect(
-      queryCatalog(DISCS, { search: "", year: "all", contentType: "all", sort: "title" })[0]?.id,
+      queryCatalog(DISCS, { search: "", year: "all", contentType: "all", status: "all", sort: "title" })[0]?.id,
     ).toBe("pcg-2-10");
+  });
+
+  it("filters by owned and missing status", () => {
+    const base = { search: "", year: "all", contentType: "all" as const, sort: "date-asc" as const };
+    expect(queryCatalog(DISCS, { ...base, status: "owned" }).map((d) => d.id)).toEqual([
+      "pcg-2-10",
+      "pcg-7-1",
+    ]);
+    expect(queryCatalog(DISCS, { ...base, status: "missing" }).map((d) => d.id)).toEqual([
+      "pcg-7-5",
+    ]);
+    expect(queryCatalog(DISCS, { ...base, status: "all" })).toHaveLength(3);
   });
 
   it("returns an empty list when nothing matches", () => {
     expect(
-      queryCatalog(DISCS, { search: "halo", year: "all", contentType: "all", sort: "date-asc" }),
+      queryCatalog(DISCS, { search: "halo", year: "all", contentType: "all", status: "all", sort: "date-asc" }),
     ).toEqual([]);
   });
 });
@@ -119,6 +137,8 @@ describe("catalogStats", () => {
   it("counts discs, demos, files, sizes, and years from real data", () => {
     const stats = catalogStats(DISCS);
     expect(stats.discs).toBe(3);
+    expect(stats.owned).toBe(2);
+    expect(stats.missing).toBe(1);
     expect(stats.demos).toBe(5);
     expect(stats.filesIndexed).toBe(3);
     expect(stats.indexedDiscs).toBe(1);
@@ -131,7 +151,45 @@ describe("catalogStats", () => {
 
   it("reports unknown total size instead of zero when nothing is indexed", () => {
     expect(catalogStats([disc({})]).totalSizeBytes).toBeNull();
+    expect(catalogStats([disc({})]).approxTotalMb).toBeNull();
     expect(formatBytes(null)).toBe("Not indexed yet");
+  });
+
+  it("sums approximate sizes for owned discs only, labeled approximate", () => {
+    const stats = catalogStats([
+      disc({ id: "a", approx_size_mb: 647.2 }),
+      disc({ id: "b", approx_size_mb: 1400 }),
+      disc({ id: "c", status: "missing", approx_size_mb: 500 }),
+    ]);
+    expect(stats.approxTotalMb).toBeCloseTo(2047.2);
+    expect(formatApproxMb(647.2)).toBe("~647 MB");
+    expect(formatApproxMb(1400)).toBe("~1.4 GB");
+    expect(formatApproxMb(null)).toBe("Size unknown");
+  });
+
+  it("prefers exact size over approximate in the size label", () => {
+    expect(discSizeLabel(disc({ size_bytes: 700_000_000, approx_size_mb: 700 }))).toBe("668 MB");
+    expect(discSizeLabel(disc({ approx_size_mb: 647.2 }))).toBe("~647 MB");
+    expect(discSizeLabel(disc({ status: "missing" }))).toBe("No copy yet");
+  });
+
+  it("keeps a far placeholder year out of the main timeline run", () => {
+    const years = [1995, 1996, 1997, 1998, 1999, 2000, 2001, 2005].map((year) => ({
+      year: String(year),
+      count: 1,
+    }));
+    const groups = timelineGroups(years);
+    expect(groups.main.map((entry) => entry.year)).toEqual([
+      "1995",
+      "1996",
+      "1997",
+      "1998",
+      "1999",
+      "2000",
+      "2001",
+    ]);
+    expect(groups.outliers).toEqual([{ year: "2005", count: 1 }]);
+    expect(timelineGroups([])).toEqual({ main: [], outliers: [] });
   });
 });
 
