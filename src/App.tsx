@@ -3,8 +3,9 @@ import {
   catalogStats,
   discSizeLabel,
   discTitle,
-  formatApproxMb,
   formatBytes,
+  formatGiB,
+  formatLabel,
   formatDate,
   groupFiles,
   hasCatalogedContents,
@@ -25,7 +26,7 @@ import {
   type ThemeMode,
 } from "./lib/theme";
 
-const CATALOG_URL = `${import.meta.env.BASE_URL}catalog.json?v=0.2.1`;
+const CATALOG_URL = `${import.meta.env.BASE_URL}catalog.json?v=0.3.0`;
 
 function ThemeIcon({ mode }: { mode: ThemeMode }) {
   if (mode === "light") {
@@ -150,10 +151,14 @@ function DiscCard({ disc }: { disc: Disc }) {
           {missing
             ? "Empty archive folder: missing or wanted placeholder"
             : hasCatalogedContents(disc)
-              ? `${disc.demos.length} demos · ${disc.extras.length} extras · ${disc.patches.length} patches · ${discSizeLabel(disc)}`
-              : `Contents not cataloged yet · ${discSizeLabel(disc)}`}
+              ? `${disc.demos.length} demos · ${disc.extras.length} extras · ${disc.patches.length} patches · ${formatLabel(disc)} · ${discSizeLabel(disc)}`
+              : `Contents not cataloged yet · ${formatLabel(disc)} · ${discSizeLabel(disc)}`}
           {!missing &&
-            (disc.indexed ? ` · ${disc.files.length} files indexed` : " · not indexed yet")}
+            (disc.indexed
+              ? ` · ${disc.files.length} files indexed`
+              : disc.image_files.length > 0
+                ? ` · ${disc.image_files.length} image file${disc.image_files.length === 1 ? "" : "s"}`
+                : " · not indexed yet")}
         </p>
         {preview.length > 0 && (
           <ul className="chip-list" aria-label="Some demos on this disc">
@@ -211,9 +216,35 @@ function DiscDetail({ disc }: { disc: Disc }) {
             <dd>
               {discSizeLabel(disc)}
               {disc.size_bytes === null && disc.approx_size_mb !== null
-                ? " (approximate, from archive listing)"
+                ? " (approximate, from earlier archive listing)"
                 : ""}
             </dd>
+          </div>
+          <div>
+            <dt>Image format</dt>
+            <dd>{disc.status === "missing" ? "No copy yet" : formatLabel(disc)}</dd>
+          </div>
+          <div>
+            <dt>Issue code</dt>
+            <dd>
+              {disc.issue_code
+                ? `${disc.issue_code} (from image filename)`
+                : disc.issue
+                  ? `Issue ${disc.issue}`
+                  : "Not in filename"}
+            </dd>
+          </div>
+          <div>
+            <dt>Per-disc archive</dt>
+            <dd>
+              {disc.archive
+                ? `${formatBytes(disc.archive.archive_bytes)} (${disc.archive.ratio_pct ?? "?"}% of source, test ${disc.archive.test_result ?? "unknown"})`
+                : "None yet"}
+            </dd>
+          </div>
+          <div>
+            <dt>Archive SHA-256</dt>
+            <dd className="mono">{disc.archive?.sha256 ?? disc.sha256 ?? "Not recorded yet"}</dd>
           </div>
           <div>
             <dt>Volume label</dt>
@@ -222,10 +253,6 @@ function DiscDetail({ disc }: { disc: Disc }) {
           <div>
             <dt>Files indexed</dt>
             <dd>{disc.indexed ? disc.files.length : "Not indexed yet"}</dd>
-          </div>
-          <div>
-            <dt>SHA-256</dt>
-            <dd className="mono">{disc.sha256 ?? "Not indexed yet"}</dd>
           </div>
         </dl>
         {disc.duplicate_hash && (
@@ -249,13 +276,33 @@ function DiscDetail({ disc }: { disc: Disc }) {
         )}
       </header>
 
+      {disc.image_files.length > 0 && (
+        <section className="detail-section" aria-label="Disc image files">
+          <h3>
+            Disc image files <span className="section-count">({disc.image_files.length})</span>
+          </h3>
+          <ul className="file-list">
+            {disc.image_files.map((file) => (
+              <li key={file.filename}>
+                <span className="mono">{file.filename}</span>
+                <span className="file-meta">
+                  {formatBytes(file.size_bytes)}
+                  {file.crc32 ? ` · CRC32 ${file.crc32}` : ""}
+                  {file.modified ? ` · ${file.modified.slice(0, 10)}` : ""}
+                </span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
       {!hasCatalogedContents(disc) && (
         <section className="detail-section" aria-label="Contents">
           <h3>Contents</h3>
           <p className="empty-state">
             {disc.status === "missing"
               ? "No copy of this disc in the archive yet, so there is nothing to catalog. The empty folder is kept as a placeholder."
-              : "Contents are not cataloged yet for this disc. An archive listing export or an indexer run over the disc image will fill this in. An empty list here means unknown, not an empty disc."}
+              : "Contents are not cataloged yet for this disc. An indexer run over the extracted disc image will fill this in. An empty list here means unknown, not an empty disc."}
           </p>
         </section>
       )}
@@ -412,8 +459,12 @@ export default function App() {
                   <dd>{stats.demos}</dd>
                 </div>
                 <div>
-                  <dt>Approx. total size</dt>
-                  <dd>{formatApproxMb(stats.approxTotalMb)}</dd>
+                  <dt>Exact total size</dt>
+                  <dd>{formatGiB(stats.totalSizeBytes)}</dd>
+                </div>
+                <div>
+                  <dt>Per-disc archives</dt>
+                  <dd>{formatGiB(stats.archiveTotalBytes)}</dd>
                 </div>
               </dl>
               {timeline.main.length > 0 && (
@@ -541,8 +592,8 @@ export default function App() {
         <section className="provenance" aria-label="About this catalog">
           <p>
             {catalog?.source === "collection"
-              ? "Catalog transcribed from the owner archive listing on 2026-12-30: 40 discs owned, 5 empty folders treated as missing placeholders, sizes approximate. Contents are cataloged for two discs so far; the rest are pending an archive listing export or indexer run."
-              : "Catalog generated by the disc-catalog indexer from ISO files."}{" "}
+              ? "Catalog from the owner archive listing and per-disc recompress manifest dated 2026-12-30: 40 discs owned (20 ISO, 20 BIN/CUE), 5 empty folders treated as missing placeholders, exact image sizes, CRC32 values, and archive hashes. Contents are cataloged for two discs so far; the rest are pending an indexer run over the extracted images."
+              : "Catalog generated by the disc-catalog indexer from disc image files."}{" "}
             No disc images are hosted here. Game and magazine names belong to their owners;
             this is a personal index with links to the{" "}
             <a

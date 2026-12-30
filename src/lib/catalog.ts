@@ -1,5 +1,5 @@
 /**
- * Catalog data contract (schema_version 2) and the pure search, filter,
+ * Catalog data contract (schema_version 3) and the pure search, filter,
  * and sort logic the viewer runs over it. The Python indexer emits this
  * shape; the UI never invents fields the indexer did not provide.
  */
@@ -13,6 +13,22 @@ export interface CatalogFile {
 }
 
 export type DiscStatus = "owned" | "missing";
+export type DiscFormat = "iso" | "bin-cue";
+
+export interface ImageFile {
+  filename: string;
+  size_bytes: number;
+  crc32: string | null;
+  sha256: string | null;
+  modified: string | null;
+}
+
+export interface DiscArchive {
+  archive_bytes: number;
+  ratio_pct: number | null;
+  sha256: string | null;
+  test_result: "pass" | "fail" | null;
+}
 
 export interface Disc {
   id: string;
@@ -29,6 +45,11 @@ export interface Disc {
   source_filename: string | null;
   sha256: string | null;
   size_bytes: number | null;
+  format: DiscFormat | null;
+  issue_code: string | null;
+  image_files: ImageFile[];
+  multi_image: boolean;
+  archive: DiscArchive | null;
   volume_label: string | null;
   indexed: boolean;
   duplicate_hash?: boolean;
@@ -105,7 +126,15 @@ export function hasCatalogedContents(disc: Disc): boolean {
 }
 
 function searchableText(disc: Disc, contentType: ContentType): string {
-  const parts: string[] = [discTitle(disc), disc.issue ?? "", disc.date ?? "", disc.status];
+  const parts: string[] = [
+    discTitle(disc),
+    disc.issue ?? "",
+    disc.issue_code ?? "",
+    disc.date ?? "",
+    disc.status,
+    disc.format ?? "",
+    ...disc.image_files.map((file) => file.filename),
+  ];
   if (contentType === "all" || contentType === "demos") parts.push(...disc.demos);
   if (contentType === "all" || contentType === "extras") parts.push(...disc.extras);
   if (contentType === "all" || contentType === "patches") parts.push(...disc.patches);
@@ -163,6 +192,9 @@ export interface CatalogStats {
   filesIndexed: number;
   indexedDiscs: number;
   totalSizeBytes: number | null;
+  archiveTotalBytes: number | null;
+  isoDiscs: number;
+  binCueDiscs: number;
   years: { year: string; count: number }[];
 }
 
@@ -194,6 +226,11 @@ export function catalogStats(discs: Disc[]): CatalogStats {
     totalSizeBytes: knownSizes.length
       ? knownSizes.reduce((sum, size) => sum + size, 0)
       : null,
+    archiveTotalBytes: discs.some((disc) => disc.archive !== null)
+      ? discs.reduce((sum, disc) => sum + (disc.archive?.archive_bytes ?? 0), 0)
+      : null,
+    isoDiscs: discs.filter((disc) => disc.format === "iso").length,
+    binCueDiscs: discs.filter((disc) => disc.format === "bin-cue").length,
     years: [...yearCounts.entries()]
       .map(([year, count]) => ({ year, count }))
       .sort((a, b) => a.year.localeCompare(b.year)),
@@ -254,4 +291,16 @@ export function parseRoute(hash: string): { view: "home" } | { view: "disc"; id:
   const match = /^#\/disc\/([a-z0-9-]+)$/.exec(hash);
   if (match && match[1]) return { view: "disc", id: match[1] };
   return { view: "home" };
+}
+
+/** Exact byte totals shown in GiB with two decimals, for archive stats. */
+export function formatGiB(bytes: number | null): string {
+  if (bytes === null) return "Unknown";
+  return `${(bytes / 1024 ** 3).toFixed(2)} GiB`;
+}
+
+export function formatLabel(disc: Disc): string {
+  if (disc.format === "iso") return disc.multi_image ? "ISO, two images" : "ISO";
+  if (disc.format === "bin-cue") return disc.multi_image ? "BIN/CUE, two pairs" : "BIN/CUE";
+  return "Unknown";
 }

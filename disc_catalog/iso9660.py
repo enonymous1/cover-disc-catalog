@@ -5,6 +5,11 @@ supplementary volume descriptor (preferred for long, mixed-case names).
 Walks the directory tree, including directories that span multiple
 2048-byte sectors. Rock Ridge extensions are not parsed; discs that only
 carry Rock Ridge names fall back to the plain ISO 9660 names.
+
+Raw BIN images (2352-byte sectors, Mode 1 or Mode 2 Form 1) are read by
+detecting where the 2048-byte data payload sits inside each sector and
+presenting the same sector interface as a plain ISO. Audio tracks and
+Mode 2 Form 2 sectors are not interpreted.
 """
 
 from __future__ import annotations
@@ -96,16 +101,33 @@ def _clean_name(name: str) -> str:
     return name
 
 
+BIN_SECTOR_SIZE = 2352
+# Data payload offset inside a raw sector: Mode 1 is sync (12) + header
+# (4); Mode 2 Form 1 adds an 8-byte subheader after the header.
+_BIN_DATA_OFFSETS = (16, 24)
+
+
 class _Reader:
-    def __init__(self, handle) -> None:
+    def __init__(self, handle, raw_sector_size: int = SECTOR_SIZE, data_offset: int = 0) -> None:
         self._handle = handle
+        self._raw_sector_size = raw_sector_size
+        self._data_offset = data_offset
 
     def read_sector(self, sector: int, count: int = 1) -> bytes:
-        self._handle.seek(sector * SECTOR_SIZE)
-        data = self._handle.read(count * SECTOR_SIZE)
-        if len(data) < count * SECTOR_SIZE:
-            raise IsoError(f"unexpected end of image at sector {sector}")
-        return data
+        if self._raw_sector_size == SECTOR_SIZE:
+            self._handle.seek(sector * SECTOR_SIZE)
+            data = self._handle.read(count * SECTOR_SIZE)
+            if len(data) < count * SECTOR_SIZE:
+                raise IsoError(f"unexpected end of image at sector {sector}")
+            return data
+        chunks = []
+        for index in range(sector, sector + count):
+            self._handle.seek(index * self._raw_sector_size + self._data_offset)
+            chunk = self._handle.read(SECTOR_SIZE)
+            if len(chunk) < SECTOR_SIZE:
+                raise IsoError(f"unexpected end of image at sector {index}")
+            chunks.append(chunk)
+        return b"".join(chunks)
 
     def read_extent(self, extent: int, size: int) -> bytes:
         sectors = (size + SECTOR_SIZE - 1) // SECTOR_SIZE
@@ -159,10 +181,25 @@ def _is_joliet(descriptor: bytes) -> bool:
     return any(marker in escapes for marker in (b"%/@", b"%/C", b"%/E"))
 
 
+def _detect_reader(handle, path: str | Path) -> _Reader:
+    """Pick the sector layout: plain 2048-byte ISO or raw 2352-byte BIN."""
+    handle.seek(0, 2)
+    size = handle.tell()
+    handle.seek(SYSTEM_AREA_SECTORS * SECTOR_SIZE + 1)
+    if handle.read(5) == b"CD001":
+        return _Reader(handle)
+    if size % BIN_SECTOR_SIZE == 0:
+        for offset in _BIN_DATA_OFFSETS:
+            handle.seek(SYSTEM_AREA_SECTORS * BIN_SECTOR_SIZE + offset + 1)
+            if handle.read(5) == b"CD001":
+                return _Reader(handle, BIN_SECTOR_SIZE, offset)
+    raise IsoError(f"{path}: no ISO 9660 volume descriptor at sector {SYSTEM_AREA_SECTORS}")
+
+
 def parse_iso(path: str | Path) -> IsoImage:
-    """Parse an ISO 9660 image and return its volume info and file list."""
+    """Parse an ISO 9660 image (ISO or raw BIN) and return volume info."""
     with open(path, "rb") as handle:
-        reader = _Reader(handle)
+        reader = _detect_reader(handle, path)
         primary: bytes | None = None
         joliet: bytes | None = None
         sector = SYSTEM_AREA_SECTORS

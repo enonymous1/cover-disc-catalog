@@ -4,7 +4,14 @@ from pathlib import Path
 import pytest
 from iso_fixture import make_iso
 
-from disc_catalog.catalog import CatalogError, build_catalog, merge_discs, validate_catalog
+from disc_catalog.catalog import (
+    CatalogError,
+    build_catalog,
+    issue_code_from_filename,
+    merge_discs,
+    scan_disc_folder,
+    validate_catalog,
+)
 from disc_catalog.classify import classify
 from disc_catalog.cli import main
 from disc_catalog.iso9660 import IsoError, parse_iso
@@ -147,13 +154,13 @@ def test_duplicate_hash_flagged_not_merged() -> None:
 
 
 def test_schema_rejects_bad_date() -> None:
-    catalog = {"schema_version": 2, "discs": [{"id": "x", "date": "2001-13"}]}
+    catalog = {"schema_version": 3, "discs": [{"id": "x", "date": "2001-13"}]}
     with pytest.raises(CatalogError, match="invalid date"):
         validate_catalog(catalog)
 
 
 def test_schema_rejects_duplicate_ids() -> None:
-    catalog = {"schema_version": 2, "discs": [{"id": "x"}, {"id": "x"}]}
+    catalog = {"schema_version": 3, "discs": [{"id": "x"}, {"id": "x"}]}
     with pytest.raises(CatalogError, match="duplicate disc id"):
         validate_catalog(catalog)
 
@@ -188,11 +195,11 @@ def test_cli_scan_build_validate(tmp_path: Path, capsys: pytest.CaptureFixture) 
 
 def test_schema_rejects_bad_status_and_approx_size() -> None:
     with pytest.raises(CatalogError, match="status"):
-        validate_catalog({"schema_version": 2, "discs": [{"id": "x", "status": "lost"}]})
+        validate_catalog({"schema_version": 3, "discs": [{"id": "x", "status": "lost"}]})
     with pytest.raises(CatalogError, match="approx_size_mb"):
-        validate_catalog({"schema_version": 2, "discs": [{"id": "x", "approx_size_mb": 0}]})
+        validate_catalog({"schema_version": 3, "discs": [{"id": "x", "approx_size_mb": 0}]})
     with pytest.raises(CatalogError, match="approx_size_mb"):
-        validate_catalog({"schema_version": 2, "discs": [{"id": "x", "approx_size_mb": True}]})
+        validate_catalog({"schema_version": 3, "discs": [{"id": "x", "approx_size_mb": True}]})
 
 
 def test_merge_upgrades_approx_size_to_exact_and_keeps_status() -> None:
@@ -212,3 +219,112 @@ def test_missing_status_survives_merge_without_scan() -> None:
     merged = merge_discs([hand], [])
     assert merged[0]["status"] == "missing"
     assert merged[0]["indexed"] is False
+
+
+def _wrap_bin(iso_path: Path, bin_path: Path, data_offset: int) -> Path:
+    raw = iso_path.read_bytes()
+    out = bytearray()
+    for start in range(0, len(raw), 2048):
+        sector = bytearray(2352)
+        sector[data_offset : data_offset + 2048] = raw[start : start + 2048]
+        out.extend(sector)
+    bin_path.write_bytes(bytes(out))
+    return bin_path
+
+
+@pytest.mark.parametrize("data_offset", [16, 24])
+def test_parse_bin_raw_sectors(tmp_path: Path, data_offset: int) -> None:
+    iso = make_iso(tmp_path / "disc.iso")
+    image = parse_iso(_wrap_bin(iso, tmp_path / "PCG7_1.BIN", data_offset))
+    assert image.volume_label == "PCG_TEST_DISC"
+    assert any(item.path == "SETUP.EXE" for item in image.files)
+
+
+def test_scan_disc_folder_bin_cue_and_multi_iso(tmp_path: Path) -> None:
+    folder = tmp_path / "PC Gamer April 2001"
+    folder.mkdir()
+    iso = make_iso(tmp_path / "src.iso")
+    _wrap_bin(iso, folder / "PCG7_1.BIN", 16)
+    (folder / "PCG7_1.CUE").write_text('FILE "PCG7_1.BIN" BINARY\n', encoding="ascii")
+    record = scan_disc_folder(folder, lambda message: None)
+    assert record["format"] == "bin-cue"
+    assert record["issue_code"] == "PCG7_1"
+    assert record["multi_image"] is False
+    assert record["indexed"] is True
+    assert [item["filename"] for item in record["image_files"]] == ["PCG7_1.BIN", "PCG7_1.CUE"]
+    assert record["size_bytes"] == sum(item["size_bytes"] for item in record["image_files"])
+
+    multi = tmp_path / "PC Gamer October 1998"
+    multi.mkdir()
+    make_iso(multi / "PCGAMER4_4.ISO")
+    make_iso(multi / "PCGAMER4_4B.ISO")
+    record = scan_disc_folder(multi, lambda message: None)
+    assert record["format"] == "iso"
+    assert record["multi_image"] is True
+    assert record["sha256"] is None
+    assert record["issue_code"] == "PCGAMER4_4"
+
+
+@pytest.mark.parametrize(
+    ("filename", "expected"),
+    [
+        ("PCG5_7.BIN", "PCG5_7"),
+        ("PCGAMER3_12.ISO", "PCGAMER3_12"),
+        ("PCGAMER4_1A.ISO", "PCGAMER4_1A"),
+        ("PCG3_9_1.BIN", "PCG3_9_1"),
+        ("RBSII1.BIN", None),
+        ("Image.iso", None),
+        ("SENT14D.ISO", None),
+    ],
+)
+def test_issue_code_from_filename(filename: str, expected: str | None) -> None:
+    assert issue_code_from_filename(filename) == expected
+
+
+def test_schema_rejects_bad_crc_and_archive_hash() -> None:
+    bad_crc = {
+        "schema_version": 3,
+        "discs": [
+            {
+                "id": "x",
+                "image_files": [{"filename": "A.ISO", "size_bytes": 1, "crc32": "XYZ"}],
+            }
+        ],
+    }
+    with pytest.raises(CatalogError, match="crc32"):
+        validate_catalog(bad_crc)
+    bad_hash = {
+        "schema_version": 3,
+        "discs": [{"id": "x", "archive": {"archive_bytes": 1, "sha256": "A" * 64}}],
+    }
+    with pytest.raises(CatalogError, match="archive sha256"):
+        validate_catalog(bad_hash)
+    bad_format = {"schema_version": 3, "discs": [{"id": "x", "format": "dvd"}]}
+    with pytest.raises(CatalogError, match="format"):
+        validate_catalog(bad_format)
+
+
+def test_merge_by_image_filename_preserves_exact_archive() -> None:
+    hand = _hand_disc()
+    hand["title"] = "PC Gamer April 2001"
+    hand["source_filename"] = "PCG7_1.BIN"
+    hand["size_bytes"] = 780_487_752
+    hand["format"] = "bin-cue"
+    hand["issue_code"] = "PCG7_1"
+    hand["image_files"] = [
+        {"filename": "PCG7_1.BIN", "size_bytes": 780_487_680, "crc32": "DCEC3D26"}
+    ]
+    hand["archive"] = {
+        "archive_bytes": 757_000_000,
+        "ratio_pct": 97.1,
+        "sha256": "b" * 64,
+        "test_result": "pass",
+    }
+    scanned = _scanned_disc()
+    scanned["title"] = "PC Gamer April 2001"
+    scanned["source_filename"] = "PCG7_1.BIN"
+    merged = merge_discs([hand], [scanned])
+    assert len(merged) == 1
+    assert merged[0]["archive"]["sha256"] == "b" * 64
+    assert merged[0]["image_files"][0]["crc32"] == "DCEC3D26"
+    assert merged[0]["size_bytes"] == 780_487_752

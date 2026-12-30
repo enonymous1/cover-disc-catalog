@@ -10,7 +10,7 @@ hosts metadata and links only, never disc images.
 GitHub Actions source)
 
 **Stack, in job-post words:** Python 3.12 data pipeline and CLI,
-ISO 9660 parsing, schema validation, TypeScript, React 19, Vite,
+ISO 9660 and raw BIN parsing, schema validation, TypeScript, React 19, Vite,
 static site generation for GitHub Pages, Vitest and pytest test
 suites, GitHub Actions CI/CD, accessibility checked with axe.
 
@@ -54,24 +54,30 @@ result.
 - **Python indexer, standard library only** (`disc_catalog/`). Parses
   ISO 9660 primary and Joliet supplementary volume descriptors and the
   directory tree by hand, including multi-sector directories and
-  both-endian fields. Computes a streaming SHA-256 per image, classifies
-  files heuristically by extension and path (installer, patch, video,
-  audio, docs, archive, image, executable, other), and prints progress
-  as it scans. Rock Ridge names are not parsed; discs that only carry
-  Rock Ridge fall back to plain ISO 9660 names.
+  both-endian fields, in plain ISO images and in raw BIN images
+  (2352-byte Mode 1 and Mode 2 Form 1 sectors; audio tracks and Mode 2
+  Form 2 are not interpreted). Scans disc folders holding ISO or
+  BIN/CUE pairs, including multi-image folders, inventories every image
+  file with size and SHA-256, classifies files heuristically by
+  extension and path (installer, patch, video, audio, docs, archive,
+  image, executable, other), and prints progress as it scans. Rock
+  Ridge names are not parsed; discs that only carry Rock Ridge fall
+  back to plain ISO 9660 names.
 - **Hand metadata is never overwritten.** `data/discs.json` holds the
-  human facts (issue, date, status, approximate size, demos, extras,
-  patches, archive link, notes). The indexer matches scans to hand records by SHA-256, then by
-  filename, and fills blanks only. Re-running a scan preserves every
+  human facts (issue, date, status, demos, extras, patches, archive
+  link, notes) plus the exact image inventory transcribed from the
+  owner's archive listing and recompress manifest. The indexer matches
+  scans to hand records by SHA-256, then by image filename, then by
+  folder title, and fills blanks only. Re-running a scan preserves every
   hand-typed field exactly. This is tested, not just intended.
 - **One data contract.** The indexer emits `public/catalog.json`
-  (schema_version 2, deterministic sorted output, validated before it
+  (schema_version 3, deterministic sorted output, validated before it
   is written: bad dates and duplicate ids fail loud, duplicate hashes
   are flagged as warnings and kept as separate entries). The viewer
   reads only that file.
 - **Static React viewer** (Vite, TypeScript strict, plain CSS, no
   router or state library). Search across titles, demos, extras,
-  patches, and file paths; filter by year, content type, and
+  patches, file paths, image filenames, and issue codes; filter by year, content type, and
   owned/missing status; sort by
   date or title; a year timeline built from the catalog data; hash
   routes (`#/disc/<id>`) so disc links are shareable on GitHub Pages.
@@ -91,13 +97,13 @@ result.
 
 ## Proof
 
-Numbers from the gate run that produced v0.2.1, not aspirations:
+Numbers from the gate run that produced v0.3.0, not aspirations:
 
-- Python: Ruff lint and format check clean, 28 pytest tests passing,
-  including a synthetic ISO 9660 fixture built in-test (no binary
-  fixtures, no real disc images in the repo), merge-preservation,
-  duplicate-hash, and schema validation tests.
-- Web: TypeScript strict typecheck clean, 20 Vitest tests passing
+- Python: Ruff lint and format check clean, 40 pytest tests passing,
+  including synthetic ISO 9660 and raw BIN fixtures built in-test (no
+  binary fixtures, no real disc images in the repo),
+  merge-preservation, duplicate-hash, and schema validation tests.
+- Web: TypeScript strict typecheck clean, 22 Vitest tests passing
   (search, filter, sort, stats, timeline, theme logic, external-link,
   app-shell, and screenshot-manifest guards), Vite production build
   with content-hashed JS and CSS assets. The app shell (frozen header
@@ -107,31 +113,47 @@ Numbers from the gate run that produced v0.2.1, not aspirations:
   across the five screenshot states, and the capture script fails if
   any request leaves localhost.
 - Collection catalog: 45 entries (40 owned, 5 missing), 32 demos
-  cataloged across two discs, 0 files indexed. The zeros are honest:
-  no invented hashes or file listings, and sizes are approximate
-  values labeled as such until a scan provides exact bytes.
+  cataloged across two discs, 63 exact image files inventoried with
+  sizes and CRC32 values, 0 files indexed inside the images yet. The
+  zero is honest: no invented file listings until an indexer run over
+  the extracted images.
 
 ## Collection data and provenance
 
-The shipped catalog is the owner's real stash, transcribed on
-2026-12-30 from a listing of one existing archive, `PC Gamer.7z`
-(LZMA2, 63 files, 26.1 GB uncompressed to 20.1 GB packed, 77%).
-Inside are 45 disc folders named by month and year: 40 with content,
-spanning July 1995 to April 2001, and 5 empty folders (January 1998,
-March 1999, June 2000, January 2001, February 2005) cataloged as
-missing placeholders. That reading of the empty folders is an
-interpretation, labeled as such in the UI.
+The shipped catalog is the owner's real stash, built on 2026-12-30
+from a 7-Zip listing export of one existing archive, `PC Gamer.7z`
+(LZMA2:24 solid, 63 files, 21,680,569,431 bytes packed), plus the
+manifest from recompressing it into one archive per disc. Inside are
+45 disc folders named by month and year: 40 with content, spanning
+July 1995 to April 2001, and 5 empty folders (January 1998, March
+1999, June 2000, January 2001, February 2005) cataloged as missing
+placeholders. That reading of the empty folders is an interpretation,
+labeled as such in the UI.
 
-Sizes are the approximate rounded values from that listing, stored as
-`approx_size_mb` and displayed with a leading tilde. The largest
-folders are December 1997 (about 1.4 GB) and October 1998 (about
-1.0 GB); the smallest is November 1995 (about 271 MB). Exact
-filenames, hashes, and whether the archived files are ISO images or
-extracted contents are not known yet. The next data step is a 7-Zip
-listing export (`7z l -slt`) or, after extracting, an indexer run
-over the disc images, which upgrades approximate sizes to exact
-`size_bytes` and fills in file listings without touching hand
-metadata.
+Every owned folder holds disc images only, no extracted file trees:
+20 folders with ISO images and 20 with BIN/CUE pairs. Two folders
+hold two discs each: December 1997 (`PCG3_9_1` plus `RBSII1`, both
+BIN/CUE) and October 1998 (`PCGAMER4_4.ISO` plus `PCGAMER4_4B.ISO`).
+Image filenames often encode volume and issue (`PCG5_7`,
+`PCGAMER3_12`, `PCGAMER4_1A` for July 1998, suggesting a disc A);
+the catalog records those verbatim as filename-derived issue codes
+for 22 discs. CUE files run 72 to 76 bytes except May 1996 (197
+bytes) and May 1998 (267 bytes), suggesting extra tracks; sizes are
+recorded, track contents are not asserted. Image file timestamps
+fall on 2024-03-10 to 2024-03-12.
+
+Exact totals: 28,073,021,319 source bytes (26.15 GiB) recompressed
+per disc to 21,346,092,151 bytes (19.88 GiB), 76% overall, with every
+per-disc archive tested and SHA-256 hashed. That total is smaller
+than the original single solid archive despite losing cross-disc
+solid compression, because the original used a small LZMA2:24
+dictionary and the recompress used `-mx=9` with a 128 MB dictionary.
+Ratios split by era: 1995 to 1997 discs mostly compress to 51 to 68%
+of source, while 1999 to 2001 discs mostly land at 86 to 97%, as
+demo installers and media arrived pre-compressed. The owner's 7-Zip
+is 22.01 (2022); updating it is suggested, not a blocker. The next
+data step is an indexer run over the extracted images, which fills
+in file listings without touching hand metadata.
 
 Demo, extra, and patch lists are cataloged for two discs only,
 November 1996 (issue 2.10) and April 2001 (issue 7.1), transcribed
@@ -151,10 +173,10 @@ py -m pip install -e ".[dev]"
 ```
 
 ```powershell
-disc-catalog scan "D:\ISOs" --metadata data\discs.json --out public\catalog.json
+disc-catalog scan "F:\xfer\pc-gamer-work\extracted\PC Gamer" --metadata data\discs.json --out public\catalog.json
 ```
 
-The scan prints each ISO as it hashes and parses it. To rebuild the
+The scan prints each disc folder and image as it hashes and parses it. Loose ISO or BIN images in the scanned folder work too. To rebuild the
 collection catalog from hand metadata only:
 
 ```powershell
@@ -168,8 +190,8 @@ disc-catalog validate public\catalog.json
 ```
 
 Matching rules, in order: a hand record with a `sha256` matches the
-scan with that hash; otherwise `source_filename` matches the ISO file
-name. Hand discs with no scan stay in the catalog as not indexed yet.
+scan with that hash; otherwise any recorded image filename matches;
+otherwise the disc folder name matches the hand title. Hand discs with no scan stay in the catalog as not indexed yet.
 Scanned discs with no hand record are added with their volume label as
 the title, ready for hand metadata to be written for them.
 
@@ -193,7 +215,7 @@ npm run build
 npm run preview
 ```
 
-## Catalog schema (version 2)
+## Catalog schema (version 3)
 
 Top level: `schema_version`, `source` (`collection` or `indexer`), `discs`,
 and `warnings`. Each disc:
@@ -207,8 +229,12 @@ and `warnings`. Each disc:
 | `demos`, `extras`, `patches` | Hand-written content lists |
 | `archive_url` | External download or collection link, https only |
 | `notes` | Hand-written notes |
-| `source_filename` | ISO file name this disc was scanned from |
-| `sha256`, `size_bytes`, `volume_label` | From the indexer; null until scanned |
+| `source_filename` | Primary image file name for this disc |
+| `format`, `multi_image` | `iso` or `bin-cue`; true when a folder holds two discs |
+| `issue_code` | Volume/issue code derived from the image filename, where it plainly encodes one |
+| `image_files` | Exact image inventory: `filename`, `size_bytes`, `crc32`, `sha256`, `modified` |
+| `archive` | Per-disc backup archive record: `archive_bytes`, `ratio_pct`, `sha256`, `test_result` |
+| `sha256`, `size_bytes`, `volume_label` | Exact size from the listing or a scan; hash and label from the indexer |
 | `indexed` | Whether an ISO scan backs this entry |
 | `duplicate_hash` | Present and true when another entry has the same hash |
 | `files` | Indexed file listing: `path`, `size_bytes`, `modified`, `category` (heuristic), `is_directory` |

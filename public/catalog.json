@@ -1,5 +1,5 @@
 {
-  "schema_version": 2,
+  "schema_version": 3,
   "source": "collection",
   "discs": [
     {
@@ -14,9 +14,27 @@
       "patches": [],
       "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
       "notes": null,
-      "source_filename": null,
+      "source_filename": "PC_GAMER.ISO",
       "sha256": null,
-      "size_bytes": null,
+      "size_bytes": 478828544,
+      "format": "iso",
+      "issue_code": null,
+      "image_files": [
+        {
+          "filename": "PC_GAMER.ISO",
+          "size_bytes": 478828544,
+          "crc32": "DA110687",
+          "sha256": null,
+          "modified": "2024-03-11T22:30:30"
+        }
+      ],
+      "multi_image": false,
+      "archive": {
+        "archive_bytes": 243339924,
+        "ratio_pct": 50.8,
+        "sha256": "482e3ea9459dadc03bb00f0f2e591604d0007a0f99ae6ab9fc9a89ece8946dae",
+        "test_result": "pass"
+      },
       "volume_label": null,
       "indexed": false,
       "files": []
@@ -33,9 +51,27 @@
       "patches": [],
       "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
       "notes": null,
-      "source_filename": null,
+      "source_filename": "PC_GAMER.ISO",
       "sha256": null,
-      "size_bytes": null,
+      "size_bytes": 452126720,
+      "format": "iso",
+      "issue_code": null,
+      "image_files": [
+        {
+          "filename": "PC_GAMER.ISO",
+          "size_bytes": 452126720,
+          "crc32": "8383BF18",
+          "sha256": null,
+          "modified": "2024-03-11T23:01:28"
+        }
+      ],
+      "multi_image": false,
+      "archive": {
+        "archive_bytes": 251151271,
+        "ratio_pct": 55.5,
+        "sha256": "fa51b8d3baa593e3bed64a418f013ffb674926066d0816cfdda3413010718f87",
+        "test_result": "pass"
+      },
       "volume_label": null,
       "indexed": false,
       "files": []
@@ -52,9 +88,27 @@
       "patches": [],
       "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
       "notes": null,
-      "source_filename": null,
+      "source_filename": "PC_GAMER.ISO",
       "sha256": null,
-      "size_bytes": null,
+      "size_bytes": 284104704,
+      "format": "iso",
+      "issue_code": null,
+      "image_files": [
+        {
+          "filename": "PC_GAMER.ISO",
+          "size_bytes": 284104704,
+          "crc32": "37619B67",
+          "sha256": null,
+          "modified": "2024-03-11T14:22:38"
+        }
+      ],
+      "multi_image": false,
+      "archive": {
+        "archive_bytes": 183560500,
+        "ratio_pct": 64.6,
+        "sha256": "7f822b71d887554b3929c0f9fc164a859223fed2b834e8870aa547f8d8d87835",
+        "test_result": "pass"
+      },
       "volume_label": null,
       "indexed": false,
       "files": []
@@ -71,9 +125,27 @@
       "patches": [],
       "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
       "notes": null,
-      "source_filename": null,
+      "source_filename": "PC_GAMER.ISO",
       "sha256": null,
-      "size_bytes": null,
+      "size_bytes": 477865984,
+      "format": "iso",
+      "issue_code": null,
+      "image_files": [
+        {
+          "filename": "PC_GAMER.ISO",
+          "size_bytes": 477865984,
+          "crc32": "C2F70D7A",
+          "sha256": null,
+          "modified": "2024-03-11T00:32:22"
+        }
+      ],
+      "multi_image": false,
+      "archive": {
+        "archive_bytes": 271360682,
+        "ratio_pct": 56.8,
+        "sha256": "e35d490ec2ba6df4ad978ab49eb9b55c32cf5d3ae679c9bf5f736801f76c6f18",
+        "test_result": "pass"
+      },
       "volume_label": null,
       "indexed": false,
       "files": []
@@ -90,9 +162,27 @@
       "patches": [],
       "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
       "notes": null,
-      "source_filename": null,
+      "source_filename": "SP.ISO",
       "sha256": null,
-      "size_bytes": null,
+      "size_bytes": 641359872,
+      "format": "iso",
+      "issue_code": null,
+      "image_files": [
+        {
+          "filename": "SP.ISO",
+          "size_bytes": 641359872,
+          "crc32": "540AB031",
+          "sha256": null,
+          "modified": "2024-03-12T15:43:16"
+        }
+      ],
+      "multi_image": false,
+      "archive": {
+        "archive_bytes": 367640398,
+        "ratio_pct": 57.3,
+        "sha256": "678ea2db83f52235b7e79e0fdd5c892ef66e914766b29c053807fa5a1f437d81",
+        "test_result": "pass"
+      },
       "volume_label": null,
       "indexed": false,
       "files": []
@@ -109,9 +199,34 @@
       "patches": [],
       "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
       "notes": null,
-      "source_filename": null,
+      "source_filename": "Image.bin",
       "sha256": null,
-      "size_bytes": null,
+      "size_bytes": 770235509,
+      "format": "bin-cue",
+      "issue_code": null,
+      "image_files": [
+        {
+          "filename": "Image.bin",
+          "size_bytes": 770235312,
+          "crc32": "7BED8DE5",
+          "sha256": null,
+          "modified": "2024-03-12T11:08:12"
+        },
+        {
+          "filename": "Image.cue",
+          "size_bytes": 197,
+          "crc32": "1DD4DB29",
+          "sha256": null,
+          "modified": "2024-03-12T11:08:14"
+        }
+      ],
+      "multi_image": false,
+      "archive": {
+        "archive_bytes": 470576688,
+        "ratio_pct": 61.1,
+        "sha256": "6f31172e404220c56d8e48cf96918b1616849b6ab2547c45c0e5b371500fcce2",
+        "test_result": "pass"
+      },
       "volume_label": null,
       "indexed": false,
       "files": []
@@ -128,9 +243,27 @@
       "patches": [],
       "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
       "notes": null,
-      "source_filename": null,
+      "source_filename": "Image.iso",
       "sha256": null,
-      "size_bytes": null,
+      "size_bytes": 534200320,
+      "format": "iso",
+      "issue_code": null,
+      "image_files": [
+        {
+          "filename": "Image.iso",
+          "size_bytes": 534200320,
+          "crc32": "1ED8C0B9",
+          "sha256": null,
+          "modified": "2024-03-12T16:50:28"
+        }
+      ],
+      "multi_image": false,
+      "archive": {
+        "archive_bytes": 306858389,
+        "ratio_pct": 57.4,
+        "sha256": "f020ab5f3bb41747881e789e8e50f9b1ee3b134f978f3bac74d9688111049aaa",
+        "test_result": "pass"
+      },
       "volume_label": null,
       "indexed": false,
       "files": []
@@ -147,9 +280,27 @@
       "patches": [],
       "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
       "notes": null,
-      "source_filename": null,
+      "source_filename": "Image.iso",
       "sha256": null,
-      "size_bytes": null,
+      "size_bytes": 546240512,
+      "format": "iso",
+      "issue_code": null,
+      "image_files": [
+        {
+          "filename": "Image.iso",
+          "size_bytes": 546240512,
+          "crc32": "AE5D652F",
+          "sha256": null,
+          "modified": "2024-03-12T15:51:44"
+        }
+      ],
+      "multi_image": false,
+      "archive": {
+        "archive_bytes": 373300994,
+        "ratio_pct": 68.3,
+        "sha256": "fadb37c6171c25c232fddee705c57260798f57362d773f7913bae37c5cdd360d",
+        "test_result": "pass"
+      },
       "volume_label": null,
       "indexed": false,
       "files": []
@@ -166,9 +317,27 @@
       "patches": [],
       "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
       "notes": null,
-      "source_filename": null,
+      "source_filename": "Image.iso",
       "sha256": null,
-      "size_bytes": null,
+      "size_bytes": 621848576,
+      "format": "iso",
+      "issue_code": null,
+      "image_files": [
+        {
+          "filename": "Image.iso",
+          "size_bytes": 621848576,
+          "crc32": "CDAE3543",
+          "sha256": null,
+          "modified": "2024-03-11T00:54:20"
+        }
+      ],
+      "multi_image": false,
+      "archive": {
+        "archive_bytes": 365965624,
+        "ratio_pct": 58.9,
+        "sha256": "ac28d1b361ebb7ac9cfbecd0018b7f1819242164c1908ea8a0ac48d43e3ac257",
+        "test_result": "pass"
+      },
       "volume_label": null,
       "indexed": false,
       "files": []
@@ -211,9 +380,27 @@
       "patches": [],
       "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
       "notes": null,
-      "source_filename": null,
+      "source_filename": "Image.iso",
       "sha256": null,
-      "size_bytes": null,
+      "size_bytes": 667828224,
+      "format": "iso",
+      "issue_code": null,
+      "image_files": [
+        {
+          "filename": "Image.iso",
+          "size_bytes": 667828224,
+          "crc32": "27F2ABF6",
+          "sha256": null,
+          "modified": "2024-03-11T11:48:10"
+        }
+      ],
+      "multi_image": false,
+      "archive": {
+        "archive_bytes": 367651793,
+        "ratio_pct": 55.1,
+        "sha256": "fe4a25c890967d651cc87c24ab023526f3d5d3c1f46acd9db489d78f31305e10",
+        "test_result": "pass"
+      },
       "volume_label": null,
       "indexed": false,
       "files": []
@@ -230,9 +417,27 @@
       "patches": [],
       "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
       "notes": null,
-      "source_filename": null,
+      "source_filename": "Image.iso",
       "sha256": null,
-      "size_bytes": null,
+      "size_bytes": 669040640,
+      "format": "iso",
+      "issue_code": null,
+      "image_files": [
+        {
+          "filename": "Image.iso",
+          "size_bytes": 669040640,
+          "crc32": "EFEC6A9E",
+          "sha256": null,
+          "modified": "2024-03-11T00:39:10"
+        }
+      ],
+      "multi_image": false,
+      "archive": {
+        "archive_bytes": 419364926,
+        "ratio_pct": 62.7,
+        "sha256": "ea4397de13dddf24edd255c9055bbb142189d6b4a2e70691cc4dfb5219138f75",
+        "test_result": "pass"
+      },
       "volume_label": null,
       "indexed": false,
       "files": []
@@ -249,9 +454,27 @@
       "patches": [],
       "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
       "notes": null,
-      "source_filename": null,
+      "source_filename": "PSDEMO.ISO",
       "sha256": null,
-      "size_bytes": null,
+      "size_bytes": 636827648,
+      "format": "iso",
+      "issue_code": null,
+      "image_files": [
+        {
+          "filename": "PSDEMO.ISO",
+          "size_bytes": 636827648,
+          "crc32": "DDE4534A",
+          "sha256": null,
+          "modified": "2024-03-11T01:05:44"
+        }
+      ],
+      "multi_image": false,
+      "archive": {
+        "archive_bytes": 332897606,
+        "ratio_pct": 52.3,
+        "sha256": "0d3ac5c2812fc6b5697d2b4b65203c86dd0d8aafa3dcd8df88170487fe554ae7",
+        "test_result": "pass"
+      },
       "volume_label": null,
       "indexed": false,
       "files": []
@@ -268,9 +491,27 @@
       "patches": [],
       "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
       "notes": null,
-      "source_filename": null,
+      "source_filename": "APRIL.ISO",
       "sha256": null,
-      "size_bytes": null,
+      "size_bytes": 678735872,
+      "format": "iso",
+      "issue_code": null,
+      "image_files": [
+        {
+          "filename": "APRIL.ISO",
+          "size_bytes": 678735872,
+          "crc32": "0779C1B5",
+          "sha256": null,
+          "modified": "2024-03-12T13:44:10"
+        }
+      ],
+      "multi_image": false,
+      "archive": {
+        "archive_bytes": 371507096,
+        "ratio_pct": 54.7,
+        "sha256": "93133af7c98cb7bf9bc4403b165c63d8a507daf5f5b161fe71430de2854ae7cb",
+        "test_result": "pass"
+      },
       "volume_label": null,
       "indexed": false,
       "files": []
@@ -287,9 +528,27 @@
       "patches": [],
       "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
       "notes": null,
-      "source_filename": null,
+      "source_filename": "DEMO2FLAV1.ISO",
       "sha256": null,
-      "size_bytes": null,
+      "size_bytes": 582574080,
+      "format": "iso",
+      "issue_code": null,
+      "image_files": [
+        {
+          "filename": "DEMO2FLAV1.ISO",
+          "size_bytes": 582574080,
+          "crc32": "0A2C26EA",
+          "sha256": null,
+          "modified": "2024-03-12T14:00:34"
+        }
+      ],
+      "multi_image": false,
+      "archive": {
+        "archive_bytes": 339840677,
+        "ratio_pct": 58.3,
+        "sha256": "65b33d3829e273966eccc5c8f122c8df2d53e161d0143e9793c33b22cf694cbe",
+        "test_result": "pass"
+      },
       "volume_label": null,
       "indexed": false,
       "files": []
@@ -306,9 +565,27 @@
       "patches": [],
       "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
       "notes": null,
-      "source_filename": null,
+      "source_filename": "XCOM DEMO.ISO",
       "sha256": null,
-      "size_bytes": null,
+      "size_bytes": 626614272,
+      "format": "iso",
+      "issue_code": null,
+      "image_files": [
+        {
+          "filename": "XCOM DEMO.ISO",
+          "size_bytes": 626614272,
+          "crc32": "0D1A1122",
+          "sha256": null,
+          "modified": "2024-03-12T14:17:58"
+        }
+      ],
+      "multi_image": false,
+      "archive": {
+        "archive_bytes": 386738511,
+        "ratio_pct": 61.7,
+        "sha256": "fe84d0cfd3ca0e5e830127ad59ee4b651b796e7459b2d623b90a7c999c616085",
+        "test_result": "pass"
+      },
       "volume_label": null,
       "indexed": false,
       "files": []
@@ -325,9 +602,27 @@
       "patches": [],
       "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
       "notes": null,
-      "source_filename": null,
+      "source_filename": "SENT14D.ISO",
       "sha256": null,
-      "size_bytes": null,
+      "size_bytes": 648634368,
+      "format": "iso",
+      "issue_code": null,
+      "image_files": [
+        {
+          "filename": "SENT14D.ISO",
+          "size_bytes": 648634368,
+          "crc32": "3481CC33",
+          "sha256": null,
+          "modified": "2024-03-11T22:11:00"
+        }
+      ],
+      "multi_image": false,
+      "archive": {
+        "archive_bytes": 392297361,
+        "ratio_pct": 60.5,
+        "sha256": "26ef5c9d6065164ba5b95400a8ba6e3ae5b8500e7fe64393f730d0ff8045f460",
+        "test_result": "pass"
+      },
       "volume_label": null,
       "indexed": false,
       "files": []
@@ -344,9 +639,27 @@
       "patches": [],
       "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
       "notes": null,
-      "source_filename": null,
+      "source_filename": "PCGAMER.ISO",
       "sha256": null,
-      "size_bytes": null,
+      "size_bytes": 557408256,
+      "format": "iso",
+      "issue_code": null,
+      "image_files": [
+        {
+          "filename": "PCGAMER.ISO",
+          "size_bytes": 557408256,
+          "crc32": "0FD704DA",
+          "sha256": null,
+          "modified": "2024-03-10T19:54:22"
+        }
+      ],
+      "multi_image": false,
+      "archive": {
+        "archive_bytes": 374641589,
+        "ratio_pct": 67.2,
+        "sha256": "8baff8bd675cec1e0682b954a51d61fb7f265fbbb3e6d2c8e3094c9e04aefafc",
+        "test_result": "pass"
+      },
       "volume_label": null,
       "indexed": false,
       "files": []
@@ -363,9 +676,34 @@
       "patches": [],
       "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
       "notes": null,
-      "source_filename": null,
+      "source_filename": "PCGAMER3_8.BIN",
       "sha256": null,
-      "size_bytes": null,
+      "size_bytes": 770886892,
+      "format": "bin-cue",
+      "issue_code": "PCGAMER3_8",
+      "image_files": [
+        {
+          "filename": "PCGAMER3_8.BIN",
+          "size_bytes": 770886816,
+          "crc32": "C6A90A56",
+          "sha256": null,
+          "modified": "2024-03-11T12:13:08"
+        },
+        {
+          "filename": "PCGAMER3_8.CUE",
+          "size_bytes": 76,
+          "crc32": "A0F59FED",
+          "sha256": null,
+          "modified": "2024-03-11T12:13:10"
+        }
+      ],
+      "multi_image": false,
+      "archive": {
+        "archive_bytes": 518810282,
+        "ratio_pct": 67.3,
+        "sha256": "1509d0b7fb73d53e96c2835e07e5e7f395b21b88025547efd3ac3f6f0f4d2e64",
+        "test_result": "pass"
+      },
       "volume_label": null,
       "indexed": false,
       "files": []
@@ -382,9 +720,48 @@
       "patches": [],
       "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
       "notes": "Archive folder is about 1.4 GB. Exact file makeup is not indexed yet.",
-      "source_filename": null,
+      "source_filename": "PCG3_9_1.BIN",
       "sha256": null,
-      "size_bytes": null,
+      "size_bytes": 1514572898,
+      "format": "bin-cue",
+      "issue_code": "PCG3_9_1",
+      "image_files": [
+        {
+          "filename": "PCG3_9_1.BIN",
+          "size_bytes": 744946608,
+          "crc32": "AF90F85E",
+          "sha256": null,
+          "modified": "2024-03-11T01:27:14"
+        },
+        {
+          "filename": "PCG3_9_1.CUE",
+          "size_bytes": 74,
+          "crc32": "21D65530",
+          "sha256": null,
+          "modified": "2024-03-11T01:27:14"
+        },
+        {
+          "filename": "RBSII1.BIN",
+          "size_bytes": 769626144,
+          "crc32": "40607229",
+          "sha256": null,
+          "modified": "2024-03-11T12:24:48"
+        },
+        {
+          "filename": "RBSII1.CUE",
+          "size_bytes": 72,
+          "crc32": "867ADAB1",
+          "sha256": null,
+          "modified": "2024-03-11T12:24:48"
+        }
+      ],
+      "multi_image": true,
+      "archive": {
+        "archive_bytes": 1062887843,
+        "ratio_pct": 70.2,
+        "sha256": "3ebb3fd2403c635b74752fa03b29dbb8915c9589169f617e0b3a4a3d7bf5a06d",
+        "test_result": "pass"
+      },
       "volume_label": null,
       "indexed": false,
       "files": []
@@ -404,6 +781,11 @@
       "source_filename": null,
       "sha256": null,
       "size_bytes": null,
+      "format": null,
+      "issue_code": null,
+      "image_files": [],
+      "multi_image": false,
+      "archive": null,
       "volume_label": null,
       "indexed": false,
       "files": []
@@ -420,9 +802,27 @@
       "patches": [],
       "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
       "notes": null,
-      "source_filename": null,
+      "source_filename": "PCGAMER3_12.ISO",
       "sha256": null,
-      "size_bytes": null,
+      "size_bytes": 664983552,
+      "format": "iso",
+      "issue_code": "PCGAMER3_12",
+      "image_files": [
+        {
+          "filename": "PCGAMER3_12.ISO",
+          "size_bytes": 664983552,
+          "crc32": "BA8D58D2",
+          "sha256": null,
+          "modified": "2024-03-11T22:38:54"
+        }
+      ],
+      "multi_image": false,
+      "archive": {
+        "archive_bytes": 514926003,
+        "ratio_pct": 77.4,
+        "sha256": "8e5a8a98d1e8f282888eb806655b860e72611266c3d1f6c477b0392e812c4290",
+        "test_result": "pass"
+      },
       "volume_label": null,
       "indexed": false,
       "files": []
@@ -439,9 +839,34 @@
       "patches": [],
       "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
       "notes": null,
-      "source_filename": null,
+      "source_filename": "PCGAMER3_14.BIN",
       "sha256": null,
-      "size_bytes": null,
+      "size_bytes": 783138651,
+      "format": "bin-cue",
+      "issue_code": "PCGAMER3_14",
+      "image_files": [
+        {
+          "filename": "PCGAMER3_14.BIN",
+          "size_bytes": 783138384,
+          "crc32": "F3313BF4",
+          "sha256": null,
+          "modified": "2024-03-12T12:18:18"
+        },
+        {
+          "filename": "PCGAMER3_14.CUE",
+          "size_bytes": 267,
+          "crc32": "87237E47",
+          "sha256": null,
+          "modified": "2024-03-12T12:18:20"
+        }
+      ],
+      "multi_image": false,
+      "archive": {
+        "archive_bytes": 645639181,
+        "ratio_pct": 82.4,
+        "sha256": "efaee22d5260ea70b5a77f28a4b3d34e3bc417dab2a814fba66e167b387a3337",
+        "test_result": "pass"
+      },
       "volume_label": null,
       "indexed": false,
       "files": []
@@ -458,9 +883,27 @@
       "patches": [],
       "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
       "notes": null,
-      "source_filename": null,
+      "source_filename": "PCGAMER3_15.ISO",
       "sha256": null,
-      "size_bytes": null,
+      "size_bytes": 654618624,
+      "format": "iso",
+      "issue_code": "PCGAMER3_15",
+      "image_files": [
+        {
+          "filename": "PCGAMER3_15.ISO",
+          "size_bytes": 654618624,
+          "crc32": "232B13B7",
+          "sha256": null,
+          "modified": "2024-03-12T11:30:52"
+        }
+      ],
+      "multi_image": false,
+      "archive": {
+        "archive_bytes": 506576600,
+        "ratio_pct": 77.4,
+        "sha256": "813d5dd1250d88f177b8ffe13d627e9c0ef0e27790a62b476640a52b584ab4c8",
+        "test_result": "pass"
+      },
       "volume_label": null,
       "indexed": false,
       "files": []
@@ -477,9 +920,27 @@
       "patches": [],
       "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
       "notes": null,
-      "source_filename": null,
+      "source_filename": "PCGAMER4_1A.ISO",
       "sha256": null,
-      "size_bytes": null,
+      "size_bytes": 629760000,
+      "format": "iso",
+      "issue_code": "PCGAMER4_1A",
+      "image_files": [
+        {
+          "filename": "PCGAMER4_1A.ISO",
+          "size_bytes": 629760000,
+          "crc32": "4C7D852C",
+          "sha256": null,
+          "modified": "2024-03-11T22:18:22"
+        }
+      ],
+      "multi_image": false,
+      "archive": {
+        "archive_bytes": 468521057,
+        "ratio_pct": 74.4,
+        "sha256": "daebc4ecb884f38a7603812317acb460c56fd6e443a56a3ab79903c907d520f7",
+        "test_result": "pass"
+      },
       "volume_label": null,
       "indexed": false,
       "files": []
@@ -496,9 +957,34 @@
       "patches": [],
       "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
       "notes": "Archive folder is about 1.0 GB. Exact file makeup is not indexed yet.",
-      "source_filename": null,
+      "source_filename": "PCGAMER4_4.ISO",
       "sha256": null,
-      "size_bytes": null,
+      "size_bytes": 1123946496,
+      "format": "iso",
+      "issue_code": "PCGAMER4_4",
+      "image_files": [
+        {
+          "filename": "PCGAMER4_4.ISO",
+          "size_bytes": 653570048,
+          "crc32": "6E411EE4",
+          "sha256": null,
+          "modified": "2024-03-11T00:45:20"
+        },
+        {
+          "filename": "PCGAMER4_4B.ISO",
+          "size_bytes": 470376448,
+          "crc32": "ED291567",
+          "sha256": null,
+          "modified": "2024-03-10T20:00:44"
+        }
+      ],
+      "multi_image": true,
+      "archive": {
+        "archive_bytes": 941581953,
+        "ratio_pct": 83.8,
+        "sha256": "1b4d98de37deece02484895672ca049888b0df6c7c48920f094eb2760b8cd164",
+        "test_result": "pass"
+      },
       "volume_label": null,
       "indexed": false,
       "files": []
@@ -515,9 +1001,34 @@
       "patches": [],
       "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
       "notes": null,
-      "source_filename": null,
+      "source_filename": "PCGAMER4_5.BIN",
       "sha256": null,
-      "size_bytes": null,
+      "size_bytes": 686141980,
+      "format": "bin-cue",
+      "issue_code": "PCGAMER4_5",
+      "image_files": [
+        {
+          "filename": "PCGAMER4_5.BIN",
+          "size_bytes": 686141904,
+          "crc32": "4CBC0ABD",
+          "sha256": null,
+          "modified": "2024-03-11T01:35:04"
+        },
+        {
+          "filename": "PCGAMER4_5.CUE",
+          "size_bytes": 76,
+          "crc32": "C19D9740",
+          "sha256": null,
+          "modified": "2024-03-11T01:35:06"
+        }
+      ],
+      "multi_image": false,
+      "archive": {
+        "archive_bytes": 537447843,
+        "ratio_pct": 78.3,
+        "sha256": "23a1f0ce614b573ea86046f8cee354f7049073b80b25021da513efcf202768d3",
+        "test_result": "pass"
+      },
       "volume_label": null,
       "indexed": false,
       "files": []
@@ -534,9 +1045,34 @@
       "patches": [],
       "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
       "notes": null,
-      "source_filename": null,
+      "source_filename": "PCG4_7.BIN",
       "sha256": null,
-      "size_bytes": null,
+      "size_bytes": 782352888,
+      "format": "bin-cue",
+      "issue_code": "PCG4_7",
+      "image_files": [
+        {
+          "filename": "PCG4_7.BIN",
+          "size_bytes": 782352816,
+          "crc32": "2A832939",
+          "sha256": null,
+          "modified": "2024-03-10T19:47:44"
+        },
+        {
+          "filename": "PCG4_7.CUE",
+          "size_bytes": 72,
+          "crc32": "244DF896",
+          "sha256": null,
+          "modified": "2024-03-10T19:47:46"
+        }
+      ],
+      "multi_image": false,
+      "archive": {
+        "archive_bytes": 602411942,
+        "ratio_pct": 77.0,
+        "sha256": "8942338087ee8c08426437d55cca3e2f9e76d03fa3a32513cb91252394c9fb26",
+        "test_result": "pass"
+      },
       "volume_label": null,
       "indexed": false,
       "files": []
@@ -553,9 +1089,34 @@
       "patches": [],
       "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
       "notes": null,
-      "source_filename": null,
+      "source_filename": "PCG4_8.BIN",
       "sha256": null,
-      "size_bytes": null,
+      "size_bytes": 782990280,
+      "format": "bin-cue",
+      "issue_code": "PCG4_8",
+      "image_files": [
+        {
+          "filename": "PCG4_8.BIN",
+          "size_bytes": 782990208,
+          "crc32": "E0D2456C",
+          "sha256": null,
+          "modified": "2024-03-10T19:40:54"
+        },
+        {
+          "filename": "PCG4_8.CUE",
+          "size_bytes": 72,
+          "crc32": "D6D67810",
+          "sha256": null,
+          "modified": "2024-03-10T19:40:54"
+        }
+      ],
+      "multi_image": false,
+      "archive": {
+        "archive_bytes": 675436456,
+        "ratio_pct": 86.3,
+        "sha256": "fc68a12431c9de3cb37d9cc386de6dfbb15a52d154ef6d595099559dcfab7c00",
+        "test_result": "pass"
+      },
       "volume_label": null,
       "indexed": false,
       "files": []
@@ -575,6 +1136,11 @@
       "source_filename": null,
       "sha256": null,
       "size_bytes": null,
+      "format": null,
+      "issue_code": null,
+      "image_files": [],
+      "multi_image": false,
+      "archive": null,
       "volume_label": null,
       "indexed": false,
       "files": []
@@ -591,9 +1157,34 @@
       "patches": [],
       "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
       "notes": null,
-      "source_filename": null,
+      "source_filename": "PCG4_11.BIN",
       "sha256": null,
-      "size_bytes": null,
+      "size_bytes": 758458921,
+      "format": "bin-cue",
+      "issue_code": "PCG4_11",
+      "image_files": [
+        {
+          "filename": "PCG4_11.BIN",
+          "size_bytes": 758458848,
+          "crc32": "C1F40C24",
+          "sha256": null,
+          "modified": "2024-03-12T14:41:02"
+        },
+        {
+          "filename": "PCG4_11.CUE",
+          "size_bytes": 73,
+          "crc32": "EC2ADD8D",
+          "sha256": null,
+          "modified": "2024-03-12T14:41:04"
+        }
+      ],
+      "multi_image": false,
+      "archive": {
+        "archive_bytes": 705293989,
+        "ratio_pct": 93.0,
+        "sha256": "b57abaaf70ba081ba14b17744fa2c178869977d5c4ccec8688b57f90e9e42ab6",
+        "test_result": "pass"
+      },
       "volume_label": null,
       "indexed": false,
       "files": []
@@ -610,9 +1201,34 @@
       "patches": [],
       "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
       "notes": null,
-      "source_filename": null,
+      "source_filename": "PCG4_12.BIN",
       "sha256": null,
-      "size_bytes": null,
+      "size_bytes": 750998377,
+      "format": "bin-cue",
+      "issue_code": "PCG4_12",
+      "image_files": [
+        {
+          "filename": "PCG4_12.BIN",
+          "size_bytes": 750998304,
+          "crc32": "70F83F72",
+          "sha256": null,
+          "modified": "2024-03-11T01:42:02"
+        },
+        {
+          "filename": "PCG4_12.CUE",
+          "size_bytes": 73,
+          "crc32": "6A7D0ACC",
+          "sha256": null,
+          "modified": "2024-03-11T01:42:04"
+        }
+      ],
+      "multi_image": false,
+      "archive": {
+        "archive_bytes": 649227716,
+        "ratio_pct": 86.4,
+        "sha256": "575aea5f2b60567f82ccc7cb595c038c1091afa40145e4d344fe225e2d2d17df",
+        "test_result": "pass"
+      },
       "volume_label": null,
       "indexed": false,
       "files": []
@@ -629,9 +1245,34 @@
       "patches": [],
       "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
       "notes": null,
-      "source_filename": null,
+      "source_filename": "PCG4_13.BIN",
       "sha256": null,
-      "size_bytes": null,
+      "size_bytes": 763880281,
+      "format": "bin-cue",
+      "issue_code": "PCG4_13",
+      "image_files": [
+        {
+          "filename": "PCG4_13.BIN",
+          "size_bytes": 763880208,
+          "crc32": "FF935CB1",
+          "sha256": null,
+          "modified": "2024-03-11T23:49:36"
+        },
+        {
+          "filename": "PCG4_13.CUE",
+          "size_bytes": 73,
+          "crc32": "17B047F3",
+          "sha256": null,
+          "modified": "2024-03-11T23:49:38"
+        }
+      ],
+      "multi_image": false,
+      "archive": {
+        "archive_bytes": 708071470,
+        "ratio_pct": 92.7,
+        "sha256": "d57a0623f0971aab9bca354c9e67d678ceee19b36c66c5e5336130ffaed94d6d",
+        "test_result": "pass"
+      },
       "volume_label": null,
       "indexed": false,
       "files": []
@@ -648,9 +1289,34 @@
       "patches": [],
       "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
       "notes": null,
-      "source_filename": null,
+      "source_filename": "PCG5_1.BIN",
       "sha256": null,
-      "size_bytes": null,
+      "size_bytes": 768078600,
+      "format": "bin-cue",
+      "issue_code": "PCG5_1",
+      "image_files": [
+        {
+          "filename": "PCG5_1.BIN",
+          "size_bytes": 768078528,
+          "crc32": "7E179886",
+          "sha256": null,
+          "modified": "2024-03-11T11:40:40"
+        },
+        {
+          "filename": "PCG5_1.CUE",
+          "size_bytes": 72,
+          "crc32": "A3203A89",
+          "sha256": null,
+          "modified": "2024-03-11T11:40:42"
+        }
+      ],
+      "multi_image": false,
+      "archive": {
+        "archive_bytes": 689630119,
+        "ratio_pct": 89.8,
+        "sha256": "627a2a8974c293aa1892a61fde4eba09a7dda00a6f68662faded6116bc559c98",
+        "test_result": "pass"
+      },
       "volume_label": null,
       "indexed": false,
       "files": []
@@ -667,9 +1333,34 @@
       "patches": [],
       "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
       "notes": null,
-      "source_filename": null,
+      "source_filename": "PCG5_2.BIN",
       "sha256": null,
-      "size_bytes": null,
+      "size_bytes": 748498200,
+      "format": "bin-cue",
+      "issue_code": "PCG5_2",
+      "image_files": [
+        {
+          "filename": "PCG5_2.BIN",
+          "size_bytes": 748498128,
+          "crc32": "91727704",
+          "sha256": null,
+          "modified": "2024-03-11T01:49:04"
+        },
+        {
+          "filename": "PCG5_2.CUE",
+          "size_bytes": 72,
+          "crc32": "2577EDC8",
+          "sha256": null,
+          "modified": "2024-03-11T01:49:04"
+        }
+      ],
+      "multi_image": false,
+      "archive": {
+        "archive_bytes": 686225538,
+        "ratio_pct": 91.7,
+        "sha256": "7706c4651892daf50d185a89f461cffc3801e48de2f85a3a27160c34d07f261c",
+        "test_result": "pass"
+      },
       "volume_label": null,
       "indexed": false,
       "files": []
@@ -686,9 +1377,34 @@
       "patches": [],
       "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
       "notes": null,
-      "source_filename": null,
+      "source_filename": "PCG5_3.BIN",
       "sha256": null,
-      "size_bytes": null,
+      "size_bytes": 712049256,
+      "format": "bin-cue",
+      "issue_code": "PCG5_3",
+      "image_files": [
+        {
+          "filename": "PCG5_3.BIN",
+          "size_bytes": 712049184,
+          "crc32": "21D89057",
+          "sha256": null,
+          "modified": "2024-03-12T00:01:16"
+        },
+        {
+          "filename": "PCG5_3.CUE",
+          "size_bytes": 72,
+          "crc32": "58BAA0F7",
+          "sha256": null,
+          "modified": "2024-03-12T00:01:18"
+        }
+      ],
+      "multi_image": false,
+      "archive": {
+        "archive_bytes": 614459029,
+        "ratio_pct": 86.3,
+        "sha256": "3f79698f678fe01fd0277c5b1bcf56e6424bebedc529d0fc5ade553180c2bb8d",
+        "test_result": "pass"
+      },
       "volume_label": null,
       "indexed": false,
       "files": []
@@ -705,9 +1421,34 @@
       "patches": [],
       "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
       "notes": null,
-      "source_filename": null,
+      "source_filename": "PCG5_6.BIN",
       "sha256": null,
-      "size_bytes": null,
+      "size_bytes": 662930088,
+      "format": "bin-cue",
+      "issue_code": "PCG5_6",
+      "image_files": [
+        {
+          "filename": "PCG5_6.BIN",
+          "size_bytes": 662930016,
+          "crc32": "519F6DC1",
+          "sha256": null,
+          "modified": "2024-03-12T15:01:46"
+        },
+        {
+          "filename": "PCG5_6.CUE",
+          "size_bytes": 72,
+          "crc32": "0933DF75",
+          "sha256": null,
+          "modified": "2024-03-12T15:01:48"
+        }
+      ],
+      "multi_image": false,
+      "archive": {
+        "archive_bytes": 621683788,
+        "ratio_pct": 93.8,
+        "sha256": "06ec3eae1e8735b1e3b8b21569bb880524d13d07f667aa9003d9889188749be4",
+        "test_result": "pass"
+      },
       "volume_label": null,
       "indexed": false,
       "files": []
@@ -724,9 +1465,34 @@
       "patches": [],
       "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
       "notes": null,
-      "source_filename": null,
+      "source_filename": "PCG5_7.BIN",
       "sha256": null,
-      "size_bytes": null,
+      "size_bytes": 742808712,
+      "format": "bin-cue",
+      "issue_code": "PCG5_7",
+      "image_files": [
+        {
+          "filename": "PCG5_7.BIN",
+          "size_bytes": 742808640,
+          "crc32": "8EFCBC44",
+          "sha256": null,
+          "modified": "2024-03-11T12:07:20"
+        },
+        {
+          "filename": "PCG5_7.CUE",
+          "size_bytes": 72,
+          "crc32": "74FE924A",
+          "sha256": null,
+          "modified": "2024-03-11T12:07:20"
+        }
+      ],
+      "multi_image": false,
+      "archive": {
+        "archive_bytes": 691718973,
+        "ratio_pct": 93.1,
+        "sha256": "08960b6209c72990000de87ea3b7e7863808a2822dee4b41c49e76d976c5636e",
+        "test_result": "pass"
+      },
       "volume_label": null,
       "indexed": false,
       "files": []
@@ -746,6 +1512,11 @@
       "source_filename": null,
       "sha256": null,
       "size_bytes": null,
+      "format": null,
+      "issue_code": null,
+      "image_files": [],
+      "multi_image": false,
+      "archive": null,
       "volume_label": null,
       "indexed": false,
       "files": []
@@ -762,9 +1533,34 @@
       "patches": [],
       "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
       "notes": null,
-      "source_filename": null,
+      "source_filename": "PCG5_11.BIN",
       "sha256": null,
-      "size_bytes": null,
+      "size_bytes": 774297289,
+      "format": "bin-cue",
+      "issue_code": "PCG5_11",
+      "image_files": [
+        {
+          "filename": "PCG5_11.BIN",
+          "size_bytes": 774297216,
+          "crc32": "D4C37BBD",
+          "sha256": null,
+          "modified": "2024-03-12T12:24:54"
+        },
+        {
+          "filename": "PCG5_11.CUE",
+          "size_bytes": 73,
+          "crc32": "631FF018",
+          "sha256": null,
+          "modified": "2024-03-12T12:24:54"
+        }
+      ],
+      "multi_image": false,
+      "archive": {
+        "archive_bytes": 730367735,
+        "ratio_pct": 94.3,
+        "sha256": "8fed6f664e171be4c86556ab9fd7740cbfa3589eb2bfdd13d13f1ba5b6a79e96",
+        "test_result": "pass"
+      },
       "volume_label": null,
       "indexed": false,
       "files": []
@@ -781,9 +1577,34 @@
       "patches": [],
       "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
       "notes": null,
-      "source_filename": null,
+      "source_filename": "PCG5_12.BIN",
       "sha256": null,
-      "size_bytes": null,
+      "size_bytes": 784074553,
+      "format": "bin-cue",
+      "issue_code": "PCG5_12",
+      "image_files": [
+        {
+          "filename": "PCG5_12.BIN",
+          "size_bytes": 784074480,
+          "crc32": "10E26CA9",
+          "sha256": null,
+          "modified": "2024-03-12T10:58:40"
+        },
+        {
+          "filename": "PCG5_12.CUE",
+          "size_bytes": 73,
+          "crc32": "E5482759",
+          "sha256": null,
+          "modified": "2024-03-12T10:58:40"
+        }
+      ],
+      "multi_image": false,
+      "archive": {
+        "archive_bytes": 733398473,
+        "ratio_pct": 93.5,
+        "sha256": "0d54102302b05dfdaa4f49cd11cf1136bfb6ad8250d7970b5c2a56b92d1abab1",
+        "test_result": "pass"
+      },
       "volume_label": null,
       "indexed": false,
       "files": []
@@ -803,6 +1624,11 @@
       "source_filename": null,
       "sha256": null,
       "size_bytes": null,
+      "format": null,
+      "issue_code": null,
+      "image_files": [],
+      "multi_image": false,
+      "archive": null,
       "volume_label": null,
       "indexed": false,
       "files": []
@@ -819,9 +1645,34 @@
       "patches": [],
       "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
       "notes": null,
-      "source_filename": null,
+      "source_filename": "PCG6_4.BIN",
       "sha256": null,
-      "size_bytes": null,
+      "size_bytes": 782524584,
+      "format": "bin-cue",
+      "issue_code": "PCG6_4",
+      "image_files": [
+        {
+          "filename": "PCG6_4.BIN",
+          "size_bytes": 782524512,
+          "crc32": "2C3A6B84",
+          "sha256": null,
+          "modified": "2024-03-11T11:34:50"
+        },
+        {
+          "filename": "PCG6_4.CUE",
+          "size_bytes": 72,
+          "crc32": "037CFA6F",
+          "sha256": null,
+          "modified": "2024-03-11T11:34:50"
+        }
+      ],
+      "multi_image": false,
+      "archive": {
+        "archive_bytes": 725805113,
+        "ratio_pct": 92.8,
+        "sha256": "5495451b66f7aa45e6acd9a4020a089b3c69e04d174302afd407dc12a6fdbc4d",
+        "test_result": "pass"
+      },
       "volume_label": null,
       "indexed": false,
       "files": []
@@ -838,9 +1689,34 @@
       "patches": [],
       "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
       "notes": null,
-      "source_filename": null,
+      "source_filename": "pcg6_5.bin",
       "sha256": null,
-      "size_bytes": null,
+      "size_bytes": 776068344,
+      "format": "bin-cue",
+      "issue_code": null,
+      "image_files": [
+        {
+          "filename": "pcg6_5.bin",
+          "size_bytes": 776068272,
+          "crc32": "4A646A85",
+          "sha256": null,
+          "modified": "2024-03-12T14:50:28"
+        },
+        {
+          "filename": "pcg6_5.cue",
+          "size_bytes": 72,
+          "crc32": "DCA9CE59",
+          "sha256": null,
+          "modified": "2024-03-12T14:50:30"
+        }
+      ],
+      "multi_image": false,
+      "archive": {
+        "archive_bytes": 739589697,
+        "ratio_pct": 95.3,
+        "sha256": "8863511e4e2483fdc23f828906ec4b16724ddbcd12fb1449bd1c8d6fa8d6695e",
+        "test_result": "pass"
+      },
       "volume_label": null,
       "indexed": false,
       "files": []
@@ -882,9 +1758,34 @@
       ],
       "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
       "notes": null,
-      "source_filename": null,
+      "source_filename": "PCG7_1.BIN",
       "sha256": null,
-      "size_bytes": null,
+      "size_bytes": 780487752,
+      "format": "bin-cue",
+      "issue_code": "PCG7_1",
+      "image_files": [
+        {
+          "filename": "PCG7_1.BIN",
+          "size_bytes": 780487680,
+          "crc32": "DCEC3D26",
+          "sha256": null,
+          "modified": "2024-03-11T12:00:14"
+        },
+        {
+          "filename": "PCG7_1.CUE",
+          "size_bytes": 72,
+          "crc32": "0246EF31",
+          "sha256": null,
+          "modified": "2024-03-11T12:00:14"
+        }
+      ],
+      "multi_image": false,
+      "archive": {
+        "archive_bytes": 757687322,
+        "ratio_pct": 97.1,
+        "sha256": "bfc5322c9da2f5fb752cf34f8d9becf73d95f5978b5eec5cfd30587dcccca982",
+        "test_result": "pass"
+      },
       "volume_label": null,
       "indexed": false,
       "files": []
@@ -904,6 +1805,11 @@
       "source_filename": null,
       "sha256": null,
       "size_bytes": null,
+      "format": null,
+      "issue_code": null,
+      "image_files": [],
+      "multi_image": false,
+      "archive": null,
       "volume_label": null,
       "indexed": false,
       "files": []

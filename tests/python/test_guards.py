@@ -54,7 +54,7 @@ def test_collection_catalog_is_honest() -> None:
     import json
 
     catalog = json.loads((ROOT / "public" / "catalog.json").read_text(encoding="utf-8"))
-    assert catalog["schema_version"] == 2
+    assert catalog["schema_version"] == 3
     assert catalog["source"] == "collection"
     discs = catalog["discs"]
     assert len(discs) == 45
@@ -70,15 +70,31 @@ def test_collection_catalog_is_honest() -> None:
         "2005-02",
     }
     for disc in discs:
-        # No invented hashes or file listings before an indexer run.
+        # Exact image data comes from the listing and manifest; file
+        # listings inside the images are still not invented.
         assert disc["sha256"] is None
-        assert disc["size_bytes"] is None
         assert disc["files"] == []
         assert disc["archive_url"].startswith("https://archive.org/")
+    assert sum(disc["size_bytes"] for disc in owned) == 28_073_021_319
+    assert sum(disc["archive"]["archive_bytes"] for disc in owned) == 21_346_092_151
+    assert sum(1 for disc in owned if disc["format"] == "iso") == 20
+    assert sum(1 for disc in owned if disc["format"] == "bin-cue") == 20
+    assert {disc["id"] for disc in owned if disc["multi_image"]} == {
+        "pcg-1997-12",
+        "pcg-1998-10",
+    }
     for disc in owned:
         assert disc["approx_size_mb"] > 0
+        assert disc["size_bytes"] > 0
+        assert disc["image_files"]
+        assert all(item["crc32"] for item in disc["image_files"])
+        assert disc["archive"]["test_result"] == "pass"
+        assert len(disc["archive"]["sha256"]) == 64
     for disc in missing:
         assert disc["approx_size_mb"] is None
+        assert disc["size_bytes"] is None
+        assert disc["image_files"] == []
+        assert disc["archive"] is None
     # Contents are cataloged only where a source lists them.
     cataloged = {disc["id"] for disc in discs if disc["demos"]}
     assert cataloged == {"pcg-1996-11", "pcg-2001-04"}

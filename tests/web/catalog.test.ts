@@ -34,6 +34,11 @@ function disc(partial: Partial<Disc>): Disc {
     source_filename: null,
     sha256: null,
     size_bytes: null,
+    format: null,
+    issue_code: null,
+    image_files: [],
+    multi_image: false,
+    archive: null,
     volume_label: null,
     indexed: false,
     files: [],
@@ -273,5 +278,35 @@ describe("repo guards", () => {
       expect(shot.device.length).toBeGreaterThan(0);
       expect(shot.viewport.width).toBeGreaterThan(0);
     }
+  });
+});
+
+describe("exact image data (schema v3)", () => {
+  const exact = disc({
+    id: "pcg-2001-04",
+    title: "PC Gamer April 2001",
+    date: "2001-04",
+    format: "bin-cue",
+    issue_code: "PCG7_1",
+    size_bytes: 780_487_752,
+    image_files: [
+      { filename: "PCG7_1.BIN", size_bytes: 780_487_680, crc32: "DCEC3D26", sha256: null, modified: "2024-03-11T12:00:14" },
+      { filename: "PCG7_1.CUE", size_bytes: 72, crc32: "0246EF31", sha256: null, modified: "2024-03-11T12:00:14" },
+    ],
+    archive: { archive_bytes: 757_000_000, ratio_pct: 97.1, sha256: "a".repeat(64), test_result: "pass" },
+  });
+
+  it("searches image filenames and issue codes", () => {
+    const base = { year: "all", contentType: "all" as const, status: "all" as const, sort: "date-asc" as const };
+    expect(queryCatalog([exact], { ...base, search: "pcg7_1.bin" }).map((d) => d.id)).toEqual(["pcg-2001-04"]);
+    expect(queryCatalog([exact], { ...base, search: "PCG7_1" }).map((d) => d.id)).toEqual(["pcg-2001-04"]);
+  });
+
+  it("stats exact totals, archive totals, and format split", () => {
+    const stats = catalogStats([exact, disc({ id: "iso1", format: "iso", size_bytes: 100 })]);
+    expect(stats.totalSizeBytes).toBe(780_487_852);
+    expect(stats.archiveTotalBytes).toBe(757_000_000);
+    expect(stats.isoDiscs).toBe(1);
+    expect(stats.binCueDiscs).toBe(1);
   });
 });

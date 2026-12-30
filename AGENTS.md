@@ -8,7 +8,7 @@ archive links only; disc images are never hosted or committed.
 
 - Install Python: `python -m pip install -e ".[dev]"` (Python 3.12+)
 - Install web: `npm ci` (Node >= 20.19)
-- Index ISOs: `disc-catalog scan <iso-dir> --metadata data/discs.json --out public/catalog.json`
+- Index disc folders or images: `disc-catalog scan <disc-dir> --metadata data/discs.json --out public/catalog.json`
 - Rebuild collection catalog: `disc-catalog build --metadata data/discs.json --out public/catalog.json`
 - Dev: `npm run dev` · Preview build: `npm run preview`
 - Python gate: `python -m ruff check --no-cache .`, `python -m ruff format --check .`, `python -m pytest -q`
@@ -27,7 +27,9 @@ Always:
 - `public/catalog.json` is generated. Regenerate it with the indexer
   or the build command; do not hand-edit it.
 - Catalog data stays honest: approximate sizes are labeled approximate
-  (`approx_size_mb`), never presented as exact. No invented hashes,
+  (`approx_size_mb`), never presented as exact; exact image data
+  (`image_files`, `archive`) comes from the listing, manifest, or a
+  scan. No invented hashes,
   file listings, contents, or per-disc archive URLs. Unknown fields
   stay null, and empty contents lists mean not cataloged yet.
 - External links open in a new tab with `rel="noopener noreferrer"`;

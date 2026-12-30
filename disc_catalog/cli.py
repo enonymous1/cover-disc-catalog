@@ -8,7 +8,14 @@ import sys
 from pathlib import Path
 from typing import Any
 
-from .catalog import CatalogError, build_catalog, scan_iso, validate_catalog
+from .catalog import (
+    IMAGE_SUFFIXES,
+    CatalogError,
+    build_catalog,
+    scan_disc_folder,
+    scan_iso,
+    validate_catalog,
+)
 from .iso9660 import IsoError
 
 
@@ -43,24 +50,39 @@ def cmd_scan(args: argparse.Namespace) -> int:
     if not iso_dir.is_dir():
         print(f"error: {iso_dir} is not a directory", file=sys.stderr)
         return 2
-    isos = sorted(
-        (p for p in iso_dir.iterdir() if p.is_file() and p.suffix.lower() == ".iso"),
+    loose = sorted(
+        (p for p in iso_dir.iterdir() if p.is_file() and p.suffix.lower() in IMAGE_SUFFIXES),
         key=lambda p: p.name.lower(),
     )
-    print(f"scanning {len(isos)} ISO file(s) in {iso_dir}")
+    folders = sorted(
+        (
+            p
+            for p in iso_dir.iterdir()
+            if p.is_dir()
+            and any(
+                child.is_file() and child.suffix.lower() in IMAGE_SUFFIXES for child in p.iterdir()
+            )
+        ),
+        key=lambda p: p.name.lower(),
+    )
+    targets: list[Path] = folders + [p for p in loose if p.suffix.lower() != ".cue"]
+    print(
+        f"scanning {len(folders)} disc folder(s) and "
+        f"{len(targets) - len(folders)} loose image(s) in {iso_dir}"
+    )
     scanned: list[dict[str, Any]] = []
     failures = 0
-    for index, iso_path in enumerate(isos, start=1):
-        print(f"[{index}/{len(isos)}] {iso_path.name} ({iso_path.stat().st_size} bytes)")
+    for index, target in enumerate(targets, start=1):
+        print(f"[{index}/{len(targets)}] {target.name}")
         try:
-            record = scan_iso(iso_path, print)
+            record = scan_disc_folder(target, print) if target.is_dir() else scan_iso(target, print)
         except (IsoError, OSError) as exc:
             failures += 1
             print(f"    error: {exc}", file=sys.stderr)
             continue
         print(
-            f"    volume {record['volume_label']!r}, "
-            f"{len(record['files'])} entries, sha256 {record['sha256'][:12]}..."
+            f"    format {record['format']}, volume {record['volume_label']!r}, "
+            f"{len(record['files'])} entries, {record['size_bytes']} bytes"
         )
         scanned.append(record)
     hand = _load_metadata(Path(args.metadata) if args.metadata else None)
@@ -96,8 +118,8 @@ def main(argv: list[str] | None = None) -> int:
     )
     subparsers = parser.add_subparsers(dest="command", required=True)
 
-    scan = subparsers.add_parser("scan", help="scan a folder of .iso files")
-    scan.add_argument("iso_dir", help="folder containing .iso files")
+    scan = subparsers.add_parser("scan", help="scan disc folders or loose ISO/BIN images")
+    scan.add_argument("iso_dir", help="folder of disc folders, or loose .iso/.bin images")
     scan.add_argument("--metadata", help="hand-edited metadata JSON to merge (fills blanks only)")
     scan.add_argument("--out", default="public/catalog.json", help="catalog JSON to write")
     scan.set_defaults(func=cmd_scan)

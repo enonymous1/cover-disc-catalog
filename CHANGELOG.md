@@ -1,5 +1,24 @@
 # Changelog
 
+## 0.3.0 (2026-12-30)
+
+- Exact collection data from the owner archive listing export and
+  per-disc recompress manifest: 40 owned discs with exact image
+  filenames, sizes, CRC32 values, and timestamps (20 ISO, 20 BIN/CUE,
+  two-disc folders in December 1997 and October 1998), plus per-disc
+  archive sizes, ratios, SHA-256 hashes, and test results. Totals:
+  26.15 GiB source to 19.88 GiB per-disc archives (76%), smaller than
+  the original single solid archive.
+- Schema version 3: `format`, `multi_image`, `issue_code`
+  (filename-derived), `image_files`, and `archive` fields, validated
+  fail-loud. Approximate sizes remain as history, exact sizes win.
+- Indexer scans disc folders with ISO or BIN/CUE images, including
+  multi-image folders, and parses raw BIN sectors (2352-byte Mode 1
+  and Mode 2 Form 1) for the directory tree. Merge matches by hash,
+  image filename, then folder title, and still fills blanks only.
+- Viewer: exact stats, image file list with CRC32 on disc detail,
+  format and archive facts, search by image filename and issue code.
+
 ## 0.2.1 (2026-12-30)
 
 - App shell layout: header and a slim one-line footer are frozen edge
