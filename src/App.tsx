@@ -10,7 +10,10 @@ import {
   formatGiB,
   formatLabel,
   formatDate,
+  contentCounts,
+  demoPreviewTitles,
   hasCatalogedContents,
+  hasDerivedContents,
   issueMetaLabel,
   loadViewMode,
   parseRoute,
@@ -29,6 +32,7 @@ import {
   type ListingSortKey,
   type SortDirection,
   type ContentType,
+  type DerivedItem,
   type Disc,
   type SortMode,
   type StatusFilter,
@@ -41,7 +45,7 @@ import {
   type ThemeMode,
 } from "./lib/theme";
 
-const CATALOG_URL = `${import.meta.env.BASE_URL}catalog.json?v=0.5.3`;
+const CATALOG_URL = `${import.meta.env.BASE_URL}catalog.json?v=0.6.0`;
 
 function ThemeIcon({ mode }: { mode: ThemeMode }) {
   if (mode === "light") {
@@ -146,8 +150,10 @@ function ThemeControl() {
 }
 
 function DiscCard({ disc }: { disc: Disc }) {
-  const preview = disc.demos.slice(0, 4);
-  const remaining = disc.demos.length - preview.length;
+  const demoTitles = demoPreviewTitles(disc);
+  const preview = demoTitles.slice(0, 4);
+  const remaining = demoTitles.length - preview.length;
+  const counts = contentCounts(disc);
   const missing = disc.status === "missing";
   return (
     <article className={missing ? "disc-card is-missing" : "disc-card"}>
@@ -168,8 +174,8 @@ function DiscCard({ disc }: { disc: Disc }) {
         <p className="disc-counts">
           {missing
             ? "Empty archive folder: missing or wanted placeholder"
-            : hasCatalogedContents(disc)
-              ? `${disc.demos.length} demos · ${disc.extras.length} extras · ${disc.patches.length} patches · ${formatLabel(disc)} · ${discSizeLabel(disc)}`
+            : hasDerivedContents(disc)
+              ? `${counts.demos} demo${counts.demos === 1 ? "" : "s"} · ${counts.extras} extra${counts.extras === 1 ? "" : "s"} · ${counts.patches} patch${counts.patches === 1 ? "" : "es"} · ${formatLabel(disc)} · ${discSizeLabel(disc)}`
               : disc.indexed
                 ? `Contents indexed · ${formatLabel(disc)} · ${discSizeLabel(disc)}`
                 : `Contents not cataloged yet · ${formatLabel(disc)} · ${discSizeLabel(disc)}`}
@@ -212,6 +218,45 @@ function ContentSection({ title, items }: { title: string; items: string[] }) {
   );
 }
 
+function DerivedItemRow({ item }: { item: DerivedItem }) {
+  return (
+    <li>
+      {item.link ? (
+        <a
+          className="title-link"
+          href={item.link.url}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label={`${item.title} on ${item.link.source} (opens in a new tab)`}
+        >
+          {item.title} <span aria-hidden="true">↗</span>
+        </a>
+      ) : (
+        item.title
+      )}{" "}
+      <span className="mono derived-name">{item.name}</span>
+      {item.confidence === "likely" && <span className="confidence-label">likely</span>}
+      {item.link && <span className="description-basis">{item.link.source}</span>}
+    </li>
+  );
+}
+
+function DerivedSection({ title, items }: { title: string; items: DerivedItem[] }) {
+  if (items.length === 0) return null;
+  return (
+    <section className="detail-section" aria-label={title}>
+      <h3>
+        {title} <span className="section-count">({items.length})</span>
+      </h3>
+      <ul className="content-list">
+        {items.map((item) => (
+          <DerivedItemRow key={`${item.name}-${item.title}`} item={item} />
+        ))}
+      </ul>
+    </section>
+  );
+}
+
 interface ListingPayload {
   disc_id: string;
   total_entries: number;
@@ -230,7 +275,7 @@ function LazyListing({ disc }: { disc: Disc }) {
   const load = () => {
     if (!disc.listing_file || loading) return;
     setLoading(true);
-    fetch(`${import.meta.env.BASE_URL}${disc.listing_file}?v=0.5.3`)
+    fetch(`${import.meta.env.BASE_URL}${disc.listing_file}?v=0.6.0`)
       .then((response) => {
         if (!response.ok) throw new Error(`listing returned ${response.status}`);
         return response.json() as Promise<ListingPayload>;
@@ -522,7 +567,20 @@ function ContentsSummarySection({ disc }: { disc: Disc }) {
             <span className="top-level-name">
               {entry.description ? (
                 <>
-                  <strong>{entry.description.title}</strong>{" "}
+                  {entry.description.link ? (
+                    <a
+                      className="title-link"
+                      href={entry.description.link.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`${entry.description.title} on ${entry.description.link.source} (opens in a new tab)`}
+                    >
+                      <strong>{entry.description.title}</strong>{" "}
+                      <span aria-hidden="true">↗</span>
+                    </a>
+                  ) : (
+                    <strong>{entry.description.title}</strong>
+                  )}{" "}
                   <span className="mono">
                     {entry.name}
                     {entry.kind === "folder" ? "/" : ""}
@@ -805,9 +863,32 @@ function DiscDetail({ disc, discs }: { disc: Disc; discs: Disc[] }) {
         </section>
       )}
 
-      <ContentSection title="Demos" items={disc.demos} />
-      <ContentSection title="Extras" items={disc.extras} />
-      <ContentSection title="Patches" items={disc.patches} />
+      {hasCatalogedContents(disc) ? (
+        <>
+          <ContentSection title="Demos" items={disc.demos} />
+          <ContentSection title="Extras" items={disc.extras} />
+          <ContentSection title="Patches" items={disc.patches} />
+          <p className="hint">
+            Hand-entered lists for this disc, kept as the authoritative record. Identified
+            contents below mostly duplicate them, so no derived list is shown alongside.
+          </p>
+        </>
+      ) : (
+        disc.derived_contents && (
+          <>
+            <DerivedSection title="Demos" items={disc.derived_contents.demos} />
+            <DerivedSection title="Extras" items={disc.derived_contents.extras} />
+            <DerivedSection title="Patches" items={disc.derived_contents.patches} />
+            <p className="hint">
+              Derived from identified top-level contents: {disc.derived_contents.identified}{" "}
+              of {disc.derived_contents.top_level_total} top-level entries identified
+              (confirmed or likely). Unidentified entries are excluded, so these lists are a
+              floor, not a complete inventory. Confirmed titles link to MobyGames,
+              PCGamingWiki, or Wikipedia where a page was verified.
+            </p>
+          </>
+        )
+      )}
 
       <section className="detail-section" aria-label="Contents">
         <h3>

@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.5.3",
+  "generator_version": "0.6.0",
   "disc": {
     "id": "pcg-1997-02",
     "title": "PC Gamer February 1997",
@@ -338,7 +338,11 @@
             "title": "Microsoft DirectX redistributable",
             "kind": "redistributable",
             "confidence": "confirmed",
-            "basis": "DXSETUP.EXE plus DirectDraw and Direct3D DLLs and drivers"
+            "basis": "DXSETUP.EXE plus DirectDraw and Direct3D DLLs and drivers",
+            "link": {
+              "url": "https://en.wikipedia.org/wiki/DirectX",
+              "source": "Wikipedia"
+            }
           },
           "on_disc_text": null
         },
@@ -387,7 +391,11 @@
             "title": "Mplayer online play software",
             "kind": "other",
             "confidence": "confirmed",
-            "basis": "Plainly named folder; IA Nov 1996 list names Mplayer"
+            "basis": "Plainly named folder; IA Nov 1996 list names Mplayer",
+            "link": {
+              "url": "https://en.wikipedia.org/wiki/MPlayer.com",
+              "source": "Wikipedia"
+            }
           },
           "on_disc_text": null
         },
@@ -730,7 +738,11 @@
             "title": "Quake add-on levels",
             "kind": "other",
             "confidence": "confirmed",
-            "basis": ".BSP, .MAP and .ZIP level files with readmes; no Quake executable"
+            "basis": ".BSP, .MAP and .ZIP level files with readmes; no Quake executable",
+            "link": {
+              "url": "https://www.mobygames.com/game/374/quake/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -769,7 +781,11 @@
             "title": "Doom II add-on levels",
             "kind": "other",
             "confidence": "confirmed",
-            "basis": ".WAD and .ZIP level files with level text files"
+            "basis": ".WAD and .ZIP level files with level text files",
+            "link": {
+              "url": "https://www.mobygames.com/game/299/doom-ii/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -878,7 +894,11 @@
             "title": "Warcraft II add-on scenarios",
             "kind": "other",
             "confidence": "confirmed",
-            "basis": ".PUD scenario files and text files inside"
+            "basis": ".PUD scenario files and text files inside",
+            "link": {
+              "url": "https://www.mobygames.com/game/1339/warcraft-ii-tides-of-darkness/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -1569,6 +1589,116 @@
           "on_disc_text": null
         }
       ]
+    },
+    "derived_contents": {
+      "demos": [
+        {
+          "title": "Leisure Suit Larry 7 demo",
+          "name": "LSL7",
+          "kind": "demo",
+          "confidence": "likely"
+        },
+        {
+          "title": "Terminator: Skynet demo",
+          "name": "SKYNET",
+          "kind": "demo",
+          "confidence": "likely"
+        },
+        {
+          "title": "PowerSlave demo",
+          "name": "PSDEMO",
+          "kind": "demo",
+          "confidence": "likely"
+        },
+        {
+          "title": "Tomb Raider demo",
+          "name": "TOMBRAID",
+          "kind": "demo",
+          "confidence": "likely"
+        }
+      ],
+      "extras": [
+        {
+          "title": "Game data files (disc dependent)",
+          "name": "DAT",
+          "kind": "other",
+          "confidence": "likely"
+        },
+        {
+          "title": "Mplayer online play software",
+          "name": "MPLAYER",
+          "kind": "other",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://en.wikipedia.org/wiki/MPlayer.com",
+            "source": "Wikipedia"
+          }
+        },
+        {
+          "title": "America Online installer",
+          "name": "AOLINSTL",
+          "kind": "other",
+          "confidence": "likely"
+        },
+        {
+          "title": "Quake add-on levels",
+          "name": "QUAKE",
+          "kind": "other",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/374/quake/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "Doom II add-on levels",
+          "name": "DOOM2",
+          "kind": "other",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/299/doom-ii/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "Star Wars: Dark Forces add-on levels",
+          "name": "DARKFORC",
+          "kind": "other",
+          "confidence": "likely"
+        },
+        {
+          "title": "Warcraft II add-on scenarios",
+          "name": "WAR2",
+          "kind": "other",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/1339/warcraft-ii-tides-of-darkness/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "Duke Nukem 3D shareware and add-on maps (disc dependent)",
+          "name": "DUKE3D",
+          "kind": "other",
+          "confidence": "likely"
+        },
+        {
+          "title": "Interface button sound",
+          "name": "BUTTON.WAV",
+          "kind": "other",
+          "confidence": "likely"
+        }
+      ],
+      "patches": [
+        {
+          "title": "Game patches",
+          "name": "PATCHES",
+          "kind": "patch",
+          "confidence": "confirmed"
+        }
+      ],
+      "identified": 29,
+      "top_level_total": 76
     },
     "listing_file": "disc-files/pcg-1997-02.json"
   },

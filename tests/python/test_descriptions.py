@@ -198,3 +198,58 @@ def test_validation_rejects_unreconciled_counts() -> None:
     }
     with pytest.raises(CatalogError, match="files plus directories"):
         validate_catalog(catalog)
+
+
+def test_curated_link_validation() -> None:
+    from disc_catalog.descriptions import validate_description
+
+    linked = {
+        **ENTRY,
+        "link": {"url": "https://www.mobygames.com/game/1/bc-racers/", "source": "MobyGames"},
+    }
+    assert validate_description(linked, "x")["link"]["source"] == "MobyGames"
+    for bad in (
+        {**linked, "confidence": "likely"},
+        {**ENTRY, "link": {"url": "https://example.com/x", "source": "MobyGames"}},
+        {**ENTRY, "link": {"url": "https://www.mobygames.com/game/1/", "source": "IGN"}},
+        {**ENTRY, "link": {"url": "http://www.mobygames.com/game/1/", "source": "MobyGames"}},
+    ):
+        with pytest.raises(DescriptionError):
+            validate_description(bad, "x")
+
+
+def test_derive_contents_sections_and_coverage() -> None:
+    from disc_catalog.descriptions import derive_contents
+
+    def row(name: str, kind: str, confidence: str) -> dict:
+        return {
+            "name": name,
+            "description": {
+                "title": f"{name} title",
+                "kind": kind,
+                "confidence": confidence,
+                "basis": "evidence",
+            },
+        }
+
+    summary = {
+        "top_level": [
+            row("GAME", "demo", "confirmed"),
+            row("MAYBE", "demo", "likely"),
+            row("UNK", "demo", "unknown"),
+            row("ADDON", "other", "confirmed"),
+            row("MOVIE", "video", "likely"),
+            row("PATCHES", "patch", "confirmed"),
+            row("ELINK", "interface", "confirmed"),
+            row("DX", "redistributable", "confirmed"),
+            row("README.TXT", "docs", "confirmed"),
+            {"name": "MYSTERY", "description": None},
+        ]
+    }
+    derived = derive_contents(summary)
+    assert [i["name"] for i in derived["demos"]] == ["GAME", "MAYBE"]
+    assert [i["name"] for i in derived["extras"]] == ["ADDON", "MOVIE"]
+    assert [i["name"] for i in derived["patches"]] == ["PATCHES"]
+    assert derived["identified"] == 8
+    assert derived["top_level_total"] == 10
+    assert derive_contents(None) is None

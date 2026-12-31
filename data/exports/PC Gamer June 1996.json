@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.5.3",
+  "generator_version": "0.6.0",
   "disc": {
     "id": "pcg-1996-06",
     "title": "PC Gamer June 1996",
@@ -588,7 +588,11 @@
             "title": "Doom II add-on levels",
             "kind": "other",
             "confidence": "confirmed",
-            "basis": ".WAD and .ZIP level files with level text files"
+            "basis": ".WAD and .ZIP level files with level text files",
+            "link": {
+              "url": "https://www.mobygames.com/game/299/doom-ii/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -724,7 +728,11 @@
             "title": "Heretic add-on levels",
             "kind": "other",
             "confidence": "confirmed",
-            "basis": ".WAD level files, level folders and zips inside"
+            "basis": ".WAD level files, level folders and zips inside",
+            "link": {
+              "url": "https://www.mobygames.com/game/21987/heretic/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -746,7 +754,11 @@
             "title": "Hexen add-on levels",
             "kind": "other",
             "confidence": "confirmed",
-            "basis": ".WAD level files, level zips and text files inside"
+            "basis": ".WAD level files, level zips and text files inside",
+            "link": {
+              "url": "https://www.mobygames.com/game/1938/hexen-beyond-heretic/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -800,7 +812,11 @@
             "title": "Descent add-on levels",
             "kind": "other",
             "confidence": "confirmed",
-            "basis": ".HOG, .MSN and .RDL level files and zips inside"
+            "basis": ".HOG, .MSN and .RDL level files and zips inside",
+            "link": {
+              "url": "https://www.mobygames.com/game/692/descent/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -837,7 +853,11 @@
             "title": "Warcraft add-on scenarios",
             "kind": "other",
             "confidence": "confirmed",
-            "basis": ".PUD scenario files and text files inside"
+            "basis": ".PUD scenario files and text files inside",
+            "link": {
+              "url": "https://www.mobygames.com/game/371/warcraft-orcs-humans/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -1987,6 +2007,126 @@
           "on_disc_text": null
         }
       ]
+    },
+    "derived_contents": {
+      "demos": [
+        {
+          "title": "Time Gate: Knight's Chase demo",
+          "name": "TIMEGATE",
+          "kind": "demo",
+          "confidence": "likely"
+        },
+        {
+          "title": "Assault Rigs demo",
+          "name": "ARDEMO",
+          "kind": "demo",
+          "confidence": "likely"
+        },
+        {
+          "title": "Decathlon demo",
+          "name": "DECATHLN",
+          "kind": "demo",
+          "confidence": "likely"
+        }
+      ],
+      "extras": [
+        {
+          "title": "Level 6 movie and game data",
+          "name": "LEV06",
+          "kind": "video",
+          "confidence": "likely"
+        },
+        {
+          "title": "Opening movie data",
+          "name": "OPEN",
+          "kind": "video",
+          "confidence": "likely"
+        },
+        {
+          "title": "Credits movie data",
+          "name": "CREDITS",
+          "kind": "video",
+          "confidence": "likely"
+        },
+        {
+          "title": "America Online movie",
+          "name": "AOLMOV.AVI",
+          "kind": "video",
+          "confidence": "confirmed"
+        },
+        {
+          "title": "Doom II add-on levels",
+          "name": "DOOM2",
+          "kind": "other",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/299/doom-ii/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "America Online installer",
+          "name": "AOLINSTL",
+          "kind": "other",
+          "confidence": "likely"
+        },
+        {
+          "title": "America Online installer",
+          "name": "AOL.EXE",
+          "kind": "other",
+          "confidence": "likely"
+        },
+        {
+          "title": "Heretic add-on levels",
+          "name": "HERETIC",
+          "kind": "other",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/21987/heretic/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "Hexen add-on levels",
+          "name": "HEXEN",
+          "kind": "other",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/1938/hexen-beyond-heretic/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "Descent add-on levels",
+          "name": "DESCENT",
+          "kind": "other",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/692/descent/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "Warcraft add-on scenarios",
+          "name": "WARCRAFT",
+          "kind": "other",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/371/warcraft-orcs-humans/",
+            "source": "MobyGames"
+          }
+        }
+      ],
+      "patches": [
+        {
+          "title": "Game patches",
+          "name": "PATCHES",
+          "kind": "patch",
+          "confidence": "confirmed"
+        }
+      ],
+      "identified": 25,
+      "top_level_total": 108
     },
     "listing_file": "disc-files/pcg-1996-06.json"
   },

@@ -100,6 +100,31 @@ result.
   unidentified folders get no entry. The mapping is authoritative on
   rebuild; scan-extracted on-disc readme text fills its own field
   and never overwrites a hand description.
+- **Derived Demos, Extras, and Patches for every disc.** Only April
+  2001 and November 1996 ever had hand-entered lists; the other 38
+  owned discs now derive theirs from identified contents (demo and
+  full-game kinds to Demos, other and video to Extras, patch to
+  Patches; interface, redistributable, and docs entries are disc
+  plumbing and stay in the contents summary only). Hand lists stay
+  authoritative and are never merged with derived ones, since on
+  those two discs derivation mostly duplicates them. Likely
+  identifications stay labeled likely, unidentified entries are
+  excluded but counted in a per-disc coverage note, so a short list
+  reads as a floor, not a sparse disc. Collection-wide the derived
+  lists hold 192 demos, 318 extras, and 39 patch entries; with the
+  two hand lists the effective totals are 216, 318, and 44.
+- **Curated title links.** Confirmed titles carry one external link
+  where a canonical page exists: MobyGames first, then
+  PCGamingWiki, then Wikipedia, verified live on 2026-12-31. Of 121
+  confirmed mapping entries, 93 link out (86 MobyGames, 7
+  Wikipedia, 91 unique URLs); the other 28 are generic disc
+  plumbing (readmes, icons, bundles) or ambiguous titles (an
+  undated FIFA, Golf Pro, Need for Speed) and carry no link rather
+  than a guessed one. Likely and unknown titles never link. Links
+  open in a new tab with the source named, and the site CSP still
+  fetches nothing external. There is no CI link checker: MobyGames
+  bot-blocks automated fetches, so a checker would cry wolf; links
+  are re-verified by hand when the mapping changes.
 - **Static React viewer** (Vite, TypeScript strict, plain CSS, no
   router or state library). Search across titles, demos, extras,
   patches, file paths, image filenames, issue codes, and identified
@@ -124,13 +149,13 @@ result.
 
 ## Proof
 
-Numbers from the gate run that produced v0.5.3, not aspirations:
+Numbers from the gate run that produced v0.6.0, not aspirations:
 
-- Python: Ruff lint and format check clean, 82 pytest tests passing,
+- Python: Ruff lint and format check clean, 84 pytest tests passing,
   including synthetic ISO 9660 and raw BIN fixtures built in-test (no
   binary fixtures, no real disc images in the repo),
   merge-preservation, duplicate-hash, and schema validation tests.
-- Web: TypeScript strict typecheck clean, 47 Vitest tests passing
+- Web: TypeScript strict typecheck clean, 51 Vitest tests passing
   (search, filter, sort, stats, timeline, theme logic, external-link,
   app-shell, screenshot-manifest, favicon, grid/list parity, table
   sorting, and description guards), Vite production build
@@ -143,10 +168,12 @@ Numbers from the gate run that produced v0.5.3, not aspirations:
   leaves localhost, if the page overflows horizontally, if a table
   needs horizontal scrolling, or if a nested scroll box returns.
 - Collection catalog: 45 entries (40 owned, 5 missing), 32 demos
-  hand-cataloged across two discs, 63 exact image files inventoried,
+  hand-cataloged across two discs plus derived Demos/Extras/Patches
+  lists on all 40 owned discs (192/318/39 derived entries) and 93
+  curated title links, 63 exact image files inventoried,
   and all 40 owned discs indexed by the 2026-12-31 scan: 85,519 file
   entries listed inside the images, every image carrying CRC32, MD5,
-  SHA1, and SHA-256. The catalog JSON is 1.1 MB raw, about 90 KB
+  SHA1, and SHA-256. The catalog JSON is 1.2 MB raw, about 100 KB
   gzipped, because it carries grouped contents summaries with
   descriptions; the full listings are 40 lazy per-disc JSON files
   (22 MB raw total, loaded only from a detail page on request).
@@ -428,7 +455,8 @@ and `warnings`. Each disc:
 | `issue`, `title`, `date` | Hand metadata; date is `YYYY-MM` or `YYYY-MM-DD` |
 | `status` | Hand metadata: `owned` or `missing` (empty placeholder) |
 | `approx_size_mb` | Approximate size in MB from an archive listing; displayed with a tilde, superseded by exact `size_bytes` after a scan |
-| `demos`, `extras`, `patches` | Hand-written content lists |
+| `demos`, `extras`, `patches` | Hand-written content lists (two discs) |
+| `derived_contents` | Demos/Extras/Patches derived from identified contents, with confidence, curated links, and coverage counts |
 | `archive_url` | External download or collection link, https only |
 | `notes` | Hand-written notes |
 | `source_filename` | Primary image file name for this disc |

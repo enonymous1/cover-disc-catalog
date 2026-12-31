@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.5.3",
+  "generator_version": "0.6.0",
   "disc": {
     "id": "pcg-1996-01",
     "title": "PC Gamer January 1996",
@@ -224,7 +224,11 @@
             "title": "Wing Commander IV demo",
             "kind": "demo",
             "confidence": "confirmed",
-            "basis": "WC4DEMO.EXE and WC4.BAT inside"
+            "basis": "WC4DEMO.EXE and WC4.BAT inside",
+            "link": {
+              "url": "https://www.mobygames.com/game/343/wing-commander-iv-the-price-of-freedom/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -642,7 +646,11 @@
             "title": "Doom add-on levels",
             "kind": "other",
             "confidence": "confirmed",
-            "basis": ".WAD level files, level folders and zips inside"
+            "basis": ".WAD level files, level folders and zips inside",
+            "link": {
+              "url": "https://www.mobygames.com/game/1068/doom/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -756,7 +764,11 @@
             "title": "Descent add-on levels",
             "kind": "other",
             "confidence": "confirmed",
-            "basis": ".HOG, .MSN and .RDL level files and zips inside"
+            "basis": ".HOG, .MSN and .RDL level files and zips inside",
+            "link": {
+              "url": "https://www.mobygames.com/game/692/descent/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -794,7 +806,11 @@
             "title": "Heretic add-on levels",
             "kind": "other",
             "confidence": "confirmed",
-            "basis": ".WAD level files, level folders and zips inside"
+            "basis": ".WAD level files, level folders and zips inside",
+            "link": {
+              "url": "https://www.mobygames.com/game/21987/heretic/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -1262,6 +1278,116 @@
           "on_disc_text": null
         }
       ]
+    },
+    "derived_contents": {
+      "demos": [
+        {
+          "title": "Hoyle Classic Games demo",
+          "name": "HOYLE",
+          "kind": "demo",
+          "confidence": "likely"
+        },
+        {
+          "title": "Frankenstein game demo",
+          "name": "FRANK",
+          "kind": "demo",
+          "confidence": "likely"
+        },
+        {
+          "title": "Crusader: No Remorse demo",
+          "name": "CRUSADER",
+          "kind": "demo",
+          "confidence": "likely"
+        },
+        {
+          "title": "Wing Commander IV demo",
+          "name": "WC4DEMO",
+          "kind": "demo",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/343/wing-commander-iv-the-price-of-freedom/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "CyberSpeed demo",
+          "name": "CYBERSPD",
+          "kind": "demo",
+          "confidence": "likely"
+        },
+        {
+          "title": "Icebreaker demo",
+          "name": "ICEBREAK",
+          "kind": "demo",
+          "confidence": "likely"
+        },
+        {
+          "title": "Pinball demo",
+          "name": "PINBALL",
+          "kind": "demo",
+          "confidence": "likely"
+        }
+      ],
+      "extras": [
+        {
+          "title": "GEnie online service games",
+          "name": "GENIE",
+          "kind": "other",
+          "confidence": "likely"
+        },
+        {
+          "title": "Game data files (disc dependent)",
+          "name": "DATA",
+          "kind": "other",
+          "confidence": "likely"
+        },
+        {
+          "title": "Doom add-on levels",
+          "name": "DOOM",
+          "kind": "other",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/1068/doom/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "PlayNet online play software",
+          "name": "PLAYNET",
+          "kind": "other",
+          "confidence": "likely"
+        },
+        {
+          "title": "Descent add-on levels",
+          "name": "DESCENT",
+          "kind": "other",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/692/descent/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "Heretic add-on levels",
+          "name": "HERETIC",
+          "kind": "other",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/21987/heretic/",
+            "source": "MobyGames"
+          }
+        }
+      ],
+      "patches": [
+        {
+          "title": "Game patches",
+          "name": "PATCHES",
+          "kind": "patch",
+          "confidence": "confirmed"
+        }
+      ],
+      "identified": 18,
+      "top_level_total": 61
     },
     "listing_file": "disc-files/pcg-1996-01.json"
   },

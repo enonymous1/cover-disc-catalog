@@ -50,6 +50,7 @@ def sidecar_record(disc: dict[str, Any]) -> dict[str, Any]:
         if disc.get("files_indexed") is not None
         else (len(disc.get("files", [])) if disc.get("indexed") else None),
         "contents_summary": disc.get("contents_summary"),
+        "derived_contents": disc.get("derived_contents"),
         "listing_file": disc.get("listing_file"),
     }
     return {
@@ -118,6 +119,9 @@ def manifest_rows(discs: list[dict[str, Any]]) -> list[dict[str, Any]]:
                     for row in (disc.get("contents_summary") or {}).get("top_level", [])
                     if row.get("description")
                 ),
+                "derived_demos": len((disc.get("derived_contents") or {}).get("demos", [])),
+                "derived_extras": len((disc.get("derived_contents") or {}).get("extras", [])),
+                "derived_patches": len((disc.get("derived_contents") or {}).get("patches", [])),
                 "described_titles": "; ".join(
                     row["description"]["title"]
                     for row in (disc.get("contents_summary") or {}).get("top_level", [])

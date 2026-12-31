@@ -5,6 +5,8 @@ import { describe, expect, it } from "vitest";
 import {
   archiveOrgStatusLabel,
   catalogStats,
+  contentCounts,
+  demoPreviewTitles,
   discNeighbors,
   discSizeLabel,
   formatApproxMb,
@@ -371,7 +373,7 @@ describe("timeline bars and polish guards (v0.3.1)", () => {
   it("favicon links are present, versioned, and the files exist", () => {
     const html = readFileSync(join(ROOT, "index.html"), "utf8");
     for (const file of ["favicon.svg", "favicon-32.png", "apple-touch-icon.png"]) {
-      expect(html, file).toContain(`${file}?v=0.5.3`);
+      expect(html, file).toContain(`${file}?v=0.6.0`);
       expect(existsSync(join(ROOT, "public", file)), file).toBe(true);
     }
     expect(html).toContain('rel="apple-touch-icon"');
@@ -672,5 +674,60 @@ describe("card spine year and issue meta (v0.5.2)", () => {
     expect(app).not.toContain("disc.issue ?? disc.date");
     // Card meta line and list cell-sub both carry the issue label.
     expect(app.match(/issueMetaLabel\(disc\)/g)?.length).toBeGreaterThanOrEqual(4);
+  });
+});
+
+describe("derived contents and curated links (v0.6.0)", () => {
+  const catalog = JSON.parse(
+    readFileSync(join(ROOT, "public", "catalog.json"), "utf8"),
+  ) as Catalog;
+
+  it("every owned disc carries derived lists with coverage counts", () => {
+    for (const entry of catalog.discs) {
+      if (entry.status !== "owned") continue;
+      expect(entry.derived_contents, entry.id).toBeTruthy();
+      expect(entry.derived_contents!.identified).toBeLessThanOrEqual(
+        entry.derived_contents!.top_level_total,
+      );
+      for (const section of ["demos", "extras", "patches"] as const) {
+        for (const item of entry.derived_contents![section]) {
+          expect(["confirmed", "likely"]).toContain(item.confidence);
+          if (item.link) {
+            expect(item.confidence).toBe("confirmed");
+            expect(item.link.url).toMatch(
+              /^https:\/\/(www\.mobygames\.com|www\.pcgamingwiki\.com|en\.wikipedia\.org)\//,
+            );
+          }
+        }
+      }
+    }
+  });
+
+  it("hand lists stay authoritative and are never merged with derived", () => {
+    const april = catalog.discs.find((entry) => entry.id === "pcg-2001-04")!;
+    expect(contentCounts(april)).toEqual({ demos: 7, extras: 9, patches: 6 });
+    const november = catalog.discs.find((entry) => entry.id === "pcg-1996-11")!;
+    expect(contentCounts(november)).toEqual({ demos: 25, extras: 0, patches: 0 });
+    expect(demoPreviewTitles(april)).toEqual(april.demos);
+  });
+
+  it("search finds a title present only through derivation", () => {
+    const results = queryCatalog(catalog.discs, {
+      search: "Brain Dead 13",
+      year: "all",
+      contentType: "demos",
+      status: "all",
+      sort: "date-asc",
+    });
+    expect(results.map((entry) => entry.id)).toContain("pcg-1995-07");
+    const july = catalog.discs.find((entry) => entry.id === "pcg-1995-07")!;
+    expect(july.demos).toEqual([]);
+    expect(demoPreviewTitles(july)).toContain("Brain Dead 13 demo");
+  });
+
+  it("title links render as external links with source labels", () => {
+    const app = readFileSync(join(ROOT, "src", "App.tsx"), "utf8");
+    expect(app).toContain('className="title-link"');
+    expect(app).toContain("opens in a new tab");
   });
 });

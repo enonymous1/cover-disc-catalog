@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.5.3",
+  "generator_version": "0.6.0",
   "disc": {
     "id": "pcg-1998-10",
     "title": "PC Gamer October 1998",
@@ -158,7 +158,11 @@
             "title": "EarthLink internet access software",
             "kind": "other",
             "confidence": "confirmed",
-            "basis": "Children NSCOMM, MSIE4, DIALER; NETSCAPE.EXE and ACCESS.EXE inside"
+            "basis": "Children NSCOMM, MSIE4, DIALER; NETSCAPE.EXE and ACCESS.EXE inside",
+            "link": {
+              "url": "https://en.wikipedia.org/wiki/EarthLink",
+              "source": "Wikipedia"
+            }
           },
           "on_disc_text": null
         },
@@ -185,7 +189,11 @@
             "title": "Jagged Alliance 2 demo",
             "kind": "demo",
             "confidence": "confirmed",
-            "basis": "InstallShield cab; IA Oct 1998 list names Jagged Alliance 2"
+            "basis": "InstallShield cab; IA Oct 1998 list names Jagged Alliance 2",
+            "link": {
+              "url": "https://www.mobygames.com/game/356/jagged-alliance-2/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -243,7 +251,11 @@
             "title": "The Operational Art of War demo",
             "kind": "demo",
             "confidence": "confirmed",
-            "basis": "opart_md.exe, OPART.HLP and scenarios; IA Oct 1998 list names the game"
+            "basis": "opart_md.exe, OPART.HLP and scenarios; IA Oct 1998 list names the game",
+            "link": {
+              "url": "https://www.mobygames.com/game/7473/norm-kogers-the-operational-art-of-war-vol-1-1939-1955/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -290,7 +302,11 @@
             "title": "CyberStorm 2: Corporate Wars demo",
             "kind": "demo",
             "confidence": "confirmed",
-            "basis": "cs2demo.exe; IA Oct 1998 list names CyberStorm 2"
+            "basis": "cs2demo.exe; IA Oct 1998 list names CyberStorm 2",
+            "link": {
+              "url": "https://www.mobygames.com/game/2648/cyberstorm-2-corporate-wars/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -417,7 +433,11 @@
             "title": "Morpheus demo",
             "kind": "demo",
             "confidence": "confirmed",
-            "basis": "MorpheusDemo folder and Demo.Map inside"
+            "basis": "MorpheusDemo folder and Demo.Map inside",
+            "link": {
+              "url": "https://www.mobygames.com/game/4669/morpheus/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -556,7 +576,11 @@
             "title": "Microsoft DirectX redistributable",
             "kind": "redistributable",
             "confidence": "confirmed",
-            "basis": "DXSETUP.EXE plus DirectDraw and Direct3D DLLs and drivers"
+            "basis": "DXSETUP.EXE plus DirectDraw and Direct3D DLLs and drivers",
+            "link": {
+              "url": "https://en.wikipedia.org/wiki/DirectX",
+              "source": "Wikipedia"
+            }
           },
           "on_disc_text": null
         },
@@ -995,7 +1019,11 @@
             "title": "WinZip archive utility",
             "kind": "other",
             "confidence": "confirmed",
-            "basis": "winzip95.exe inside"
+            "basis": "winzip95.exe inside",
+            "link": {
+              "url": "https://en.wikipedia.org/wiki/WinZip",
+              "source": "Wikipedia"
+            }
           },
           "on_disc_text": null
         },
@@ -1167,6 +1195,160 @@
           "on_disc_text": null
         }
       ]
+    },
+    "derived_contents": {
+      "demos": [
+        {
+          "title": "Jagged Alliance 2 demo",
+          "name": "JA2DEMO",
+          "kind": "demo",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/356/jagged-alliance-2/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "Panzer General II demo (1997) and unidentified PG demo (1998)",
+          "name": "PGDEMO",
+          "kind": "demo",
+          "confidence": "likely"
+        },
+        {
+          "title": "The Operational Art of War demo",
+          "name": "TOAWDEMO",
+          "kind": "demo",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/7473/norm-kogers-the-operational-art-of-war-vol-1-1939-1955/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "WayPoint Zeta demo",
+          "name": "WPZDEMO",
+          "kind": "demo",
+          "confidence": "confirmed"
+        },
+        {
+          "title": "CyberStorm 2: Corporate Wars demo",
+          "name": "CS2DEMO",
+          "kind": "demo",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/2648/cyberstorm-2-corporate-wars/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "Get Medieval demo",
+          "name": "GNMDEMO",
+          "kind": "demo",
+          "confidence": "likely"
+        },
+        {
+          "title": "Mini Golf Deluxe demo",
+          "name": "MINIGOLF",
+          "kind": "demo",
+          "confidence": "likely"
+        },
+        {
+          "title": "Motorhead demo (1998) and smaller MH installer (1997)",
+          "name": "MHDEMO",
+          "kind": "demo",
+          "confidence": "likely"
+        },
+        {
+          "title": "Morpheus demo",
+          "name": "MORPHEUS",
+          "kind": "demo",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/4669/morpheus/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "Coconut Monkey mini-games",
+          "name": "CMGAMES",
+          "kind": "full game",
+          "confidence": "likely"
+        }
+      ],
+      "extras": [
+        {
+          "title": "EarthLink internet access software",
+          "name": "ELINK",
+          "kind": "other",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://en.wikipedia.org/wiki/EarthLink",
+            "source": "Wikipedia"
+          }
+        },
+        {
+          "title": "MindSpring PipeLine+ internet access software",
+          "name": "MSPRING",
+          "kind": "other",
+          "confidence": "confirmed"
+        },
+        {
+          "title": "Game add-ons, levels and mods",
+          "name": "ADDONS",
+          "kind": "other",
+          "confidence": "confirmed"
+        },
+        {
+          "title": "WinZip archive utility",
+          "name": "WINZIP",
+          "kind": "other",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://en.wikipedia.org/wiki/WinZip",
+            "source": "Wikipedia"
+          }
+        },
+        {
+          "title": "Interface support library",
+          "name": "SKY32V3C.DLL",
+          "kind": "other",
+          "confidence": "likely"
+        },
+        {
+          "title": "Interface sound effect",
+          "name": "WHEE.WAV",
+          "kind": "other",
+          "confidence": "likely"
+        },
+        {
+          "title": "Interface button sound",
+          "name": "BUTTON2.WAV",
+          "kind": "other",
+          "confidence": "likely"
+        },
+        {
+          "title": "Interface button sound",
+          "name": "BUTTON.WAV",
+          "kind": "other",
+          "confidence": "likely"
+        },
+        {
+          "title": "Disc icon",
+          "name": "ICON.ICO",
+          "kind": "other",
+          "confidence": "confirmed"
+        }
+      ],
+      "patches": [
+        {
+          "title": "Game patches",
+          "name": "PATCHES",
+          "kind": "patch",
+          "confidence": "confirmed"
+        }
+      ],
+      "identified": 28,
+      "top_level_total": 47
     },
     "listing_file": "disc-files/pcg-1998-10.json"
   },

@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.5.3",
+  "generator_version": "0.6.0",
   "disc": {
     "id": "pcg-1999-10",
     "title": "PC Gamer October 1999",
@@ -267,7 +267,11 @@
             "title": "EarthLink internet access software",
             "kind": "other",
             "confidence": "confirmed",
-            "basis": "Children NSCOMM, MSIE4, DIALER; NETSCAPE.EXE and ACCESS.EXE inside"
+            "basis": "Children NSCOMM, MSIE4, DIALER; NETSCAPE.EXE and ACCESS.EXE inside",
+            "link": {
+              "url": "https://en.wikipedia.org/wiki/EarthLink",
+              "source": "Wikipedia"
+            }
           },
           "on_disc_text": null
         },
@@ -377,7 +381,11 @@
             "title": "Microsoft DirectX redistributable",
             "kind": "redistributable",
             "confidence": "confirmed",
-            "basis": "DXSETUP.EXE plus DirectDraw and Direct3D DLLs and drivers"
+            "basis": "DXSETUP.EXE plus DirectDraw and Direct3D DLLs and drivers",
+            "link": {
+              "url": "https://en.wikipedia.org/wiki/DirectX",
+              "source": "Wikipedia"
+            }
           },
           "on_disc_text": null
         },
@@ -550,7 +558,11 @@
             "title": "WinZip archive utility",
             "kind": "other",
             "confidence": "confirmed",
-            "basis": "winzip95.exe inside"
+            "basis": "winzip95.exe inside",
+            "link": {
+              "url": "https://en.wikipedia.org/wiki/WinZip",
+              "source": "Wikipedia"
+            }
           },
           "on_disc_text": null
         },
@@ -635,6 +647,84 @@
           "on_disc_text": null
         }
       ]
+    },
+    "derived_contents": {
+      "demos": [
+        {
+          "title": "G-Nome demo (1996) and Star Wars Episode I: Racer demo (1999)",
+          "name": "GNOME",
+          "kind": "demo",
+          "confidence": "likely"
+        },
+        {
+          "title": "Septerra Core demo",
+          "name": "SEPTERRA",
+          "kind": "demo",
+          "confidence": "likely"
+        },
+        {
+          "title": "System Shock 2 demo",
+          "name": "SHOCK2",
+          "kind": "demo",
+          "confidence": "likely"
+        }
+      ],
+      "extras": [
+        {
+          "title": "EarthLink internet access software",
+          "name": "ELINK",
+          "kind": "other",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://en.wikipedia.org/wiki/EarthLink",
+            "source": "Wikipedia"
+          }
+        },
+        {
+          "title": "MindSpring PipeLine+ internet access software",
+          "name": "MSPRING",
+          "kind": "other",
+          "confidence": "confirmed"
+        },
+        {
+          "title": "Game add-ons, levels and mods",
+          "name": "ADDONS",
+          "kind": "other",
+          "confidence": "confirmed"
+        },
+        {
+          "title": "Coconut Monkey fan art and extras",
+          "name": "Coconut",
+          "kind": "other",
+          "confidence": "confirmed"
+        },
+        {
+          "title": "WinZip archive utility",
+          "name": "WINZIP",
+          "kind": "other",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://en.wikipedia.org/wiki/WinZip",
+            "source": "Wikipedia"
+          }
+        },
+        {
+          "title": "PC Gamer disc icon",
+          "name": "PCGICON.ICO",
+          "kind": "other",
+          "confidence": "confirmed"
+        }
+      ],
+      "patches": [
+        {
+          "title": "Game patches",
+          "name": "Patches",
+          "kind": "patch",
+          "confidence": "confirmed"
+        }
+      ],
+      "identified": 17,
+      "top_level_total": 22
     },
     "listing_file": "disc-files/pcg-1999-10.json"
   },

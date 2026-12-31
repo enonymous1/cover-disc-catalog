@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.5.3",
+  "generator_version": "0.6.0",
   "disc": {
     "id": "pcg-1995-11",
     "title": "PC Gamer November 1995",
@@ -137,7 +137,11 @@
             "title": "MechWarrior 2 demo",
             "kind": "demo",
             "confidence": "confirmed",
-            "basis": "MW2DEMO.EXE inside"
+            "basis": "MW2DEMO.EXE inside",
+            "link": {
+              "url": "https://www.mobygames.com/game/106/mechwarrior-2-31st-century-combat/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -552,7 +556,11 @@
             "title": "Doom add-on levels",
             "kind": "other",
             "confidence": "confirmed",
-            "basis": ".WAD level files, level folders and zips inside"
+            "basis": ".WAD level files, level folders and zips inside",
+            "link": {
+              "url": "https://www.mobygames.com/game/1068/doom/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -605,7 +613,11 @@
             "title": "Descent add-on levels",
             "kind": "other",
             "confidence": "confirmed",
-            "basis": ".HOG, .MSN and .RDL level files and zips inside"
+            "basis": ".HOG, .MSN and .RDL level files and zips inside",
+            "link": {
+              "url": "https://www.mobygames.com/game/692/descent/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -642,7 +654,11 @@
             "title": "Heretic add-on levels",
             "kind": "other",
             "confidence": "confirmed",
-            "basis": ".WAD level files, level folders and zips inside"
+            "basis": ".WAD level files, level folders and zips inside",
+            "link": {
+              "url": "https://www.mobygames.com/game/21987/heretic/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -702,6 +718,86 @@
           "on_disc_text": null
         }
       ]
+    },
+    "derived_contents": {
+      "demos": [
+        {
+          "title": "MechWarrior 2 demo",
+          "name": "MW2DEMO",
+          "kind": "demo",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/106/mechwarrior-2-31st-century-combat/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "William Shatner's TekWar demo",
+          "name": "TEKWAR",
+          "kind": "demo",
+          "confidence": "likely"
+        }
+      ],
+      "extras": [
+        {
+          "title": "GEnie online service games",
+          "name": "GENIE",
+          "kind": "other",
+          "confidence": "likely"
+        },
+        {
+          "title": "ImagiNation Network online service",
+          "name": "IMAGINE",
+          "kind": "other",
+          "confidence": "likely"
+        },
+        {
+          "title": "PlayNet online play software",
+          "name": "PLAYNET",
+          "kind": "other",
+          "confidence": "likely"
+        },
+        {
+          "title": "Doom add-on levels",
+          "name": "DOOM",
+          "kind": "other",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/1068/doom/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "Descent add-on levels",
+          "name": "DESCENT",
+          "kind": "other",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/692/descent/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "Heretic add-on levels",
+          "name": "HERETIC",
+          "kind": "other",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/21987/heretic/",
+            "source": "MobyGames"
+          }
+        }
+      ],
+      "patches": [
+        {
+          "title": "Game patches",
+          "name": "PATCHES",
+          "kind": "patch",
+          "confidence": "confirmed"
+        }
+      ],
+      "identified": 11,
+      "top_level_total": 29
     },
     "listing_file": "disc-files/pcg-1995-11.json"
   },

@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.5.3",
+  "generator_version": "0.6.0",
   "disc": {
     "id": "pcg-2000-08",
     "title": "PC Gamer August 2000",
@@ -168,7 +168,11 @@
             "title": "Halo E3 2000 movie",
             "kind": "video",
             "confidence": "confirmed",
-            "basis": "Only file is halo_e3_2000.mpg"
+            "basis": "Only file is halo_e3_2000.mpg",
+            "link": {
+              "url": "https://www.mobygames.com/game/5368/halo-combat-evolved/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -188,7 +192,11 @@
             "title": "Warlords Battlecry demo",
             "kind": "demo",
             "confidence": "confirmed",
-            "basis": "WarlordsBattlecryDemo.exe inside"
+            "basis": "WarlordsBattlecryDemo.exe inside",
+            "link": {
+              "url": "https://www.mobygames.com/game/2866/warlords-battlecry/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -229,7 +237,11 @@
             "title": "The Time Machine demo",
             "kind": "demo",
             "confidence": "confirmed",
-            "basis": "TimeMachineDemo.exe inside"
+            "basis": "TimeMachineDemo.exe inside",
+            "link": {
+              "url": "https://www.mobygames.com/game/3214/the-new-adventures-of-the-time-machine/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -258,7 +270,11 @@
             "title": "EarthLink internet access software",
             "kind": "other",
             "confidence": "confirmed",
-            "basis": "Children NSCOMM, MSIE4, DIALER; NETSCAPE.EXE and ACCESS.EXE inside"
+            "basis": "Children NSCOMM, MSIE4, DIALER; NETSCAPE.EXE and ACCESS.EXE inside",
+            "link": {
+              "url": "https://en.wikipedia.org/wiki/EarthLink",
+              "source": "Wikipedia"
+            }
           },
           "on_disc_text": null
         },
@@ -326,7 +342,11 @@
             "title": "Lemmings demo",
             "kind": "demo",
             "confidence": "confirmed",
-            "basis": "lemdemo.exe inside"
+            "basis": "lemdemo.exe inside",
+            "link": {
+              "url": "https://www.mobygames.com/game/683/lemmings/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -407,7 +427,11 @@
             "title": "Microsoft DirectX redistributable",
             "kind": "redistributable",
             "confidence": "confirmed",
-            "basis": "DXSETUP.EXE plus DirectDraw and Direct3D DLLs and drivers"
+            "basis": "DXSETUP.EXE plus DirectDraw and Direct3D DLLs and drivers",
+            "link": {
+              "url": "https://en.wikipedia.org/wiki/DirectX",
+              "source": "Wikipedia"
+            }
           },
           "on_disc_text": null
         },
@@ -511,7 +535,11 @@
             "title": "WinZip archive utility",
             "kind": "other",
             "confidence": "confirmed",
-            "basis": "winzip95.exe inside"
+            "basis": "winzip95.exe inside",
+            "link": {
+              "url": "https://en.wikipedia.org/wiki/WinZip",
+              "source": "Wikipedia"
+            }
           },
           "on_disc_text": null
         },
@@ -616,6 +644,112 @@
           "on_disc_text": null
         }
       ]
+    },
+    "derived_contents": {
+      "demos": [
+        {
+          "title": "Warlords Battlecry demo",
+          "name": "Warlords",
+          "kind": "demo",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/2866/warlords-battlecry/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "Force Commander demo",
+          "name": "ForceCom",
+          "kind": "demo",
+          "confidence": "likely"
+        },
+        {
+          "title": "The Time Machine demo",
+          "name": "TimeMachine",
+          "kind": "demo",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/3214/the-new-adventures-of-the-time-machine/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "Motocross Madness 2 demo",
+          "name": "Motocross2",
+          "kind": "demo",
+          "confidence": "likely"
+        },
+        {
+          "title": "Lemmings demo",
+          "name": "Lemmings",
+          "kind": "demo",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/683/lemmings/",
+            "source": "MobyGames"
+          }
+        }
+      ],
+      "extras": [
+        {
+          "title": "Halo E3 2000 movie",
+          "name": "HaloMovie",
+          "kind": "video",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/5368/halo-combat-evolved/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "EarthLink internet access software",
+          "name": "ELINK",
+          "kind": "other",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://en.wikipedia.org/wiki/EarthLink",
+            "source": "Wikipedia"
+          }
+        },
+        {
+          "title": "Game add-ons, levels and mods",
+          "name": "ADDONS",
+          "kind": "other",
+          "confidence": "confirmed"
+        },
+        {
+          "title": "Coconut Monkey fan art and extras",
+          "name": "Coconut",
+          "kind": "other",
+          "confidence": "confirmed"
+        },
+        {
+          "title": "WinZip archive utility",
+          "name": "WINZIP",
+          "kind": "other",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://en.wikipedia.org/wiki/WinZip",
+            "source": "Wikipedia"
+          }
+        },
+        {
+          "title": "PC Gamer disc icon",
+          "name": "PCGICON.ICO",
+          "kind": "other",
+          "confidence": "confirmed"
+        }
+      ],
+      "patches": [
+        {
+          "title": "Game patches",
+          "name": "Patches",
+          "kind": "patch",
+          "confidence": "confirmed"
+        }
+      ],
+      "identified": 21,
+      "top_level_total": 22
     },
     "listing_file": "disc-files/pcg-2000-08.json"
   },

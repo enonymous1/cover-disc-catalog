@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.5.3",
+  "generator_version": "0.6.0",
   "disc": {
     "id": "pcg-1996-08",
     "title": "PC Gamer August 1996",
@@ -399,7 +399,11 @@
             "title": "America Online access software",
             "kind": "other",
             "confidence": "confirmed",
-            "basis": "SETUP.EXE and FULLDIAG.EXE; IA Oct 1995 list names America Online"
+            "basis": "SETUP.EXE and FULLDIAG.EXE; IA Oct 1995 list names America Online",
+            "link": {
+              "url": "https://en.wikipedia.org/wiki/AOL",
+              "source": "Wikipedia"
+            }
           },
           "on_disc_text": null
         },
@@ -442,7 +446,11 @@
             "title": "Doom II add-on levels",
             "kind": "other",
             "confidence": "confirmed",
-            "basis": ".WAD and .ZIP level files with level text files"
+            "basis": ".WAD and .ZIP level files with level text files",
+            "link": {
+              "url": "https://www.mobygames.com/game/299/doom-ii/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -538,7 +546,11 @@
             "title": "Descent II add-on levels",
             "kind": "other",
             "confidence": "confirmed",
-            "basis": ".HOG and .MN2 level files with readmes inside"
+            "basis": ".HOG and .MN2 level files with readmes inside",
+            "link": {
+              "url": "https://www.mobygames.com/game/694/descent-ii/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -560,7 +572,11 @@
             "title": "Warcraft II add-on scenarios",
             "kind": "other",
             "confidence": "confirmed",
-            "basis": ".PUD scenario files and text files inside"
+            "basis": ".PUD scenario files and text files inside",
+            "link": {
+              "url": "https://www.mobygames.com/game/1339/warcraft-ii-tides-of-darkness/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -582,7 +598,11 @@
             "title": "Hexen add-on levels",
             "kind": "other",
             "confidence": "confirmed",
-            "basis": ".WAD level files, level zips and text files inside"
+            "basis": ".WAD level files, level zips and text files inside",
+            "link": {
+              "url": "https://www.mobygames.com/game/1938/hexen-beyond-heretic/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -687,6 +707,108 @@
           "on_disc_text": null
         }
       ]
+    },
+    "derived_contents": {
+      "demos": [
+        {
+          "title": "Time Lapse demo",
+          "name": "TLAPSE",
+          "kind": "demo",
+          "confidence": "likely"
+        },
+        {
+          "title": "Top Gun demo",
+          "name": "TOPGUN",
+          "kind": "demo",
+          "confidence": "likely"
+        },
+        {
+          "title": "MegaRace 2 demo",
+          "name": "MEGARACE",
+          "kind": "demo",
+          "confidence": "likely"
+        }
+      ],
+      "extras": [
+        {
+          "title": "America Online movie",
+          "name": "AOLMOV.AVI",
+          "kind": "video",
+          "confidence": "confirmed"
+        },
+        {
+          "title": "America Online access software",
+          "name": "AOL",
+          "kind": "other",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://en.wikipedia.org/wiki/AOL",
+            "source": "Wikipedia"
+          }
+        },
+        {
+          "title": "America Online installer",
+          "name": "AOLINSTL",
+          "kind": "other",
+          "confidence": "likely"
+        },
+        {
+          "title": "Doom II add-on levels",
+          "name": "DOOM2",
+          "kind": "other",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/299/doom-ii/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "America Online installer",
+          "name": "AOL.EXE",
+          "kind": "other",
+          "confidence": "likely"
+        },
+        {
+          "title": "Descent II add-on levels",
+          "name": "DESCENT2",
+          "kind": "other",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/694/descent-ii/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "Warcraft II add-on scenarios",
+          "name": "WAR2",
+          "kind": "other",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/1339/warcraft-ii-tides-of-darkness/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "Hexen add-on levels",
+          "name": "HEXEN",
+          "kind": "other",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/1938/hexen-beyond-heretic/",
+            "source": "MobyGames"
+          }
+        }
+      ],
+      "patches": [
+        {
+          "title": "Game patches",
+          "name": "PATCHES",
+          "kind": "patch",
+          "confidence": "confirmed"
+        }
+      ],
+      "identified": 18,
+      "top_level_total": 26
     },
     "listing_file": "disc-files/pcg-1996-08.json"
   },

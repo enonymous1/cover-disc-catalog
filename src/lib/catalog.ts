@@ -108,11 +108,33 @@ export type DescriptionKind =
   | "other";
 export type DescriptionConfidence = "confirmed" | "likely" | "unknown";
 
+export interface TitleLink {
+  url: string;
+  source: "MobyGames" | "PCGamingWiki" | "Wikipedia";
+}
+
 export interface ContentsDescription {
   title: string;
   kind: DescriptionKind;
   confidence: DescriptionConfidence;
   basis: string;
+  link?: TitleLink;
+}
+
+export interface DerivedItem {
+  title: string;
+  name: string;
+  kind: DescriptionKind;
+  confidence: "confirmed" | "likely";
+  link?: TitleLink;
+}
+
+export interface DerivedContents {
+  demos: DerivedItem[];
+  extras: DerivedItem[];
+  patches: DerivedItem[];
+  identified: number;
+  top_level_total: number;
 }
 
 export interface ContentsTopLevel {
@@ -172,6 +194,7 @@ export interface Disc {
   duplicate_hash?: boolean;
   files_indexed?: number | null;
   contents_summary?: ContentsSummary | null;
+  derived_contents?: DerivedContents | null;
   listing_file?: string | null;
   files: CatalogFile[];
 }
@@ -294,6 +317,35 @@ export function hasCatalogedContents(disc: Disc): boolean {
   return disc.demos.length + disc.extras.length + disc.patches.length > 0;
 }
 
+/**
+ * Effective Demos/Extras/Patches counts for cards, list, and stats.
+ * Hand-entered lists (April 2001, November 1996) are authoritative;
+ * every other disc uses the lists derived from identified contents.
+ * The two are never merged, so a count always has one provenance.
+ */
+export function contentCounts(disc: Disc): { demos: number; extras: number; patches: number } {
+  if (hasCatalogedContents(disc)) {
+    return { demos: disc.demos.length, extras: disc.extras.length, patches: disc.patches.length };
+  }
+  const derived = disc.derived_contents;
+  return {
+    demos: derived?.demos.length ?? 0,
+    extras: derived?.extras.length ?? 0,
+    patches: derived?.patches.length ?? 0,
+  };
+}
+
+export function hasDerivedContents(disc: Disc): boolean {
+  const counts = contentCounts(disc);
+  return counts.demos + counts.extras + counts.patches > 0;
+}
+
+/** Demo titles for card chips: hand list, else derived identifications. */
+export function demoPreviewTitles(disc: Disc): string[] {
+  if (disc.demos.length > 0) return disc.demos;
+  return (disc.derived_contents?.demos ?? []).map((item) => item.title);
+}
+
 function searchableText(disc: Disc, contentType: ContentType): string {
   const parts: string[] = [
     discTitle(disc),
@@ -305,9 +357,15 @@ function searchableText(disc: Disc, contentType: ContentType): string {
     disc.volume_label ?? "",
     ...disc.image_files.map((file) => file.filename),
   ];
-  if (contentType === "all" || contentType === "demos") parts.push(...disc.demos);
-  if (contentType === "all" || contentType === "extras") parts.push(...disc.extras);
-  if (contentType === "all" || contentType === "patches") parts.push(...disc.patches);
+  if (contentType === "all" || contentType === "demos") {
+    parts.push(...disc.demos, ...(disc.derived_contents?.demos.map((i) => i.title) ?? []));
+  }
+  if (contentType === "all" || contentType === "extras") {
+    parts.push(...disc.extras, ...(disc.derived_contents?.extras.map((i) => i.title) ?? []));
+  }
+  if (contentType === "all" || contentType === "patches") {
+    parts.push(...disc.patches, ...(disc.derived_contents?.patches.map((i) => i.title) ?? []));
+  }
   if (contentType === "all" || contentType === "files") {
     parts.push(...disc.files.map((file) => file.path));
     // The shipped catalog carries top-level contents names; the full
@@ -330,11 +388,11 @@ function searchableText(disc: Disc, contentType: ContentType): string {
 function hasContentType(disc: Disc, contentType: ContentType): boolean {
   switch (contentType) {
     case "demos":
-      return disc.demos.length > 0;
+      return contentCounts(disc).demos > 0;
     case "extras":
-      return disc.extras.length > 0;
+      return contentCounts(disc).extras > 0;
     case "patches":
-      return disc.patches.length > 0;
+      return contentCounts(disc).patches > 0;
     case "files":
       return disc.indexed;
     default:
@@ -414,9 +472,9 @@ export function catalogStats(discs: Disc[]): CatalogStats {
     approxTotalMb: approxSizes.length
       ? approxSizes.reduce((sum, size) => sum + size, 0)
       : null,
-    demos: discs.reduce((sum, disc) => sum + disc.demos.length, 0),
-    extras: discs.reduce((sum, disc) => sum + disc.extras.length, 0),
-    patches: discs.reduce((sum, disc) => sum + disc.patches.length, 0),
+    demos: discs.reduce((sum, disc) => sum + contentCounts(disc).demos, 0),
+    extras: discs.reduce((sum, disc) => sum + contentCounts(disc).extras, 0),
+    patches: discs.reduce((sum, disc) => sum + contentCounts(disc).patches, 0),
     filesIndexed: discs.reduce(
       (sum, disc) => sum + (disc.files_indexed ?? disc.files.length),
       0,

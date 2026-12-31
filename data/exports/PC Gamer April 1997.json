@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.5.3",
+  "generator_version": "0.6.0",
   "disc": {
     "id": "pcg-1997-04",
     "title": "PC Gamer April 1997",
@@ -228,7 +228,11 @@
             "title": "Shivers II demo",
             "kind": "demo",
             "confidence": "confirmed",
-            "basis": "RSHIVERS.EXE and S2DEMO.ICO inside"
+            "basis": "RSHIVERS.EXE and S2DEMO.ICO inside",
+            "link": {
+              "url": "https://www.mobygames.com/game/665/shivers-two-harvest-of-souls/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -336,7 +340,11 @@
             "title": "Mplayer online play software",
             "kind": "other",
             "confidence": "confirmed",
-            "basis": "Plainly named folder; IA Nov 1996 list names Mplayer"
+            "basis": "Plainly named folder; IA Nov 1996 list names Mplayer",
+            "link": {
+              "url": "https://en.wikipedia.org/wiki/MPlayer.com",
+              "source": "Wikipedia"
+            }
           },
           "on_disc_text": null
         },
@@ -525,7 +533,11 @@
             "title": "America Online access software",
             "kind": "other",
             "confidence": "confirmed",
-            "basis": "SETUP.EXE and FULLDIAG.EXE; IA Oct 1995 list names America Online"
+            "basis": "SETUP.EXE and FULLDIAG.EXE; IA Oct 1995 list names America Online",
+            "link": {
+              "url": "https://en.wikipedia.org/wiki/AOL",
+              "source": "Wikipedia"
+            }
           },
           "on_disc_text": null
         },
@@ -687,7 +699,11 @@
             "title": "Quake add-on levels",
             "kind": "other",
             "confidence": "confirmed",
-            "basis": ".BSP, .MAP and .ZIP level files with readmes; no Quake executable"
+            "basis": ".BSP, .MAP and .ZIP level files with readmes; no Quake executable",
+            "link": {
+              "url": "https://www.mobygames.com/game/374/quake/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -816,7 +832,11 @@
             "title": "Doom II add-on levels",
             "kind": "other",
             "confidence": "confirmed",
-            "basis": ".WAD and .ZIP level files with level text files"
+            "basis": ".WAD and .ZIP level files with level text files",
+            "link": {
+              "url": "https://www.mobygames.com/game/299/doom-ii/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -839,7 +859,11 @@
             "title": "Warcraft II add-on scenarios",
             "kind": "other",
             "confidence": "confirmed",
-            "basis": ".PUD scenario files and text files inside"
+            "basis": ".PUD scenario files and text files inside",
+            "link": {
+              "url": "https://www.mobygames.com/game/1339/warcraft-ii-tides-of-darkness/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -904,6 +928,148 @@
           "on_disc_text": null
         }
       ]
+    },
+    "derived_contents": {
+      "demos": [
+        {
+          "title": "Krazy Ivan demo",
+          "name": "IVANDEMO",
+          "kind": "demo",
+          "confidence": "likely"
+        },
+        {
+          "title": "Bundled game demos",
+          "name": "DEMOS",
+          "kind": "demo",
+          "confidence": "confirmed"
+        },
+        {
+          "title": "Banzai Bug demo",
+          "name": "BANZAI",
+          "kind": "demo",
+          "confidence": "likely"
+        },
+        {
+          "title": "Shivers II demo",
+          "name": "SHIVERS2",
+          "kind": "demo",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/665/shivers-two-harvest-of-souls/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "NCAA sports game demo",
+          "name": "NCAA",
+          "kind": "demo",
+          "confidence": "likely"
+        },
+        {
+          "title": "Links LS golf demo",
+          "name": "LINKSLS",
+          "kind": "demo",
+          "confidence": "likely"
+        }
+      ],
+      "extras": [
+        {
+          "title": "Mplayer online play software",
+          "name": "MPLAYER",
+          "kind": "other",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://en.wikipedia.org/wiki/MPlayer.com",
+            "source": "Wikipedia"
+          }
+        },
+        {
+          "title": "America Online access software",
+          "name": "AOL",
+          "kind": "other",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://en.wikipedia.org/wiki/AOL",
+            "source": "Wikipedia"
+          }
+        },
+        {
+          "title": "Total Entertainment Network online play software",
+          "name": "TEN",
+          "kind": "other",
+          "confidence": "likely"
+        },
+        {
+          "title": "Quake add-on levels",
+          "name": "QUAKE",
+          "kind": "other",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/374/quake/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "The Palace online chat software",
+          "name": "PALACE",
+          "kind": "other",
+          "confidence": "likely"
+        },
+        {
+          "title": "Duke Nukem 3D shareware and add-on maps (disc dependent)",
+          "name": "DUKE3D",
+          "kind": "other",
+          "confidence": "likely"
+        },
+        {
+          "title": "Star Wars: Dark Forces add-on levels",
+          "name": "DARKFORC",
+          "kind": "other",
+          "confidence": "likely"
+        },
+        {
+          "title": "Doom II add-on levels",
+          "name": "DOOM2",
+          "kind": "other",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/299/doom-ii/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "Warcraft II add-on scenarios",
+          "name": "WAR2",
+          "kind": "other",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/1339/warcraft-ii-tides-of-darkness/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "Interface support library",
+          "name": "V12LIB.DLL",
+          "kind": "other",
+          "confidence": "likely"
+        },
+        {
+          "title": "Interface support library",
+          "name": "V12BASE.DLL",
+          "kind": "other",
+          "confidence": "likely"
+        }
+      ],
+      "patches": [
+        {
+          "title": "Game patches",
+          "name": "PATCHES",
+          "kind": "patch",
+          "confidence": "confirmed"
+        }
+      ],
+      "identified": 22,
+      "top_level_total": 33
     },
     "listing_file": "disc-files/pcg-1997-04.json"
   },

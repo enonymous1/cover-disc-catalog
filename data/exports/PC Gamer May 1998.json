@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.5.3",
+  "generator_version": "0.6.0",
   "disc": {
     "id": "pcg-1998-05",
     "title": "PC Gamer May 1998",
@@ -204,7 +204,11 @@
             "title": "Quest for Glory V demo",
             "kind": "demo",
             "confidence": "confirmed",
-            "basis": "Sierra installer and SIERRA.INF; IA May 1998 list names Quest for Glory V"
+            "basis": "Sierra installer and SIERRA.INF; IA May 1998 list names Quest for Glory V",
+            "link": {
+              "url": "https://www.mobygames.com/game/174/quest-for-glory-v-dragon-fire/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -256,7 +260,11 @@
             "title": "Jedi Knight: Mysteries of the Sith demo",
             "kind": "demo",
             "confidence": "confirmed",
-            "basis": "SITH.EXE and SITH.DOC; IA May 1998 list names Mysteries of the Sith"
+            "basis": "SITH.EXE and SITH.DOC; IA May 1998 list names Mysteries of the Sith",
+            "link": {
+              "url": "https://www.mobygames.com/game/465/star-wars-jedi-knight-mysteries-of-the-sith/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -286,7 +294,11 @@
             "title": "Interstate '76: Arsenal demo",
             "kind": "demo",
             "confidence": "confirmed",
-            "basis": "Arsenal.exe and Nitro.exe; IA May 1998 list names Interstate '76: Arsenal"
+            "basis": "Arsenal.exe and Nitro.exe; IA May 1998 list names Interstate '76: Arsenal",
+            "link": {
+              "url": "https://www.mobygames.com/game/847/the-interstate-76-arsenal/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -341,7 +353,11 @@
             "title": "Forsaken demo",
             "kind": "demo",
             "confidence": "confirmed",
-            "basis": "DATA.Z and FORSAKEN.ICO; IA May 1998 list names Forsaken"
+            "basis": "DATA.Z and FORSAKEN.ICO; IA May 1998 list names Forsaken",
+            "link": {
+              "url": "https://www.mobygames.com/game/117/forsaken/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -401,7 +417,11 @@
             "title": "EarthLink internet access software",
             "kind": "other",
             "confidence": "confirmed",
-            "basis": "Children 14DAY, 3DAY, IEXPLOR, QUIKTIME; browser and QuickTime installers"
+            "basis": "Children 14DAY, 3DAY, IEXPLOR, QUIKTIME; browser and QuickTime installers",
+            "link": {
+              "url": "https://en.wikipedia.org/wiki/EarthLink",
+              "source": "Wikipedia"
+            }
           },
           "on_disc_text": null
         },
@@ -545,7 +565,11 @@
             "title": "Microsoft DirectX redistributable",
             "kind": "redistributable",
             "confidence": "confirmed",
-            "basis": "DXSETUP.EXE plus DirectDraw and Direct3D DLLs and drivers"
+            "basis": "DXSETUP.EXE plus DirectDraw and Direct3D DLLs and drivers",
+            "link": {
+              "url": "https://en.wikipedia.org/wiki/DirectX",
+              "source": "Wikipedia"
+            }
           },
           "on_disc_text": null
         },
@@ -890,6 +914,102 @@
           "on_disc_text": null
         }
       ]
+    },
+    "derived_contents": {
+      "demos": [
+        {
+          "title": "Quest for Glory V demo",
+          "name": "QFG5DEMO",
+          "kind": "demo",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/174/quest-for-glory-v-dragon-fire/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "Jedi Knight: Mysteries of the Sith demo",
+          "name": "MOTS",
+          "kind": "demo",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/465/star-wars-jedi-knight-mysteries-of-the-sith/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "Interstate '76: Arsenal demo",
+          "name": "ARSENAL",
+          "kind": "demo",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/847/the-interstate-76-arsenal/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "Forsaken demo",
+          "name": "FORSAKEN",
+          "kind": "demo",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/117/forsaken/",
+            "source": "MobyGames"
+          }
+        }
+      ],
+      "extras": [
+        {
+          "title": "Game add-ons, levels and mods",
+          "name": "ADDONS",
+          "kind": "other",
+          "confidence": "confirmed"
+        },
+        {
+          "title": "MindSpring PipeLine+ internet access software",
+          "name": "MSPRING",
+          "kind": "other",
+          "confidence": "confirmed"
+        },
+        {
+          "title": "EarthLink internet access software",
+          "name": "EARTHL",
+          "kind": "other",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://en.wikipedia.org/wiki/EarthLink",
+            "source": "Wikipedia"
+          }
+        },
+        {
+          "title": "Extras",
+          "name": "XTRAS",
+          "kind": "other",
+          "confidence": "likely"
+        },
+        {
+          "title": "Interface support library",
+          "name": "V12LIB.DLL",
+          "kind": "other",
+          "confidence": "likely"
+        },
+        {
+          "title": "Interface support library",
+          "name": "V12BASE.DLL",
+          "kind": "other",
+          "confidence": "likely"
+        }
+      ],
+      "patches": [
+        {
+          "title": "Game patches",
+          "name": "PATCHES",
+          "kind": "patch",
+          "confidence": "confirmed"
+        }
+      ],
+      "identified": 21,
+      "top_level_total": 34
     },
     "listing_file": "disc-files/pcg-1998-05.json"
   },

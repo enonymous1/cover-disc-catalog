@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.5.3",
+  "generator_version": "0.6.0",
   "disc": {
     "id": "pcg-1999-12",
     "title": "PC Gamer December 1999",
@@ -170,7 +170,11 @@
             "title": "Rayman 2 demo",
             "kind": "demo",
             "confidence": "confirmed",
-            "basis": "Rayman2Demo.exe inside"
+            "basis": "Rayman2Demo.exe inside",
+            "link": {
+              "url": "https://www.mobygames.com/game/2182/rayman-2-the-great-escape/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -226,7 +230,11 @@
             "title": "Darkstone demo",
             "kind": "demo",
             "confidence": "confirmed",
-            "basis": "DarkstoneDemo.exe inside"
+            "basis": "DarkstoneDemo.exe inside",
+            "link": {
+              "url": "https://www.mobygames.com/game/591/darkstone/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -255,7 +263,11 @@
             "title": "EarthLink internet access software",
             "kind": "other",
             "confidence": "confirmed",
-            "basis": "Children NSCOMM, MSIE4, DIALER; NETSCAPE.EXE and ACCESS.EXE inside"
+            "basis": "Children NSCOMM, MSIE4, DIALER; NETSCAPE.EXE and ACCESS.EXE inside",
+            "link": {
+              "url": "https://en.wikipedia.org/wiki/EarthLink",
+              "source": "Wikipedia"
+            }
           },
           "on_disc_text": null
         },
@@ -275,7 +287,11 @@
             "title": "Unreal Tournament demo",
             "kind": "demo",
             "confidence": "confirmed",
-            "basis": "UTDemo338.exe inside"
+            "basis": "UTDemo338.exe inside",
+            "link": {
+              "url": "https://www.mobygames.com/game/587/unreal-tournament/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -315,7 +331,11 @@
             "title": "NHL 2000 demo",
             "kind": "demo",
             "confidence": "confirmed",
-            "basis": "NHL2000DEMO.EXE inside"
+            "basis": "NHL2000DEMO.EXE inside",
+            "link": {
+              "url": "https://www.mobygames.com/game/3712/nhl-2000/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -335,7 +355,11 @@
             "title": "Disciples demo",
             "kind": "demo",
             "confidence": "confirmed",
-            "basis": "demosetup.EXE in a plainly named folder"
+            "basis": "demosetup.EXE in a plainly named folder",
+            "link": {
+              "url": "https://www.mobygames.com/game/3348/disciples-sacred-lands/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -437,7 +461,11 @@
             "title": "Microsoft DirectX redistributable",
             "kind": "redistributable",
             "confidence": "confirmed",
-            "basis": "DXSETUP.EXE plus DirectDraw and Direct3D DLLs and drivers"
+            "basis": "DXSETUP.EXE plus DirectDraw and Direct3D DLLs and drivers",
+            "link": {
+              "url": "https://en.wikipedia.org/wiki/DirectX",
+              "source": "Wikipedia"
+            }
           },
           "on_disc_text": null
         },
@@ -573,7 +601,11 @@
             "title": "WinZip archive utility",
             "kind": "other",
             "confidence": "confirmed",
-            "basis": "winzip95.exe inside"
+            "basis": "winzip95.exe inside",
+            "link": {
+              "url": "https://en.wikipedia.org/wiki/WinZip",
+              "source": "Wikipedia"
+            }
           },
           "on_disc_text": null
         },
@@ -673,6 +705,128 @@
           "on_disc_text": null
         }
       ]
+    },
+    "derived_contents": {
+      "demos": [
+        {
+          "title": "Rayman 2 demo",
+          "name": "Rayman2",
+          "kind": "demo",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/2182/rayman-2-the-great-escape/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "Delta Force 2 demo",
+          "name": "DeltaForce2",
+          "kind": "demo",
+          "confidence": "likely"
+        },
+        {
+          "title": "Darkstone demo",
+          "name": "Darkstone",
+          "kind": "demo",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/591/darkstone/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "Unreal Tournament demo",
+          "name": "UnrealTournament",
+          "kind": "demo",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/587/unreal-tournament/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "Rainbow Six: Rogue Spear demo",
+          "name": "RogueSpear",
+          "kind": "demo",
+          "confidence": "likely"
+        },
+        {
+          "title": "NHL 2000 demo",
+          "name": "NHL2000",
+          "kind": "demo",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/3712/nhl-2000/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "Disciples demo",
+          "name": "Disciples",
+          "kind": "demo",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/3348/disciples-sacred-lands/",
+            "source": "MobyGames"
+          }
+        }
+      ],
+      "extras": [
+        {
+          "title": "EarthLink internet access software",
+          "name": "ELINK",
+          "kind": "other",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://en.wikipedia.org/wiki/EarthLink",
+            "source": "Wikipedia"
+          }
+        },
+        {
+          "title": "MindSpring PipeLine+ internet access software",
+          "name": "MSPRING",
+          "kind": "other",
+          "confidence": "confirmed"
+        },
+        {
+          "title": "Game add-ons, levels and mods",
+          "name": "ADDONS",
+          "kind": "other",
+          "confidence": "confirmed"
+        },
+        {
+          "title": "Coconut Monkey fan art and extras",
+          "name": "Coconut",
+          "kind": "other",
+          "confidence": "confirmed"
+        },
+        {
+          "title": "WinZip archive utility",
+          "name": "WINZIP",
+          "kind": "other",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://en.wikipedia.org/wiki/WinZip",
+            "source": "Wikipedia"
+          }
+        },
+        {
+          "title": "PC Gamer disc icon",
+          "name": "PCGICON.ICO",
+          "kind": "other",
+          "confidence": "confirmed"
+        }
+      ],
+      "patches": [
+        {
+          "title": "Game patches",
+          "name": "Patches",
+          "kind": "patch",
+          "confidence": "confirmed"
+        }
+      ],
+      "identified": 21,
+      "top_level_total": 24
     },
     "listing_file": "disc-files/pcg-1999-12.json"
   },

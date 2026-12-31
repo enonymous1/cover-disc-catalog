@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.5.3",
+  "generator_version": "0.6.0",
   "disc": {
     "id": "pcg-2001-04",
     "title": "PC Gamer April 2001",
@@ -320,6 +320,26 @@
           "on_disc_text": null
         }
       ]
+    },
+    "derived_contents": {
+      "demos": [],
+      "extras": [
+        {
+          "title": "Disc software bundle: demos and extras",
+          "name": "Software",
+          "kind": "other",
+          "confidence": "confirmed"
+        },
+        {
+          "title": "Game data files (disc dependent)",
+          "name": "Data",
+          "kind": "other",
+          "confidence": "likely"
+        }
+      ],
+      "patches": [],
+      "identified": 5,
+      "top_level_total": 7
     },
     "listing_file": "disc-files/pcg-2001-04.json"
   },

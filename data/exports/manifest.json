@@ -2,7 +2,7 @@
   "manifest_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.5.3",
+  "generator_version": "0.6.0",
   "disc_count": 45,
   "discs": [
     {
@@ -22,6 +22,9 @@
       "archive_test_result": "pass",
       "archive_org_status": "exact-match",
       "described_top_level": 21,
+      "derived_demos": 7,
+      "derived_extras": 7,
+      "derived_patches": 1,
       "described_titles": "Brain Dead 13 demo; The Journeyman Project 2: Buried in Time demo; Necrobius demo; Shanghai: Great Moments demo; Hodj 'n' Podj demo; GEnie online service games; Game patches; BC Racers demo; ImagiNation Network online service; Super Street Fighter II Turbo demo; Doom add-on levels; Game data files (disc dependent); Microsoft Video for Windows runtime; Screenshots; PlayNet online play software; Cheats and game editors; Disc readme notes; Disc menu launcher; Disc readme; Disc readme; Disc launcher batch file"
     },
     {
@@ -41,6 +44,9 @@
       "archive_test_result": "pass",
       "archive_org_status": "exact-match",
       "described_top_level": 20,
+      "derived_demos": 2,
+      "derived_extras": 9,
+      "derived_patches": 1,
       "described_titles": "Film and video clips; Game video files; Need for Speed demo; ENTO demo (unidentified); TANG demo (unidentified); GEnie online service games; ImagiNation Network online service; APCH demo (unidentified); Game patches; America Online access software; PlayNet online play software; Pinball demo; Heretic add-on levels; Descent add-on levels; Doom add-on levels; Disc readme notes; Disc readme; Disc readme; Disc setup program; Disc launcher batch file"
     },
     {
@@ -60,6 +66,9 @@
       "archive_test_result": "pass",
       "archive_org_status": "exact-match",
       "described_top_level": 13,
+      "derived_demos": 2,
+      "derived_extras": 6,
+      "derived_patches": 1,
       "described_titles": "MechWarrior 2 demo; William Shatner's TekWar demo; GEnie online service games; ImagiNation Network online service; Game patches; CS demo (unidentified); CAP demo (unidentified); PlayNet online play software; Doom add-on levels; Descent add-on levels; Heretic add-on levels; Disc readme notes; Disc launcher batch file"
     },
     {
@@ -79,6 +88,9 @@
       "archive_test_result": "pass",
       "archive_org_status": "exact-match",
       "described_top_level": 15,
+      "derived_demos": 4,
+      "derived_extras": 7,
+      "derived_patches": 1,
       "described_titles": "Chronomaster demo; Game data files (disc dependent); FIFA Soccer demo; Beavis and Butt-Head demo; The Riddle of Master Lu demo; Movie clips; Game patches; America Online access software; Descent add-on levels; PlayNet online play software; Manuals; Doom add-on levels; Heretic add-on levels; Disc installer; Disc launcher batch file"
     },
     {
@@ -98,6 +110,9 @@
       "archive_test_result": "pass",
       "archive_org_status": "exact-match",
       "described_top_level": 21,
+      "derived_demos": 7,
+      "derived_extras": 6,
+      "derived_patches": 1,
       "described_titles": "Hoyle Classic Games demo; Frankenstein game demo; Crusader: No Remorse demo; Wing Commander IV demo; CyberSpeed demo; Icebreaker demo; TB demo (unidentified); GEnie online service games; Game data files (disc dependent); GREE demo (unidentified); Game patches; Doom add-on levels; PlayNet online play software; Descent add-on levels; Heretic add-on levels; Disc installer; Disc setup program; Disc readme; TOR demo (unidentified); Disc launcher batch file; Pinball demo"
     },
     {
@@ -117,6 +132,9 @@
       "archive_test_result": "pass",
       "archive_org_status": "different-rip",
       "described_top_level": 28,
+      "derived_demos": 3,
+      "derived_extras": 9,
+      "derived_patches": 1,
       "described_titles": "VR Soccer demo; DEMO50 demo data (unidentified); PC Gamer Underground disc interface; Allied General demo; Terra Nova: Strike Force Centauri demo; BGG demo (unidentified); VK demo (unidentified); Duke Nukem 3D shareware and add-on maps (disc dependent); AT demo (unidentified); Game patches; WHIP demo (unidentified); America Online movie; Doom II add-on levels; Manuals; America Online installer; OC demo (unidentified); Microsoft Video for Windows runtime; America Online installer; Hexen add-on levels; Disc autorun launcher; Heretic add-on levels; Descent add-on levels; Disc readme; Disc setup program; Warcraft add-on scenarios; Disc menu launcher; Setup file list; Disc autorun configuration"
     },
     {
@@ -136,6 +154,9 @@
       "archive_test_result": "pass",
       "archive_org_status": "exact-match",
       "described_top_level": 28,
+      "derived_demos": 3,
+      "derived_extras": 11,
+      "derived_patches": 1,
       "described_titles": "Level 6 movie and game data; PC Gamer Underground disc interface; Opening movie data; Credits movie data; Time Gate: Knight's Chase demo; Assault Rigs demo; ALF demo (unidentified); AE demo (unidentified); Game patches; Decathlon demo; America Online movie; BRR demo (unidentified); Doom II add-on levels; America Online installer; Device drivers; Disc launcher files; America Online installer; Heretic add-on levels; Hexen add-on levels; Descent add-on levels; Warcraft add-on scenarios; Disc autorun launcher; Disc setup program; Disc readme; Disc menu launcher; Setup file list; Disc autorun configuration; Disc readme"
     },
     {
@@ -155,6 +176,9 @@
       "archive_test_result": "pass",
       "archive_org_status": "exact-match",
       "described_top_level": 20,
+      "derived_demos": 3,
+      "derived_extras": 8,
+      "derived_patches": 1,
       "described_titles": "Time Lapse demo; Top Gun demo; MegaRace 2 demo; PC Gamer Underground disc interface; CMTS demo (unidentified); AOR demo (unidentified); Game patches; America Online movie; America Online access software; America Online installer; Doom II add-on levels; America Online installer; Descent II add-on levels; Warcraft II add-on scenarios; Hexen add-on levels; Disc autorun launcher; Disc setup program; Disc menu launcher; Setup file list; Disc autorun configuration"
     },
     {
@@ -174,6 +198,9 @@
       "archive_test_result": "pass",
       "archive_org_status": "exact-match",
       "described_top_level": 24,
+      "derived_demos": 7,
+      "derived_extras": 9,
+      "derived_patches": 1,
       "described_titles": "Caddyshack golf game demo; Muppet Treasure Island demo; Time Commando demo; PC Gamer Underground disc interface; Albion demo; Eradicator demo; Hellbender trial; Deadlock demo; Game art assets; Mplayer online play software; Disc welcome program; America Online installer; Game patches; Doom II add-on levels; Hexen add-on levels; Coconut Monkey extras; Warcraft II add-on scenarios; Duke Nukem 3D shareware and add-on maps (disc dependent); Disc autorun launcher; Disc setup program; Disc menu launcher; Setup file list; Disc autorun configuration; Descent II add-on levels"
     },
     {
@@ -193,6 +220,9 @@
       "archive_test_result": "pass",
       "archive_org_status": "exact-match",
       "described_top_level": 33,
+      "derived_demos": 8,
+      "derived_extras": 7,
+      "derived_patches": 1,
       "described_titles": "HyperBlade demo; Diablo demo; M.A.X. demo; PC Gamer Underground disc interface; Battleground: Shiloh demo; War Wind demo; G-Nome demo (1996) and Star Wars Episode I: Racer demo (1999); Lords of the Realm II demo; Cutscene movies; HIND demo (unidentified); ACW demo (unidentified); Game patches; Microsoft DirectX redistributable; America Online movie; Decathlon demo; America Online installer; Disc welcome program; Doom II add-on levels; Warcraft II add-on scenarios; Disc autorun launcher; Duke Nukem 3D shareware and add-on maps (disc dependent); Hexen add-on levels; DirectX setup library; DirectX setup library; Disc installer; DirectX setup library; DirectX setup library; DirectX setup library; Disc setup program; DirectX setup library; Disc menu launcher; Setup file list; Disc autorun configuration"
     },
     {
@@ -212,6 +242,9 @@
       "archive_test_result": "pass",
       "archive_org_status": "exact-match",
       "described_top_level": 24,
+      "derived_demos": 4,
+      "derived_extras": 7,
+      "derived_patches": 1,
       "described_titles": "Star Control 3 demo; Battleground: Waterloo demo; PC Gamer Underground disc interface; Gene Wars demo; NBA Full Court Press trial; SIX demo (unidentified); America Online installer; Total Entertainment Network online play software; N2 demo (unidentified); SG demo (unidentified); DirectX redistributable files; MAD demo (unidentified); Game patches; Disc welcome program; Quake add-on levels; Star Wars: Dark Forces add-on levels; Doom II add-on levels; Duke Nukem 3D shareware and add-on maps (disc dependent); Warcraft II add-on scenarios; Disc autorun launcher; Disc setup program; Disc menu launcher; Setup file list; Disc autorun configuration"
     },
     {
@@ -231,6 +264,9 @@
       "archive_test_result": "pass",
       "archive_org_status": "exact-match",
       "described_top_level": 33,
+      "derived_demos": 4,
+      "derived_extras": 9,
+      "derived_patches": 1,
       "described_titles": "Leisure Suit Larry 7 demo; PC Gamer Underground disc interface; Terminator: Skynet demo; PowerSlave demo; Game data files (disc dependent); JF3 demo (unidentified); Microsoft DirectX redistributable; Mplayer online play software; America Online installer; BGA demo (unidentified); Game patches; MV demo (unidentified); Disc welcome program; Tomb Raider demo; BUG demo (unidentified); Quake add-on levels; Doom II add-on levels; Star Wars: Dark Forces add-on levels; Warcraft II add-on scenarios; Disc autorun launcher; Duke Nukem 3D shareware and add-on maps (disc dependent); Interface button sound; Disc launcher files; DirectX setup library; DirectX setup library; DirectX setup library; DirectX setup library; Disc installer; Disc setup program; DirectX setup library; Disc menu launcher; Setup file list; Disc autorun configuration"
     },
     {
@@ -250,6 +286,9 @@
       "archive_test_result": "pass",
       "archive_org_status": "exact-match",
       "described_top_level": 28,
+      "derived_demos": 6,
+      "derived_extras": 11,
+      "derived_patches": 1,
       "described_titles": "Krazy Ivan demo; Bundled game demos; Banzai Bug demo; Shivers II demo; NCAA sports game demo; SP demo (unidentified); Mplayer online play software; Disc interface media; Game patches; Links LS golf demo; ST demo (unidentified); EN demo (unidentified); AOS demo (unidentified); America Online access software; BOA demo (unidentified); Total Entertainment Network online play software; XS demo (unidentified); Quake add-on levels; The Palace online chat software; Disc interface launcher for Windows 95; Disc interface launcher for Windows 3.1; Duke Nukem 3D shareware and add-on maps (disc dependent); Star Wars: Dark Forces add-on levels; Doom II add-on levels; Warcraft II add-on scenarios; Interface support library; Interface support library; Disc menu launcher"
     },
     {
@@ -269,6 +308,9 @@
       "archive_test_result": "pass",
       "archive_org_status": "exact-match",
       "described_top_level": 28,
+      "derived_demos": 5,
+      "derived_extras": 9,
+      "derived_patches": 1,
       "described_titles": "Theme Hospital demo; Interstate '76 demo; Front Page Sports: Golf demo; Front Page Sports: Football Pro '97 demo; Banzai Bug demo; Disc interface media; MD demo (unidentified); America Online access software; WAR demo (unidentified); Game patches; Duke Nukem 3D shareware and add-on maps (disc dependent); POD demo (unidentified); XCAR demo (unidentified); SCAR demo (unidentified); KKND demo (unidentified); Quake add-on levels; The Palace online chat software; LYM demo (unidentified); Disc interface launcher for Windows 95; Disc interface launcher for Windows 3.1; Warcraft II add-on scenarios; Doom II add-on levels; Interface support library; Interface support library; Command & Conquer: Red Alert add-on maps; Legal notices; Disc menu launcher; Disc autorun configuration"
     },
     {
@@ -288,6 +330,9 @@
       "archive_test_result": "pass",
       "archive_org_status": "exact-match",
       "described_top_level": 31,
+      "derived_demos": 4,
+      "derived_extras": 10,
+      "derived_patches": 1,
       "described_titles": "The Curse of Monkey Island demo; Legacy of Kain demo; TIME demo (unidentified); X-COM: Apocalypse demo; CARM demo (unidentified); Outpost 2 demo; Disc interface media; Game patches; FRAG demo (unidentified); OTR demo (unidentified); America Online access software; PW demo (unidentified); FA18 demo (unidentified); DC demo (unidentified); SR3D demo (unidentified); Quake add-on levels; Doom II add-on levels; YODA demo (unidentified); The Palace online chat software; Duke Nukem 3D shareware and add-on maps (disc dependent); Disc interface launcher for Windows 95; Disc interface launcher for Windows 3.1; Coconut Monkey extras; Warcraft II add-on scenarios; Interface support library; Interface support library; Command & Conquer: Red Alert add-on maps; Disc boot marker note; Legal notices; Disc menu launcher; Disc autorun configuration"
     },
     {
@@ -307,6 +352,9 @@
       "archive_test_result": "pass",
       "archive_org_status": "exact-match",
       "described_top_level": 46,
+      "derived_demos": 4,
+      "derived_extras": 12,
+      "derived_patches": 1,
       "described_titles": "The Simpsons: Virtual Springfield demo data; MindSpring PipeLine+ internet access software; EarthLink internet access software; NIR demo (unidentified); Disc interface media; BGBR demo (unidentified); BAT demo (unidentified); FALL demo (unidentified); YDKJ demo (unidentified); MEAT demo (unidentified); Game patches; America Online access software; Moto Racer demo; NFS demo (unidentified); Microsoft DirectX redistributable; SW demo (unidentified); EST demo (unidentified); ZAR demo (unidentified); HOTW demo (unidentified); TAO demo (unidentified); Pinball demo; Quake add-on levels; Motorhead demo (1998) and smaller MH installer (1997); BAM2 demo (unidentified); The Palace online chat software; Disc interface launcher for Windows 95; Disc interface launcher for Windows 3.1; Disc setup program; Duke Nukem 3D shareware and add-on maps (disc dependent); Doom II add-on levels; Coconut Monkey extras; Interface support library; Warcraft II add-on scenarios; DirectX redistributable files; Interface support library; DirectX setup library; DirectX setup library; DirectX setup library; DirectX setup library; DirectX setup library; Command & Conquer: Red Alert add-on maps; Disc readme; Disc boot marker note; Legal notices; Disc menu launcher; Disc autorun configuration"
     },
     {
@@ -326,6 +374,9 @@
       "archive_test_result": "pass",
       "archive_org_status": "exact-match",
       "described_top_level": 31,
+      "derived_demos": 5,
+      "derived_extras": 10,
+      "derived_patches": 1,
       "described_titles": "DogDay demo; Constructor demo; Bundled game demos; MindSpring PipeLine+ internet access software; Panzer General II demo (1997) and unidentified PG demo (1998); Wipeout demo; Disc interface media; BOMB demo (unidentified); IMP demo (unidentified); Game patches; America Online access software; ATOM demo (unidentified); TERA demo (unidentified); PAC demo (unidentified); TWIN demo (unidentified); Microsoft DirectX redistributable; TP98 demo (unidentified); The Palace online chat software; Disc interface launcher for Windows 95; Quake add-on levels; Duke Nukem 3D shareware and add-on maps (disc dependent); Disc interface launcher for Windows 3.1; Doom II add-on levels; Warcraft II add-on scenarios; Interface support library; Interface support library; Command & Conquer: Red Alert add-on maps; Disc boot marker note; License text; Disc menu launcher; Disc autorun configuration"
     },
     {
@@ -345,6 +396,9 @@
       "archive_test_result": "pass",
       "archive_org_status": "different-rip",
       "described_top_level": 31,
+      "derived_demos": 5,
+      "derived_extras": 12,
+      "derived_patches": 1,
       "described_titles": "Dungeon Keeper demo; The Last Express demo; C3 demo (unidentified); MindSpring PipeLine+ internet access software; EarthLink internet access software; War Wind II demo; Front Page Sports: Baseball demo; Bundled trial software sampler; Hexen II demo (1997) and likely Heretic II demo (1999); Game patches; Disc interface media; GP demo (unidentified); Quake add-on levels; DR demo (unidentified); WB2 demo (unidentified); DirectX redistributable files; VF2 demo (unidentified); HEAT online play software; The Palace online chat software; Disc interface launcher for Windows 95; Disc interface launcher for Windows 3.1; Doom II add-on levels; Duke Nukem 3D shareware and add-on maps (disc dependent); Warcraft II add-on scenarios; Interface support library; Interface support library; Command & Conquer: Red Alert add-on maps; Disc boot marker note; License text; Disc menu launcher; Disc autorun configuration"
     },
     {
@@ -364,6 +418,9 @@
       "archive_test_result": "pass",
       "archive_org_status": "mixed",
       "described_top_level": 48,
+      "derived_demos": 8,
+      "derived_extras": 10,
+      "derived_patches": 1,
       "described_titles": "Resident Evil game data; Bundled trial software sampler; Dark Earth demo; Golf Pro demo; Zork: Grand Inquisitor demo; MindSpring PipeLine+ internet access software; Disc interface media; EarthLink internet access software; Incubation demo; Moto Racer demo; Microsoft DirectX redistributable; PPTS demo (unidentified); CWG2 demo (unidentified); TNP demo (unidentified); SP3 demo (unidentified); Links LS golf demo; Game patches; Interstate '76 demo; Quake add-on levels; 7th demo (unidentified); DA demo (unidentified); MOW demo (unidentified); Tomb Raider demo; SW demo (unidentified); Device drivers; HEAT online play software; The Palace online chat software; Duke Nukem 3D shareware and add-on maps (disc dependent); Doom II add-on levels; Disc autorun launcher; Warcraft II add-on scenarios; Disc setup program; DirectX setup library; DirectX setup library; DirectX setup library; DirectX setup library; DirectX setup library; DirectX setup library; DirectX setup library; DirectX setup library; DirectX setup library; DirectX setup library; Disc boot marker note; PC Gamer disc readme; License text; Disc readme; Disc readme; Disc autorun configuration"
     },
     {
@@ -383,6 +440,9 @@
       "archive_test_result": "",
       "archive_org_status": "available",
       "described_top_level": 0,
+      "derived_demos": 0,
+      "derived_extras": 0,
+      "derived_patches": 0,
       "described_titles": ""
     },
     {
@@ -402,6 +462,9 @@
       "archive_test_result": "pass",
       "archive_org_status": "exact-match",
       "described_top_level": 26,
+      "derived_demos": 5,
+      "derived_extras": 10,
+      "derived_patches": 1,
       "described_titles": "Try before you buy game installers; Sanitarium demo; Falcon 4.0 demo; Wing Commander Prophecy demo; MindSpring PipeLine+ internet access software; Oddworld: Abe's Oddysee demo; DL2 demo (unidentified); EarthLink internet access software; Jn5 demo (unidentified); Disc interface media; SMG demo (unidentified); Game patches; Quake add-on levels; Microsoft DirectX redistributable; Disc interface launcher for Windows 95; Disc interface launcher for Windows 3.1; Doom II add-on levels; Duke Nukem 3D shareware and add-on maps (disc dependent); Extras; Warcraft II add-on scenarios; Interface support library; Interface support library; Command & Conquer: Red Alert add-on maps; License text; PC Gamer disc readme; Disc autorun configuration"
     },
     {
@@ -421,6 +484,9 @@
       "archive_test_result": "pass",
       "archive_org_status": "exact-match",
       "described_top_level": 25,
+      "derived_demos": 4,
+      "derived_extras": 6,
+      "derived_patches": 1,
       "described_titles": "Quest for Glory V demo; Game add-ons, levels and mods; Jedi Knight: Mysteries of the Sith demo; Interstate '76: Arsenal demo; MindSpring PipeLine+ internet access software; Forsaken demo; EarthLink internet access software; Disc interface media; FF demo (unidentified); CROC demo (unidentified); Microsoft DirectX redistributable; BOS demo (unidentified); Game patches; FL demo (unidentified); Disc interface launcher for Windows 95; Disc interface launcher for Windows 3.1; Extras; Interface support library; Interface support library; DirectX setup library; DirectX setup library; DirectX setup library; PC Gamer disc readme; License text; Disc autorun configuration"
     },
     {
@@ -440,6 +506,9 @@
       "archive_test_result": "pass",
       "archive_org_status": "exact-match",
       "described_top_level": 28,
+      "derived_demos": 5,
+      "derived_extras": 7,
+      "derived_patches": 1,
       "described_titles": "Heavy Gear demo; Net Fighter demo; Final Fantasy VII demo; Game add-ons, levels and mods; Disc interface media; MindSpring PipeLine+ internet access software; Quake II demo; Armored Command demo; EarthLink internet access software; PA demo (unidentified); Game patches; ES3A demo (unidentified); Microsoft DirectX redistributable; DINK demo (unidentified); DEER demo (unidentified); HEAT online play software; Disc interface launcher for Windows 95; Disc interface launcher for Windows 3.1; Extras; Interface support library; Interface support library; DirectX setup library; DirectX setup library; DirectX setup library; Disc setup program; PC Gamer disc readme; License text; Disc autorun configuration"
     },
     {
@@ -459,6 +528,9 @@
       "archive_test_result": "pass",
       "archive_org_status": "exact-match",
       "described_top_level": 23,
+      "derived_demos": 4,
+      "derived_extras": 6,
+      "derived_patches": 1,
       "described_titles": "Game add-ons, levels and mods; EarthLink internet access software; Shanghai: Dynasty demo; Spec Ops demo; MindSpring PipeLine+ internet access software; Swarm demo; Grand Prix Legends demo; Game patches; SF demo (unidentified); LDAY demo (unidentified); BD demo (unidentified); P2 demo (unidentified); ENT demo (unidentified); AE demo (unidentified); PC Gamer disc interface; PC Gamer reviews, demos and patches database; HEAT online play software; NC demo (unidentified); WinZip archive utility; Interface support library; License text; PC Gamer disc readme; Disc autorun configuration"
     },
     {
@@ -478,6 +550,9 @@
       "archive_test_result": "pass",
       "archive_org_status": "mixed",
       "described_top_level": 41,
+      "derived_demos": 10,
+      "derived_extras": 9,
+      "derived_patches": 1,
       "described_titles": "EarthLink internet access software; Jagged Alliance 2 demo; Panzer General II demo (1997) and unidentified PG demo (1998); The Operational Art of War demo; WayPoint Zeta demo; CyberStorm 2: Corporate Wars demo; Get Medieval demo; Mini Golf Deluxe demo; Motorhead demo (1998) and smaller MH installer (1997); MindSpring PipeLine+ internet access software; Morpheus demo; ROM demo (unidentified); AC demo (unidentified); SIN demo (unidentified); SC demo (unidentified); Coconut Monkey disc feature; Microsoft DirectX redistributable; BIG demo (unidentified); 101 demo (unidentified); BZ demo (unidentified); MAX2 demo (unidentified); TR demo (unidentified); Game add-ons, levels and mods; HOTD demo (unidentified); GM demo (unidentified); EAW demo (unidentified); LC demo (unidentified); Game patches; Coconut Monkey PDF extras with Acrobat Reader; PC Gamer reviews, demos and patches database; PC Gamer disc interface; Coconut Monkey mini-games; WinZip archive utility; Interface support library; Interface sound effect; Interface button sound; License text; Interface button sound; PC Gamer disc readme; Disc icon; Disc autorun configuration"
     },
     {
@@ -497,6 +572,9 @@
       "archive_test_result": "pass",
       "archive_org_status": "different-rip",
       "described_top_level": 29,
+      "derived_demos": 4,
+      "derived_extras": 10,
+      "derived_patches": 1,
       "described_titles": "Game add-ons, levels and mods; EarthLink internet access software; Ares demo; West Front demo; Army Men demo; MindSpring PipeLine+ internet access software; Game patches; RSIX demo (unidentified); Coconut Monkey disc feature; F16 demo (unidentified); MCM demo (unidentified); Microsoft DirectX redistributable; KM demo (unidentified); UA demo (unidentified); Sanctum online game installer; Coconut Monkey PDF extras with Acrobat Reader; CROP demo (unidentified); PC Gamer reviews, demos and patches database; PC Gamer disc interface; Coconut Monkey mini-games; WinZip archive utility; Interface support library; Interface sound effect; Interface button sound; License text; Interface button sound; PC Gamer disc readme; Disc icon; Disc autorun configuration"
     },
     {
@@ -516,6 +594,9 @@
       "archive_test_result": "pass",
       "archive_org_status": "different-rip",
       "described_top_level": 29,
+      "derived_demos": 6,
+      "derived_extras": 9,
+      "derived_patches": 1,
       "described_titles": "EarthLink internet access software; Aliens versus Predator demo; Blood II demo; Blitzkrieg demo; Railroad Tycoon II demo; Microsoft DirectX redistributable; Hexen II demo (1997) and likely Heretic II demo (1999); MindSpring PipeLine+ internet access software; TT demo (unidentified); D3 demo (unidentified); Coconut Monkey disc feature; Game patches; AOEX demo (unidentified); POP demo (unidentified); Sanctum online game installer; RF2 demo (unidentified); Coconut Monkey PDF extras with Acrobat Reader; PC Gamer reviews, demos and patches database; PC Gamer disc interface; Coconut Monkey mini-games; WinZip archive utility; Interface support library; Interface sound effect; Interface button sound; License text; Interface button sound; PC Gamer disc readme; Disc icon; Disc autorun configuration"
     },
     {
@@ -535,6 +616,9 @@
       "archive_test_result": "pass",
       "archive_org_status": "exact-match",
       "described_top_level": 28,
+      "derived_demos": 5,
+      "derived_extras": 10,
+      "derived_patches": 1,
       "described_titles": "Resident Evil 2 demo; The Elder Scrolls Adventures: Redguard demo; EarthLink internet access software; Wargasm demo; Heavy Gear II demo; Game patches; World Opponent Network online play software; MindSpring PipeLine+ internet access software; KHG demo (unidentified); Game add-ons, levels and mods; BR demo (unidentified); Coconut Monkey disc feature; FC demo (unidentified); Coconut Monkey PDF extras with Acrobat Reader; PC Gamer reviews, demos and patches database; Coconut Monkey mini-games; PC Gamer disc interface; Microsoft DirectX redistributable; PP demo (unidentified); WinZip archive utility; Interface support library; Interface sound effect; Interface button sound; License text; Interface button sound; PC Gamer disc readme; Disc icon; Disc autorun configuration"
     },
     {
@@ -554,6 +638,9 @@
       "archive_test_result": "",
       "archive_org_status": "available",
       "described_top_level": 0,
+      "derived_demos": 0,
+      "derived_extras": 0,
+      "derived_patches": 0,
       "described_titles": ""
     },
     {
@@ -573,6 +660,9 @@
       "archive_test_result": "pass",
       "archive_org_status": "different-rip",
       "described_top_level": 30,
+      "derived_demos": 7,
+      "derived_extras": 10,
+      "derived_patches": 1,
       "described_titles": "Myth demo; EarthLink internet access software; Redline demo; Gangsters demo; Half-Life: Uplink demo; Quest for Glory V demo; Game add-ons, levels and mods; MindSpring PipeLine+ internet access software; Rollcage demo; IMP2 demo (unidentified); Game patches; CC3 demo (unidentified); Coconut Monkey disc feature; Sanctum online game installer; CBCD demo (unidentified); DART demo (unidentified); Coconut Monkey PDF extras with Acrobat Reader; Microsoft DirectX redistributable; PC Gamer disc interface; Coconut Monkey mini-games; PC Gamer reviews, demos and patches database; WinZip archive utility; Interface support library; Interface sound effect; Interface button sound; License text; Interface button sound; PC Gamer disc readme; Disc icon; Disc autorun configuration"
     },
     {
@@ -592,6 +682,9 @@
       "archive_test_result": "pass",
       "archive_org_status": "different-rip",
       "described_top_level": 25,
+      "derived_demos": 5,
+      "derived_extras": 9,
+      "derived_patches": 1,
       "described_titles": "Kingpin demo; Aliens versus Predator demo; EarthLink internet access software; West Front demo; Slave Zero demo; MechWarrior 3 demo; MindSpring PipeLine+ internet access software; S3 demo (unidentified); HHBB demo (unidentified); SCGT demo (unidentified); Game add-ons, levels and mods; Game patches; Coconut Monkey PDF extras with Acrobat Reader; Microsoft DirectX redistributable; PC Gamer disc interface; PC Gamer reviews, demos and patches database; WinZip archive utility; Interface support library; Interface sound effect; Interface button sound; License text; Interface button sound; PC Gamer disc readme; Disc icon; Disc autorun configuration"
     },
     {
@@ -611,6 +704,9 @@
       "archive_test_result": "pass",
       "archive_org_status": "exact-match",
       "described_top_level": 26,
+      "derived_demos": 3,
+      "derived_extras": 9,
+      "derived_patches": 1,
       "described_titles": "Heroes of Might and Magic III demo; Game add-ons, levels and mods; Apache Havoc demo; EarthLink internet access software; Starsiege demo; MindSpring PipeLine+ internet access software; REQ demo (unidentified); SL demo (unidentified); XWA demo (unidentified); RV demo (unidentified); TB3D demo (unidentified); WA demo (unidentified); Coconut Monkey PDF extras with Acrobat Reader; Microsoft DirectX redistributable; Game patches; PC Gamer disc interface; PC Gamer reviews, demos and patches database; WinZip archive utility; Interface support library; Interface sound effect; Interface button sound; License text; Interface button sound; PC Gamer disc readme; Disc icon; Disc autorun configuration"
     },
     {
@@ -630,6 +726,9 @@
       "archive_test_result": "pass",
       "archive_org_status": "exact-match",
       "described_top_level": 20,
+      "derived_demos": 3,
+      "derived_extras": 6,
+      "derived_patches": 1,
       "described_titles": "G-Nome demo (1996) and Star Wars Episode I: Racer demo (1999); Septerra Core demo; System Shock 2 demo; Mr demo (unidentified); EarthLink internet access software; MindSpring PipeLine+ internet access software; TPM demo (unidentified); PG3 demo (unidentified); Microsoft DirectX redistributable; Game add-ons, levels and mods; Disc interface engine and browser setup; Game patches; PC Gamer reviews, demos and patches databases; PC Gamer disc interface; Coconut Monkey fan art and extras; WinZip archive utility; License text; PC Gamer disc readme; PC Gamer disc icon; Disc autorun configuration"
     },
     {
@@ -649,6 +748,9 @@
       "archive_test_result": "pass",
       "archive_org_status": "different-rip",
       "described_top_level": 21,
+      "derived_demos": 5,
+      "derived_extras": 6,
+      "derived_patches": 1,
       "described_titles": "Pharaoh demo; Nocturne demo; Odium demo; Tachyon: The Fringe demo; Seven Kingdoms II demo; EarthLink internet access software; Game add-ons, levels and mods; MindSpring PipeLine+ internet access software; DA2 demo (unidentified); Microsoft DirectX redistributable; BZ2 demo (unidentified); Game patches; Disc interface engine and browser setup; PC Gamer reviews, demos and patches databases; PC Gamer disc interface; Coconut Monkey fan art and extras; WinZip archive utility; License text; PC Gamer disc readme; PC Gamer disc icon; Disc autorun configuration"
     },
     {
@@ -668,6 +770,9 @@
       "archive_test_result": "pass",
       "archive_org_status": "different-rip",
       "described_top_level": 21,
+      "derived_demos": 7,
+      "derived_extras": 6,
+      "derived_patches": 1,
       "described_titles": "Rayman 2 demo; Delta Force 2 demo; Darkstone demo; EarthLink internet access software; Unreal Tournament demo; Rainbow Six: Rogue Spear demo; NHL 2000 demo; Disciples demo; MindSpring PipeLine+ internet access software; Disc interface engine and browser setup; Game patches; Microsoft DirectX redistributable; Game add-ons, levels and mods; PC Gamer reviews, demos and patches databases; PC Gamer disc interface; Coconut Monkey fan art and extras; WinZip archive utility; License text; PC Gamer disc readme; PC Gamer disc icon; Disc autorun configuration"
     },
     {
@@ -687,6 +792,9 @@
       "archive_test_result": "pass",
       "archive_org_status": "exact-match",
       "described_top_level": 21,
+      "derived_demos": 5,
+      "derived_extras": 6,
+      "derived_patches": 1,
       "described_titles": "Allegiance demo; Gabriel Knight 3 demo; Game add-ons, levels and mods; EarthLink internet access software; Battlezone demo; Quake III Arena demo; SWAT 3 demo; MindSpring PipeLine+ internet access software; Disc interface engine and browser setup; Game patches; Microsoft DirectX redistributable; PC Gamer reviews, demos and patches databases; PC Gamer disc interface; PC Gamer disc interface; Coconut Monkey fan art and extras; WinZip archive utility; Disc launcher; License text; PC Gamer disc readme; PC Gamer disc icon; Disc autorun configuration"
     },
     {
@@ -706,6 +814,9 @@
       "archive_test_result": "pass",
       "archive_org_status": "exact-match",
       "described_top_level": 20,
+      "derived_demos": 5,
+      "derived_extras": 5,
+      "derived_patches": 1,
       "described_titles": "Thief II demo; Game add-ons, levels and mods; Soldier of Fortune demo; EarthLink internet access software; Command & Conquer: Tiberian Sun demo; Links LS 2000 demo; Majesty demo; Game patches; Disc interface engine and browser setup; Microsoft DirectX redistributable; Coconut Monkey fan art and extras; PC Gamer disc interface; PC Gamer disc interface; PC Gamer reviews, demos and patches databases; WinZip archive utility; Disc launcher; License text; PC Gamer disc readme; PC Gamer disc icon; Disc autorun configuration"
     },
     {
@@ -725,6 +836,9 @@
       "archive_test_result": "",
       "archive_org_status": "available",
       "described_top_level": 0,
+      "derived_demos": 0,
+      "derived_extras": 0,
+      "derived_patches": 0,
       "described_titles": ""
     },
     {
@@ -744,6 +858,9 @@
       "archive_test_result": "pass",
       "archive_org_status": "different-rip",
       "described_top_level": 21,
+      "derived_demos": 5,
+      "derived_extras": 6,
+      "derived_patches": 1,
       "described_titles": "Halo E3 2000 movie; Warlords Battlecry demo; Force Commander demo; The Time Machine demo; EarthLink internet access software; Game add-ons, levels and mods; Motocross Madness 2 demo; Lemmings demo; Game patches; Disc interface engine and browser setup; Microsoft DirectX redistributable; PC Gamer disc interface; PC Gamer disc interface; PC Gamer reviews, demos and patches databases; Coconut Monkey fan art and extras; WinZip archive utility; Disc launcher; License text; PC Gamer disc readme; PC Gamer disc icon; Disc autorun configuration"
     },
     {
@@ -763,6 +880,9 @@
       "archive_test_result": "pass",
       "archive_org_status": "different-rip",
       "described_top_level": 20,
+      "derived_demos": 3,
+      "derived_extras": 7,
+      "derived_patches": 1,
       "described_titles": "Game add-ons, levels and mods; Star Trek: Deep Space Nine: The Fallen demo; MDK2 demo; Star Trek: Armada demo; Movie clips; Game patches; EarthLink internet access software; Bonus software and extras; Disc interface engine and browser setup; Microsoft DirectX redistributable; PC Gamer disc interface; PC Gamer disc interface; PC Gamer reviews, demos and patches databases; Coconut Monkey fan art and extras; WinZip archive utility; Disc launcher; License text; PC Gamer disc readme; PC Gamer disc icon; Disc autorun configuration"
     },
     {
@@ -782,6 +902,9 @@
       "archive_test_result": "",
       "archive_org_status": "available",
       "described_top_level": 0,
+      "derived_demos": 0,
+      "derived_extras": 0,
+      "derived_patches": 0,
       "described_titles": ""
     },
     {
@@ -801,6 +924,9 @@
       "archive_test_result": "pass",
       "archive_org_status": "exact-match",
       "described_top_level": 16,
+      "derived_demos": 4,
+      "derived_extras": 5,
+      "derived_patches": 1,
       "described_titles": "MechWarrior 4 demo; No Escape demo; Rune demo; Oni demo; EarthLink internet access software; Game patches; Bonus software and extras; PC Gamer reviews, demos and patches databases; Game add-ons, levels and mods; Disc interface engine and browser setup; Coconut Monkey fan art and extras; WinZip archive utility; PC Gamer disc interface; License text; PC Gamer disc readme; Disc autorun configuration"
     },
     {
@@ -820,6 +946,9 @@
       "archive_test_result": "pass",
       "archive_org_status": "different-rip",
       "described_top_level": 18,
+      "derived_demos": 6,
+      "derived_extras": 5,
+      "derived_patches": 1,
       "described_titles": "Diablo II demo; Quake III: Team Arena demo; American McGee's Alice demo; High Heat Baseball 2002 demo; Bonus software and extras; Game patches; Zeus: Master of Olympus demo; Hitman demo; EarthLink internet access software; PC Gamer reviews, demos and patches databases; Game add-ons, levels and mods; Coconut Monkey fan art and extras; Disc interface engine and browser setup; WinZip archive utility; PC Gamer disc interface; License text; PC Gamer disc readme; Disc autorun configuration"
     },
     {
@@ -839,6 +968,9 @@
       "archive_test_result": "pass",
       "archive_org_status": "exact-match",
       "described_top_level": 5,
+      "derived_demos": 0,
+      "derived_extras": 2,
+      "derived_patches": 0,
       "described_titles": "Disc software bundle: demos and extras; Game data files (disc dependent); PC Gamer disc interface; PC Gamer disc readme; Disc autorun configuration"
     },
     {
@@ -858,6 +990,9 @@
       "archive_test_result": "",
       "archive_org_status": "available",
       "described_top_level": 0,
+      "derived_demos": 0,
+      "derived_extras": 0,
+      "derived_patches": 0,
       "described_titles": ""
     }
   ],

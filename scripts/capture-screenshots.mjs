@@ -11,7 +11,7 @@
  *   screenshots/mobile-{light,dark}.png
  *   screenshots/list-desktop-dark.png
  *   screenshots/list-mobile-dark.png
- *   screenshots/detail-desktop-dark.png (July 1995, descriptions)
+ *   screenshots/detail-desktop-dark.png (July 1995, derived demo list)
  *   screenshots/manifest.json  device, viewport, DPR, touch, UA, theme,
  *                              route, and axe results per shot
  *
@@ -137,7 +137,7 @@ const SHOT_PLAN = [
     device: "Desktop Chrome",
     theme: "dark",
     route: "#/disc/pcg-1995-07",
-    scrollTo: ".detail-section[aria-label='Contents']",
+    scrollTo: ".detail-section[aria-label='Demos']",
   },
 ];
 

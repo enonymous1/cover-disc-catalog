@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.5.3",
+  "generator_version": "0.6.0",
   "disc": {
     "id": "pcg-1995-07",
     "title": "PC Gamer July 1995",
@@ -136,7 +136,11 @@
             "title": "Brain Dead 13 demo",
             "kind": "demo",
             "confidence": "confirmed",
-            "basis": "BDDEMO.EXE; web sources identify Brain Dead 13, 1995 ReadySoft movie game"
+            "basis": "BDDEMO.EXE; web sources identify Brain Dead 13, 1995 ReadySoft movie game",
+            "link": {
+              "url": "https://www.mobygames.com/game/2083/brain-dead-13/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -160,7 +164,11 @@
             "title": "The Journeyman Project 2: Buried in Time demo",
             "kind": "demo",
             "confidence": "confirmed",
-            "basis": "BIT2416.EXE and BIT816.EXE are documented Buried in Time demo executables"
+            "basis": "BIT2416.EXE and BIT816.EXE are documented Buried in Time demo executables",
+            "link": {
+              "url": "https://www.mobygames.com/game/2149/the-journeyman-project-2-buried-in-time/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -208,7 +216,11 @@
             "title": "Shanghai: Great Moments demo",
             "kind": "demo",
             "confidence": "confirmed",
-            "basis": "SHGM.EXE and DATA/MJONGG files; web notes place Shanghai Great Moments in SHGM"
+            "basis": "SHGM.EXE and DATA/MJONGG files; web notes place Shanghai Great Moments in SHGM",
+            "link": {
+              "url": "https://www.mobygames.com/game/693/shanghai-great-moments/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -238,7 +250,11 @@
             "title": "Hodj 'n' Podj demo",
             "kind": "demo",
             "confidence": "confirmed",
-            "basis": "HNPDEMO.EXE plus HNPMAZE.DLL and HNPRIDL.DLL inside"
+            "basis": "HNPDEMO.EXE plus HNPMAZE.DLL and HNPRIDL.DLL inside",
+            "link": {
+              "url": "https://www.mobygames.com/game/268/hodj-n-podj/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -462,7 +478,11 @@
             "title": "Doom add-on levels",
             "kind": "other",
             "confidence": "confirmed",
-            "basis": ".WAD level files, level folders and zips inside"
+            "basis": ".WAD level files, level folders and zips inside",
+            "link": {
+              "url": "https://www.mobygames.com/game/1068/doom/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -1279,6 +1299,126 @@
           "on_disc_text": null
         }
       ]
+    },
+    "derived_contents": {
+      "demos": [
+        {
+          "title": "Brain Dead 13 demo",
+          "name": "BRAIN13",
+          "kind": "demo",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/2083/brain-dead-13/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "The Journeyman Project 2: Buried in Time demo",
+          "name": "BITDATA",
+          "kind": "demo",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/2149/the-journeyman-project-2-buried-in-time/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "Necrobius demo",
+          "name": "PUNKGRUB",
+          "kind": "demo",
+          "confidence": "confirmed"
+        },
+        {
+          "title": "Shanghai: Great Moments demo",
+          "name": "SHGMDEMO",
+          "kind": "demo",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/693/shanghai-great-moments/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "Hodj 'n' Podj demo",
+          "name": "HODJPODJ",
+          "kind": "demo",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/268/hodj-n-podj/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "BC Racers demo",
+          "name": "BCRACERS",
+          "kind": "demo",
+          "confidence": "likely"
+        },
+        {
+          "title": "Super Street Fighter II Turbo demo",
+          "name": "SSFII",
+          "kind": "demo",
+          "confidence": "likely"
+        }
+      ],
+      "extras": [
+        {
+          "title": "GEnie online service games",
+          "name": "GENIE",
+          "kind": "other",
+          "confidence": "likely"
+        },
+        {
+          "title": "ImagiNation Network online service",
+          "name": "IMAGINE",
+          "kind": "other",
+          "confidence": "likely"
+        },
+        {
+          "title": "Doom add-on levels",
+          "name": "DOOM",
+          "kind": "other",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/1068/doom/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "Game data files (disc dependent)",
+          "name": "DAT",
+          "kind": "other",
+          "confidence": "likely"
+        },
+        {
+          "title": "Screenshots",
+          "name": "SCREENSH",
+          "kind": "other",
+          "confidence": "confirmed"
+        },
+        {
+          "title": "PlayNet online play software",
+          "name": "PLAYNET",
+          "kind": "other",
+          "confidence": "likely"
+        },
+        {
+          "title": "Cheats and game editors",
+          "name": "CHEATS",
+          "kind": "other",
+          "confidence": "confirmed"
+        }
+      ],
+      "patches": [
+        {
+          "title": "Game patches",
+          "name": "PATCHES",
+          "kind": "patch",
+          "confidence": "confirmed"
+        }
+      ],
+      "identified": 21,
+      "top_level_total": 64
     },
     "listing_file": "disc-files/pcg-1995-07.json"
   },

@@ -1100,3 +1100,21 @@ a {
     grid-column: span 1;
   }
 }
+
+/* Curated external title links: dotted underline plus arrow, so they
+   never read as internal navigation. */
+.title-link {
+  color: inherit;
+  text-decoration: underline dotted var(--accent) 1px;
+  text-underline-offset: 0.2em;
+}
+
+.title-link:hover,
+.title-link:focus-visible {
+  color: var(--accent);
+}
+
+.derived-name {
+  color: var(--ink-soft);
+  font-size: 0.85rem;
+}

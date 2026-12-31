@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.5.3",
+  "generator_version": "0.6.0",
   "disc": {
     "id": "pcg-2001-03",
     "title": "PC Gamer March 2001",
@@ -164,7 +164,11 @@
             "title": "Diablo II demo",
             "kind": "demo",
             "confidence": "confirmed",
-            "basis": "DiabloIIDemo.exe inside; IA Mar 2001 list names Diablo II"
+            "basis": "DiabloIIDemo.exe inside; IA Mar 2001 list names Diablo II",
+            "link": {
+              "url": "https://www.mobygames.com/game/1878/diablo-ii/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -185,7 +189,11 @@
             "title": "Quake III: Team Arena demo",
             "kind": "demo",
             "confidence": "confirmed",
-            "basis": "TeamArenaDemo.exe; IA Mar 2001 list names Quake III: Team Arena"
+            "basis": "TeamArenaDemo.exe; IA Mar 2001 list names Quake III: Team Arena",
+            "link": {
+              "url": "https://www.mobygames.com/game/2877/quake-iii-team-arena/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -206,7 +214,11 @@
             "title": "American McGee's Alice demo",
             "kind": "demo",
             "confidence": "confirmed",
-            "basis": "alice_demo.exe; IA Mar 2001 list names American McGee's Alice"
+            "basis": "alice_demo.exe; IA Mar 2001 list names American McGee's Alice",
+            "link": {
+              "url": "https://www.mobygames.com/game/2703/american-mcgees-alice/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -234,7 +246,11 @@
             "title": "High Heat Baseball 2002 demo",
             "kind": "demo",
             "confidence": "confirmed",
-            "basis": "InstallShield cab and ReadMe_PCG.txt; IA Mar 2001 list names the game"
+            "basis": "InstallShield cab and ReadMe_PCG.txt; IA Mar 2001 list names the game",
+            "link": {
+              "url": "https://www.mobygames.com/game/8223/high-heat-major-league-baseball-2002/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -297,7 +313,11 @@
             "title": "Zeus: Master of Olympus demo",
             "kind": "demo",
             "confidence": "confirmed",
-            "basis": "zeusdemo.exe; IA Mar 2001 list names Zeus: Master of Olympus"
+            "basis": "zeusdemo.exe; IA Mar 2001 list names Zeus: Master of Olympus",
+            "link": {
+              "url": "https://www.mobygames.com/game/2640/zeus-master-of-olympus/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -354,7 +374,11 @@
             "title": "EarthLink internet access software",
             "kind": "other",
             "confidence": "confirmed",
-            "basis": "Children NSCOMM, MSIE4, DIALER; NETSCAPE.EXE and ACCESS.EXE inside"
+            "basis": "Children NSCOMM, MSIE4, DIALER; NETSCAPE.EXE and ACCESS.EXE inside",
+            "link": {
+              "url": "https://en.wikipedia.org/wiki/EarthLink",
+              "source": "Wikipedia"
+            }
           },
           "on_disc_text": null
         },
@@ -459,7 +483,11 @@
             "title": "WinZip archive utility",
             "kind": "other",
             "confidence": "confirmed",
-            "basis": "winzip95.exe inside"
+            "basis": "winzip95.exe inside",
+            "link": {
+              "url": "https://en.wikipedia.org/wiki/WinZip",
+              "source": "Wikipedia"
+            }
           },
           "on_disc_text": null
         },
@@ -544,6 +572,116 @@
           "on_disc_text": null
         }
       ]
+    },
+    "derived_contents": {
+      "demos": [
+        {
+          "title": "Diablo II demo",
+          "name": "Diablo2",
+          "kind": "demo",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/1878/diablo-ii/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "Quake III: Team Arena demo",
+          "name": "TeamArena",
+          "kind": "demo",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/2877/quake-iii-team-arena/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "American McGee's Alice demo",
+          "name": "Alice",
+          "kind": "demo",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/2703/american-mcgees-alice/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "High Heat Baseball 2002 demo",
+          "name": "HighHeat",
+          "kind": "demo",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/8223/high-heat-major-league-baseball-2002/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "Zeus: Master of Olympus demo",
+          "name": "Zeus",
+          "kind": "demo",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/2640/zeus-master-of-olympus/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "Hitman demo",
+          "name": "Hitman",
+          "kind": "demo",
+          "confidence": "likely"
+        }
+      ],
+      "extras": [
+        {
+          "title": "Bonus software and extras",
+          "name": "Goodies",
+          "kind": "other",
+          "confidence": "confirmed"
+        },
+        {
+          "title": "EarthLink internet access software",
+          "name": "ELINK",
+          "kind": "other",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://en.wikipedia.org/wiki/EarthLink",
+            "source": "Wikipedia"
+          }
+        },
+        {
+          "title": "Game add-ons, levels and mods",
+          "name": "ADDONS",
+          "kind": "other",
+          "confidence": "confirmed"
+        },
+        {
+          "title": "Coconut Monkey fan art and extras",
+          "name": "Coconut",
+          "kind": "other",
+          "confidence": "confirmed"
+        },
+        {
+          "title": "WinZip archive utility",
+          "name": "WINZIP",
+          "kind": "other",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://en.wikipedia.org/wiki/WinZip",
+            "source": "Wikipedia"
+          }
+        }
+      ],
+      "patches": [
+        {
+          "title": "Game patches",
+          "name": "Patches",
+          "kind": "patch",
+          "confidence": "confirmed"
+        }
+      ],
+      "identified": 18,
+      "top_level_total": 18
     },
     "listing_file": "disc-files/pcg-2001-03.json"
   },

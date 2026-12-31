@@ -42,7 +42,13 @@ Always:
   file listings, contents, or per-disc archive URLs. Unknown fields
   stay null, and empty contents lists mean not cataloged yet.
 - External links open in a new tab with `rel="noopener noreferrer"`;
-  a guard test counts them.
+  a guard test counts them. Curated title links live in the
+  descriptions mapping, confirmed titles only, one per title,
+  MobyGames then PCGamingWiki then Wikipedia, verified live before
+  adding; likely and unknown titles never carry a link.
+- Derived Demos/Extras/Patches lists come from identified contents
+  (demo/full game, other/video, patch kinds). Hand-entered lists
+  stay authoritative and are never merged with derived ones.
 - Theme stored value is the mode (light, dark, auto), never the
   resolved theme. Keep `public/theme-init.js` in sync with
   `src/lib/theme.ts`.

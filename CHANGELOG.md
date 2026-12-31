@@ -1,5 +1,34 @@
 # Changelog
 
+## 0.6.0 (2026-12-31)
+
+- Derived Demos, Extras, and Patches sections for every owned disc,
+  from the content-description mapping kinds (demo/full game, other/
+  video, patch; interface, redistributable, and docs excluded as
+  disc plumbing). April 2001 and November 1996 keep their
+  hand-entered lists as the authoritative record, never merged with
+  derived items, with a note saying why; derivation there mostly
+  duplicates the hand lists. Likely identifications stay labeled,
+  unidentified entries are excluded but counted in a per-disc
+  coverage note. Derived totals: 192 demos, 318 extras, 39 patches;
+  effective totals with hand lists 216, 318, 44. Card chips and
+  counts, list view, stats, content-type filter, and search all use
+  the same effective lists, so a derived-only title (Brain Dead 13)
+  is findable collection-wide.
+- Curated title links: 93 of 121 confirmed mapping entries link to
+  a verified page (86 MobyGames, 7 Wikipedia, 91 unique URLs,
+  checked live 2026-12-31; MobyGames bot-blocks automated fetches,
+  so verification was by page fetch, not status code alone). The 28
+  unlinked confirmed entries are generic disc plumbing or ambiguous
+  titles. Likely and unknown titles never carry a link, enforced by
+  validation along with host-matches-source. Linked titles render
+  with a dotted underline, arrow, and source name, open in a new
+  tab, and the CSP still fetches nothing external. No CI link
+  checker, deliberately: it would false-alarm on bot-blocking.
+- Exports regenerated carrying derived lists and links in sidecars
+  and derived counts in the manifest; the DAT changes only in its
+  version header.
+
 ## 0.5.3 (2026-12-31)
 
 - Ingestion scripts archived in `scripts/` for reference and

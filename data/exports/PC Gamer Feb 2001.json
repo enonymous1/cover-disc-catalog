@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.5.3",
+  "generator_version": "0.6.0",
   "disc": {
     "id": "pcg-2001-02",
     "title": "PC Gamer February 2001",
@@ -177,7 +177,11 @@
             "title": "MechWarrior 4 demo",
             "kind": "demo",
             "confidence": "confirmed",
-            "basis": "MW4.EXE and Mechwarrior4.txt; IA Feb 2001 list names MechWarrior 4 demo"
+            "basis": "MW4.EXE and Mechwarrior4.txt; IA Feb 2001 list names MechWarrior 4 demo",
+            "link": {
+              "url": "https://www.mobygames.com/game/2795/mechwarrior-4-vengeance/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -198,7 +202,11 @@
             "title": "No Escape demo",
             "kind": "demo",
             "confidence": "confirmed",
-            "basis": "noescapedemo.exe inside; IA Feb 2001 list names No Escape"
+            "basis": "noescapedemo.exe inside; IA Feb 2001 list names No Escape",
+            "link": {
+              "url": "https://www.mobygames.com/game/3180/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -219,7 +227,11 @@
             "title": "Rune demo",
             "kind": "demo",
             "confidence": "confirmed",
-            "basis": "RuneDemo.exe inside; IA Feb 2001 list names Rune"
+            "basis": "RuneDemo.exe inside; IA Feb 2001 list names Rune",
+            "link": {
+              "url": "https://www.mobygames.com/game/2662/rune/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -240,7 +252,11 @@
             "title": "Oni demo",
             "kind": "demo",
             "confidence": "confirmed",
-            "basis": "OniDemo.exe inside; IA Feb 2001 list names Oni"
+            "basis": "OniDemo.exe inside; IA Feb 2001 list names Oni",
+            "link": {
+              "url": "https://www.mobygames.com/game/3242/oni/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -269,7 +285,11 @@
             "title": "EarthLink internet access software",
             "kind": "other",
             "confidence": "confirmed",
-            "basis": "Children NSCOMM, MSIE4, DIALER; NETSCAPE.EXE and ACCESS.EXE inside"
+            "basis": "Children NSCOMM, MSIE4, DIALER; NETSCAPE.EXE and ACCESS.EXE inside",
+            "link": {
+              "url": "https://en.wikipedia.org/wiki/EarthLink",
+              "source": "Wikipedia"
+            }
           },
           "on_disc_text": null
         },
@@ -430,7 +450,11 @@
             "title": "WinZip archive utility",
             "kind": "other",
             "confidence": "confirmed",
-            "basis": "winzip95.exe inside"
+            "basis": "winzip95.exe inside",
+            "link": {
+              "url": "https://en.wikipedia.org/wiki/WinZip",
+              "source": "Wikipedia"
+            }
           },
           "on_disc_text": null
         },
@@ -515,6 +539,100 @@
           "on_disc_text": null
         }
       ]
+    },
+    "derived_contents": {
+      "demos": [
+        {
+          "title": "MechWarrior 4 demo",
+          "name": "Mech4",
+          "kind": "demo",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/2795/mechwarrior-4-vengeance/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "No Escape demo",
+          "name": "NoEscape",
+          "kind": "demo",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/3180/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "Rune demo",
+          "name": "Rune",
+          "kind": "demo",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/2662/rune/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "Oni demo",
+          "name": "Oni",
+          "kind": "demo",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/3242/oni/",
+            "source": "MobyGames"
+          }
+        }
+      ],
+      "extras": [
+        {
+          "title": "EarthLink internet access software",
+          "name": "ELINK",
+          "kind": "other",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://en.wikipedia.org/wiki/EarthLink",
+            "source": "Wikipedia"
+          }
+        },
+        {
+          "title": "Bonus software and extras",
+          "name": "Goodies",
+          "kind": "other",
+          "confidence": "confirmed"
+        },
+        {
+          "title": "Game add-ons, levels and mods",
+          "name": "ADDONS",
+          "kind": "other",
+          "confidence": "confirmed"
+        },
+        {
+          "title": "Coconut Monkey fan art and extras",
+          "name": "Coconut",
+          "kind": "other",
+          "confidence": "confirmed"
+        },
+        {
+          "title": "WinZip archive utility",
+          "name": "WINZIP",
+          "kind": "other",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://en.wikipedia.org/wiki/WinZip",
+            "source": "Wikipedia"
+          }
+        }
+      ],
+      "patches": [
+        {
+          "title": "Game patches",
+          "name": "Patches",
+          "kind": "patch",
+          "confidence": "confirmed"
+        }
+      ],
+      "identified": 16,
+      "top_level_total": 17
     },
     "listing_file": "disc-files/pcg-2001-02.json"
   },

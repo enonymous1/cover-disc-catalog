@@ -32,6 +32,25 @@ DESCRIPTION_KINDS = (
 )
 DESCRIPTION_CONFIDENCES = ("confirmed", "likely", "unknown")
 
+# Curated title links: one per confirmed title, preference order
+# MobyGames, PCGamingWiki, Wikipedia. The host must match the named
+# source so a mapping edit cannot silently point elsewhere.
+LINK_SOURCES = {
+    "MobyGames": "www.mobygames.com",
+    "PCGamingWiki": "www.pcgamingwiki.com",
+    "Wikipedia": "en.wikipedia.org",
+}
+
+# Which mapping kinds feed each derived Demos/Extras/Patches section.
+# Interface, redistributable, and docs entries are disc plumbing, not
+# contents a visitor browses, so they stay in the contents summary
+# only and never inflate the derived lists.
+DERIVED_SECTIONS = {
+    "demos": ("demo", "full game"),
+    "extras": ("other", "video"),
+    "patches": ("patch",),
+}
+
 DEFAULT_DESCRIPTIONS_PATH = Path("data/content-descriptions.json")
 
 
@@ -52,12 +71,27 @@ def validate_description(entry: Any, where: str) -> dict[str, Any]:
     basis = entry.get("basis")
     if not isinstance(basis, str) or not basis.strip():
         raise DescriptionError(f"{where}: basis must cite the evidence")
-    return {
+    result: dict[str, Any] = {
         "title": title,
         "kind": entry["kind"],
         "confidence": entry["confidence"],
         "basis": basis,
     }
+    link = entry.get("link")
+    if link is not None:
+        if entry["confidence"] != "confirmed":
+            raise DescriptionError(f"{where}: only confirmed titles carry a curated link")
+        if not isinstance(link, dict):
+            raise DescriptionError(f"{where}: link must be an object with url and source")
+        source = link.get("source")
+        if source not in LINK_SOURCES:
+            raise DescriptionError(f"{where}: link source must be one of {tuple(LINK_SOURCES)}")
+        url = link.get("url")
+        prefix = f"https://{LINK_SOURCES[source]}/"
+        if not isinstance(url, str) or not url.startswith(prefix) or len(url) <= len(prefix):
+            raise DescriptionError(f"{where}: link url must start with {prefix}")
+        result["link"] = {"url": url, "source": source}
+    return result
 
 
 def load_descriptions(path: Path | None = None) -> list[dict[str, Any]]:
@@ -161,3 +195,39 @@ def description_coverage(discs: list[dict[str, Any]]) -> dict[str, Any]:
             buckets[confidence]["rows"] += 1
             buckets[confidence]["bytes"] += row.get("bytes", 0)
     return {"total_rows": total_rows, "total_bytes": total_bytes, "by_confidence": buckets}
+
+
+def derive_contents(summary: dict[str, Any] | None) -> dict[str, Any] | None:
+    """Derived Demos/Extras/Patches lists from described top-level rows.
+
+    Confirmed and likely identifications only; unknown and
+    unidentified rows are excluded from the lists but counted in the
+    coverage fields so a short list never implies a sparse disc.
+    Items keep disc order (largest first, as summarized) and carry
+    their on-disc name, kind, confidence, and curated link if any.
+    """
+    if not summary:
+        return None
+    rows = summary.get("top_level", [])
+    derived: dict[str, Any] = {"demos": [], "extras": [], "patches": []}
+    identified = 0
+    for row in rows:
+        description = row.get("description")
+        if not description or description["confidence"] not in ("confirmed", "likely"):
+            continue
+        identified += 1
+        for section, kinds in DERIVED_SECTIONS.items():
+            if description["kind"] in kinds:
+                item = {
+                    "title": description["title"],
+                    "name": row["name"],
+                    "kind": description["kind"],
+                    "confidence": description["confidence"],
+                }
+                if description.get("link"):
+                    item["link"] = description["link"]
+                derived[section].append(item)
+                break
+    derived["identified"] = identified
+    derived["top_level_total"] = len(rows)
+    return derived

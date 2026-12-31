@@ -1,3 +1,3 @@
 """Cover Disc Catalog indexer: ISO 9660 scanning into a catalog JSON."""
 
-__version__ = "0.5.3"
+__version__ = "0.6.0"

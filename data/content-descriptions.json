@@ -1,12 +1,16 @@
 {
-  "note": "Hand-maintained identifications for top-level contents entries. Confidence is confirmed only where file paths inside the folder, an archive.org disc list, or a plainly encoded title prove it; likely and unknown stay labeled in the UI. Folders with no entry are unidentified, never guessed. Sources, in trust order: scan listing paths, cached archive.org item descriptions, well-known titles plainly encoded in folder names.",
+  "note": "Hand-maintained identifications for top-level contents entries. Confidence is confirmed only where file paths inside the folder, an archive.org disc list, or a plainly encoded title prove it; likely and unknown stay labeled in the UI. Folders with no entry are unidentified, never guessed. Sources, in trust order: scan listing paths, cached archive.org item descriptions, well-known titles plainly encoded in folder names. Confirmed titles may carry one curated link (MobyGames first, then PCGamingWiki, then Wikipedia), verified live 2026-12-31; generic and ambiguous entries and all likely or unknown titles carry none.",
   "entries": [
     {
       "pattern": "7K2DEMO",
       "title": "Seven Kingdoms II demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "7k2Demo.exe; IA Nov 1999 list names Seven Kingdoms II"
+      "basis": "7k2Demo.exe; IA Nov 1999 list names Seven Kingdoms II",
+      "link": {
+        "url": "https://www.mobygames.com/game/2244/seven-kingdoms-ii-the-fryhtan-wars/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "ADDONS",
@@ -27,21 +31,33 @@
       "title": "Apache Havoc demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "AHDEMO.EXE; IA Jul 1999 list names Apache Havoc"
+      "basis": "AHDEMO.EXE; IA Jul 1999 list names Apache Havoc",
+      "link": {
+        "url": "https://www.mobygames.com/game/3059/enemy-engaged-apachehavoc/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "ALBION",
       "title": "Albion demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "ALBION.EXE and DEMO.ZIP inside"
+      "basis": "ALBION.EXE and DEMO.ZIP inside",
+      "link": {
+        "url": "https://www.mobygames.com/game/464/albion/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "Alice",
       "title": "American McGee's Alice demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "alice_demo.exe; IA Mar 2001 list names American McGee's Alice"
+      "basis": "alice_demo.exe; IA Mar 2001 list names American McGee's Alice",
+      "link": {
+        "url": "https://www.mobygames.com/game/2703/american-mcgees-alice/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "Allegiance",
@@ -55,7 +71,11 @@
       "title": "America Online access software",
       "kind": "other",
       "confidence": "confirmed",
-      "basis": "SETUP.EXE and FULLDIAG.EXE; IA Oct 1995 list names America Online"
+      "basis": "SETUP.EXE and FULLDIAG.EXE; IA Oct 1995 list names America Online",
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/AOL",
+        "source": "Wikipedia"
+      }
     },
     {
       "pattern": "AOL.EXE",
@@ -111,14 +131,22 @@
       "title": "Army Men demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "ArmymenDemo.exe inside"
+      "basis": "ArmymenDemo.exe inside",
+      "link": {
+        "url": "https://www.mobygames.com/game/1243/army-men/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "ARSENAL",
       "title": "Interstate '76: Arsenal demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "Arsenal.exe and Nitro.exe; IA May 1998 list names Interstate '76: Arsenal"
+      "basis": "Arsenal.exe and Nitro.exe; IA May 1998 list names Interstate '76: Arsenal",
+      "link": {
+        "url": "https://www.mobygames.com/game/847/the-interstate-76-arsenal/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "AUTORUN.EXE",
@@ -139,7 +167,11 @@
       "title": "Aliens versus Predator demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "AvP_Predator_Demo.exe and AvP_Alien_Demo.exe inside"
+      "basis": "AvP_Predator_Demo.exe and AvP_Alien_Demo.exe inside",
+      "link": {
+        "url": "https://www.mobygames.com/game/1127/aliens-versus-predator/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "B&B",
@@ -181,7 +213,11 @@
       "title": "The Journeyman Project 2: Buried in Time demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "BIT2416.EXE and BIT816.EXE are documented Buried in Time demo executables"
+      "basis": "BIT2416.EXE and BIT816.EXE are documented Buried in Time demo executables",
+      "link": {
+        "url": "https://www.mobygames.com/game/2149/the-journeyman-project-2-buried-in-time/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "BLITZ",
@@ -195,7 +231,11 @@
       "title": "Blood II demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "B2Demo.exe and B2Demo.rez inside"
+      "basis": "B2Demo.exe and B2Demo.rez inside",
+      "link": {
+        "url": "https://www.mobygames.com/game/1150/blood-ii-the-chosen/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "BOOTMARK.TXT",
@@ -209,7 +249,11 @@
       "title": "Brain Dead 13 demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "BDDEMO.EXE; web sources identify Brain Dead 13, 1995 ReadySoft movie game"
+      "basis": "BDDEMO.EXE; web sources identify Brain Dead 13, 1995 ReadySoft movie game",
+      "link": {
+        "url": "https://www.mobygames.com/game/2083/brain-dead-13/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "BUTTON.WAV",
@@ -237,7 +281,11 @@
       "title": "Command & Conquer: Tiberian Sun demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "ts_demo.exe and readme-c&c.rtf; IA Apr 2000 list names Tiberian Sun"
+      "basis": "ts_demo.exe and readme-c&c.rtf; IA Apr 2000 list names Tiberian Sun",
+      "link": {
+        "url": "https://www.mobygames.com/game/589/command-conquer-tiberian-sun/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "CADYHACK",
@@ -293,7 +341,11 @@
       "title": "The Curse of Monkey Island demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "COMI.EXE, CURSE.EXE, MONKEYTG.TXT and DEMOVID1.SAN inside"
+      "basis": "COMI.EXE, CURSE.EXE, MONKEYTG.TXT and DEMOVID1.SAN inside",
+      "link": {
+        "url": "https://www.mobygames.com/game/547/the-curse-of-monkey-island/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "CREDITS",
@@ -314,7 +366,11 @@
       "title": "CyberStorm 2: Corporate Wars demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "cs2demo.exe; IA Oct 1998 list names CyberStorm 2"
+      "basis": "cs2demo.exe; IA Oct 1998 list names CyberStorm 2",
+      "link": {
+        "url": "https://www.mobygames.com/game/2648/cyberstorm-2-corporate-wars/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "CUTS",
@@ -342,7 +398,11 @@
       "title": "Darkstone demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "DarkstoneDemo.exe inside"
+      "basis": "DarkstoneDemo.exe inside",
+      "link": {
+        "url": "https://www.mobygames.com/game/591/darkstone/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "DAT",
@@ -405,14 +465,22 @@
       "title": "Descent add-on levels",
       "kind": "other",
       "confidence": "confirmed",
-      "basis": ".HOG, .MSN and .RDL level files and zips inside"
+      "basis": ".HOG, .MSN and .RDL level files and zips inside",
+      "link": {
+        "url": "https://www.mobygames.com/game/692/descent/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "DESCENT2",
       "title": "Descent II add-on levels",
       "kind": "other",
       "confidence": "confirmed",
-      "basis": ".HOG and .MN2 level files with readmes inside"
+      "basis": ".HOG and .MN2 level files with readmes inside",
+      "link": {
+        "url": "https://www.mobygames.com/game/694/descent-ii/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "DIABLO",
@@ -426,21 +494,33 @@
       "title": "Diablo II demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "DiabloIIDemo.exe inside; IA Mar 2001 list names Diablo II"
+      "basis": "DiabloIIDemo.exe inside; IA Mar 2001 list names Diablo II",
+      "link": {
+        "url": "https://www.mobygames.com/game/1878/diablo-ii/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "DIRECTX",
       "title": "Microsoft DirectX redistributable",
       "kind": "redistributable",
       "confidence": "confirmed",
-      "basis": "DXSETUP.EXE plus DirectDraw and Direct3D DLLs and drivers"
+      "basis": "DXSETUP.EXE plus DirectDraw and Direct3D DLLs and drivers",
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/DirectX",
+        "source": "Wikipedia"
+      }
     },
     {
       "pattern": "Disciples",
       "title": "Disciples demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "demosetup.EXE in a plainly named folder"
+      "basis": "demosetup.EXE in a plainly named folder",
+      "link": {
+        "url": "https://www.mobygames.com/game/3348/disciples-sacred-lands/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "Dkedemo",
@@ -468,14 +548,22 @@
       "title": "Doom add-on levels",
       "kind": "other",
       "confidence": "confirmed",
-      "basis": ".WAD level files, level folders and zips inside"
+      "basis": ".WAD level files, level folders and zips inside",
+      "link": {
+        "url": "https://www.mobygames.com/game/1068/doom/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "DOOM2",
       "title": "Doom II add-on levels",
       "kind": "other",
       "confidence": "confirmed",
-      "basis": ".WAD and .ZIP level files with level text files"
+      "basis": ".WAD and .ZIP level files with level text files",
+      "link": {
+        "url": "https://www.mobygames.com/game/299/doom-ii/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "DRIVERS",
@@ -503,14 +591,22 @@
       "title": "EarthLink internet access software",
       "kind": "other",
       "confidence": "confirmed",
-      "basis": "Children 14DAY, 3DAY, IEXPLOR, QUIKTIME; browser and QuickTime installers"
+      "basis": "Children 14DAY, 3DAY, IEXPLOR, QUIKTIME; browser and QuickTime installers",
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/EarthLink",
+        "source": "Wikipedia"
+      }
     },
     {
       "pattern": "ELINK",
       "title": "EarthLink internet access software",
       "kind": "other",
       "confidence": "confirmed",
-      "basis": "Children NSCOMM, MSIE4, DIALER; NETSCAPE.EXE and ACCESS.EXE inside"
+      "basis": "Children NSCOMM, MSIE4, DIALER; NETSCAPE.EXE and ACCESS.EXE inside",
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/EarthLink",
+        "source": "Wikipedia"
+      }
     },
     {
       "pattern": "Engine",
@@ -538,7 +634,11 @@
       "title": "Falcon 4.0 demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "falcon4.exe, Demo.z and F4demokeys.pdf inside"
+      "basis": "falcon4.exe, Demo.z and F4demokeys.pdf inside",
+      "link": {
+        "url": "https://www.mobygames.com/game/1670/falcon-40/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "FBPRO97",
@@ -559,7 +659,11 @@
       "title": "Final Fantasy VII demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "Character bitmaps cloudres.bmp, aerithres.bmp, tifares.bmp inside"
+      "basis": "Character bitmaps cloudres.bmp, aerithres.bmp, tifares.bmp inside",
+      "link": {
+        "url": "https://www.mobygames.com/game/858/final-fantasy-vii/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "FFART",
@@ -594,7 +698,11 @@
       "title": "Forsaken demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "DATA.Z and FORSAKEN.ICO; IA May 1998 list names Forsaken"
+      "basis": "DATA.Z and FORSAKEN.ICO; IA May 1998 list names Forsaken",
+      "link": {
+        "url": "https://www.mobygames.com/game/117/forsaken/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "FPSBASEB",
@@ -608,7 +716,11 @@
       "title": "Front Page Sports: Golf demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "Sierra golf files and course.sol; IA Jun 1997 list names Front Page Sports Golf"
+      "basis": "Sierra golf files and course.sol; IA Jun 1997 list names Front Page Sports Golf",
+      "link": {
+        "url": "https://www.mobygames.com/game/3147/front-page-sports-golf/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "FRANK",
@@ -629,7 +741,11 @@
       "title": "Gene Wars demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "DEMO.EXE and speech files SGEN.SPE, ZGEN.SPE; IA list names Gene Wars"
+      "basis": "DEMO.EXE and speech files SGEN.SPE, ZGEN.SPE; IA list names Gene Wars",
+      "link": {
+        "url": "https://www.mobygames.com/game/2753/genewars/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "GENIE",
@@ -692,21 +808,33 @@
       "title": "Heroes of Might and Magic III demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "h3demo.exe; IA Jul 1999 list names Heroes of Might and Magic III"
+      "basis": "h3demo.exe; IA Jul 1999 list names Heroes of Might and Magic III",
+      "link": {
+        "url": "https://www.mobygames.com/game/1494/heroes-of-might-and-magic-iii-the-restoration-of-erathia/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "HALFLIFE",
       "title": "Half-Life: Uplink demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "hluplink.exe inside"
+      "basis": "hluplink.exe inside",
+      "link": {
+        "url": "https://www.mobygames.com/game/25393/half-life-uplink/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "HaloMovie",
       "title": "Halo E3 2000 movie",
       "kind": "video",
       "confidence": "confirmed",
-      "basis": "Only file is halo_e3_2000.mpg"
+      "basis": "Only file is halo_e3_2000.mpg",
+      "link": {
+        "url": "https://www.mobygames.com/game/5368/halo-combat-evolved/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "HBDEMO",
@@ -727,21 +855,33 @@
       "title": "Hellbender trial",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "HELTRIAL.EXE and HELLBNDX.EXE inside"
+      "basis": "HELTRIAL.EXE and HELLBNDX.EXE inside",
+      "link": {
+        "url": "https://www.mobygames.com/game/10278/hellbender/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "HERETIC",
       "title": "Heretic add-on levels",
       "kind": "other",
       "confidence": "confirmed",
-      "basis": ".WAD level files, level folders and zips inside"
+      "basis": ".WAD level files, level folders and zips inside",
+      "link": {
+        "url": "https://www.mobygames.com/game/21987/heretic/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "HEXEN",
       "title": "Hexen add-on levels",
       "kind": "other",
       "confidence": "confirmed",
-      "basis": ".WAD level files, level zips and text files inside"
+      "basis": ".WAD level files, level zips and text files inside",
+      "link": {
+        "url": "https://www.mobygames.com/game/1938/hexen-beyond-heretic/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "HG2DEMO",
@@ -762,7 +902,11 @@
       "title": "High Heat Baseball 2002 demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "InstallShield cab and ReadMe_PCG.txt; IA Mar 2001 list names the game"
+      "basis": "InstallShield cab and ReadMe_PCG.txt; IA Mar 2001 list names the game",
+      "link": {
+        "url": "https://www.mobygames.com/game/8223/high-heat-major-league-baseball-2002/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "Hitman",
@@ -776,21 +920,33 @@
       "title": "Hodj 'n' Podj demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "HNPDEMO.EXE plus HNPMAZE.DLL and HNPRIDL.DLL inside"
+      "basis": "HNPDEMO.EXE plus HNPMAZE.DLL and HNPRIDL.DLL inside",
+      "link": {
+        "url": "https://www.mobygames.com/game/268/hodj-n-podj/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "HORR",
       "title": "Resident Evil game data",
       "kind": "other",
       "confidence": "confirmed",
-      "basis": "HORR/USA/MOVIE/PU.AVI plus .RDT, .EMD, .PAK files match Resident Evil PC layout"
+      "basis": "HORR/USA/MOVIE/PU.AVI plus .RDT, .EMD, .PAK files match Resident Evil PC layout",
+      "link": {
+        "url": "https://www.mobygames.com/game/1195/resident-evil/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "HOSPDEMO",
       "title": "Theme Hospital demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "HOSP/HOSPITAL.EXE; IA Jun 1997 list names Theme Hospital"
+      "basis": "HOSP/HOSPITAL.EXE; IA Jun 1997 list names Theme Hospital",
+      "link": {
+        "url": "https://www.mobygames.com/game/674/theme-hospital/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "HOYLE",
@@ -804,7 +960,11 @@
       "title": "Interstate '76 demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "I76.EXE and I76DEMO.EXE inside"
+      "basis": "I76.EXE and I76DEMO.EXE inside",
+      "link": {
+        "url": "https://www.mobygames.com/game/347/interstate-76/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "ICEBREAK",
@@ -832,7 +992,11 @@
       "title": "Incubation demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "IncubationDemo.exe inside"
+      "basis": "IncubationDemo.exe inside",
+      "link": {
+        "url": "https://www.mobygames.com/game/796/incubation-time-is-running-out/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "INSTALL.EXE",
@@ -853,7 +1017,11 @@
       "title": "Jagged Alliance 2 demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "InstallShield cab; IA Oct 1998 list names Jagged Alliance 2"
+      "basis": "InstallShield cab; IA Oct 1998 list names Jagged Alliance 2",
+      "link": {
+        "url": "https://www.mobygames.com/game/356/jagged-alliance-2/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "KAINDEMO",
@@ -867,7 +1035,11 @@
       "title": "Kingpin demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "Only executable is KPDEMO.EXE; IA Jun 1999 list names Kingpin"
+      "basis": "Only executable is KPDEMO.EXE; IA Jun 1999 list names Kingpin",
+      "link": {
+        "url": "https://www.mobygames.com/game/1345/kingpin-life-of-crime/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "LAUNCH",
@@ -888,7 +1060,11 @@
       "title": "Lemmings demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "lemdemo.exe inside"
+      "basis": "lemdemo.exe inside",
+      "link": {
+        "url": "https://www.mobygames.com/game/683/lemmings/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "LEV06",
@@ -909,7 +1085,11 @@
       "title": "Links LS 2000 demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "LinksLS2000.EXE; IA Apr 2000 list names Links LS 2000 demo"
+      "basis": "LinksLS2000.EXE; IA Apr 2000 list names Links LS 2000 demo",
+      "link": {
+        "url": "https://www.mobygames.com/game/1245/links-ls-2000/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "LINKSLS",
@@ -937,7 +1117,11 @@
       "title": "Majesty demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "InstallShield cab and readme-majesty.rtf; IA Apr 2000 list names Majesty"
+      "basis": "InstallShield cab and readme-majesty.rtf; IA Apr 2000 list names Majesty",
+      "link": {
+        "url": "https://www.mobygames.com/game/1277/majesty-the-fantasy-kingdom-sim/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "MANUAL",
@@ -958,14 +1142,22 @@
       "title": "MDK2 demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "MDK2Demo.exe inside"
+      "basis": "MDK2Demo.exe inside",
+      "link": {
+        "url": "https://www.mobygames.com/game/2499/mdk-2/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "Mech4",
       "title": "MechWarrior 4 demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "MW4.EXE and Mechwarrior4.txt; IA Feb 2001 list names MechWarrior 4 demo"
+      "basis": "MW4.EXE and Mechwarrior4.txt; IA Feb 2001 list names MechWarrior 4 demo",
+      "link": {
+        "url": "https://www.mobygames.com/game/2795/mechwarrior-4-vengeance/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "MEDIA",
@@ -1014,7 +1206,11 @@
       "title": "Morpheus demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "MorpheusDemo folder and Demo.Map inside"
+      "basis": "MorpheusDemo folder and Demo.Map inside",
+      "link": {
+        "url": "https://www.mobygames.com/game/4669/morpheus/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "Motocross2",
@@ -1028,14 +1224,22 @@
       "title": "Moto Racer demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "PlayDemo.exe and Moto data; web listing identifies MOTORACE as Moto Racer demo"
+      "basis": "PlayDemo.exe and Moto data; web listing identifies MOTORACE as Moto Racer demo",
+      "link": {
+        "url": "https://www.mobygames.com/game/127/moto-racer/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "MOTS",
       "title": "Jedi Knight: Mysteries of the Sith demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "SITH.EXE and SITH.DOC; IA May 1998 list names Mysteries of the Sith"
+      "basis": "SITH.EXE and SITH.DOC; IA May 1998 list names Mysteries of the Sith",
+      "link": {
+        "url": "https://www.mobygames.com/game/465/star-wars-jedi-knight-mysteries-of-the-sith/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "Movies",
@@ -1049,7 +1253,11 @@
       "title": "Mplayer online play software",
       "kind": "other",
       "confidence": "confirmed",
-      "basis": "Plainly named folder; IA Nov 1996 list names Mplayer"
+      "basis": "Plainly named folder; IA Nov 1996 list names Mplayer",
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/MPlayer.com",
+        "source": "Wikipedia"
+      }
     },
     {
       "pattern": "MSPRING",
@@ -1070,14 +1278,22 @@
       "title": "MechWarrior 2 demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "MW2DEMO.EXE inside"
+      "basis": "MW2DEMO.EXE inside",
+      "link": {
+        "url": "https://www.mobygames.com/game/106/mechwarrior-2-31st-century-combat/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "MW3DEMO",
       "title": "MechWarrior 3 demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "MW3Demo.exe; IA Jun 1999 list names MechWarrior 3"
+      "basis": "MW3Demo.exe; IA Jun 1999 list names MechWarrior 3",
+      "link": {
+        "url": "https://www.mobygames.com/game/284/mechwarrior-3/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "MYTHDEMO",
@@ -1112,21 +1328,33 @@
       "title": "NHL 2000 demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "NHL2000DEMO.EXE inside"
+      "basis": "NHL2000DEMO.EXE inside",
+      "link": {
+        "url": "https://www.mobygames.com/game/3712/nhl-2000/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "NOCTURNE",
       "title": "Nocturne demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "InstallShield cab; IA Nov 1999 list names Nocturne demo"
+      "basis": "InstallShield cab; IA Nov 1999 list names Nocturne demo",
+      "link": {
+        "url": "https://www.mobygames.com/game/990/nocturne/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "NoEscape",
       "title": "No Escape demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "noescapedemo.exe inside; IA Feb 2001 list names No Escape"
+      "basis": "noescapedemo.exe inside; IA Feb 2001 list names No Escape",
+      "link": {
+        "url": "https://www.mobygames.com/game/3180/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "ODDWRLD",
@@ -1140,14 +1368,22 @@
       "title": "Odium demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "ODIUM.EXE and readme; IA Nov 1999 list names Odium"
+      "basis": "ODIUM.EXE and readme; IA Nov 1999 list names Odium",
+      "link": {
+        "url": "https://www.mobygames.com/game/2185/odium/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "Oni",
       "title": "Oni demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "OniDemo.exe inside; IA Feb 2001 list names Oni"
+      "basis": "OniDemo.exe inside; IA Feb 2001 list names Oni",
+      "link": {
+        "url": "https://www.mobygames.com/game/3242/oni/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "OPEN",
@@ -1224,7 +1460,11 @@
       "title": "Pharaoh demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "EULADEMO.DOC and pharaoh.ico; IA Nov 1999 list names Pharaoh"
+      "basis": "EULADEMO.DOC and pharaoh.ico; IA Nov 1999 list names Pharaoh",
+      "link": {
+        "url": "https://www.mobygames.com/game/538/pharaoh/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "PINBALL",
@@ -1259,42 +1499,66 @@
       "title": "Quake II demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "q2demo.exe inside"
+      "basis": "q2demo.exe inside",
+      "link": {
+        "url": "https://www.mobygames.com/game/405/quake-ii/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "Q3Arena",
       "title": "Quake III Arena demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "Q3ADemo.exe inside"
+      "basis": "Q3ADemo.exe inside",
+      "link": {
+        "url": "https://www.mobygames.com/game/649/quake-iii-arena/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "QFG5DEMO",
       "title": "Quest for Glory V demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "Sierra installer and SIERRA.INF; IA May 1998 list names Quest for Glory V"
+      "basis": "Sierra installer and SIERRA.INF; IA May 1998 list names Quest for Glory V",
+      "link": {
+        "url": "https://www.mobygames.com/game/174/quest-for-glory-v-dragon-fire/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "QUAKE",
       "title": "Quake add-on levels",
       "kind": "other",
       "confidence": "confirmed",
-      "basis": ".BSP, .MAP and .ZIP level files with readmes; no Quake executable"
+      "basis": ".BSP, .MAP and .ZIP level files with readmes; no Quake executable",
+      "link": {
+        "url": "https://www.mobygames.com/game/374/quake/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "Rayman2",
       "title": "Rayman 2 demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "Rayman2Demo.exe inside"
+      "basis": "Rayman2Demo.exe inside",
+      "link": {
+        "url": "https://www.mobygames.com/game/2182/rayman-2-the-great-escape/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "RE2DEMO",
       "title": "Resident Evil 2 demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "RESIDENT.EXE and LEONU.EXE inside"
+      "basis": "RESIDENT.EXE and LEONU.EXE inside",
+      "link": {
+        "url": "https://www.mobygames.com/game/3714/resident-evil-2/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "README",
@@ -1329,14 +1593,22 @@
       "title": "DirectX redistributable files",
       "kind": "redistributable",
       "confidence": "confirmed",
-      "basis": "DIRECTX child folder, DSETUP.DLL and DirectX setup executables"
+      "basis": "DIRECTX child folder, DSETUP.DLL and DirectX setup executables",
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/DirectX",
+        "source": "Wikipedia"
+      }
     },
     {
       "pattern": "REDLINE",
       "title": "Redline demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "RLSPDEMO.EXE and Redline.exe inside"
+      "basis": "RLSPDEMO.EXE and Redline.exe inside",
+      "link": {
+        "url": "https://www.mobygames.com/game/2581/redline/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "RIDDLE",
@@ -1371,7 +1643,11 @@
       "title": "Rune demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "RuneDemo.exe inside; IA Feb 2001 list names Rune"
+      "basis": "RuneDemo.exe inside; IA Feb 2001 list names Rune",
+      "link": {
+        "url": "https://www.mobygames.com/game/2662/rune/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "SANCTUM",
@@ -1385,14 +1661,22 @@
       "title": "Sanitarium demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "SNTRM.EXE and ASYLUM.DAT; IA Mar 1998 list names Sanitarium"
+      "basis": "SNTRM.EXE and ASYLUM.DAT; IA Mar 1998 list names Sanitarium",
+      "link": {
+        "url": "https://www.mobygames.com/game/572/sanitarium/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "SC3DEMO",
       "title": "Star Control 3 demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "Folder plainly encodes SC3 demo; IA disc list names Star Control 3"
+      "basis": "Folder plainly encodes SC3 demo; IA disc list names Star Control 3",
+      "link": {
+        "url": "https://www.mobygames.com/game/125/star-control-3/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "SCREENSH",
@@ -1434,14 +1718,22 @@
       "title": "Shanghai: Great Moments demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "SHGM.EXE and DATA/MJONGG files; web notes place Shanghai Great Moments in SHGM"
+      "basis": "SHGM.EXE and DATA/MJONGG files; web notes place Shanghai Great Moments in SHGM",
+      "link": {
+        "url": "https://www.mobygames.com/game/693/shanghai-great-moments/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "SHIVERS2",
       "title": "Shivers II demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "RSHIVERS.EXE and S2DEMO.ICO inside"
+      "basis": "RSHIVERS.EXE and S2DEMO.ICO inside",
+      "link": {
+        "url": "https://www.mobygames.com/game/665/shivers-two-harvest-of-souls/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "SHOCK2",
@@ -1469,7 +1761,11 @@
       "title": "Soldier of Fortune demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "sof.exe and readme-sof.rtf; IA Apr 2000 list names Soldier of Fortune"
+      "basis": "sof.exe and readme-sof.rtf; IA Apr 2000 list names Soldier of Fortune",
+      "link": {
+        "url": "https://www.mobygames.com/game/1331/soldier-of-fortune/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "Software",
@@ -1497,7 +1793,11 @@
       "title": "Starsiege demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "SSDemo.exe; IA Jul 1999 list names Starsiege"
+      "basis": "SSDemo.exe; IA Jul 1999 list names Starsiege",
+      "link": {
+        "url": "https://www.mobygames.com/game/364/starsiege/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "START31.EXE",
@@ -1532,42 +1832,66 @@
       "title": "Constructor demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "GAME.EXE with FLICS and GFX data; Sep 1997 sleeve lists Constructor"
+      "basis": "GAME.EXE with FLICS and GFX data; Sep 1997 sleeve lists Constructor",
+      "link": {
+        "url": "https://www.mobygames.com/game/3876/constructor/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "SWARM",
       "title": "Swarm demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "SwarmDmo.exe inside"
+      "basis": "SwarmDmo.exe inside",
+      "link": {
+        "url": "https://www.mobygames.com/game/2394/swarm/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "SWAT3",
       "title": "SWAT 3 demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "swat3demo.exe inside"
+      "basis": "swat3demo.exe inside",
+      "link": {
+        "url": "https://www.mobygames.com/game/845/swat-3-close-quarters-battle/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "SZDEMO",
       "title": "Slave Zero demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "Setup cab and readme; IA Jun 1999 list names Slave Zero"
+      "basis": "Setup cab and readme; IA Jun 1999 list names Slave Zero",
+      "link": {
+        "url": "https://www.mobygames.com/game/4355/slave-zero/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "TACHYON",
       "title": "Tachyon: The Fringe demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "InstallShield cab and TAC_BGND.BMP; IA Nov 1999 list names Tachyon"
+      "basis": "InstallShield cab and TAC_BGND.BMP; IA Nov 1999 list names Tachyon",
+      "link": {
+        "url": "https://www.mobygames.com/game/3085/tachyon-the-fringe/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "TeamArena",
       "title": "Quake III: Team Arena demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "TeamArenaDemo.exe; IA Mar 2001 list names Quake III: Team Arena"
+      "basis": "TeamArenaDemo.exe; IA Mar 2001 list names Quake III: Team Arena",
+      "link": {
+        "url": "https://www.mobygames.com/game/2877/quake-iii-team-arena/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "TEKWAR",
@@ -1602,7 +1926,11 @@
       "title": "Thief II demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "thief2.exe and readme-thief2.rtf; IA Apr 2000 list names Thief II demo"
+      "basis": "thief2.exe and readme-thief2.rtf; IA Apr 2000 list names Thief II demo",
+      "link": {
+        "url": "https://www.mobygames.com/game/1261/thief-ii-the-metal-age/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "TIMECO",
@@ -1623,7 +1951,11 @@
       "title": "The Time Machine demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "TimeMachineDemo.exe inside"
+      "basis": "TimeMachineDemo.exe inside",
+      "link": {
+        "url": "https://www.mobygames.com/game/3214/the-new-adventures-of-the-time-machine/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "TLAPSE",
@@ -1644,7 +1976,11 @@
       "title": "The Operational Art of War demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "opart_md.exe, OPART.HLP and scenarios; IA Oct 1998 list names the game"
+      "basis": "opart_md.exe, OPART.HLP and scenarios; IA Oct 1998 list names the game",
+      "link": {
+        "url": "https://www.mobygames.com/game/7473/norm-kogers-the-operational-art-of-war-vol-1-1939-1955/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "TOMBRAID",
@@ -1679,7 +2015,11 @@
       "title": "Unreal Tournament demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "UTDemo338.exe inside"
+      "basis": "UTDemo338.exe inside",
+      "link": {
+        "url": "https://www.mobygames.com/game/587/unreal-tournament/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "V12BASE.DLL",
@@ -1714,14 +2054,22 @@
       "title": "Warcraft II add-on scenarios",
       "kind": "other",
       "confidence": "confirmed",
-      "basis": ".PUD scenario files and text files inside"
+      "basis": ".PUD scenario files and text files inside",
+      "link": {
+        "url": "https://www.mobygames.com/game/1339/warcraft-ii-tides-of-darkness/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "WARCRAFT",
       "title": "Warcraft add-on scenarios",
       "kind": "other",
       "confidence": "confirmed",
-      "basis": ".PUD scenario files and text files inside"
+      "basis": ".PUD scenario files and text files inside",
+      "link": {
+        "url": "https://www.mobygames.com/game/371/warcraft-orcs-humans/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "WARGASM",
@@ -1735,7 +2083,11 @@
       "title": "Warlords Battlecry demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "WarlordsBattlecryDemo.exe inside"
+      "basis": "WarlordsBattlecryDemo.exe inside",
+      "link": {
+        "url": "https://www.mobygames.com/game/2866/warlords-battlecry/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "WARWIND",
@@ -1756,14 +2108,22 @@
       "title": "Wing Commander IV demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "WC4DEMO.EXE and WC4.BAT inside"
+      "basis": "WC4DEMO.EXE and WC4.BAT inside",
+      "link": {
+        "url": "https://www.mobygames.com/game/343/wing-commander-iv-the-price-of-freedom/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "WCPDEMO",
       "title": "Wing Commander Prophecy demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "WCPDEMO.EXE and .tre data; IA Mar 1998 list names Wing Commander Prophecy"
+      "basis": "WCPDEMO.EXE and .tre data; IA Mar 1998 list names Wing Commander Prophecy",
+      "link": {
+        "url": "https://www.mobygames.com/game/486/wing-commander-prophecy/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "WELCOME.EXE",
@@ -1798,7 +2158,11 @@
       "title": "WinZip archive utility",
       "kind": "other",
       "confidence": "confirmed",
-      "basis": "winzip95.exe inside"
+      "basis": "winzip95.exe inside",
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/WinZip",
+        "source": "Wikipedia"
+      }
     },
     {
       "pattern": "WIPEOUT",
@@ -1826,7 +2190,11 @@
       "title": "X-COM: Apocalypse demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "Child folder XCOM3 and XCOMAPOC.EXE inside"
+      "basis": "Child folder XCOM3 and XCOMAPOC.EXE inside",
+      "link": {
+        "url": "https://www.mobygames.com/game/349/x-com-apocalypse/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "XTRAS",
@@ -1840,7 +2208,11 @@
       "title": "Zeus: Master of Olympus demo",
       "kind": "demo",
       "confidence": "confirmed",
-      "basis": "zeusdemo.exe; IA Mar 2001 list names Zeus: Master of Olympus"
+      "basis": "zeusdemo.exe; IA Mar 2001 list names Zeus: Master of Olympus",
+      "link": {
+        "url": "https://www.mobygames.com/game/2640/zeus-master-of-olympus/",
+        "source": "MobyGames"
+      }
     },
     {
       "pattern": "ZGI_DEMO",

@@ -18,7 +18,12 @@ from typing import Any
 
 from .classify import classify
 from .cue import CueError, parse_cue
-from .descriptions import DescriptionError, apply_descriptions, validate_description
+from .descriptions import (
+    DescriptionError,
+    apply_descriptions,
+    derive_contents,
+    validate_description,
+)
 from .iso9660 import IsoError, hash_iso_file, parse_iso, read_iso_file
 
 SCHEMA_VERSION = 4
@@ -307,6 +312,28 @@ def validate_disc(disc: dict[str, Any], where: str) -> None:
             summary["file_bytes"],
         ):
             raise CatalogError(f"{where}: contents_summary top_level rows must sum to the totals")
+    derived = disc.get("derived_contents")
+    if derived is not None:
+        if not isinstance(derived, dict):
+            raise CatalogError(f"{where}: derived_contents must be an object or null")
+        for section in ("demos", "extras", "patches"):
+            items = derived.get(section)
+            if not isinstance(items, list):
+                raise CatalogError(f"{where}: derived_contents {section} must be a list")
+            for item in items:
+                if not isinstance(item, dict) or not isinstance(item.get("title"), str):
+                    raise CatalogError(f"{where}: derived {section} items need a title")
+                if item.get("confidence") not in ("confirmed", "likely"):
+                    raise CatalogError(
+                        f"{where}: derived {section} items must be confirmed or likely"
+                    )
+                link = item.get("link")
+                if link is not None and item["confidence"] != "confirmed":
+                    raise CatalogError(f"{where}: only confirmed derived items carry a link")
+        for key in ("identified", "top_level_total"):
+            value = derived.get(key)
+            if not isinstance(value, int) or isinstance(value, bool) or value < 0:
+                raise CatalogError(f"{where}: derived_contents {key} must be a non-negative int")
     listing_file = disc.get("listing_file")
     if listing_file is not None and not (
         isinstance(listing_file, str) and re.match(r"^disc-files/[a-z0-9-]+\.json$", listing_file)
@@ -415,6 +442,7 @@ def normalize_disc(raw: dict[str, Any]) -> dict[str, Any]:
     disc["indexed"] = bool(raw.get("indexed", False))
     disc["files_indexed"] = raw.get("files_indexed")
     disc["contents_summary"] = raw.get("contents_summary")
+    disc["derived_contents"] = raw.get("derived_contents")
     disc["listing_file"] = raw.get("listing_file")
     if raw.get("duplicate_hash"):
         disc["duplicate_hash"] = True
@@ -929,6 +957,7 @@ def compact_disc_files(
         # full so mapping edits and removals take effect, while scan
         # data (on-disc text) stays untouched in its own field.
         apply_descriptions(disc["contents_summary"], descriptions, authoritative=True)
+    disc["derived_contents"] = derive_contents(disc.get("contents_summary"))
     derive_issue_code(disc)
     return disc
 

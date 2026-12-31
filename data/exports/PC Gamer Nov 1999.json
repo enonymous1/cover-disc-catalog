@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.5.3",
+  "generator_version": "0.6.0",
   "disc": {
     "id": "pcg-1999-11",
     "title": "PC Gamer November 1999",
@@ -176,7 +176,11 @@
             "title": "Pharaoh demo",
             "kind": "demo",
             "confidence": "confirmed",
-            "basis": "EULADEMO.DOC and pharaoh.ico; IA Nov 1999 list names Pharaoh"
+            "basis": "EULADEMO.DOC and pharaoh.ico; IA Nov 1999 list names Pharaoh",
+            "link": {
+              "url": "https://www.mobygames.com/game/538/pharaoh/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -203,7 +207,11 @@
             "title": "Nocturne demo",
             "kind": "demo",
             "confidence": "confirmed",
-            "basis": "InstallShield cab; IA Nov 1999 list names Nocturne demo"
+            "basis": "InstallShield cab; IA Nov 1999 list names Nocturne demo",
+            "link": {
+              "url": "https://www.mobygames.com/game/990/nocturne/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -224,7 +232,11 @@
             "title": "Odium demo",
             "kind": "demo",
             "confidence": "confirmed",
-            "basis": "ODIUM.EXE and readme; IA Nov 1999 list names Odium"
+            "basis": "ODIUM.EXE and readme; IA Nov 1999 list names Odium",
+            "link": {
+              "url": "https://www.mobygames.com/game/2185/odium/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -252,7 +264,11 @@
             "title": "Tachyon: The Fringe demo",
             "kind": "demo",
             "confidence": "confirmed",
-            "basis": "InstallShield cab and TAC_BGND.BMP; IA Nov 1999 list names Tachyon"
+            "basis": "InstallShield cab and TAC_BGND.BMP; IA Nov 1999 list names Tachyon",
+            "link": {
+              "url": "https://www.mobygames.com/game/3085/tachyon-the-fringe/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -272,7 +288,11 @@
             "title": "Seven Kingdoms II demo",
             "kind": "demo",
             "confidence": "confirmed",
-            "basis": "7k2Demo.exe; IA Nov 1999 list names Seven Kingdoms II"
+            "basis": "7k2Demo.exe; IA Nov 1999 list names Seven Kingdoms II",
+            "link": {
+              "url": "https://www.mobygames.com/game/2244/seven-kingdoms-ii-the-fryhtan-wars/",
+              "source": "MobyGames"
+            }
           },
           "on_disc_text": null
         },
@@ -301,7 +321,11 @@
             "title": "EarthLink internet access software",
             "kind": "other",
             "confidence": "confirmed",
-            "basis": "Children NSCOMM, MSIE4, DIALER; NETSCAPE.EXE and ACCESS.EXE inside"
+            "basis": "Children NSCOMM, MSIE4, DIALER; NETSCAPE.EXE and ACCESS.EXE inside",
+            "link": {
+              "url": "https://en.wikipedia.org/wiki/EarthLink",
+              "source": "Wikipedia"
+            }
           },
           "on_disc_text": null
         },
@@ -436,7 +460,11 @@
             "title": "Microsoft DirectX redistributable",
             "kind": "redistributable",
             "confidence": "confirmed",
-            "basis": "DXSETUP.EXE plus DirectDraw and Direct3D DLLs and drivers"
+            "basis": "DXSETUP.EXE plus DirectDraw and Direct3D DLLs and drivers",
+            "link": {
+              "url": "https://en.wikipedia.org/wiki/DirectX",
+              "source": "Wikipedia"
+            }
           },
           "on_disc_text": null
         },
@@ -584,7 +612,11 @@
             "title": "WinZip archive utility",
             "kind": "other",
             "confidence": "confirmed",
-            "basis": "winzip95.exe inside"
+            "basis": "winzip95.exe inside",
+            "link": {
+              "url": "https://en.wikipedia.org/wiki/WinZip",
+              "source": "Wikipedia"
+            }
           },
           "on_disc_text": null
         },
@@ -669,6 +701,116 @@
           "on_disc_text": null
         }
       ]
+    },
+    "derived_contents": {
+      "demos": [
+        {
+          "title": "Pharaoh demo",
+          "name": "PHARAOH",
+          "kind": "demo",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/538/pharaoh/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "Nocturne demo",
+          "name": "NOCTURNE",
+          "kind": "demo",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/990/nocturne/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "Odium demo",
+          "name": "ODIUM",
+          "kind": "demo",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/2185/odium/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "Tachyon: The Fringe demo",
+          "name": "TACHYON",
+          "kind": "demo",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/3085/tachyon-the-fringe/",
+            "source": "MobyGames"
+          }
+        },
+        {
+          "title": "Seven Kingdoms II demo",
+          "name": "7K2DEMO",
+          "kind": "demo",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://www.mobygames.com/game/2244/seven-kingdoms-ii-the-fryhtan-wars/",
+            "source": "MobyGames"
+          }
+        }
+      ],
+      "extras": [
+        {
+          "title": "EarthLink internet access software",
+          "name": "ELINK",
+          "kind": "other",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://en.wikipedia.org/wiki/EarthLink",
+            "source": "Wikipedia"
+          }
+        },
+        {
+          "title": "Game add-ons, levels and mods",
+          "name": "ADDONS",
+          "kind": "other",
+          "confidence": "confirmed"
+        },
+        {
+          "title": "MindSpring PipeLine+ internet access software",
+          "name": "MSPRING",
+          "kind": "other",
+          "confidence": "confirmed"
+        },
+        {
+          "title": "Coconut Monkey fan art and extras",
+          "name": "Coconut",
+          "kind": "other",
+          "confidence": "confirmed"
+        },
+        {
+          "title": "WinZip archive utility",
+          "name": "WINZIP",
+          "kind": "other",
+          "confidence": "confirmed",
+          "link": {
+            "url": "https://en.wikipedia.org/wiki/WinZip",
+            "source": "Wikipedia"
+          }
+        },
+        {
+          "title": "PC Gamer disc icon",
+          "name": "PCGICON.ICO",
+          "kind": "other",
+          "confidence": "confirmed"
+        }
+      ],
+      "patches": [
+        {
+          "title": "Game patches",
+          "name": "Patches",
+          "kind": "patch",
+          "confidence": "confirmed"
+        }
+      ],
+      "identified": 19,
+      "top_level_total": 23
     },
     "listing_file": "disc-files/pcg-1999-11.json"
   },
