@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.4.0",
+  "generator_version": "0.4.1",
   "disc": {
     "id": "pcg-1998-11",
     "title": "PC Gamer November 1998",
@@ -48,11 +48,27 @@
     "files_indexed": null
   },
   "archive_org_status": {
-    "status": "unknown",
-    "identifier": null,
-    "url": null,
-    "checked": null
+    "status": "different-rip",
+    "identifier": "pcgamer-coverdisc-1998-11",
+    "url": "https://archive.org/details/pcgamer-coverdisc-1998-11",
+    "checked": "2026-12-31",
+    "note": "Same size, different CRC32. That proves the rips differ, not that either one is better.",
+    "their_filename": "1998-11_Disc_4.5.bin",
+    "their_size_bytes": 686141904,
+    "their_crc32": "49BC1B0F",
+    "images": [
+      {
+        "filename": "PCGAMER4_5.BIN",
+        "status": "different-rip",
+        "identifier": "pcgamer-coverdisc-1998-11",
+        "url": "https://archive.org/details/pcgamer-coverdisc-1998-11",
+        "their_filename": "1998-11_Disc_4.5.bin",
+        "their_size_bytes": 686141904,
+        "their_crc32": "49BC1B0F",
+        "note": "Same size, different CRC32. That proves the rips differ, not that either one is better."
+      }
+    ]
   },
-  "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+  "archive_url": "https://archive.org/details/pcgamer-coverdisc-1998-11",
   "scan_errors": []
 }

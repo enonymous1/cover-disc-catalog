@@ -14,8 +14,15 @@
 # Nothing is deleted or modified in the extracted folders or the archives.
 # Safe to rerun: outputs are overwritten with a fresh scan.
 #
-# Exit codes: 0 = scan clean, 1 = setup error (Python, repo, or input
-# folder missing), 2 = scan finished with per-disc errors (see summary).
+# The extracted archive nests disc folders one level down
+# (extracted\PC Gamer\PC Gamer July 1995\...); the indexer descends
+# through wrapper folders to find them. If no disc images are found,
+# or the scan indexes zero discs, this script fails loudly instead of
+# reporting a clean-looking empty scan.
+#
+# Exit codes: 0 = scan clean, 1 = setup error (Python, repo, input
+# folder missing, or no disc images found), 2 = scan finished with
+# per-disc errors or indexed zero discs (see summary).
 #
 # Run (single line):
 #   powershell -ExecutionPolicy Bypass -File 'F:\xfer\scan-pc-gamer.ps1'
@@ -73,6 +80,20 @@ if (-not (Test-Path -LiteralPath $metadataPath)) {
     exit 1
 }
 
+# Preflight: there must be disc images somewhere under the extracted
+# folder (wrapper folders included). Zero images means the path or the
+# extraction layout is wrong; say so now instead of scanning nothing.
+$imageFiles = @(Get-ChildItem -LiteralPath $ExtractedDir -Recurse -File -ErrorAction SilentlyContinue |
+    Where-Object { $_.Extension -in '.iso', '.bin', '.cue' })
+if ($imageFiles.Count -eq 0) {
+    Write-Host "ERROR: no disc images (.iso, .bin, .cue) found under $ExtractedDir"
+    Write-Host 'Expected disc folders containing disc images, for example:'
+    Write-Host "  $ExtractedDir\PC Gamer\PC Gamer July 1995\PC_GAMER.ISO"
+    Write-Host 'Check the extracted folder path, or pass -ExtractedDir with the right path.'
+    exit 1
+}
+Write-Step "Found $($imageFiles.Count) disc image file(s) under $ExtractedDir"
+
 if (-not (Test-Path -LiteralPath $ReviewDir)) {
     New-Item -ItemType Directory -Path $ReviewDir -Force | Out-Null
 }
@@ -105,12 +126,14 @@ $summaryLines += "Extracted folder: $ExtractedDir"
 $summaryLines += "Scan output: $scanOut"
 $summaryLines += "Indexer exit code: $scanExit"
 $discErrors = 0
+$indexedCount = 0
 if (Test-Path -LiteralPath $scanOut) {
     try {
         $catalog = Get-Content -LiteralPath $scanOut -Raw | ConvertFrom-Json
         $discs = @($catalog.discs)
         $owned = @($discs | Where-Object { $_.status -eq 'owned' })
         $indexed = @($discs | Where-Object { $_.indexed })
+        $indexedCount = $indexed.Count
         $fileCount = 0
         foreach ($disc in $discs) { $fileCount += @($disc.files).Count }
         $summaryLines += "Discs in catalog: $($discs.Count) (owned $($owned.Count))"
@@ -145,6 +168,13 @@ $summaryLines += 'Nothing was deleted. Upload scan-output.json and scan-summary.
 $summaryLines | Set-Content -LiteralPath $scanSummary -Encoding ASCII
 $summaryLines | ForEach-Object { Write-Host $_ }
 
+if ($indexedCount -eq 0) {
+    Write-Host 'ERROR: scan indexed zero discs. That is a failure, not a clean scan.'
+    Write-Host "Checked $ExtractedDir; expected disc folders containing .iso or .bin/.cue files,"
+    Write-Host 'for example extracted\PC Gamer\PC Gamer July 1995\PC_GAMER.ISO.'
+    Write-Host 'Include scan.log and scan-summary.txt with the upload so the layout can be checked.'
+    exit 2
+}
 if ($scanExit -ne 0 -or $discErrors -gt 0) {
     Write-Host 'Scan completed with errors; include scan.log with the upload.'
     exit 2

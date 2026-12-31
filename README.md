@@ -96,13 +96,13 @@ result.
 
 ## Proof
 
-Numbers from the gate run that produced v0.4.0, not aspirations:
+Numbers from the gate run that produced v0.4.1, not aspirations:
 
-- Python: Ruff lint and format check clean, 56 pytest tests passing,
+- Python: Ruff lint and format check clean, 61 pytest tests passing,
   including synthetic ISO 9660 and raw BIN fixtures built in-test (no
   binary fixtures, no real disc images in the repo),
   merge-preservation, duplicate-hash, and schema validation tests.
-- Web: TypeScript strict typecheck clean, 29 Vitest tests passing
+- Web: TypeScript strict typecheck clean, 32 Vitest tests passing
   (search, filter, sort, stats, timeline, theme logic, external-link,
   app-shell, screenshot-manifest, and favicon guards), Vite production build
   with content-hashed JS and CSS assets. The app shell (frozen header
@@ -158,10 +158,30 @@ Demo, extra, and patch lists are cataloged for two discs only,
 November 1996 (issue 2.10) and April 2001 (issue 7.1), transcribed
 from the Internet Archive collection page,
 https://archive.org/details/pc-gamer-demo-disc-collection
-Every disc links to that collection because individual item URLs
-were not verified. For the other discs an empty contents list means
-not cataloged yet, and the UI says so instead of implying an empty
-disc.
+For the other discs an empty contents list means not cataloged yet,
+and the UI says so instead of implying an empty disc.
+
+## Internet Archive comparison (2026-12-31)
+
+Every owned image was compared against public archive.org item
+metadata by exact size and CRC32. Candidates were pooled from the
+`pcgamer-cdroms` collection (767 items), the cleaner US
+`pcgamer-coverdisc-YYYY-MM` series (mostly in `cdromimages`), and
+`PCGamer-demo-disc-US-collection`, plus targeted searches; pooling
+matters, because any one source alone reports false gaps. Result
+across the 42 images: 29 exact matches (bit-identical to a file
+already there, which validates those rips), 13 same disc in a
+different rip, and 0 not found. Both second discs are exact. Eleven
+of the different rips differ only in CRC32 at identical size, which
+proves the rips differ, not that either is better; the two size
+differences (May 1996, October 1998 disc 1) favor the archive.org
+copy. All 5 missing discs are available there, and each disc page
+deep-links to its specific item. Contribution verdict: nothing in
+this stash needs uploading. The useful contribution would be disc
+and sleeve scans, which existing items most often lack, or alternate
+rips paired with dump logs. Archive.org is public and takedown-able,
+so it is a preservation record, not the backup; the per-disc
+archives in private storage remain the backup.
 
 ## Run the indexer
 
@@ -172,12 +192,12 @@ py -m pip install -e ".[dev]"
 ```
 
 ```powershell
-disc-catalog scan "F:\xfer\pc-gamer-work\extracted\PC Gamer" --metadata data\discs.json --out public\catalog.json
+disc-catalog scan "F:\xfer\pc-gamer-work\extracted" --metadata data\discs.json --out public\catalog.json
 ```
 
-The scan prints each disc folder and image as it hashes and parses it. Loose ISO or BIN images in the scanned folder work too. Each image file gets CRC32 (the archive.org comparison key), MD5 and SHA1 (carried because DAT files use them), and SHA-256 (the integrity record) in one streaming pass, plus cue track layout and sector/padding accounting. A malformed cue or unparseable tree is recorded per disc in `scan_errors` and never aborts the run.
+The scan descends through wrapper folders to find disc folders (the extracted archive nests them at `extracted\PC Gamer\PC Gamer July 1995\...`), searching up to three levels below the given folder without double-counting nested images. Loose ISO or BIN images work too. If no disc folders or images are found, the scan fails with a nonzero exit naming the path checked and the expected layout, and writes no catalog: an empty scan never reads as success. The scan prints each disc folder and image as it hashes and parses it. Each image file gets CRC32 (the archive.org comparison key), MD5 and SHA1 (carried because DAT files use them), and SHA-256 (the integrity record) in one streaming pass, plus cue track layout and sector/padding accounting. A malformed cue or unparseable tree is recorded per disc in `scan_errors` and never aborts the run.
 
-One-command Windows scan of the extracted stash, no install step (the script finds Python, verifies the repo, and writes `scan-output.json`, `scan.log`, and `scan-summary.txt` to the review folder; exit 0 clean, 1 setup error, 2 per-disc errors):
+One-command Windows scan of the extracted stash, no install step (the script finds Python, verifies the repo, and writes `scan-output.json`, `scan.log`, and `scan-summary.txt` to the review folder; exit 0 clean, 1 setup error or no disc images found, 2 per-disc errors or zero discs indexed):
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File 'F:\xfer\scan-pc-gamer.ps1'
@@ -258,7 +278,7 @@ and `warnings`. Each disc:
 | `image_files` | Exact image inventory: `filename`, `size_bytes`, `crc32`, `sha256`, `md5`, `sha1`, `modified`, `accounting` (image bytes, file bytes on disc, padding, sector count and size; hashes beyond CRC32 arrive with a scan) |
 | `archive_file` | Per-disc backup archive filename, matching the recompress script naming |
 | `track_layout` | Cue sheet layout per cue file: track count, data/audio split, pregaps, index frames; null until scanned |
-| `archive_org_status` | Internet Archive comparison result: `unknown`, `exact-match`, `different-rip`, or `not-found`, with identifier, URL, and checked date; unknown until the CRC comparison is folded in |
+| `archive_org_status` | Internet Archive comparison result per disc and per image: `exact-match`, `different-rip`, `mixed` (two-image folders), `available` (missing discs), `not-found`, or `unknown`, with identifier, deep-link URL (validated against the identifier), their filename, size, and CRC32, an honest note, and checked date |
 | `scan_errors` | Per-disc scan problems (malformed cue, unparseable tree), recorded instead of aborting the scan |
 | `archive` | Per-disc backup archive record: `archive_bytes`, `ratio_pct`, `sha256`, `test_result` |
 | `sha256`, `size_bytes`, `volume_label` | Exact size from the listing or a scan; hash and label from the indexer |

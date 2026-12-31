@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.4.0",
+  "generator_version": "0.4.1",
   "disc": {
     "id": "pcg-1997-12",
     "title": "PC Gamer December 1997",
@@ -62,11 +62,37 @@
     "files_indexed": null
   },
   "archive_org_status": {
-    "status": "unknown",
-    "identifier": null,
-    "url": null,
-    "checked": null
+    "status": "mixed",
+    "identifier": "PC_Gamer_Disc_3.9_December_1997_Disc_1",
+    "url": "https://archive.org/details/PC_Gamer_Disc_3.9_December_1997_Disc_1",
+    "checked": "2026-12-31",
+    "note": null,
+    "their_filename": null,
+    "their_size_bytes": null,
+    "their_crc32": null,
+    "images": [
+      {
+        "filename": "PCG3_9_1.BIN",
+        "status": "different-rip",
+        "identifier": "PC_Gamer_Disc_3.9_December_1997_Disc_1",
+        "url": "https://archive.org/details/PC_Gamer_Disc_3.9_December_1997_Disc_1",
+        "their_filename": "PC Gamer Disc 3.9 (December 1997) (Disc 1).BIN",
+        "their_size_bytes": 744946608,
+        "their_crc32": "37824947",
+        "note": "Same size, different CRC32. That proves the rips differ, not that either one is better."
+      },
+      {
+        "filename": "RBSII1.BIN",
+        "status": "exact-match",
+        "identifier": "pcgamer-coverdisc-1997-12",
+        "url": "https://archive.org/details/pcgamer-coverdisc-1997-12",
+        "their_filename": "1997-12_Disc_3.9_No._2.bin",
+        "their_size_bytes": 769626144,
+        "their_crc32": "40607229",
+        "note": null
+      }
+    ]
   },
-  "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+  "archive_url": "https://archive.org/details/PC_Gamer_Disc_3.9_December_1997_Disc_1",
   "scan_errors": []
 }

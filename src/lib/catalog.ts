@@ -38,13 +38,35 @@ export interface TrackLayout {
   audio_tracks: number;
 }
 
-export type ArchiveOrgStatusKind = "unknown" | "exact-match" | "different-rip" | "not-found";
+export type ArchiveOrgStatusKind =
+  | "unknown"
+  | "exact-match"
+  | "different-rip"
+  | "mixed"
+  | "available"
+  | "not-found";
+
+export interface ArchiveOrgImageStatus {
+  filename: string;
+  status: "exact-match" | "different-rip" | "not-found";
+  identifier: string | null;
+  url: string | null;
+  their_filename: string | null;
+  their_size_bytes: number | null;
+  their_crc32: string | null;
+  note: string | null;
+}
 
 export interface ArchiveOrgStatus {
   status: ArchiveOrgStatusKind;
   identifier: string | null;
   url: string | null;
   checked: string | null;
+  note?: string | null;
+  their_filename?: string | null;
+  their_size_bytes?: number | null;
+  their_crc32?: string | null;
+  images?: ArchiveOrgImageStatus[];
 }
 
 export type DiscStatus = "owned" | "missing";
@@ -241,6 +263,8 @@ export interface CatalogStats {
   archiveTotalBytes: number | null;
   isoDiscs: number;
   binCueDiscs: number;
+  archiveOrgExactImages: number;
+  archiveOrgComparedImages: number;
   years: YearCount[];
 }
 
@@ -288,6 +312,18 @@ export function catalogStats(discs: Disc[]): CatalogStats {
       : null,
     isoDiscs: discs.filter((disc) => disc.format === "iso").length,
     binCueDiscs: discs.filter((disc) => disc.format === "bin-cue").length,
+    archiveOrgExactImages: discs.reduce(
+      (sum, disc) =>
+        sum +
+        (disc.archive_org_status?.images ?? []).filter(
+          (image) => image.status === "exact-match",
+        ).length,
+      0,
+    ),
+    archiveOrgComparedImages: discs.reduce(
+      (sum, disc) => sum + (disc.archive_org_status?.images ?? []).length,
+      0,
+    ),
     years: [...yearCounts.values()].sort((a, b) => a.year.localeCompare(b.year)),
   };
 }
@@ -398,11 +434,31 @@ export function archiveOrgStatusLabel(disc: Disc): string | null {
   const status = disc.archive_org_status?.status;
   switch (status) {
     case "exact-match":
-      return "Exact CRC match on the Internet Archive";
+      return "Exact match on the Internet Archive";
     case "different-rip":
-      return "On the Internet Archive as a different rip";
+      return "Same disc there, different rip";
+    case "mixed":
+      return "One image exact there, one a different rip";
+    case "available":
+      return "Available on the Internet Archive";
     case "not-found":
       return "Not found on the Internet Archive";
+    default:
+      return null;
+  }
+}
+
+/** Short card indicator, or null when there is nothing honest to show. */
+export function archiveOrgCardBadge(disc: Disc): string | null {
+  switch (disc.archive_org_status?.status) {
+    case "exact-match":
+      return "IA exact";
+    case "different-rip":
+      return "IA diff. rip";
+    case "mixed":
+      return "IA mixed";
+    case "available":
+      return "IA available";
     default:
       return null;
   }

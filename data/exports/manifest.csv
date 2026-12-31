@@ -1,46 +1,46 @@
 id,title,date,status,format,issue_code,size_bytes,image_files,archive_file,archive_bytes,archive_ratio_pct,archive_sha256,archive_test_result,archive_org_status
-pcg-1995-07,PC Gamer July 1995,1995-07,owned,iso,,478828544,1,PC Gamer July 1995.7z,243339924,50.8,482e3ea9459dadc03bb00f0f2e591604d0007a0f99ae6ab9fc9a89ece8946dae,pass,unknown
-pcg-1995-10,PC Gamer October 1995,1995-10,owned,iso,,452126720,1,PC Gamer Oct 1995.7z,251151271,55.5,fa51b8d3baa593e3bed64a418f013ffb674926066d0816cfdda3413010718f87,pass,unknown
-pcg-1995-11,PC Gamer November 1995,1995-11,owned,iso,,284104704,1,PC Gamer Nov 1995.7z,183560500,64.6,7f822b71d887554b3929c0f9fc164a859223fed2b834e8870aa547f8d8d87835,pass,unknown
-pcg-1995-12,PC Gamer December 1995,1995-12,owned,iso,,477865984,1,PC Gamer Dec 1995.7z,271360682,56.8,e35d490ec2ba6df4ad978ab49eb9b55c32cf5d3ae679c9bf5f736801f76c6f18,pass,unknown
-pcg-1996-01,PC Gamer January 1996,1996-01,owned,iso,,641359872,1,PC Gamer January 1996.7z,367640398,57.3,678ea2db83f52235b7e79e0fdd5c892ef66e914766b29c053807fa5a1f437d81,pass,unknown
-pcg-1996-05,PC Gamer May 1996,1996-05,owned,bin-cue,,770235509,2,PC Gamer May 1996.7z,470576688,61.1,6f31172e404220c56d8e48cf96918b1616849b6ab2547c45c0e5b371500fcce2,pass,unknown
-pcg-1996-06,PC Gamer June 1996,1996-06,owned,iso,,534200320,1,PC Gamer June 1996.7z,306858389,57.4,f020ab5f3bb41747881e789e8e50f9b1ee3b134f978f3bac74d9688111049aaa,pass,unknown
-pcg-1996-08,PC Gamer August 1996,1996-08,owned,iso,,546240512,1,PC Gamer August 1996.7z,373300994,68.3,fadb37c6171c25c232fddee705c57260798f57362d773f7913bae37c5cdd360d,pass,unknown
-pcg-1996-10,PC Gamer October 1996,1996-10,owned,iso,,621848576,1,PC Gamer Oct 1996.7z,365965624,58.9,ac28d1b361ebb7ac9cfbecd0018b7f1819242164c1908ea8a0ac48d43e3ac257,pass,unknown
-pcg-1996-11,PC Gamer November 1996,1996-11,owned,iso,,667828224,1,PC Gamer Nov 1996.7z,367651793,55.1,fe4a25c890967d651cc87c24ab023526f3d5d3c1f46acd9db489d78f31305e10,pass,unknown
-pcg-1996-12,PC Gamer December 1996,1996-12,owned,iso,,669040640,1,PC Gamer Dec 1996.7z,419364926,62.7,ea4397de13dddf24edd255c9055bbb142189d6b4a2e70691cc4dfb5219138f75,pass,unknown
-pcg-1997-02,PC Gamer February 1997,1997-02,owned,iso,,636827648,1,PC Gamer Feb 1997.7z,332897606,52.3,0d3ac5c2812fc6b5697d2b4b65203c86dd0d8aafa3dcd8df88170487fe554ae7,pass,unknown
-pcg-1997-04,PC Gamer April 1997,1997-04,owned,iso,,678735872,1,PC Gamer April 1997.7z,371507096,54.7,93133af7c98cb7bf9bc4403b165c63d8a507daf5f5b161fe71430de2854ae7cb,pass,unknown
-pcg-1997-06,PC Gamer June 1997,1997-06,owned,iso,,582574080,1,PC Gamer June 1997.7z,339840677,58.3,65b33d3829e273966eccc5c8f122c8df2d53e161d0143e9793c33b22cf694cbe,pass,unknown
-pcg-1997-07,PC Gamer July 1997,1997-07,owned,iso,,626614272,1,PC Gamer July 1997.7z,386738511,61.7,fe84d0cfd3ca0e5e830127ad59ee4b651b796e7459b2d623b90a7c999c616085,pass,unknown
-pcg-1997-08,PC Gamer August 1997,1997-08,owned,iso,,648634368,1,PC Gamer Aug 1997.7z,392297361,60.5,26ef5c9d6065164ba5b95400a8ba6e3ae5b8500e7fe64393f730d0ff8045f460,pass,unknown
-pcg-1997-09,PC Gamer September 1997,1997-09,owned,iso,,557408256,1,PC Gamer Sept 1997.7z,374641589,67.2,8baff8bd675cec1e0682b954a51d61fb7f265fbbb3e6d2c8e3094c9e04aefafc,pass,unknown
-pcg-1997-11,PC Gamer November 1997,1997-11,owned,bin-cue,PCGAMER3_8,770886892,2,PC Gamer Nov 1997.7z,518810282,67.3,1509d0b7fb73d53e96c2835e07e5e7f395b21b88025547efd3ac3f6f0f4d2e64,pass,unknown
-pcg-1997-12,PC Gamer December 1997,1997-12,owned,bin-cue,PCG3_9_1,1514572898,4,PC Gamer Dec 1997.7z,1062887843,70.2,3ebb3fd2403c635b74752fa03b29dbb8915c9589169f617e0b3a4a3d7bf5a06d,pass,unknown
-pcg-1998-01,PC Gamer January 1998,1998-01,missing,,,,0,,,,,,unknown
-pcg-1998-03,PC Gamer March 1998,1998-03,owned,iso,PCGAMER3_12,664983552,1,PC Gamer Mar 1998.7z,514926003,77.4,8e5a8a98d1e8f282888eb806655b860e72611266c3d1f6c477b0392e812c4290,pass,unknown
-pcg-1998-05,PC Gamer May 1998,1998-05,owned,bin-cue,PCGAMER3_14,783138651,2,PC Gamer May 1998.7z,645639181,82.4,efaee22d5260ea70b5a77f28a4b3d34e3bc417dab2a814fba66e167b387a3337,pass,unknown
-pcg-1998-06,PC Gamer June 1998,1998-06,owned,iso,PCGAMER3_15,654618624,1,PC Gamer June 1998.7z,506576600,77.4,813d5dd1250d88f177b8ffe13d627e9c0ef0e27790a62b476640a52b584ab4c8,pass,unknown
-pcg-1998-07,PC Gamer July 1998,1998-07,owned,iso,PCGAMER4_1A,629760000,1,PC Gamer July 1998.7z,468521057,74.4,daebc4ecb884f38a7603812317acb460c56fd6e443a56a3ab79903c907d520f7,pass,unknown
-pcg-1998-10,PC Gamer October 1998,1998-10,owned,iso,PCGAMER4_4,1123946496,2,PC Gamer Oct 1998.7z,941581953,83.8,1b4d98de37deece02484895672ca049888b0df6c7c48920f094eb2760b8cd164,pass,unknown
-pcg-1998-11,PC Gamer November 1998,1998-11,owned,bin-cue,PCGAMER4_5,686141980,2,PC Gamer Nov 1998.7z,537447843,78.3,23a1f0ce614b573ea86046f8cee354f7049073b80b25021da513efcf202768d3,pass,unknown
-pcg-1999-01,PC Gamer January 1999,1999-01,owned,bin-cue,PCG4_7,782352888,2,PC Gamer Jan 1999.7z,602411942,77.0,8942338087ee8c08426437d55cca3e2f9e76d03fa3a32513cb91252394c9fb26,pass,unknown
-pcg-1999-02,PC Gamer February 1999,1999-02,owned,bin-cue,PCG4_8,782990280,2,PC Gamer Feb 1999.7z,675436456,86.3,fc68a12431c9de3cb37d9cc386de6dfbb15a52d154ef6d595099559dcfab7c00,pass,unknown
-pcg-1999-03,PC Gamer March 1999,1999-03,missing,,,,0,,,,,,unknown
-pcg-1999-05,PC Gamer May 1999,1999-05,owned,bin-cue,PCG4_11,758458921,2,PC Gamer May 1999.7z,705293989,93.0,b57abaaf70ba081ba14b17744fa2c178869977d5c4ccec8688b57f90e9e42ab6,pass,unknown
-pcg-1999-06,PC Gamer June 1999,1999-06,owned,bin-cue,PCG4_12,750998377,2,PC Gamer June 1999.7z,649227716,86.4,575aea5f2b60567f82ccc7cb595c038c1091afa40145e4d344fe225e2d2d17df,pass,unknown
-pcg-1999-07,PC Gamer July 1999,1999-07,owned,bin-cue,PCG4_13,763880281,2,PC Gamer July 1999.7z,708071470,92.7,d57a0623f0971aab9bca354c9e67d678ceee19b36c66c5e5336130ffaed94d6d,pass,unknown
-pcg-1999-10,PC Gamer October 1999,1999-10,owned,bin-cue,PCG5_1,768078600,2,PC Gamer Oct 1999.7z,689630119,89.8,627a2a8974c293aa1892a61fde4eba09a7dda00a6f68662faded6116bc559c98,pass,unknown
-pcg-1999-11,PC Gamer November 1999,1999-11,owned,bin-cue,PCG5_2,748498200,2,PC Gamer Nov 1999.7z,686225538,91.7,7706c4651892daf50d185a89f461cffc3801e48de2f85a3a27160c34d07f261c,pass,unknown
-pcg-1999-12,PC Gamer December 1999,1999-12,owned,bin-cue,PCG5_3,712049256,2,PC Gamer Dec 1999.7z,614459029,86.3,3f79698f678fe01fd0277c5b1bcf56e6424bebedc529d0fc5ade553180c2bb8d,pass,unknown
-pcg-2000-03,PC Gamer March 2000,2000-03,owned,bin-cue,PCG5_6,662930088,2,PC Gamer March 2000.7z,621683788,93.8,06ec3eae1e8735b1e3b8b21569bb880524d13d07f667aa9003d9889188749be4,pass,unknown
-pcg-2000-04,PC Gamer April 2000,2000-04,owned,bin-cue,PCG5_7,742808712,2,PC Gamer April 2000.7z,691718973,93.1,08960b6209c72990000de87ea3b7e7863808a2822dee4b41c49e76d976c5636e,pass,unknown
-pcg-2000-06,PC Gamer June 2000,2000-06,missing,,,,0,,,,,,unknown
-pcg-2000-08,PC Gamer August 2000,2000-08,owned,bin-cue,PCG5_11,774297289,2,PC Gamer Aug 2000.7z,730367735,94.3,8fed6f664e171be4c86556ab9fd7740cbfa3589eb2bfdd13d13f1ba5b6a79e96,pass,unknown
-pcg-2000-09,PC Gamer September 2000,2000-09,owned,bin-cue,PCG5_12,784074553,2,PC Gamer Sept 2000.7z,733398473,93.5,0d54102302b05dfdaa4f49cd11cf1136bfb6ad8250d7970b5c2a56b92d1abab1,pass,unknown
-pcg-2001-01,PC Gamer January 2001,2001-01,missing,,,,0,,,,,,unknown
-pcg-2001-02,PC Gamer February 2001,2001-02,owned,bin-cue,PCG6_4,782524584,2,PC Gamer Feb 2001.7z,725805113,92.8,5495451b66f7aa45e6acd9a4020a089b3c69e04d174302afd407dc12a6fdbc4d,pass,unknown
-pcg-2001-03,PC Gamer March 2001,2001-03,owned,bin-cue,,776068344,2,PC Gamer March 2001.7z,739589697,95.3,8863511e4e2483fdc23f828906ec4b16724ddbcd12fb1449bd1c8d6fa8d6695e,pass,unknown
-pcg-2001-04,PC Gamer April 2001,2001-04,owned,bin-cue,PCG7_1,780487752,2,PC Gamer April 2001.7z,757687322,97.1,bfc5322c9da2f5fb752cf34f8d9becf73d95f5978b5eec5cfd30587dcccca982,pass,unknown
-pcg-2005-02,PC Gamer February 2005,2005-02,missing,,,,0,,,,,,unknown
+pcg-1995-07,PC Gamer July 1995,1995-07,owned,iso,,478828544,1,PC Gamer July 1995.7z,243339924,50.8,482e3ea9459dadc03bb00f0f2e591604d0007a0f99ae6ab9fc9a89ece8946dae,pass,exact-match
+pcg-1995-10,PC Gamer October 1995,1995-10,owned,iso,,452126720,1,PC Gamer Oct 1995.7z,251151271,55.5,fa51b8d3baa593e3bed64a418f013ffb674926066d0816cfdda3413010718f87,pass,exact-match
+pcg-1995-11,PC Gamer November 1995,1995-11,owned,iso,,284104704,1,PC Gamer Nov 1995.7z,183560500,64.6,7f822b71d887554b3929c0f9fc164a859223fed2b834e8870aa547f8d8d87835,pass,exact-match
+pcg-1995-12,PC Gamer December 1995,1995-12,owned,iso,,477865984,1,PC Gamer Dec 1995.7z,271360682,56.8,e35d490ec2ba6df4ad978ab49eb9b55c32cf5d3ae679c9bf5f736801f76c6f18,pass,exact-match
+pcg-1996-01,PC Gamer January 1996,1996-01,owned,iso,,641359872,1,PC Gamer January 1996.7z,367640398,57.3,678ea2db83f52235b7e79e0fdd5c892ef66e914766b29c053807fa5a1f437d81,pass,exact-match
+pcg-1996-05,PC Gamer May 1996,1996-05,owned,bin-cue,,770235509,2,PC Gamer May 1996.7z,470576688,61.1,6f31172e404220c56d8e48cf96918b1616849b6ab2547c45c0e5b371500fcce2,pass,different-rip
+pcg-1996-06,PC Gamer June 1996,1996-06,owned,iso,,534200320,1,PC Gamer June 1996.7z,306858389,57.4,f020ab5f3bb41747881e789e8e50f9b1ee3b134f978f3bac74d9688111049aaa,pass,exact-match
+pcg-1996-08,PC Gamer August 1996,1996-08,owned,iso,,546240512,1,PC Gamer August 1996.7z,373300994,68.3,fadb37c6171c25c232fddee705c57260798f57362d773f7913bae37c5cdd360d,pass,exact-match
+pcg-1996-10,PC Gamer October 1996,1996-10,owned,iso,,621848576,1,PC Gamer Oct 1996.7z,365965624,58.9,ac28d1b361ebb7ac9cfbecd0018b7f1819242164c1908ea8a0ac48d43e3ac257,pass,exact-match
+pcg-1996-11,PC Gamer November 1996,1996-11,owned,iso,,667828224,1,PC Gamer Nov 1996.7z,367651793,55.1,fe4a25c890967d651cc87c24ab023526f3d5d3c1f46acd9db489d78f31305e10,pass,exact-match
+pcg-1996-12,PC Gamer December 1996,1996-12,owned,iso,,669040640,1,PC Gamer Dec 1996.7z,419364926,62.7,ea4397de13dddf24edd255c9055bbb142189d6b4a2e70691cc4dfb5219138f75,pass,exact-match
+pcg-1997-02,PC Gamer February 1997,1997-02,owned,iso,,636827648,1,PC Gamer Feb 1997.7z,332897606,52.3,0d3ac5c2812fc6b5697d2b4b65203c86dd0d8aafa3dcd8df88170487fe554ae7,pass,exact-match
+pcg-1997-04,PC Gamer April 1997,1997-04,owned,iso,,678735872,1,PC Gamer April 1997.7z,371507096,54.7,93133af7c98cb7bf9bc4403b165c63d8a507daf5f5b161fe71430de2854ae7cb,pass,exact-match
+pcg-1997-06,PC Gamer June 1997,1997-06,owned,iso,,582574080,1,PC Gamer June 1997.7z,339840677,58.3,65b33d3829e273966eccc5c8f122c8df2d53e161d0143e9793c33b22cf694cbe,pass,exact-match
+pcg-1997-07,PC Gamer July 1997,1997-07,owned,iso,,626614272,1,PC Gamer July 1997.7z,386738511,61.7,fe84d0cfd3ca0e5e830127ad59ee4b651b796e7459b2d623b90a7c999c616085,pass,exact-match
+pcg-1997-08,PC Gamer August 1997,1997-08,owned,iso,,648634368,1,PC Gamer Aug 1997.7z,392297361,60.5,26ef5c9d6065164ba5b95400a8ba6e3ae5b8500e7fe64393f730d0ff8045f460,pass,exact-match
+pcg-1997-09,PC Gamer September 1997,1997-09,owned,iso,,557408256,1,PC Gamer Sept 1997.7z,374641589,67.2,8baff8bd675cec1e0682b954a51d61fb7f265fbbb3e6d2c8e3094c9e04aefafc,pass,exact-match
+pcg-1997-11,PC Gamer November 1997,1997-11,owned,bin-cue,PCGAMER3_8,770886892,2,PC Gamer Nov 1997.7z,518810282,67.3,1509d0b7fb73d53e96c2835e07e5e7f395b21b88025547efd3ac3f6f0f4d2e64,pass,different-rip
+pcg-1997-12,PC Gamer December 1997,1997-12,owned,bin-cue,PCG3_9_1,1514572898,4,PC Gamer Dec 1997.7z,1062887843,70.2,3ebb3fd2403c635b74752fa03b29dbb8915c9589169f617e0b3a4a3d7bf5a06d,pass,mixed
+pcg-1998-01,PC Gamer January 1998,1998-01,missing,,,,0,,,,,,available
+pcg-1998-03,PC Gamer March 1998,1998-03,owned,iso,PCGAMER3_12,664983552,1,PC Gamer Mar 1998.7z,514926003,77.4,8e5a8a98d1e8f282888eb806655b860e72611266c3d1f6c477b0392e812c4290,pass,exact-match
+pcg-1998-05,PC Gamer May 1998,1998-05,owned,bin-cue,PCGAMER3_14,783138651,2,PC Gamer May 1998.7z,645639181,82.4,efaee22d5260ea70b5a77f28a4b3d34e3bc417dab2a814fba66e167b387a3337,pass,exact-match
+pcg-1998-06,PC Gamer June 1998,1998-06,owned,iso,PCGAMER3_15,654618624,1,PC Gamer June 1998.7z,506576600,77.4,813d5dd1250d88f177b8ffe13d627e9c0ef0e27790a62b476640a52b584ab4c8,pass,exact-match
+pcg-1998-07,PC Gamer July 1998,1998-07,owned,iso,PCGAMER4_1A,629760000,1,PC Gamer July 1998.7z,468521057,74.4,daebc4ecb884f38a7603812317acb460c56fd6e443a56a3ab79903c907d520f7,pass,exact-match
+pcg-1998-10,PC Gamer October 1998,1998-10,owned,iso,PCGAMER4_4,1123946496,2,PC Gamer Oct 1998.7z,941581953,83.8,1b4d98de37deece02484895672ca049888b0df6c7c48920f094eb2760b8cd164,pass,mixed
+pcg-1998-11,PC Gamer November 1998,1998-11,owned,bin-cue,PCGAMER4_5,686141980,2,PC Gamer Nov 1998.7z,537447843,78.3,23a1f0ce614b573ea86046f8cee354f7049073b80b25021da513efcf202768d3,pass,different-rip
+pcg-1999-01,PC Gamer January 1999,1999-01,owned,bin-cue,PCG4_7,782352888,2,PC Gamer Jan 1999.7z,602411942,77.0,8942338087ee8c08426437d55cca3e2f9e76d03fa3a32513cb91252394c9fb26,pass,different-rip
+pcg-1999-02,PC Gamer February 1999,1999-02,owned,bin-cue,PCG4_8,782990280,2,PC Gamer Feb 1999.7z,675436456,86.3,fc68a12431c9de3cb37d9cc386de6dfbb15a52d154ef6d595099559dcfab7c00,pass,exact-match
+pcg-1999-03,PC Gamer March 1999,1999-03,missing,,,,0,,,,,,available
+pcg-1999-05,PC Gamer May 1999,1999-05,owned,bin-cue,PCG4_11,758458921,2,PC Gamer May 1999.7z,705293989,93.0,b57abaaf70ba081ba14b17744fa2c178869977d5c4ccec8688b57f90e9e42ab6,pass,different-rip
+pcg-1999-06,PC Gamer June 1999,1999-06,owned,bin-cue,PCG4_12,750998377,2,PC Gamer June 1999.7z,649227716,86.4,575aea5f2b60567f82ccc7cb595c038c1091afa40145e4d344fe225e2d2d17df,pass,different-rip
+pcg-1999-07,PC Gamer July 1999,1999-07,owned,bin-cue,PCG4_13,763880281,2,PC Gamer July 1999.7z,708071470,92.7,d57a0623f0971aab9bca354c9e67d678ceee19b36c66c5e5336130ffaed94d6d,pass,exact-match
+pcg-1999-10,PC Gamer October 1999,1999-10,owned,bin-cue,PCG5_1,768078600,2,PC Gamer Oct 1999.7z,689630119,89.8,627a2a8974c293aa1892a61fde4eba09a7dda00a6f68662faded6116bc559c98,pass,exact-match
+pcg-1999-11,PC Gamer November 1999,1999-11,owned,bin-cue,PCG5_2,748498200,2,PC Gamer Nov 1999.7z,686225538,91.7,7706c4651892daf50d185a89f461cffc3801e48de2f85a3a27160c34d07f261c,pass,different-rip
+pcg-1999-12,PC Gamer December 1999,1999-12,owned,bin-cue,PCG5_3,712049256,2,PC Gamer Dec 1999.7z,614459029,86.3,3f79698f678fe01fd0277c5b1bcf56e6424bebedc529d0fc5ade553180c2bb8d,pass,different-rip
+pcg-2000-03,PC Gamer March 2000,2000-03,owned,bin-cue,PCG5_6,662930088,2,PC Gamer March 2000.7z,621683788,93.8,06ec3eae1e8735b1e3b8b21569bb880524d13d07f667aa9003d9889188749be4,pass,exact-match
+pcg-2000-04,PC Gamer April 2000,2000-04,owned,bin-cue,PCG5_7,742808712,2,PC Gamer April 2000.7z,691718973,93.1,08960b6209c72990000de87ea3b7e7863808a2822dee4b41c49e76d976c5636e,pass,exact-match
+pcg-2000-06,PC Gamer June 2000,2000-06,missing,,,,0,,,,,,available
+pcg-2000-08,PC Gamer August 2000,2000-08,owned,bin-cue,PCG5_11,774297289,2,PC Gamer Aug 2000.7z,730367735,94.3,8fed6f664e171be4c86556ab9fd7740cbfa3589eb2bfdd13d13f1ba5b6a79e96,pass,different-rip
+pcg-2000-09,PC Gamer September 2000,2000-09,owned,bin-cue,PCG5_12,784074553,2,PC Gamer Sept 2000.7z,733398473,93.5,0d54102302b05dfdaa4f49cd11cf1136bfb6ad8250d7970b5c2a56b92d1abab1,pass,different-rip
+pcg-2001-01,PC Gamer January 2001,2001-01,missing,,,,0,,,,,,available
+pcg-2001-02,PC Gamer February 2001,2001-02,owned,bin-cue,PCG6_4,782524584,2,PC Gamer Feb 2001.7z,725805113,92.8,5495451b66f7aa45e6acd9a4020a089b3c69e04d174302afd407dc12a6fdbc4d,pass,exact-match
+pcg-2001-03,PC Gamer March 2001,2001-03,owned,bin-cue,,776068344,2,PC Gamer March 2001.7z,739589697,95.3,8863511e4e2483fdc23f828906ec4b16724ddbcd12fb1449bd1c8d6fa8d6695e,pass,different-rip
+pcg-2001-04,PC Gamer April 2001,2001-04,owned,bin-cue,PCG7_1,780487752,2,PC Gamer April 2001.7z,757687322,97.1,bfc5322c9da2f5fb752cf34f8d9becf73d95f5978b5eec5cfd30587dcccca982,pass,exact-match
+pcg-2005-02,PC Gamer February 2005,2005-02,missing,,,,0,,,,,,available

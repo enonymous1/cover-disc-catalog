@@ -126,3 +126,31 @@ def test_scan_script_is_ascii_and_documented() -> None:
     assert text.count("{") == text.count("}")
     assert text.count("(") == text.count(")")
     assert "F:\\xfer\\pc-gamer-work\\extracted" in text
+
+
+def test_archive_org_status_counts_and_deep_links() -> None:
+    import json
+    from collections import Counter
+
+    catalog = json.loads((ROOT / "public" / "catalog.json").read_text(encoding="utf-8"))
+    discs = catalog["discs"]
+    image_statuses = Counter(
+        image["status"] for disc in discs for image in disc["archive_org_status"]["images"]
+    )
+    assert image_statuses == {"exact-match": 29, "different-rip": 13}
+    for disc in discs:
+        status = disc["archive_org_status"]
+        assert status["checked"] == "2026-12-31"
+        assert status["identifier"]
+        assert status["url"] == f"https://archive.org/details/{status['identifier']}"
+        assert disc["archive_url"] == status["url"]
+        if disc["status"] == "owned":
+            assert status["images"], disc["id"]
+            for image in status["images"]:
+                assert image["url"] == f"https://archive.org/details/{image['identifier']}"
+                assert image["their_filename"] and image["their_crc32"]
+        else:
+            assert status["status"] == "available"
+            assert status["their_filename"] and status["their_crc32"]
+    mixed = {disc["id"] for disc in discs if disc["archive_org_status"]["status"] == "mixed"}
+    assert mixed == {"pcg-1997-12", "pcg-1998-10"}

@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.4.0",
+  "generator_version": "0.4.1",
   "disc": {
     "id": "pcg-1996-05",
     "title": "PC Gamer May 1996",
@@ -48,11 +48,27 @@
     "files_indexed": null
   },
   "archive_org_status": {
-    "status": "unknown",
-    "identifier": null,
-    "url": null,
-    "checked": null
+    "status": "different-rip",
+    "identifier": "pcgamer-coverdisc-1996-05",
+    "url": "https://archive.org/details/pcgamer-coverdisc-1996-05",
+    "checked": "2026-12-31",
+    "note": "Their BIN is 352,800 bytes (150 raw sectors) larger with a 518-byte cue against a 197-byte cue here. On the available evidence their copy looks more complete.",
+    "their_filename": "1996-05_-_Disc_2.4.bin",
+    "their_size_bytes": 770588112,
+    "their_crc32": "13CFABC9",
+    "images": [
+      {
+        "filename": "Image.bin",
+        "status": "different-rip",
+        "identifier": "pcgamer-coverdisc-1996-05",
+        "url": "https://archive.org/details/pcgamer-coverdisc-1996-05",
+        "their_filename": "1996-05_-_Disc_2.4.bin",
+        "their_size_bytes": 770588112,
+        "their_crc32": "13CFABC9",
+        "note": "Their BIN is 352,800 bytes (150 raw sectors) larger with a 518-byte cue against a 197-byte cue here. On the available evidence their copy looks more complete."
+      }
+    ]
   },
-  "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+  "archive_url": "https://archive.org/details/pcgamer-coverdisc-1996-05",
   "scan_errors": []
 }

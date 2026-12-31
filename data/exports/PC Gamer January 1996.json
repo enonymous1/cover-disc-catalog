@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.4.0",
+  "generator_version": "0.4.1",
   "disc": {
     "id": "pcg-1996-01",
     "title": "PC Gamer January 1996",
@@ -41,11 +41,27 @@
     "files_indexed": null
   },
   "archive_org_status": {
-    "status": "unknown",
-    "identifier": null,
-    "url": null,
-    "checked": null
+    "status": "exact-match",
+    "identifier": "pcgamer-coverdisc-1996-01",
+    "url": "https://archive.org/details/pcgamer-coverdisc-1996-01",
+    "checked": "2026-12-31",
+    "note": null,
+    "their_filename": "1996-01_Disc_14.iso",
+    "their_size_bytes": 641359872,
+    "their_crc32": "540AB031",
+    "images": [
+      {
+        "filename": "SP.ISO",
+        "status": "exact-match",
+        "identifier": "pcgamer-coverdisc-1996-01",
+        "url": "https://archive.org/details/pcgamer-coverdisc-1996-01",
+        "their_filename": "1996-01_Disc_14.iso",
+        "their_size_bytes": 641359872,
+        "their_crc32": "540AB031",
+        "note": null
+      }
+    ]
   },
-  "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+  "archive_url": "https://archive.org/details/pcgamer-coverdisc-1996-01",
   "scan_errors": []
 }

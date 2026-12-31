@@ -12,7 +12,7 @@
       "demos": [],
       "extras": [],
       "patches": [],
-      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "archive_url": "https://archive.org/details/pcgamer-coverdisc-1995-07",
       "notes": null,
       "source_filename": "PC_GAMER.ISO",
       "sha256": null,
@@ -39,10 +39,26 @@
       "volume_label": null,
       "track_layout": null,
       "archive_org_status": {
-        "status": "unknown",
-        "identifier": null,
-        "url": null,
-        "checked": null
+        "status": "exact-match",
+        "identifier": "pcgamer-coverdisc-1995-07",
+        "url": "https://archive.org/details/pcgamer-coverdisc-1995-07",
+        "checked": "2026-12-31",
+        "note": null,
+        "their_filename": "1995-07_Disc_8.iso",
+        "their_size_bytes": 478828544,
+        "their_crc32": "DA110687",
+        "images": [
+          {
+            "filename": "PC_GAMER.ISO",
+            "status": "exact-match",
+            "identifier": "pcgamer-coverdisc-1995-07",
+            "url": "https://archive.org/details/pcgamer-coverdisc-1995-07",
+            "their_filename": "1995-07_Disc_8.iso",
+            "their_size_bytes": 478828544,
+            "their_crc32": "DA110687",
+            "note": null
+          }
+        ]
       },
       "scan_errors": [],
       "indexed": false,
@@ -58,7 +74,7 @@
       "demos": [],
       "extras": [],
       "patches": [],
-      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "archive_url": "https://archive.org/details/pcgamer-coverdisc-1995-10",
       "notes": null,
       "source_filename": "PC_GAMER.ISO",
       "sha256": null,
@@ -85,10 +101,26 @@
       "volume_label": null,
       "track_layout": null,
       "archive_org_status": {
-        "status": "unknown",
-        "identifier": null,
-        "url": null,
-        "checked": null
+        "status": "exact-match",
+        "identifier": "pcgamer-coverdisc-1995-10",
+        "url": "https://archive.org/details/pcgamer-coverdisc-1995-10",
+        "checked": "2026-12-31",
+        "note": null,
+        "their_filename": "1995-10_Disc_11.iso",
+        "their_size_bytes": 452126720,
+        "their_crc32": "8383BF18",
+        "images": [
+          {
+            "filename": "PC_GAMER.ISO",
+            "status": "exact-match",
+            "identifier": "pcgamer-coverdisc-1995-10",
+            "url": "https://archive.org/details/pcgamer-coverdisc-1995-10",
+            "their_filename": "1995-10_Disc_11.iso",
+            "their_size_bytes": 452126720,
+            "their_crc32": "8383BF18",
+            "note": null
+          }
+        ]
       },
       "scan_errors": [],
       "indexed": false,
@@ -104,7 +136,7 @@
       "demos": [],
       "extras": [],
       "patches": [],
-      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "archive_url": "https://archive.org/details/PC_Gamer_Disc_12_November_1995_Imagine_1995",
       "notes": null,
       "source_filename": "PC_GAMER.ISO",
       "sha256": null,
@@ -131,10 +163,26 @@
       "volume_label": null,
       "track_layout": null,
       "archive_org_status": {
-        "status": "unknown",
-        "identifier": null,
-        "url": null,
-        "checked": null
+        "status": "exact-match",
+        "identifier": "PC_Gamer_Disc_12_November_1995_Imagine_1995",
+        "url": "https://archive.org/details/PC_Gamer_Disc_12_November_1995_Imagine_1995",
+        "checked": "2026-12-31",
+        "note": null,
+        "their_filename": "PC Gamer Disc 12 (November 1995)(Imagine)(1995).ISO",
+        "their_size_bytes": 284104704,
+        "their_crc32": "37619B67",
+        "images": [
+          {
+            "filename": "PC_GAMER.ISO",
+            "status": "exact-match",
+            "identifier": "PC_Gamer_Disc_12_November_1995_Imagine_1995",
+            "url": "https://archive.org/details/PC_Gamer_Disc_12_November_1995_Imagine_1995",
+            "their_filename": "PC Gamer Disc 12 (November 1995)(Imagine)(1995).ISO",
+            "their_size_bytes": 284104704,
+            "their_crc32": "37619B67",
+            "note": null
+          }
+        ]
       },
       "scan_errors": [],
       "indexed": false,
@@ -150,7 +198,7 @@
       "demos": [],
       "extras": [],
       "patches": [],
-      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "archive_url": "https://archive.org/details/pcgamer-coverdisc-1995-12",
       "notes": null,
       "source_filename": "PC_GAMER.ISO",
       "sha256": null,
@@ -177,10 +225,26 @@
       "volume_label": null,
       "track_layout": null,
       "archive_org_status": {
-        "status": "unknown",
-        "identifier": null,
-        "url": null,
-        "checked": null
+        "status": "exact-match",
+        "identifier": "pcgamer-coverdisc-1995-12",
+        "url": "https://archive.org/details/pcgamer-coverdisc-1995-12",
+        "checked": "2026-12-31",
+        "note": null,
+        "their_filename": "1995-12_Disc_13.iso",
+        "their_size_bytes": 477865984,
+        "their_crc32": "C2F70D7A",
+        "images": [
+          {
+            "filename": "PC_GAMER.ISO",
+            "status": "exact-match",
+            "identifier": "pcgamer-coverdisc-1995-12",
+            "url": "https://archive.org/details/pcgamer-coverdisc-1995-12",
+            "their_filename": "1995-12_Disc_13.iso",
+            "their_size_bytes": 477865984,
+            "their_crc32": "C2F70D7A",
+            "note": null
+          }
+        ]
       },
       "scan_errors": [],
       "indexed": false,
@@ -196,7 +260,7 @@
       "demos": [],
       "extras": [],
       "patches": [],
-      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "archive_url": "https://archive.org/details/pcgamer-coverdisc-1996-01",
       "notes": null,
       "source_filename": "SP.ISO",
       "sha256": null,
@@ -223,10 +287,26 @@
       "volume_label": null,
       "track_layout": null,
       "archive_org_status": {
-        "status": "unknown",
-        "identifier": null,
-        "url": null,
-        "checked": null
+        "status": "exact-match",
+        "identifier": "pcgamer-coverdisc-1996-01",
+        "url": "https://archive.org/details/pcgamer-coverdisc-1996-01",
+        "checked": "2026-12-31",
+        "note": null,
+        "their_filename": "1996-01_Disc_14.iso",
+        "their_size_bytes": 641359872,
+        "their_crc32": "540AB031",
+        "images": [
+          {
+            "filename": "SP.ISO",
+            "status": "exact-match",
+            "identifier": "pcgamer-coverdisc-1996-01",
+            "url": "https://archive.org/details/pcgamer-coverdisc-1996-01",
+            "their_filename": "1996-01_Disc_14.iso",
+            "their_size_bytes": 641359872,
+            "their_crc32": "540AB031",
+            "note": null
+          }
+        ]
       },
       "scan_errors": [],
       "indexed": false,
@@ -242,7 +322,7 @@
       "demos": [],
       "extras": [],
       "patches": [],
-      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "archive_url": "https://archive.org/details/pcgamer-coverdisc-1996-05",
       "notes": null,
       "source_filename": "Image.bin",
       "sha256": null,
@@ -276,10 +356,26 @@
       "volume_label": null,
       "track_layout": null,
       "archive_org_status": {
-        "status": "unknown",
-        "identifier": null,
-        "url": null,
-        "checked": null
+        "status": "different-rip",
+        "identifier": "pcgamer-coverdisc-1996-05",
+        "url": "https://archive.org/details/pcgamer-coverdisc-1996-05",
+        "checked": "2026-12-31",
+        "note": "Their BIN is 352,800 bytes (150 raw sectors) larger with a 518-byte cue against a 197-byte cue here. On the available evidence their copy looks more complete.",
+        "their_filename": "1996-05_-_Disc_2.4.bin",
+        "their_size_bytes": 770588112,
+        "their_crc32": "13CFABC9",
+        "images": [
+          {
+            "filename": "Image.bin",
+            "status": "different-rip",
+            "identifier": "pcgamer-coverdisc-1996-05",
+            "url": "https://archive.org/details/pcgamer-coverdisc-1996-05",
+            "their_filename": "1996-05_-_Disc_2.4.bin",
+            "their_size_bytes": 770588112,
+            "their_crc32": "13CFABC9",
+            "note": "Their BIN is 352,800 bytes (150 raw sectors) larger with a 518-byte cue against a 197-byte cue here. On the available evidence their copy looks more complete."
+          }
+        ]
       },
       "scan_errors": [],
       "indexed": false,
@@ -295,7 +391,7 @@
       "demos": [],
       "extras": [],
       "patches": [],
-      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "archive_url": "https://archive.org/details/pcgamer-coverdisc-1996-06",
       "notes": null,
       "source_filename": "Image.iso",
       "sha256": null,
@@ -322,10 +418,26 @@
       "volume_label": null,
       "track_layout": null,
       "archive_org_status": {
-        "status": "unknown",
-        "identifier": null,
-        "url": null,
-        "checked": null
+        "status": "exact-match",
+        "identifier": "pcgamer-coverdisc-1996-06",
+        "url": "https://archive.org/details/pcgamer-coverdisc-1996-06",
+        "checked": "2026-12-31",
+        "note": null,
+        "their_filename": "1996-06_Disc_2.5.iso",
+        "their_size_bytes": 534200320,
+        "their_crc32": "1ED8C0B9",
+        "images": [
+          {
+            "filename": "Image.iso",
+            "status": "exact-match",
+            "identifier": "pcgamer-coverdisc-1996-06",
+            "url": "https://archive.org/details/pcgamer-coverdisc-1996-06",
+            "their_filename": "1996-06_Disc_2.5.iso",
+            "their_size_bytes": 534200320,
+            "their_crc32": "1ED8C0B9",
+            "note": null
+          }
+        ]
       },
       "scan_errors": [],
       "indexed": false,
@@ -341,7 +453,7 @@
       "demos": [],
       "extras": [],
       "patches": [],
-      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "archive_url": "https://archive.org/details/pcgamer-coverdisc-1996-08",
       "notes": null,
       "source_filename": "Image.iso",
       "sha256": null,
@@ -368,10 +480,26 @@
       "volume_label": null,
       "track_layout": null,
       "archive_org_status": {
-        "status": "unknown",
-        "identifier": null,
-        "url": null,
-        "checked": null
+        "status": "exact-match",
+        "identifier": "pcgamer-coverdisc-1996-08",
+        "url": "https://archive.org/details/pcgamer-coverdisc-1996-08",
+        "checked": "2026-12-31",
+        "note": null,
+        "their_filename": "1996-08_Disc_2.7.iso",
+        "their_size_bytes": 546240512,
+        "their_crc32": "AE5D652F",
+        "images": [
+          {
+            "filename": "Image.iso",
+            "status": "exact-match",
+            "identifier": "pcgamer-coverdisc-1996-08",
+            "url": "https://archive.org/details/pcgamer-coverdisc-1996-08",
+            "their_filename": "1996-08_Disc_2.7.iso",
+            "their_size_bytes": 546240512,
+            "their_crc32": "AE5D652F",
+            "note": null
+          }
+        ]
       },
       "scan_errors": [],
       "indexed": false,
@@ -387,7 +515,7 @@
       "demos": [],
       "extras": [],
       "patches": [],
-      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "archive_url": "https://archive.org/details/pcgamer-coverdisc-1996-10",
       "notes": null,
       "source_filename": "Image.iso",
       "sha256": null,
@@ -414,10 +542,26 @@
       "volume_label": null,
       "track_layout": null,
       "archive_org_status": {
-        "status": "unknown",
-        "identifier": null,
-        "url": null,
-        "checked": null
+        "status": "exact-match",
+        "identifier": "pcgamer-coverdisc-1996-10",
+        "url": "https://archive.org/details/pcgamer-coverdisc-1996-10",
+        "checked": "2026-12-31",
+        "note": null,
+        "their_filename": "1996-10_Disc_2.9.iso",
+        "their_size_bytes": 621848576,
+        "their_crc32": "CDAE3543",
+        "images": [
+          {
+            "filename": "Image.iso",
+            "status": "exact-match",
+            "identifier": "pcgamer-coverdisc-1996-10",
+            "url": "https://archive.org/details/pcgamer-coverdisc-1996-10",
+            "their_filename": "1996-10_Disc_2.9.iso",
+            "their_size_bytes": 621848576,
+            "their_crc32": "CDAE3543",
+            "note": null
+          }
+        ]
       },
       "scan_errors": [],
       "indexed": false,
@@ -486,10 +630,26 @@
       "volume_label": null,
       "track_layout": null,
       "archive_org_status": {
-        "status": "unknown",
-        "identifier": null,
-        "url": null,
-        "checked": null
+        "status": "exact-match",
+        "identifier": "pc-gamer-demo-disc-collection",
+        "url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+        "checked": "2026-12-31",
+        "note": null,
+        "their_filename": "pcg_2.10_nov_1996/pcg_2.10_nov_1996.iso",
+        "their_size_bytes": 667828224,
+        "their_crc32": "27F2ABF6",
+        "images": [
+          {
+            "filename": "Image.iso",
+            "status": "exact-match",
+            "identifier": "pc-gamer-demo-disc-collection",
+            "url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+            "their_filename": "pcg_2.10_nov_1996/pcg_2.10_nov_1996.iso",
+            "their_size_bytes": 667828224,
+            "their_crc32": "27F2ABF6",
+            "note": null
+          }
+        ]
       },
       "scan_errors": [],
       "indexed": false,
@@ -505,7 +665,7 @@
       "demos": [],
       "extras": [],
       "patches": [],
-      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "archive_url": "https://archive.org/details/cdrom-pcgamer-211",
       "notes": null,
       "source_filename": "Image.iso",
       "sha256": null,
@@ -532,10 +692,26 @@
       "volume_label": null,
       "track_layout": null,
       "archive_org_status": {
-        "status": "unknown",
-        "identifier": null,
-        "url": null,
-        "checked": null
+        "status": "exact-match",
+        "identifier": "cdrom-pcgamer-211",
+        "url": "https://archive.org/details/cdrom-pcgamer-211",
+        "checked": "2026-12-31",
+        "note": null,
+        "their_filename": "PcGamerDisc2.11.iso",
+        "their_size_bytes": 669040640,
+        "their_crc32": "EFEC6A9E",
+        "images": [
+          {
+            "filename": "Image.iso",
+            "status": "exact-match",
+            "identifier": "cdrom-pcgamer-211",
+            "url": "https://archive.org/details/cdrom-pcgamer-211",
+            "their_filename": "PcGamerDisc2.11.iso",
+            "their_size_bytes": 669040640,
+            "their_crc32": "EFEC6A9E",
+            "note": null
+          }
+        ]
       },
       "scan_errors": [],
       "indexed": false,
@@ -551,7 +727,7 @@
       "demos": [],
       "extras": [],
       "patches": [],
-      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "archive_url": "https://archive.org/details/pcgamer-coverdisc-1997-02",
       "notes": null,
       "source_filename": "PSDEMO.ISO",
       "sha256": null,
@@ -578,10 +754,26 @@
       "volume_label": null,
       "track_layout": null,
       "archive_org_status": {
-        "status": "unknown",
-        "identifier": null,
-        "url": null,
-        "checked": null
+        "status": "exact-match",
+        "identifier": "pcgamer-coverdisc-1997-02",
+        "url": "https://archive.org/details/pcgamer-coverdisc-1997-02",
+        "checked": "2026-12-31",
+        "note": null,
+        "their_filename": "1997-02_Disc_2.13.iso",
+        "their_size_bytes": 636827648,
+        "their_crc32": "DDE4534A",
+        "images": [
+          {
+            "filename": "PSDEMO.ISO",
+            "status": "exact-match",
+            "identifier": "pcgamer-coverdisc-1997-02",
+            "url": "https://archive.org/details/pcgamer-coverdisc-1997-02",
+            "their_filename": "1997-02_Disc_2.13.iso",
+            "their_size_bytes": 636827648,
+            "their_crc32": "DDE4534A",
+            "note": null
+          }
+        ]
       },
       "scan_errors": [],
       "indexed": false,
@@ -597,7 +789,7 @@
       "demos": [],
       "extras": [],
       "patches": [],
-      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "archive_url": "https://archive.org/details/pcgamer-coverdisc-1997-04",
       "notes": null,
       "source_filename": "APRIL.ISO",
       "sha256": null,
@@ -624,10 +816,26 @@
       "volume_label": null,
       "track_layout": null,
       "archive_org_status": {
-        "status": "unknown",
-        "identifier": null,
-        "url": null,
-        "checked": null
+        "status": "exact-match",
+        "identifier": "pcgamer-coverdisc-1997-04",
+        "url": "https://archive.org/details/pcgamer-coverdisc-1997-04",
+        "checked": "2026-12-31",
+        "note": null,
+        "their_filename": "1997-04_Disc_3.1.iso",
+        "their_size_bytes": 678735872,
+        "their_crc32": "0779C1B5",
+        "images": [
+          {
+            "filename": "APRIL.ISO",
+            "status": "exact-match",
+            "identifier": "pcgamer-coverdisc-1997-04",
+            "url": "https://archive.org/details/pcgamer-coverdisc-1997-04",
+            "their_filename": "1997-04_Disc_3.1.iso",
+            "their_size_bytes": 678735872,
+            "their_crc32": "0779C1B5",
+            "note": null
+          }
+        ]
       },
       "scan_errors": [],
       "indexed": false,
@@ -643,7 +851,7 @@
       "demos": [],
       "extras": [],
       "patches": [],
-      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "archive_url": "https://archive.org/details/pcgamer-coverdisc-1997-06",
       "notes": null,
       "source_filename": "DEMO2FLAV1.ISO",
       "sha256": null,
@@ -670,10 +878,26 @@
       "volume_label": null,
       "track_layout": null,
       "archive_org_status": {
-        "status": "unknown",
-        "identifier": null,
-        "url": null,
-        "checked": null
+        "status": "exact-match",
+        "identifier": "pcgamer-coverdisc-1997-06",
+        "url": "https://archive.org/details/pcgamer-coverdisc-1997-06",
+        "checked": "2026-12-31",
+        "note": null,
+        "their_filename": "1997-06_Disc_3.3.iso",
+        "their_size_bytes": 582574080,
+        "their_crc32": "0A2C26EA",
+        "images": [
+          {
+            "filename": "DEMO2FLAV1.ISO",
+            "status": "exact-match",
+            "identifier": "pcgamer-coverdisc-1997-06",
+            "url": "https://archive.org/details/pcgamer-coverdisc-1997-06",
+            "their_filename": "1997-06_Disc_3.3.iso",
+            "their_size_bytes": 582574080,
+            "their_crc32": "0A2C26EA",
+            "note": null
+          }
+        ]
       },
       "scan_errors": [],
       "indexed": false,
@@ -689,7 +913,7 @@
       "demos": [],
       "extras": [],
       "patches": [],
-      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "archive_url": "https://archive.org/details/pcgamer-coverdisc-1997-07",
       "notes": null,
       "source_filename": "XCOM DEMO.ISO",
       "sha256": null,
@@ -716,10 +940,26 @@
       "volume_label": null,
       "track_layout": null,
       "archive_org_status": {
-        "status": "unknown",
-        "identifier": null,
-        "url": null,
-        "checked": null
+        "status": "exact-match",
+        "identifier": "pcgamer-coverdisc-1997-07",
+        "url": "https://archive.org/details/pcgamer-coverdisc-1997-07",
+        "checked": "2026-12-31",
+        "note": null,
+        "their_filename": "1997-07_Disc_3.4.iso",
+        "their_size_bytes": 626614272,
+        "their_crc32": "0D1A1122",
+        "images": [
+          {
+            "filename": "XCOM DEMO.ISO",
+            "status": "exact-match",
+            "identifier": "pcgamer-coverdisc-1997-07",
+            "url": "https://archive.org/details/pcgamer-coverdisc-1997-07",
+            "their_filename": "1997-07_Disc_3.4.iso",
+            "their_size_bytes": 626614272,
+            "their_crc32": "0D1A1122",
+            "note": null
+          }
+        ]
       },
       "scan_errors": [],
       "indexed": false,
@@ -735,7 +975,7 @@
       "demos": [],
       "extras": [],
       "patches": [],
-      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "archive_url": "https://archive.org/details/pcgamer-coverdisc-1997-08",
       "notes": null,
       "source_filename": "SENT14D.ISO",
       "sha256": null,
@@ -762,10 +1002,26 @@
       "volume_label": null,
       "track_layout": null,
       "archive_org_status": {
-        "status": "unknown",
-        "identifier": null,
-        "url": null,
-        "checked": null
+        "status": "exact-match",
+        "identifier": "pcgamer-coverdisc-1997-08",
+        "url": "https://archive.org/details/pcgamer-coverdisc-1997-08",
+        "checked": "2026-12-31",
+        "note": null,
+        "their_filename": "1997-08_Disc_3.5.iso",
+        "their_size_bytes": 648634368,
+        "their_crc32": "3481CC33",
+        "images": [
+          {
+            "filename": "SENT14D.ISO",
+            "status": "exact-match",
+            "identifier": "pcgamer-coverdisc-1997-08",
+            "url": "https://archive.org/details/pcgamer-coverdisc-1997-08",
+            "their_filename": "1997-08_Disc_3.5.iso",
+            "their_size_bytes": 648634368,
+            "their_crc32": "3481CC33",
+            "note": null
+          }
+        ]
       },
       "scan_errors": [],
       "indexed": false,
@@ -781,7 +1037,7 @@
       "demos": [],
       "extras": [],
       "patches": [],
-      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "archive_url": "https://archive.org/details/pcgamer-coverdisc-1997-09",
       "notes": null,
       "source_filename": "PCGAMER.ISO",
       "sha256": null,
@@ -808,10 +1064,26 @@
       "volume_label": null,
       "track_layout": null,
       "archive_org_status": {
-        "status": "unknown",
-        "identifier": null,
-        "url": null,
-        "checked": null
+        "status": "exact-match",
+        "identifier": "pcgamer-coverdisc-1997-09",
+        "url": "https://archive.org/details/pcgamer-coverdisc-1997-09",
+        "checked": "2026-12-31",
+        "note": null,
+        "their_filename": "1997-09_Disc_3.6.iso",
+        "their_size_bytes": 557408256,
+        "their_crc32": "0FD704DA",
+        "images": [
+          {
+            "filename": "PCGAMER.ISO",
+            "status": "exact-match",
+            "identifier": "pcgamer-coverdisc-1997-09",
+            "url": "https://archive.org/details/pcgamer-coverdisc-1997-09",
+            "their_filename": "1997-09_Disc_3.6.iso",
+            "their_size_bytes": 557408256,
+            "their_crc32": "0FD704DA",
+            "note": null
+          }
+        ]
       },
       "scan_errors": [],
       "indexed": false,
@@ -827,7 +1099,7 @@
       "demos": [],
       "extras": [],
       "patches": [],
-      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "archive_url": "https://archive.org/details/PC_Gamer_Disc_3.8_November_1997",
       "notes": null,
       "source_filename": "PCGAMER3_8.BIN",
       "sha256": null,
@@ -861,10 +1133,26 @@
       "volume_label": null,
       "track_layout": null,
       "archive_org_status": {
-        "status": "unknown",
-        "identifier": null,
-        "url": null,
-        "checked": null
+        "status": "different-rip",
+        "identifier": "PC_Gamer_Disc_3.8_November_1997",
+        "url": "https://archive.org/details/PC_Gamer_Disc_3.8_November_1997",
+        "checked": "2026-12-31",
+        "note": "Same size, different CRC32. That proves the rips differ, not that either one is better.",
+        "their_filename": "PC Gamer Disc 3.8 (November 1997).BIN",
+        "their_size_bytes": 770886816,
+        "their_crc32": "204D9EC2",
+        "images": [
+          {
+            "filename": "PCGAMER3_8.BIN",
+            "status": "different-rip",
+            "identifier": "PC_Gamer_Disc_3.8_November_1997",
+            "url": "https://archive.org/details/PC_Gamer_Disc_3.8_November_1997",
+            "their_filename": "PC Gamer Disc 3.8 (November 1997).BIN",
+            "their_size_bytes": 770886816,
+            "their_crc32": "204D9EC2",
+            "note": "Same size, different CRC32. That proves the rips differ, not that either one is better."
+          }
+        ]
       },
       "scan_errors": [],
       "indexed": false,
@@ -880,7 +1168,7 @@
       "demos": [],
       "extras": [],
       "patches": [],
-      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "archive_url": "https://archive.org/details/PC_Gamer_Disc_3.9_December_1997_Disc_1",
       "notes": "Archive folder is about 1.4 GB. Exact file makeup is not indexed yet.",
       "source_filename": "PCG3_9_1.BIN",
       "sha256": null,
@@ -928,10 +1216,36 @@
       "volume_label": null,
       "track_layout": null,
       "archive_org_status": {
-        "status": "unknown",
-        "identifier": null,
-        "url": null,
-        "checked": null
+        "status": "mixed",
+        "identifier": "PC_Gamer_Disc_3.9_December_1997_Disc_1",
+        "url": "https://archive.org/details/PC_Gamer_Disc_3.9_December_1997_Disc_1",
+        "checked": "2026-12-31",
+        "note": null,
+        "their_filename": null,
+        "their_size_bytes": null,
+        "their_crc32": null,
+        "images": [
+          {
+            "filename": "PCG3_9_1.BIN",
+            "status": "different-rip",
+            "identifier": "PC_Gamer_Disc_3.9_December_1997_Disc_1",
+            "url": "https://archive.org/details/PC_Gamer_Disc_3.9_December_1997_Disc_1",
+            "their_filename": "PC Gamer Disc 3.9 (December 1997) (Disc 1).BIN",
+            "their_size_bytes": 744946608,
+            "their_crc32": "37824947",
+            "note": "Same size, different CRC32. That proves the rips differ, not that either one is better."
+          },
+          {
+            "filename": "RBSII1.BIN",
+            "status": "exact-match",
+            "identifier": "pcgamer-coverdisc-1997-12",
+            "url": "https://archive.org/details/pcgamer-coverdisc-1997-12",
+            "their_filename": "1997-12_Disc_3.9_No._2.bin",
+            "their_size_bytes": 769626144,
+            "their_crc32": "40607229",
+            "note": null
+          }
+        ]
       },
       "scan_errors": [],
       "indexed": false,
@@ -947,7 +1261,7 @@
       "demos": [],
       "extras": [],
       "patches": [],
-      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "archive_url": "https://archive.org/details/pcgamer-coverdisc-1998-01",
       "notes": "Empty folder in the archive listing. Treated as a missing or wanted placeholder until confirmed.",
       "source_filename": null,
       "sha256": null,
@@ -961,10 +1275,15 @@
       "volume_label": null,
       "track_layout": null,
       "archive_org_status": {
-        "status": "unknown",
-        "identifier": null,
-        "url": null,
-        "checked": null
+        "status": "available",
+        "identifier": "pcgamer-coverdisc-1998-01",
+        "url": "https://archive.org/details/pcgamer-coverdisc-1998-01",
+        "checked": "2026-12-31",
+        "note": null,
+        "their_filename": "1998-01_Disc_3.10.iso",
+        "their_size_bytes": 671154176,
+        "their_crc32": "BB965270",
+        "images": []
       },
       "scan_errors": [],
       "indexed": false,
@@ -980,7 +1299,7 @@
       "demos": [],
       "extras": [],
       "patches": [],
-      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "archive_url": "https://archive.org/details/pcgamer-coverdisc-1998-03",
       "notes": null,
       "source_filename": "PCGAMER3_12.ISO",
       "sha256": null,
@@ -1007,10 +1326,26 @@
       "volume_label": null,
       "track_layout": null,
       "archive_org_status": {
-        "status": "unknown",
-        "identifier": null,
-        "url": null,
-        "checked": null
+        "status": "exact-match",
+        "identifier": "pcgamer-coverdisc-1998-03",
+        "url": "https://archive.org/details/pcgamer-coverdisc-1998-03",
+        "checked": "2026-12-31",
+        "note": null,
+        "their_filename": "1998-03_Disc_3.12.iso",
+        "their_size_bytes": 664983552,
+        "their_crc32": "BA8D58D2",
+        "images": [
+          {
+            "filename": "PCGAMER3_12.ISO",
+            "status": "exact-match",
+            "identifier": "pcgamer-coverdisc-1998-03",
+            "url": "https://archive.org/details/pcgamer-coverdisc-1998-03",
+            "their_filename": "1998-03_Disc_3.12.iso",
+            "their_size_bytes": 664983552,
+            "their_crc32": "BA8D58D2",
+            "note": null
+          }
+        ]
       },
       "scan_errors": [],
       "indexed": false,
@@ -1026,7 +1361,7 @@
       "demos": [],
       "extras": [],
       "patches": [],
-      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "archive_url": "https://archive.org/details/pcgamer-coverdisc-1998-05",
       "notes": null,
       "source_filename": "PCGAMER3_14.BIN",
       "sha256": null,
@@ -1060,10 +1395,26 @@
       "volume_label": null,
       "track_layout": null,
       "archive_org_status": {
-        "status": "unknown",
-        "identifier": null,
-        "url": null,
-        "checked": null
+        "status": "exact-match",
+        "identifier": "pcgamer-coverdisc-1998-05",
+        "url": "https://archive.org/details/pcgamer-coverdisc-1998-05",
+        "checked": "2026-12-31",
+        "note": null,
+        "their_filename": "1998-05_Disc_3.14.bin",
+        "their_size_bytes": 783138384,
+        "their_crc32": "F3313BF4",
+        "images": [
+          {
+            "filename": "PCGAMER3_14.BIN",
+            "status": "exact-match",
+            "identifier": "pcgamer-coverdisc-1998-05",
+            "url": "https://archive.org/details/pcgamer-coverdisc-1998-05",
+            "their_filename": "1998-05_Disc_3.14.bin",
+            "their_size_bytes": 783138384,
+            "their_crc32": "F3313BF4",
+            "note": null
+          }
+        ]
       },
       "scan_errors": [],
       "indexed": false,
@@ -1079,7 +1430,7 @@
       "demos": [],
       "extras": [],
       "patches": [],
-      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "archive_url": "https://archive.org/details/pcgamer-coverdisc-1998-06",
       "notes": null,
       "source_filename": "PCGAMER3_15.ISO",
       "sha256": null,
@@ -1106,10 +1457,26 @@
       "volume_label": null,
       "track_layout": null,
       "archive_org_status": {
-        "status": "unknown",
-        "identifier": null,
-        "url": null,
-        "checked": null
+        "status": "exact-match",
+        "identifier": "pcgamer-coverdisc-1998-06",
+        "url": "https://archive.org/details/pcgamer-coverdisc-1998-06",
+        "checked": "2026-12-31",
+        "note": null,
+        "their_filename": "1998-06_Disc_3.15.iso",
+        "their_size_bytes": 654618624,
+        "their_crc32": "232B13B7",
+        "images": [
+          {
+            "filename": "PCGAMER3_15.ISO",
+            "status": "exact-match",
+            "identifier": "pcgamer-coverdisc-1998-06",
+            "url": "https://archive.org/details/pcgamer-coverdisc-1998-06",
+            "their_filename": "1998-06_Disc_3.15.iso",
+            "their_size_bytes": 654618624,
+            "their_crc32": "232B13B7",
+            "note": null
+          }
+        ]
       },
       "scan_errors": [],
       "indexed": false,
@@ -1125,7 +1492,7 @@
       "demos": [],
       "extras": [],
       "patches": [],
-      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "archive_url": "https://archive.org/details/pcgamer-coverdisc-1998-07",
       "notes": null,
       "source_filename": "PCGAMER4_1A.ISO",
       "sha256": null,
@@ -1152,10 +1519,26 @@
       "volume_label": null,
       "track_layout": null,
       "archive_org_status": {
-        "status": "unknown",
-        "identifier": null,
-        "url": null,
-        "checked": null
+        "status": "exact-match",
+        "identifier": "pcgamer-coverdisc-1998-07",
+        "url": "https://archive.org/details/pcgamer-coverdisc-1998-07",
+        "checked": "2026-12-31",
+        "note": null,
+        "their_filename": "1998-07_Disc_4.1.iso",
+        "their_size_bytes": 629760000,
+        "their_crc32": "4C7D852C",
+        "images": [
+          {
+            "filename": "PCGAMER4_1A.ISO",
+            "status": "exact-match",
+            "identifier": "pcgamer-coverdisc-1998-07",
+            "url": "https://archive.org/details/pcgamer-coverdisc-1998-07",
+            "their_filename": "1998-07_Disc_4.1.iso",
+            "their_size_bytes": 629760000,
+            "their_crc32": "4C7D852C",
+            "note": null
+          }
+        ]
       },
       "scan_errors": [],
       "indexed": false,
@@ -1171,7 +1554,7 @@
       "demos": [],
       "extras": [],
       "patches": [],
-      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "archive_url": "https://archive.org/details/pcgamer-coverdisc-1998-10",
       "notes": "Archive folder is about 1.0 GB. Exact file makeup is not indexed yet.",
       "source_filename": "PCGAMER4_4.ISO",
       "sha256": null,
@@ -1205,10 +1588,36 @@
       "volume_label": null,
       "track_layout": null,
       "archive_org_status": {
-        "status": "unknown",
-        "identifier": null,
-        "url": null,
-        "checked": null
+        "status": "mixed",
+        "identifier": "pcgamer-coverdisc-1998-10",
+        "url": "https://archive.org/details/pcgamer-coverdisc-1998-10",
+        "checked": "2026-12-31",
+        "note": null,
+        "their_filename": null,
+        "their_size_bytes": null,
+        "their_crc32": null,
+        "images": [
+          {
+            "filename": "PCGAMER4_4.ISO",
+            "status": "different-rip",
+            "identifier": "pcgamer-coverdisc-1998-10",
+            "url": "https://archive.org/details/pcgamer-coverdisc-1998-10",
+            "their_filename": "1998-10_Disc_4.4.iso",
+            "their_size_bytes": 653877248,
+            "their_crc32": "2F76FDA9",
+            "note": "Their ISO is 307,200 bytes (150 sectors) larger, and a BIN plus subchannel copy also exists there. No sign this copy adds anything."
+          },
+          {
+            "filename": "PCGAMER4_4B.ISO",
+            "status": "exact-match",
+            "identifier": "pcgamer-disc-4.4-2",
+            "url": "https://archive.org/details/pcgamer-disc-4.4-2",
+            "their_filename": "PCGAMER Disc 4.4 2.ISO",
+            "their_size_bytes": 470376448,
+            "their_crc32": "ED291567",
+            "note": null
+          }
+        ]
       },
       "scan_errors": [],
       "indexed": false,
@@ -1224,7 +1633,7 @@
       "demos": [],
       "extras": [],
       "patches": [],
-      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "archive_url": "https://archive.org/details/pcgamer-coverdisc-1998-11",
       "notes": null,
       "source_filename": "PCGAMER4_5.BIN",
       "sha256": null,
@@ -1258,10 +1667,26 @@
       "volume_label": null,
       "track_layout": null,
       "archive_org_status": {
-        "status": "unknown",
-        "identifier": null,
-        "url": null,
-        "checked": null
+        "status": "different-rip",
+        "identifier": "pcgamer-coverdisc-1998-11",
+        "url": "https://archive.org/details/pcgamer-coverdisc-1998-11",
+        "checked": "2026-12-31",
+        "note": "Same size, different CRC32. That proves the rips differ, not that either one is better.",
+        "their_filename": "1998-11_Disc_4.5.bin",
+        "their_size_bytes": 686141904,
+        "their_crc32": "49BC1B0F",
+        "images": [
+          {
+            "filename": "PCGAMER4_5.BIN",
+            "status": "different-rip",
+            "identifier": "pcgamer-coverdisc-1998-11",
+            "url": "https://archive.org/details/pcgamer-coverdisc-1998-11",
+            "their_filename": "1998-11_Disc_4.5.bin",
+            "their_size_bytes": 686141904,
+            "their_crc32": "49BC1B0F",
+            "note": "Same size, different CRC32. That proves the rips differ, not that either one is better."
+          }
+        ]
       },
       "scan_errors": [],
       "indexed": false,
@@ -1277,7 +1702,7 @@
       "demos": [],
       "extras": [],
       "patches": [],
-      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "archive_url": "https://archive.org/details/pcgamer-coverdisc-1999-01",
       "notes": null,
       "source_filename": "PCG4_7.BIN",
       "sha256": null,
@@ -1311,10 +1736,26 @@
       "volume_label": null,
       "track_layout": null,
       "archive_org_status": {
-        "status": "unknown",
-        "identifier": null,
-        "url": null,
-        "checked": null
+        "status": "different-rip",
+        "identifier": "pcgamer-coverdisc-1999-01",
+        "url": "https://archive.org/details/pcgamer-coverdisc-1999-01",
+        "checked": "2026-12-31",
+        "note": "Same size, different CRC32. That proves the rips differ, not that either one is better.",
+        "their_filename": "1999-01_-_Disc_4.7.bin",
+        "their_size_bytes": 782352816,
+        "their_crc32": "1438062B",
+        "images": [
+          {
+            "filename": "PCG4_7.BIN",
+            "status": "different-rip",
+            "identifier": "pcgamer-coverdisc-1999-01",
+            "url": "https://archive.org/details/pcgamer-coverdisc-1999-01",
+            "their_filename": "1999-01_-_Disc_4.7.bin",
+            "their_size_bytes": 782352816,
+            "their_crc32": "1438062B",
+            "note": "Same size, different CRC32. That proves the rips differ, not that either one is better."
+          }
+        ]
       },
       "scan_errors": [],
       "indexed": false,
@@ -1330,7 +1771,7 @@
       "demos": [],
       "extras": [],
       "patches": [],
-      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "archive_url": "https://archive.org/details/pcgamer-coverdisc-1999-02",
       "notes": null,
       "source_filename": "PCG4_8.BIN",
       "sha256": null,
@@ -1364,10 +1805,26 @@
       "volume_label": null,
       "track_layout": null,
       "archive_org_status": {
-        "status": "unknown",
-        "identifier": null,
-        "url": null,
-        "checked": null
+        "status": "exact-match",
+        "identifier": "pcgamer-coverdisc-1999-02",
+        "url": "https://archive.org/details/pcgamer-coverdisc-1999-02",
+        "checked": "2026-12-31",
+        "note": null,
+        "their_filename": "1999-02_-_Disc_4.8.iso",
+        "their_size_bytes": 782990208,
+        "their_crc32": "E0D2456C",
+        "images": [
+          {
+            "filename": "PCG4_8.BIN",
+            "status": "exact-match",
+            "identifier": "pcgamer-coverdisc-1999-02",
+            "url": "https://archive.org/details/pcgamer-coverdisc-1999-02",
+            "their_filename": "1999-02_-_Disc_4.8.iso",
+            "their_size_bytes": 782990208,
+            "their_crc32": "E0D2456C",
+            "note": null
+          }
+        ]
       },
       "scan_errors": [],
       "indexed": false,
@@ -1383,7 +1840,7 @@
       "demos": [],
       "extras": [],
       "patches": [],
-      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "archive_url": "https://archive.org/details/pcgamer-coverdisc-1999-03",
       "notes": "Empty folder in the archive listing. Treated as a missing or wanted placeholder until confirmed.",
       "source_filename": null,
       "sha256": null,
@@ -1397,10 +1854,15 @@
       "volume_label": null,
       "track_layout": null,
       "archive_org_status": {
-        "status": "unknown",
-        "identifier": null,
-        "url": null,
-        "checked": null
+        "status": "available",
+        "identifier": "pcgamer-coverdisc-1999-03",
+        "url": "https://archive.org/details/pcgamer-coverdisc-1999-03",
+        "checked": "2026-12-31",
+        "note": null,
+        "their_filename": "1999-03_Disc_4.9.bin",
+        "their_size_bytes": 771571248,
+        "their_crc32": "18D0EB8C",
+        "images": []
       },
       "scan_errors": [],
       "indexed": false,
@@ -1416,7 +1878,7 @@
       "demos": [],
       "extras": [],
       "patches": [],
-      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "archive_url": "https://archive.org/details/pcgamer-coverdisc-1999-05",
       "notes": null,
       "source_filename": "PCG4_11.BIN",
       "sha256": null,
@@ -1450,10 +1912,26 @@
       "volume_label": null,
       "track_layout": null,
       "archive_org_status": {
-        "status": "unknown",
-        "identifier": null,
-        "url": null,
-        "checked": null
+        "status": "different-rip",
+        "identifier": "pcgamer-coverdisc-1999-05",
+        "url": "https://archive.org/details/pcgamer-coverdisc-1999-05",
+        "checked": "2026-12-31",
+        "note": "Same size, different CRC32. That proves the rips differ, not that either one is better.",
+        "their_filename": "1999-05_Disc_4.11.bin",
+        "their_size_bytes": 758458848,
+        "their_crc32": "FAEF8B2B",
+        "images": [
+          {
+            "filename": "PCG4_11.BIN",
+            "status": "different-rip",
+            "identifier": "pcgamer-coverdisc-1999-05",
+            "url": "https://archive.org/details/pcgamer-coverdisc-1999-05",
+            "their_filename": "1999-05_Disc_4.11.bin",
+            "their_size_bytes": 758458848,
+            "their_crc32": "FAEF8B2B",
+            "note": "Same size, different CRC32. That proves the rips differ, not that either one is better."
+          }
+        ]
       },
       "scan_errors": [],
       "indexed": false,
@@ -1469,7 +1947,7 @@
       "demos": [],
       "extras": [],
       "patches": [],
-      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "archive_url": "https://archive.org/details/pcgamer-coverdisc-1999-06",
       "notes": null,
       "source_filename": "PCG4_12.BIN",
       "sha256": null,
@@ -1503,10 +1981,26 @@
       "volume_label": null,
       "track_layout": null,
       "archive_org_status": {
-        "status": "unknown",
-        "identifier": null,
-        "url": null,
-        "checked": null
+        "status": "different-rip",
+        "identifier": "pcgamer-coverdisc-1999-06",
+        "url": "https://archive.org/details/pcgamer-coverdisc-1999-06",
+        "checked": "2026-12-31",
+        "note": "Same size, different CRC32. That proves the rips differ, not that either one is better.",
+        "their_filename": "1999-06_Disc_4.12.bin",
+        "their_size_bytes": 750998304,
+        "their_crc32": "BA7BEF11",
+        "images": [
+          {
+            "filename": "PCG4_12.BIN",
+            "status": "different-rip",
+            "identifier": "pcgamer-coverdisc-1999-06",
+            "url": "https://archive.org/details/pcgamer-coverdisc-1999-06",
+            "their_filename": "1999-06_Disc_4.12.bin",
+            "their_size_bytes": 750998304,
+            "their_crc32": "BA7BEF11",
+            "note": "Same size, different CRC32. That proves the rips differ, not that either one is better."
+          }
+        ]
       },
       "scan_errors": [],
       "indexed": false,
@@ -1522,7 +2016,7 @@
       "demos": [],
       "extras": [],
       "patches": [],
-      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "archive_url": "https://archive.org/details/pcgamer-coverdisc-1999-07",
       "notes": null,
       "source_filename": "PCG4_13.BIN",
       "sha256": null,
@@ -1556,10 +2050,26 @@
       "volume_label": null,
       "track_layout": null,
       "archive_org_status": {
-        "status": "unknown",
-        "identifier": null,
-        "url": null,
-        "checked": null
+        "status": "exact-match",
+        "identifier": "pcgamer-coverdisc-1999-07",
+        "url": "https://archive.org/details/pcgamer-coverdisc-1999-07",
+        "checked": "2026-12-31",
+        "note": null,
+        "their_filename": "1999-07_Disc_4.13.bin",
+        "their_size_bytes": 763880208,
+        "their_crc32": "FF935CB1",
+        "images": [
+          {
+            "filename": "PCG4_13.BIN",
+            "status": "exact-match",
+            "identifier": "pcgamer-coverdisc-1999-07",
+            "url": "https://archive.org/details/pcgamer-coverdisc-1999-07",
+            "their_filename": "1999-07_Disc_4.13.bin",
+            "their_size_bytes": 763880208,
+            "their_crc32": "FF935CB1",
+            "note": null
+          }
+        ]
       },
       "scan_errors": [],
       "indexed": false,
@@ -1575,7 +2085,7 @@
       "demos": [],
       "extras": [],
       "patches": [],
-      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "archive_url": "https://archive.org/details/PC_Gamer_Disc_5.1_Imagine_Media_October_1999",
       "notes": null,
       "source_filename": "PCG5_1.BIN",
       "sha256": null,
@@ -1609,10 +2119,26 @@
       "volume_label": null,
       "track_layout": null,
       "archive_org_status": {
-        "status": "unknown",
-        "identifier": null,
-        "url": null,
-        "checked": null
+        "status": "exact-match",
+        "identifier": "PC_Gamer_Disc_5.1_Imagine_Media_October_1999",
+        "url": "https://archive.org/details/PC_Gamer_Disc_5.1_Imagine_Media_October_1999",
+        "checked": "2026-12-31",
+        "note": null,
+        "their_filename": "PC Gamer Disc 5.1 (Imagine Media) (October 1999).BIN",
+        "their_size_bytes": 768078528,
+        "their_crc32": "7E179886",
+        "images": [
+          {
+            "filename": "PCG5_1.BIN",
+            "status": "exact-match",
+            "identifier": "PC_Gamer_Disc_5.1_Imagine_Media_October_1999",
+            "url": "https://archive.org/details/PC_Gamer_Disc_5.1_Imagine_Media_October_1999",
+            "their_filename": "PC Gamer Disc 5.1 (Imagine Media) (October 1999).BIN",
+            "their_size_bytes": 768078528,
+            "their_crc32": "7E179886",
+            "note": null
+          }
+        ]
       },
       "scan_errors": [],
       "indexed": false,
@@ -1628,7 +2154,7 @@
       "demos": [],
       "extras": [],
       "patches": [],
-      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "archive_url": "https://archive.org/details/pcg-5-2",
       "notes": null,
       "source_filename": "PCG5_2.BIN",
       "sha256": null,
@@ -1662,10 +2188,26 @@
       "volume_label": null,
       "track_layout": null,
       "archive_org_status": {
-        "status": "unknown",
-        "identifier": null,
-        "url": null,
-        "checked": null
+        "status": "different-rip",
+        "identifier": "pcg-5-2",
+        "url": "https://archive.org/details/pcg-5-2",
+        "checked": "2026-12-31",
+        "note": "Closest copy is 4,704 bytes (2 raw sectors) smaller with a bit-identical cue; another copy matches this size with a different CRC32. Difference alone does not say whose rip is better.",
+        "their_filename": "PCG5_2.BIN",
+        "their_size_bytes": 748493424,
+        "their_crc32": "8675FC53",
+        "images": [
+          {
+            "filename": "PCG5_2.BIN",
+            "status": "different-rip",
+            "identifier": "pcg-5-2",
+            "url": "https://archive.org/details/pcg-5-2",
+            "their_filename": "PCG5_2.BIN",
+            "their_size_bytes": 748493424,
+            "their_crc32": "8675FC53",
+            "note": "Closest copy is 4,704 bytes (2 raw sectors) smaller with a bit-identical cue; another copy matches this size with a different CRC32. Difference alone does not say whose rip is better."
+          }
+        ]
       },
       "scan_errors": [],
       "indexed": false,
@@ -1681,7 +2223,7 @@
       "demos": [],
       "extras": [],
       "patches": [],
-      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "archive_url": "https://archive.org/details/pcgamer-coverdisc-1999-12",
       "notes": null,
       "source_filename": "PCG5_3.BIN",
       "sha256": null,
@@ -1715,10 +2257,26 @@
       "volume_label": null,
       "track_layout": null,
       "archive_org_status": {
-        "status": "unknown",
-        "identifier": null,
-        "url": null,
-        "checked": null
+        "status": "different-rip",
+        "identifier": "pcgamer-coverdisc-1999-12",
+        "url": "https://archive.org/details/pcgamer-coverdisc-1999-12",
+        "checked": "2026-12-31",
+        "note": "Same size, different CRC32. That proves the rips differ, not that either one is better.",
+        "their_filename": "1999-12_Disc_5.3.bin",
+        "their_size_bytes": 712049184,
+        "their_crc32": "7C16DD23",
+        "images": [
+          {
+            "filename": "PCG5_3.BIN",
+            "status": "different-rip",
+            "identifier": "pcgamer-coverdisc-1999-12",
+            "url": "https://archive.org/details/pcgamer-coverdisc-1999-12",
+            "their_filename": "1999-12_Disc_5.3.bin",
+            "their_size_bytes": 712049184,
+            "their_crc32": "7C16DD23",
+            "note": "Same size, different CRC32. That proves the rips differ, not that either one is better."
+          }
+        ]
       },
       "scan_errors": [],
       "indexed": false,
@@ -1734,7 +2292,7 @@
       "demos": [],
       "extras": [],
       "patches": [],
-      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "archive_url": "https://archive.org/details/pcgamer-coverdisc-2000-03",
       "notes": null,
       "source_filename": "PCG5_6.BIN",
       "sha256": null,
@@ -1768,10 +2326,26 @@
       "volume_label": null,
       "track_layout": null,
       "archive_org_status": {
-        "status": "unknown",
-        "identifier": null,
-        "url": null,
-        "checked": null
+        "status": "exact-match",
+        "identifier": "pcgamer-coverdisc-2000-03",
+        "url": "https://archive.org/details/pcgamer-coverdisc-2000-03",
+        "checked": "2026-12-31",
+        "note": null,
+        "their_filename": "2000-03_-_Disc_5.6.iso",
+        "their_size_bytes": 662930016,
+        "their_crc32": "519F6DC1",
+        "images": [
+          {
+            "filename": "PCG5_6.BIN",
+            "status": "exact-match",
+            "identifier": "pcgamer-coverdisc-2000-03",
+            "url": "https://archive.org/details/pcgamer-coverdisc-2000-03",
+            "their_filename": "2000-03_-_Disc_5.6.iso",
+            "their_size_bytes": 662930016,
+            "their_crc32": "519F6DC1",
+            "note": null
+          }
+        ]
       },
       "scan_errors": [],
       "indexed": false,
@@ -1787,7 +2361,7 @@
       "demos": [],
       "extras": [],
       "patches": [],
-      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "archive_url": "https://archive.org/details/pcg-5-7",
       "notes": null,
       "source_filename": "PCG5_7.BIN",
       "sha256": null,
@@ -1821,10 +2395,26 @@
       "volume_label": null,
       "track_layout": null,
       "archive_org_status": {
-        "status": "unknown",
-        "identifier": null,
-        "url": null,
-        "checked": null
+        "status": "exact-match",
+        "identifier": "pcg-5-7",
+        "url": "https://archive.org/details/pcg-5-7",
+        "checked": "2026-12-31",
+        "note": null,
+        "their_filename": "PCG5_7.bin",
+        "their_size_bytes": 742808640,
+        "their_crc32": "8EFCBC44",
+        "images": [
+          {
+            "filename": "PCG5_7.BIN",
+            "status": "exact-match",
+            "identifier": "pcg-5-7",
+            "url": "https://archive.org/details/pcg-5-7",
+            "their_filename": "PCG5_7.bin",
+            "their_size_bytes": 742808640,
+            "their_crc32": "8EFCBC44",
+            "note": null
+          }
+        ]
       },
       "scan_errors": [],
       "indexed": false,
@@ -1840,7 +2430,7 @@
       "demos": [],
       "extras": [],
       "patches": [],
-      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "archive_url": "https://archive.org/details/pcgamer-coverdisc-2000-06",
       "notes": "Empty folder in the archive listing. Treated as a missing or wanted placeholder until confirmed.",
       "source_filename": null,
       "sha256": null,
@@ -1854,10 +2444,15 @@
       "volume_label": null,
       "track_layout": null,
       "archive_org_status": {
-        "status": "unknown",
-        "identifier": null,
-        "url": null,
-        "checked": null
+        "status": "available",
+        "identifier": "pcgamer-coverdisc-2000-06",
+        "url": "https://archive.org/details/pcgamer-coverdisc-2000-06",
+        "checked": "2026-12-31",
+        "note": "Available there as an ISO whose filename says Imperfect; an alternate ISO also exists in pcgamer-disc-5.9-june-2000.",
+        "their_filename": "2000-06_-_Disc_5.9_Imperfect.iso",
+        "their_size_bytes": 764442336,
+        "their_crc32": "DE975BD4",
+        "images": []
       },
       "scan_errors": [],
       "indexed": false,
@@ -1873,7 +2468,7 @@
       "demos": [],
       "extras": [],
       "patches": [],
-      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "archive_url": "https://archive.org/details/PC_Gamer_Disc_5.11_August_2000",
       "notes": null,
       "source_filename": "PCG5_11.BIN",
       "sha256": null,
@@ -1907,10 +2502,26 @@
       "volume_label": null,
       "track_layout": null,
       "archive_org_status": {
-        "status": "unknown",
-        "identifier": null,
-        "url": null,
-        "checked": null
+        "status": "different-rip",
+        "identifier": "PC_Gamer_Disc_5.11_August_2000",
+        "url": "https://archive.org/details/PC_Gamer_Disc_5.11_August_2000",
+        "checked": "2026-12-31",
+        "note": "Same size, different CRC32. That proves the rips differ, not that either one is better.",
+        "their_filename": "PC Gamer Disc 5.11 (August 2000).BIN",
+        "their_size_bytes": 774297216,
+        "their_crc32": "BBB63D6A",
+        "images": [
+          {
+            "filename": "PCG5_11.BIN",
+            "status": "different-rip",
+            "identifier": "PC_Gamer_Disc_5.11_August_2000",
+            "url": "https://archive.org/details/PC_Gamer_Disc_5.11_August_2000",
+            "their_filename": "PC Gamer Disc 5.11 (August 2000).BIN",
+            "their_size_bytes": 774297216,
+            "their_crc32": "BBB63D6A",
+            "note": "Same size, different CRC32. That proves the rips differ, not that either one is better."
+          }
+        ]
       },
       "scan_errors": [],
       "indexed": false,
@@ -1926,7 +2537,7 @@
       "demos": [],
       "extras": [],
       "patches": [],
-      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "archive_url": "https://archive.org/details/PC_Gamer_Disc_5.12_September_2000",
       "notes": null,
       "source_filename": "PCG5_12.BIN",
       "sha256": null,
@@ -1960,10 +2571,26 @@
       "volume_label": null,
       "track_layout": null,
       "archive_org_status": {
-        "status": "unknown",
-        "identifier": null,
-        "url": null,
-        "checked": null
+        "status": "different-rip",
+        "identifier": "PC_Gamer_Disc_5.12_September_2000",
+        "url": "https://archive.org/details/PC_Gamer_Disc_5.12_September_2000",
+        "checked": "2026-12-31",
+        "note": "Same size, different CRC32. That proves the rips differ, not that either one is better.",
+        "their_filename": "PC Gamer Disc 5.12 (September 2000).BIN",
+        "their_size_bytes": 784074480,
+        "their_crc32": "F4A75466",
+        "images": [
+          {
+            "filename": "PCG5_12.BIN",
+            "status": "different-rip",
+            "identifier": "PC_Gamer_Disc_5.12_September_2000",
+            "url": "https://archive.org/details/PC_Gamer_Disc_5.12_September_2000",
+            "their_filename": "PC Gamer Disc 5.12 (September 2000).BIN",
+            "their_size_bytes": 784074480,
+            "their_crc32": "F4A75466",
+            "note": "Same size, different CRC32. That proves the rips differ, not that either one is better."
+          }
+        ]
       },
       "scan_errors": [],
       "indexed": false,
@@ -1979,7 +2606,7 @@
       "demos": [],
       "extras": [],
       "patches": [],
-      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "archive_url": "https://archive.org/details/pcgamer-coverdisc-2001-01",
       "notes": "Empty folder in the archive listing. Treated as a missing or wanted placeholder until confirmed.",
       "source_filename": null,
       "sha256": null,
@@ -1993,10 +2620,15 @@
       "volume_label": null,
       "track_layout": null,
       "archive_org_status": {
-        "status": "unknown",
-        "identifier": null,
-        "url": null,
-        "checked": null
+        "status": "available",
+        "identifier": "pcgamer-coverdisc-2001-01",
+        "url": "https://archive.org/details/pcgamer-coverdisc-2001-01",
+        "checked": "2026-12-31",
+        "note": null,
+        "their_filename": "2001-01_-_Disc_6.3.bin",
+        "their_size_bytes": 778836576,
+        "their_crc32": "B9F0C31B",
+        "images": []
       },
       "scan_errors": [],
       "indexed": false,
@@ -2012,7 +2644,7 @@
       "demos": [],
       "extras": [],
       "patches": [],
-      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "archive_url": "https://archive.org/details/pcgamer-coverdisc-2001-02",
       "notes": null,
       "source_filename": "PCG6_4.BIN",
       "sha256": null,
@@ -2046,10 +2678,26 @@
       "volume_label": null,
       "track_layout": null,
       "archive_org_status": {
-        "status": "unknown",
-        "identifier": null,
-        "url": null,
-        "checked": null
+        "status": "exact-match",
+        "identifier": "pcgamer-coverdisc-2001-02",
+        "url": "https://archive.org/details/pcgamer-coverdisc-2001-02",
+        "checked": "2026-12-31",
+        "note": null,
+        "their_filename": "2001-02_-_Disc_6.4.iso",
+        "their_size_bytes": 782524512,
+        "their_crc32": "2C3A6B84",
+        "images": [
+          {
+            "filename": "PCG6_4.BIN",
+            "status": "exact-match",
+            "identifier": "pcgamer-coverdisc-2001-02",
+            "url": "https://archive.org/details/pcgamer-coverdisc-2001-02",
+            "their_filename": "2001-02_-_Disc_6.4.iso",
+            "their_size_bytes": 782524512,
+            "their_crc32": "2C3A6B84",
+            "note": null
+          }
+        ]
       },
       "scan_errors": [],
       "indexed": false,
@@ -2065,7 +2713,7 @@
       "demos": [],
       "extras": [],
       "patches": [],
-      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "archive_url": "https://archive.org/details/pcgamer-coverdisc-2001-03",
       "notes": null,
       "source_filename": "pcg6_5.bin",
       "sha256": null,
@@ -2099,10 +2747,26 @@
       "volume_label": null,
       "track_layout": null,
       "archive_org_status": {
-        "status": "unknown",
-        "identifier": null,
-        "url": null,
-        "checked": null
+        "status": "different-rip",
+        "identifier": "pcgamer-coverdisc-2001-03",
+        "url": "https://archive.org/details/pcgamer-coverdisc-2001-03",
+        "checked": "2026-12-31",
+        "note": "Same size, different CRC32. That proves the rips differ, not that either one is better.",
+        "their_filename": "2001-03_-_Disc_6.5.iso",
+        "their_size_bytes": 776068272,
+        "their_crc32": "16FDBB11",
+        "images": [
+          {
+            "filename": "pcg6_5.bin",
+            "status": "different-rip",
+            "identifier": "pcgamer-coverdisc-2001-03",
+            "url": "https://archive.org/details/pcgamer-coverdisc-2001-03",
+            "their_filename": "2001-03_-_Disc_6.5.iso",
+            "their_size_bytes": 776068272,
+            "their_crc32": "16FDBB11",
+            "note": "Same size, different CRC32. That proves the rips differ, not that either one is better."
+          }
+        ]
       },
       "scan_errors": [],
       "indexed": false,
@@ -2143,7 +2807,7 @@
         "SWAT 3 Close Quarters",
         "Tread Marks"
       ],
-      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "archive_url": "https://archive.org/details/pcgamer-coverdisc-2001-04",
       "notes": null,
       "source_filename": "PCG7_1.BIN",
       "sha256": null,
@@ -2177,10 +2841,26 @@
       "volume_label": null,
       "track_layout": null,
       "archive_org_status": {
-        "status": "unknown",
-        "identifier": null,
-        "url": null,
-        "checked": null
+        "status": "exact-match",
+        "identifier": "pcgamer-coverdisc-2001-04",
+        "url": "https://archive.org/details/pcgamer-coverdisc-2001-04",
+        "checked": "2026-12-31",
+        "note": null,
+        "their_filename": "2001-04_-_Disc_7.1.iso",
+        "their_size_bytes": 780487680,
+        "their_crc32": "DCEC3D26",
+        "images": [
+          {
+            "filename": "PCG7_1.BIN",
+            "status": "exact-match",
+            "identifier": "pcgamer-coverdisc-2001-04",
+            "url": "https://archive.org/details/pcgamer-coverdisc-2001-04",
+            "their_filename": "2001-04_-_Disc_7.1.iso",
+            "their_size_bytes": 780487680,
+            "their_crc32": "DCEC3D26",
+            "note": null
+          }
+        ]
       },
       "scan_errors": [],
       "indexed": false,
@@ -2196,7 +2876,7 @@
       "demos": [],
       "extras": [],
       "patches": [],
-      "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+      "archive_url": "https://archive.org/details/PC_Gamer_Issue_145_February_2005_Disc_1",
       "notes": "Empty folder in the archive listing. Treated as a missing or wanted placeholder until confirmed.",
       "source_filename": null,
       "sha256": null,
@@ -2210,10 +2890,15 @@
       "volume_label": null,
       "track_layout": null,
       "archive_org_status": {
-        "status": "unknown",
-        "identifier": null,
-        "url": null,
-        "checked": null
+        "status": "available",
+        "identifier": "PC_Gamer_Issue_145_February_2005_Disc_1",
+        "url": "https://archive.org/details/PC_Gamer_Issue_145_February_2005_Disc_1",
+        "checked": "2026-12-31",
+        "note": "Disc 1 ISO available there, plus a Disc 2 ISO and a DVD Disc A item for the same issue.",
+        "their_filename": "PC Gamer Issue 145 (February 2005) (Disc 1).ISO",
+        "their_size_bytes": 723970048,
+        "their_crc32": "6EF5D7E8",
+        "images": []
       },
       "scan_errors": [],
       "indexed": false,

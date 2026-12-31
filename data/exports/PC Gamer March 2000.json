@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.4.0",
+  "generator_version": "0.4.1",
   "disc": {
     "id": "pcg-2000-03",
     "title": "PC Gamer March 2000",
@@ -48,11 +48,27 @@
     "files_indexed": null
   },
   "archive_org_status": {
-    "status": "unknown",
-    "identifier": null,
-    "url": null,
-    "checked": null
+    "status": "exact-match",
+    "identifier": "pcgamer-coverdisc-2000-03",
+    "url": "https://archive.org/details/pcgamer-coverdisc-2000-03",
+    "checked": "2026-12-31",
+    "note": null,
+    "their_filename": "2000-03_-_Disc_5.6.iso",
+    "their_size_bytes": 662930016,
+    "their_crc32": "519F6DC1",
+    "images": [
+      {
+        "filename": "PCG5_6.BIN",
+        "status": "exact-match",
+        "identifier": "pcgamer-coverdisc-2000-03",
+        "url": "https://archive.org/details/pcgamer-coverdisc-2000-03",
+        "their_filename": "2000-03_-_Disc_5.6.iso",
+        "their_size_bytes": 662930016,
+        "their_crc32": "519F6DC1",
+        "note": null
+      }
+    ]
   },
-  "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+  "archive_url": "https://archive.org/details/pcgamer-coverdisc-2000-03",
   "scan_errors": []
 }

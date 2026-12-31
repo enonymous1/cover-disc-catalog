@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.4.0",
+  "generator_version": "0.4.1",
   "disc": {
     "id": "pcg-2000-04",
     "title": "PC Gamer April 2000",
@@ -48,11 +48,27 @@
     "files_indexed": null
   },
   "archive_org_status": {
-    "status": "unknown",
-    "identifier": null,
-    "url": null,
-    "checked": null
+    "status": "exact-match",
+    "identifier": "pcg-5-7",
+    "url": "https://archive.org/details/pcg-5-7",
+    "checked": "2026-12-31",
+    "note": null,
+    "their_filename": "PCG5_7.bin",
+    "their_size_bytes": 742808640,
+    "their_crc32": "8EFCBC44",
+    "images": [
+      {
+        "filename": "PCG5_7.BIN",
+        "status": "exact-match",
+        "identifier": "pcg-5-7",
+        "url": "https://archive.org/details/pcg-5-7",
+        "their_filename": "PCG5_7.bin",
+        "their_size_bytes": 742808640,
+        "their_crc32": "8EFCBC44",
+        "note": null
+      }
+    ]
   },
-  "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+  "archive_url": "https://archive.org/details/pcg-5-7",
   "scan_errors": []
 }

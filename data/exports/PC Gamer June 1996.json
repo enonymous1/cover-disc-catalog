@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.4.0",
+  "generator_version": "0.4.1",
   "disc": {
     "id": "pcg-1996-06",
     "title": "PC Gamer June 1996",
@@ -41,11 +41,27 @@
     "files_indexed": null
   },
   "archive_org_status": {
-    "status": "unknown",
-    "identifier": null,
-    "url": null,
-    "checked": null
+    "status": "exact-match",
+    "identifier": "pcgamer-coverdisc-1996-06",
+    "url": "https://archive.org/details/pcgamer-coverdisc-1996-06",
+    "checked": "2026-12-31",
+    "note": null,
+    "their_filename": "1996-06_Disc_2.5.iso",
+    "their_size_bytes": 534200320,
+    "their_crc32": "1ED8C0B9",
+    "images": [
+      {
+        "filename": "Image.iso",
+        "status": "exact-match",
+        "identifier": "pcgamer-coverdisc-1996-06",
+        "url": "https://archive.org/details/pcgamer-coverdisc-1996-06",
+        "their_filename": "1996-06_Disc_2.5.iso",
+        "their_size_bytes": 534200320,
+        "their_crc32": "1ED8C0B9",
+        "note": null
+      }
+    ]
   },
-  "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+  "archive_url": "https://archive.org/details/pcgamer-coverdisc-1996-06",
   "scan_errors": []
 }

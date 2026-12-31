@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.4.0",
+  "generator_version": "0.4.1",
   "disc": {
     "id": "pcg-1999-11",
     "title": "PC Gamer November 1999",
@@ -48,11 +48,27 @@
     "files_indexed": null
   },
   "archive_org_status": {
-    "status": "unknown",
-    "identifier": null,
-    "url": null,
-    "checked": null
+    "status": "different-rip",
+    "identifier": "pcg-5-2",
+    "url": "https://archive.org/details/pcg-5-2",
+    "checked": "2026-12-31",
+    "note": "Closest copy is 4,704 bytes (2 raw sectors) smaller with a bit-identical cue; another copy matches this size with a different CRC32. Difference alone does not say whose rip is better.",
+    "their_filename": "PCG5_2.BIN",
+    "their_size_bytes": 748493424,
+    "their_crc32": "8675FC53",
+    "images": [
+      {
+        "filename": "PCG5_2.BIN",
+        "status": "different-rip",
+        "identifier": "pcg-5-2",
+        "url": "https://archive.org/details/pcg-5-2",
+        "their_filename": "PCG5_2.BIN",
+        "their_size_bytes": 748493424,
+        "their_crc32": "8675FC53",
+        "note": "Closest copy is 4,704 bytes (2 raw sectors) smaller with a bit-identical cue; another copy matches this size with a different CRC32. Difference alone does not say whose rip is better."
+      }
+    ]
   },
-  "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+  "archive_url": "https://archive.org/details/pcg-5-2",
   "scan_errors": []
 }

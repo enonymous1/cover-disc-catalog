@@ -9,10 +9,11 @@ from pathlib import Path
 from typing import Any
 
 from .catalog import (
-    IMAGE_SUFFIXES,
+    SCAN_MAX_DEPTH,
     CatalogError,
     build_catalog,
     find_duplicate_files,
+    find_scan_targets,
     scan_disc_folder,
     scan_iso,
     validate_catalog,
@@ -52,26 +53,21 @@ def cmd_scan(args: argparse.Namespace) -> int:
     if not iso_dir.is_dir():
         print(f"error: {iso_dir} is not a directory", file=sys.stderr)
         return 2
-    loose = sorted(
-        (p for p in iso_dir.iterdir() if p.is_file() and p.suffix.lower() in IMAGE_SUFFIXES),
-        key=lambda p: p.name.lower(),
-    )
-    folders = sorted(
-        (
-            p
-            for p in iso_dir.iterdir()
-            if p.is_dir()
-            and any(
-                child.is_file() and child.suffix.lower() in IMAGE_SUFFIXES for child in p.iterdir()
-            )
-        ),
-        key=lambda p: p.name.lower(),
-    )
-    targets: list[Path] = folders + [p for p in loose if p.suffix.lower() != ".cue"]
-    print(
-        f"scanning {len(folders)} disc folder(s) and "
-        f"{len(targets) - len(folders)} loose image(s) in {iso_dir}"
-    )
+    folders, loose = find_scan_targets(iso_dir)
+    targets: list[Path] = folders + loose
+    print(f"scanning {len(folders)} disc folder(s) and {len(loose)} loose image(s) in {iso_dir}")
+    if not targets:
+        # An empty scan must never read as success: it usually means the
+        # path is wrong or the extraction layout is not what was expected.
+        print(
+            f"error: no disc folders or disc images found under {iso_dir} "
+            f"(searched {SCAN_MAX_DEPTH} levels deep). Expected disc folders "
+            "containing .iso or .bin/.cue files, for example "
+            f"{iso_dir}/PC Gamer/PC Gamer July 1995/PC_GAMER.ISO. "
+            "Check the path and rerun; no catalog was written.",
+            file=sys.stderr,
+        )
+        return 2
     scanned: list[dict[str, Any]] = []
     failures = 0
     scan_errors: list[str] = []

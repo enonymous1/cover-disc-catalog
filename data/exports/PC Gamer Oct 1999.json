@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.4.0",
+  "generator_version": "0.4.1",
   "disc": {
     "id": "pcg-1999-10",
     "title": "PC Gamer October 1999",
@@ -48,11 +48,27 @@
     "files_indexed": null
   },
   "archive_org_status": {
-    "status": "unknown",
-    "identifier": null,
-    "url": null,
-    "checked": null
+    "status": "exact-match",
+    "identifier": "PC_Gamer_Disc_5.1_Imagine_Media_October_1999",
+    "url": "https://archive.org/details/PC_Gamer_Disc_5.1_Imagine_Media_October_1999",
+    "checked": "2026-12-31",
+    "note": null,
+    "their_filename": "PC Gamer Disc 5.1 (Imagine Media) (October 1999).BIN",
+    "their_size_bytes": 768078528,
+    "their_crc32": "7E179886",
+    "images": [
+      {
+        "filename": "PCG5_1.BIN",
+        "status": "exact-match",
+        "identifier": "PC_Gamer_Disc_5.1_Imagine_Media_October_1999",
+        "url": "https://archive.org/details/PC_Gamer_Disc_5.1_Imagine_Media_October_1999",
+        "their_filename": "PC Gamer Disc 5.1 (Imagine Media) (October 1999).BIN",
+        "their_size_bytes": 768078528,
+        "their_crc32": "7E179886",
+        "note": null
+      }
+    ]
   },
-  "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+  "archive_url": "https://archive.org/details/PC_Gamer_Disc_5.1_Imagine_Media_October_1999",
   "scan_errors": []
 }

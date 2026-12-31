@@ -45,7 +45,16 @@ _HASH_RE = re.compile(r"^[0-9a-f]{64}$")
 _CRC_RE = re.compile(r"^[0-9A-Fa-f]{8}$")
 _MD5_RE = re.compile(r"^[0-9a-f]{32}$")
 _SHA1_RE = re.compile(r"^[0-9a-f]{40}$")
-ARCHIVE_ORG_STATUSES = ("unknown", "exact-match", "different-rip", "not-found")
+ARCHIVE_ORG_STATUSES = (
+    "unknown",
+    "exact-match",
+    "different-rip",
+    "mixed",
+    "available",
+    "not-found",
+)
+ARCHIVE_ORG_IMAGE_STATUSES = ("exact-match", "different-rip", "not-found")
+_IDENTIFIER_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]*$")
 # Filename stems that plainly encode volume and issue, for example
 # PCG5_7, PCGAMER3_12, PCGAMER4_1A (disc A), PCG3_9_1 (disc 1 of 2).
 _ISSUE_CODE_RE = re.compile(r"^PCG(?:AMER)?[0-9]+_[0-9]+[A-Za-z]?(?:_[0-9]+)?$")
@@ -78,6 +87,48 @@ def slugify(value: str) -> str:
 
 def _is_blank(value: Any) -> bool:
     return value is None or value == "" or value == []
+
+
+def _validate_archive_org_entry(entry: dict[str, Any], where: str) -> None:
+    """Identifier, URL, checked date, and their-file fields must agree.
+
+    The URL is never free-form: when an identifier is recorded the URL
+    must be that item's archive.org details page, so a deep link cannot
+    silently point somewhere else.
+    """
+    identifier = entry.get("identifier")
+    if identifier is not None and not (
+        isinstance(identifier, str) and _IDENTIFIER_RE.match(identifier)
+    ):
+        raise CatalogError(f"{where}: identifier is malformed, got {identifier!r}")
+    url = entry.get("url")
+    if url is not None and not (isinstance(url, str) and url.startswith("https://")):
+        raise CatalogError(f"{where}: url must be an https URL or null")
+    if identifier is not None and url != f"https://archive.org/details/{identifier}":
+        raise CatalogError(f"{where}: url must be the details page for identifier {identifier!r}")
+    if identifier is None and url is not None and entry.get("status") not in (None, "unknown"):
+        raise CatalogError(f"{where}: url recorded without an identifier")
+    checked = entry.get("checked")
+    if checked is not None:
+        if not isinstance(checked, str) or not _DATE_RE.match(checked):
+            raise CatalogError(f"{where}: checked must be YYYY-MM-DD or null")
+        parts = [int(part) for part in checked.split("-")]
+        try:
+            date(parts[0], parts[1], parts[2] if len(parts) == 3 else 1)
+        except ValueError as exc:
+            raise CatalogError(f"{where}: invalid checked date {checked!r}: {exc}") from exc
+    if entry.get("note") is not None and not isinstance(entry["note"], str):
+        raise CatalogError(f"{where}: note must be a string or null")
+    if entry.get("their_filename") is not None and not isinstance(entry["their_filename"], str):
+        raise CatalogError(f"{where}: their_filename must be a string or null")
+    their_size = entry.get("their_size_bytes")
+    if their_size is not None and (
+        not isinstance(their_size, int) or isinstance(their_size, bool) or their_size < 0
+    ):
+        raise CatalogError(f"{where}: their_size_bytes must be a non-negative integer or null")
+    their_crc = entry.get("their_crc32")
+    if their_crc is not None and not (isinstance(their_crc, str) and _CRC_RE.match(their_crc)):
+        raise CatalogError(f"{where}: their_crc32 must be 8 hex characters or null")
 
 
 def validate_disc(disc: dict[str, Any], where: str) -> None:
@@ -171,9 +222,19 @@ def validate_disc(disc: dict[str, Any], where: str) -> None:
             raise CatalogError(
                 f"{where}: archive_org_status.status must be one of {ARCHIVE_ORG_STATUSES}"
             )
-        url = archive_org.get("url")
-        if url is not None and not (isinstance(url, str) and url.startswith("https://")):
-            raise CatalogError(f"{where}: archive_org_status.url must be an https URL or null")
+        _validate_archive_org_entry(archive_org, f"{where}: archive_org_status")
+        images = archive_org.get("images", [])
+        if not isinstance(images, list):
+            raise CatalogError(f"{where}: archive_org_status.images must be a list")
+        for entry in images:
+            if not isinstance(entry, dict) or not isinstance(entry.get("filename"), str):
+                raise CatalogError(f"{where}: archive_org_status.images entries need a filename")
+            if entry.get("status") not in ARCHIVE_ORG_IMAGE_STATUSES:
+                raise CatalogError(
+                    f"{where}: archive_org_status image status must be one of "
+                    f"{ARCHIVE_ORG_IMAGE_STATUSES}"
+                )
+            _validate_archive_org_entry(entry, f"{where}: archive_org_status image")
     if disc.get("archive_file") is not None and not isinstance(disc["archive_file"], str):
         raise CatalogError(f"{where}: archive_file must be a string or null")
     scan_errors = disc.get("scan_errors", [])
@@ -469,6 +530,46 @@ def scan_disc_folder(folder: Path, log: Callable[[str], None]) -> dict[str, Any]
         "files": files,
         "_image_paths": {p.name: str(p) for p in images},
     }
+
+
+# Disc folders are searched this many levels below the scan root, so a
+# wrapper folder from extraction (extracted/PC Gamer/PC Gamer July 1995)
+# is found without walking an unbounded tree.
+SCAN_MAX_DEPTH = 3
+
+
+def find_scan_targets(root: Path, max_depth: int = SCAN_MAX_DEPTH) -> tuple[list[Path], list[Path]]:
+    """Find disc folders and loose images under a scan root.
+
+    A folder directly containing disc image files is a disc folder and
+    is not descended into, so nested images are never double-counted.
+    Wrapper folders with no images of their own are descended into, up
+    to max_depth levels below the root. Loose ISO/BIN files outside a
+    disc folder are returned separately (cue sheets belong to their BIN).
+    """
+    folders: list[Path] = []
+    loose: list[Path] = []
+
+    def walk(folder: Path, depth: int) -> None:
+        try:
+            children = sorted(folder.iterdir(), key=lambda p: p.name.lower())
+        except OSError:
+            return
+        images = [p for p in children if p.is_file() and p.suffix.lower() in IMAGE_SUFFIXES]
+        if images and (depth > 0 or any(p.suffix.lower() == ".cue" for p in images)):
+            folders.append(folder)
+            return
+        loose.extend(p for p in images if p.suffix.lower() != ".cue")
+        if depth >= max_depth:
+            return
+        for child in children:
+            if child.is_dir():
+                walk(child, depth + 1)
+
+    walk(root, 0)
+    folders.sort(key=lambda p: str(p).lower())
+    loose.sort(key=lambda p: str(p).lower())
+    return folders, loose
 
 
 def find_duplicate_files(

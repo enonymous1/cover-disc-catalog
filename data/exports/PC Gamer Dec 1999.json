@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.4.0",
+  "generator_version": "0.4.1",
   "disc": {
     "id": "pcg-1999-12",
     "title": "PC Gamer December 1999",
@@ -48,11 +48,27 @@
     "files_indexed": null
   },
   "archive_org_status": {
-    "status": "unknown",
-    "identifier": null,
-    "url": null,
-    "checked": null
+    "status": "different-rip",
+    "identifier": "pcgamer-coverdisc-1999-12",
+    "url": "https://archive.org/details/pcgamer-coverdisc-1999-12",
+    "checked": "2026-12-31",
+    "note": "Same size, different CRC32. That proves the rips differ, not that either one is better.",
+    "their_filename": "1999-12_Disc_5.3.bin",
+    "their_size_bytes": 712049184,
+    "their_crc32": "7C16DD23",
+    "images": [
+      {
+        "filename": "PCG5_3.BIN",
+        "status": "different-rip",
+        "identifier": "pcgamer-coverdisc-1999-12",
+        "url": "https://archive.org/details/pcgamer-coverdisc-1999-12",
+        "their_filename": "1999-12_Disc_5.3.bin",
+        "their_size_bytes": 712049184,
+        "their_crc32": "7C16DD23",
+        "note": "Same size, different CRC32. That proves the rips differ, not that either one is better."
+      }
+    ]
   },
-  "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+  "archive_url": "https://archive.org/details/pcgamer-coverdisc-1999-12",
   "scan_errors": []
 }

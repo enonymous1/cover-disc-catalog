@@ -362,7 +362,7 @@ describe("timeline bars and polish guards (v0.3.1)", () => {
   it("favicon links are present, versioned, and the files exist", () => {
     const html = readFileSync(join(ROOT, "index.html"), "utf8");
     for (const file of ["favicon.svg", "favicon-32.png", "apple-touch-icon.png"]) {
-      expect(html, file).toContain(`${file}?v=0.4.0`);
+      expect(html, file).toContain(`${file}?v=0.4.1`);
       expect(existsSync(join(ROOT, "public", file)), file).toBe(true);
     }
     expect(html).toContain('rel="apple-touch-icon"');
@@ -374,7 +374,7 @@ describe("timeline bars and polish guards (v0.3.1)", () => {
   });
 });
 
-describe("scan fields (v0.4.0)", () => {
+describe("scan and archive.org fields (v0.4.1)", () => {
   it("summarizes track layout and archive.org status, null when unknown", () => {
     const withLayout = disc({
       track_layout: [
@@ -383,7 +383,7 @@ describe("scan fields (v0.4.0)", () => {
       archive_org_status: { status: "exact-match", identifier: "x", url: "https://archive.org/details/x", checked: "2026-12-31" },
     });
     expect(trackLayoutSummary(withLayout)).toBe("3 tracks, 1 data, 2 audio");
-    expect(archiveOrgStatusLabel(withLayout)).toContain("Exact CRC match");
+    expect(archiveOrgStatusLabel(withLayout)).toBe("Exact match on the Internet Archive");
     expect(trackLayoutSummary(disc({}))).toBeNull();
     expect(archiveOrgStatusLabel(disc({}))).toBeNull();
     expect(
@@ -397,5 +397,39 @@ describe("scan fields (v0.4.0)", () => {
     const labeled = disc({ id: "labeled", volume_label: "PCG_TEST_DISC" });
     const base = { year: "all", contentType: "all" as const, status: "all" as const, sort: "date-asc" as const };
     expect(queryCatalog([labeled], { ...base, search: "pcg_test_disc" }).map((d) => d.id)).toEqual(["labeled"]);
+  });
+});
+
+describe("archive.org status in shipped catalog (v0.4.1)", () => {
+  const catalog = JSON.parse(
+    readFileSync(join(ROOT, "public", "catalog.json"), "utf8"),
+  ) as { discs: Disc[] };
+
+  it("counts 29 exact and 13 different-rip images of 42 compared", () => {
+    const stats = catalogStats(catalog.discs);
+    expect(stats.archiveOrgExactImages).toBe(29);
+    expect(stats.archiveOrgComparedImages).toBe(42);
+  });
+
+  it("every disc deep-links to a specific item, missing discs included", () => {
+    for (const entry of catalog.discs) {
+      const status = entry.archive_org_status;
+      expect(status?.identifier, entry.id).toBeTruthy();
+      expect(entry.archive_url, entry.id).toBe(
+        `https://archive.org/details/${status?.identifier}`,
+      );
+      if (entry.status === "missing") {
+        expect(status?.status, entry.id).toBe("available");
+        expect(archiveOrgStatusLabel(entry)).toBe("Available on the Internet Archive");
+      }
+    }
+  });
+
+  it("labels mixed two-image discs plainly", () => {
+    const mixed = catalog.discs.filter(
+      (entry) => entry.archive_org_status?.status === "mixed",
+    );
+    expect(mixed.map((entry) => entry.id).sort()).toEqual(["pcg-1997-12", "pcg-1998-10"]);
+    expect(archiveOrgStatusLabel(mixed[0] as Disc)).toContain("One image exact");
   });
 });

@@ -1,5 +1,28 @@
 # Changelog
 
+## 0.4.1 (2026-12-31)
+
+- Internet Archive status folded in from the 2026-12-31 CRC
+  comparison: 29 of 42 images exact size and CRC32 matches, 13 same
+  disc in a different rip, 0 not found, all 5 missing discs available
+  there. Per-disc and per-image status with identifier, deep link,
+  their filename, size, and CRC32, checked date, and honest notes
+  (same-size different CRC proves difference, not superiority).
+  Validator requires the URL to be the recorded identifier's details
+  page. Detail pages show the status in plain words with per-image
+  deep links, cards carry a small status badge, the stats strip adds
+  the exact-match count, and sidecars and manifest carry the status
+  through the export command. The DAT stays purely checksums.
+- Scan fix from the first real run: the extracted archive nests disc
+  folders under a wrapper folder (`extracted\PC Gamer\...`), which
+  the indexer did not descend into, so it scanned zero folders and
+  still exited clean. The indexer now searches up to three levels
+  below the scan root for disc folders without double-counting, and
+  an empty scan fails loudly with a nonzero exit naming the path and
+  expected layout, writing no catalog. The PowerShell script
+  preflights for disc images and fails if the scan indexes zero
+  discs.
+
 ## 0.4.0 (2026-12-31)
 
 - Indexer scan extracts preservation metadata in one pass per image:

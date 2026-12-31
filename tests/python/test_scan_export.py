@@ -223,3 +223,97 @@ def test_sidecar_record_contents_summary() -> None:
     record = sidecar_record(_catalog()["discs"][0])
     assert record["contents"]["files_indexed"] is None
     assert record["generated_from"]
+
+
+def test_validator_rejects_bad_archive_org_status() -> None:
+    from disc_catalog.catalog import CatalogError, validate_catalog
+
+    catalog = _catalog()
+    catalog["discs"][0]["archive_org_status"] = {
+        "status": "exact-match",
+        "identifier": "some-item",
+        "url": "https://archive.org/details/other-item",
+        "checked": "2026-12-31",
+        "images": [],
+    }
+    with pytest.raises(CatalogError, match="details page"):
+        validate_catalog(catalog)
+    catalog["discs"][0]["archive_org_status"]["status"] = "probably-there"
+    catalog["discs"][0]["archive_org_status"]["url"] = "https://archive.org/details/some-item"
+    with pytest.raises(CatalogError, match="archive_org_status.status"):
+        validate_catalog(catalog)
+
+
+def test_merge_preserves_archive_org_status() -> None:
+    hand = [
+        {
+            "id": "pcg-test",
+            "title": "PC Gamer Test",
+            "date": "2001-01",
+            "status": "owned",
+            "archive_org_status": {
+                "status": "exact-match",
+                "identifier": "pcgamer-coverdisc-2001-01",
+                "url": "https://archive.org/details/pcgamer-coverdisc-2001-01",
+                "checked": "2026-12-31",
+                "images": [],
+            },
+            "image_files": [{"filename": "PCG9_9.ISO", "size_bytes": 10, "crc32": "DA110687"}],
+        }
+    ]
+    scanned = [
+        {
+            "id": "pc-gamer-test",
+            "title": "PC Gamer Test",
+            "source_filename": "PCG9_9.ISO",
+            "image_files": [
+                {
+                    "filename": "PCG9_9.ISO",
+                    "size_bytes": 10,
+                    "crc32": "DA110687",
+                    "sha256": "b" * 64,
+                }
+            ],
+            "indexed": True,
+            "files": [],
+        }
+    ]
+    merged = merge_discs(hand, scanned)
+    assert merged[0]["archive_org_status"]["status"] == "exact-match"
+    assert merged[0]["archive_org_status"]["identifier"] == "pcgamer-coverdisc-2001-01"
+
+
+def test_scan_finds_disc_folders_under_wrapper(tmp_path: Path) -> None:
+    from disc_catalog.catalog import find_scan_targets
+    from disc_catalog.cli import main
+
+    wrapper = tmp_path / "extracted" / "PC Gamer"
+    wrapper.mkdir(parents=True)
+    _disc_folder(wrapper, "PC Gamer July 1995")
+    _disc_folder(wrapper, "PC Gamer Oct 1995")
+    (wrapper / "PC Gamer Jan 1998").mkdir()  # empty placeholder, skipped
+    folders, loose = find_scan_targets(tmp_path / "extracted")
+    assert [folder.name for folder in folders] == [
+        "PC Gamer July 1995",
+        "PC Gamer Oct 1995",
+    ]
+    assert loose == []
+    out = tmp_path / "catalog.json"
+    assert main(["scan", str(tmp_path / "extracted"), "--out", str(out)]) == 0
+    catalog = json.loads(out.read_text(encoding="utf-8"))
+    assert len(catalog["discs"]) == 2
+    assert all(disc["indexed"] for disc in catalog["discs"])
+
+
+def test_empty_scan_fails_loud_and_writes_nothing(tmp_path: Path, capsys) -> None:
+    from disc_catalog.cli import main
+
+    empty = tmp_path / "extracted" / "PC Gamer"
+    empty.mkdir(parents=True)
+    (empty / "PC Gamer Jan 1998").mkdir()
+    out = tmp_path / "catalog.json"
+    assert main(["scan", str(tmp_path / "extracted"), "--out", str(out)]) == 2
+    assert not out.exists()
+    err = capsys.readouterr().err
+    assert "no disc folders or disc images found" in err
+    assert str(tmp_path / "extracted") in err

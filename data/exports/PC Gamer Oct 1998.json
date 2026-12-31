@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.4.0",
+  "generator_version": "0.4.1",
   "disc": {
     "id": "pcg-1998-10",
     "title": "PC Gamer October 1998",
@@ -48,11 +48,37 @@
     "files_indexed": null
   },
   "archive_org_status": {
-    "status": "unknown",
-    "identifier": null,
-    "url": null,
-    "checked": null
+    "status": "mixed",
+    "identifier": "pcgamer-coverdisc-1998-10",
+    "url": "https://archive.org/details/pcgamer-coverdisc-1998-10",
+    "checked": "2026-12-31",
+    "note": null,
+    "their_filename": null,
+    "their_size_bytes": null,
+    "their_crc32": null,
+    "images": [
+      {
+        "filename": "PCGAMER4_4.ISO",
+        "status": "different-rip",
+        "identifier": "pcgamer-coverdisc-1998-10",
+        "url": "https://archive.org/details/pcgamer-coverdisc-1998-10",
+        "their_filename": "1998-10_Disc_4.4.iso",
+        "their_size_bytes": 653877248,
+        "their_crc32": "2F76FDA9",
+        "note": "Their ISO is 307,200 bytes (150 sectors) larger, and a BIN plus subchannel copy also exists there. No sign this copy adds anything."
+      },
+      {
+        "filename": "PCGAMER4_4B.ISO",
+        "status": "exact-match",
+        "identifier": "pcgamer-disc-4.4-2",
+        "url": "https://archive.org/details/pcgamer-disc-4.4-2",
+        "their_filename": "PCGAMER Disc 4.4 2.ISO",
+        "their_size_bytes": 470376448,
+        "their_crc32": "ED291567",
+        "note": null
+      }
+    ]
   },
-  "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+  "archive_url": "https://archive.org/details/pcgamer-coverdisc-1998-10",
   "scan_errors": []
 }

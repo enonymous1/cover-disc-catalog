@@ -688,6 +688,11 @@ a {
     padding: 0.45rem 0.8rem;
     margin-bottom: 0.65rem;
   }
+  /* Sixth stat wraps the strip to a third row on phones and pushes
+     the first card below the fold; the count stays in provenance. */
+  .stat-ia {
+    display: none;
+  }
   .stats-row dt {
     font-size: 0.65rem;
   }
@@ -750,6 +755,23 @@ a {
   border-radius: 999px;
   color: var(--accent);
   letter-spacing: 0.08em;
+  white-space: nowrap;
+}
+
+.ia-badge {
+  border-style: solid;
+  border-color: var(--line);
+  color: var(--ink-soft);
+}
+
+.ia-status {
+  margin-top: 0.8rem;
+  color: var(--ink-soft);
+  line-height: 1.45;
+}
+
+.ia-status p {
+  margin: 0 0 0.4rem;
 }
 
 .timeline-outliers {

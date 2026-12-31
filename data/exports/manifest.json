@@ -2,7 +2,7 @@
   "manifest_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.4.0",
+  "generator_version": "0.4.1",
   "disc_count": 45,
   "discs": [
     {
@@ -19,7 +19,7 @@
       "archive_ratio_pct": 50.8,
       "archive_sha256": "482e3ea9459dadc03bb00f0f2e591604d0007a0f99ae6ab9fc9a89ece8946dae",
       "archive_test_result": "pass",
-      "archive_org_status": "unknown"
+      "archive_org_status": "exact-match"
     },
     {
       "id": "pcg-1995-10",
@@ -35,7 +35,7 @@
       "archive_ratio_pct": 55.5,
       "archive_sha256": "fa51b8d3baa593e3bed64a418f013ffb674926066d0816cfdda3413010718f87",
       "archive_test_result": "pass",
-      "archive_org_status": "unknown"
+      "archive_org_status": "exact-match"
     },
     {
       "id": "pcg-1995-11",
@@ -51,7 +51,7 @@
       "archive_ratio_pct": 64.6,
       "archive_sha256": "7f822b71d887554b3929c0f9fc164a859223fed2b834e8870aa547f8d8d87835",
       "archive_test_result": "pass",
-      "archive_org_status": "unknown"
+      "archive_org_status": "exact-match"
     },
     {
       "id": "pcg-1995-12",
@@ -67,7 +67,7 @@
       "archive_ratio_pct": 56.8,
       "archive_sha256": "e35d490ec2ba6df4ad978ab49eb9b55c32cf5d3ae679c9bf5f736801f76c6f18",
       "archive_test_result": "pass",
-      "archive_org_status": "unknown"
+      "archive_org_status": "exact-match"
     },
     {
       "id": "pcg-1996-01",
@@ -83,7 +83,7 @@
       "archive_ratio_pct": 57.3,
       "archive_sha256": "678ea2db83f52235b7e79e0fdd5c892ef66e914766b29c053807fa5a1f437d81",
       "archive_test_result": "pass",
-      "archive_org_status": "unknown"
+      "archive_org_status": "exact-match"
     },
     {
       "id": "pcg-1996-05",
@@ -99,7 +99,7 @@
       "archive_ratio_pct": 61.1,
       "archive_sha256": "6f31172e404220c56d8e48cf96918b1616849b6ab2547c45c0e5b371500fcce2",
       "archive_test_result": "pass",
-      "archive_org_status": "unknown"
+      "archive_org_status": "different-rip"
     },
     {
       "id": "pcg-1996-06",
@@ -115,7 +115,7 @@
       "archive_ratio_pct": 57.4,
       "archive_sha256": "f020ab5f3bb41747881e789e8e50f9b1ee3b134f978f3bac74d9688111049aaa",
       "archive_test_result": "pass",
-      "archive_org_status": "unknown"
+      "archive_org_status": "exact-match"
     },
     {
       "id": "pcg-1996-08",
@@ -131,7 +131,7 @@
       "archive_ratio_pct": 68.3,
       "archive_sha256": "fadb37c6171c25c232fddee705c57260798f57362d773f7913bae37c5cdd360d",
       "archive_test_result": "pass",
-      "archive_org_status": "unknown"
+      "archive_org_status": "exact-match"
     },
     {
       "id": "pcg-1996-10",
@@ -147,7 +147,7 @@
       "archive_ratio_pct": 58.9,
       "archive_sha256": "ac28d1b361ebb7ac9cfbecd0018b7f1819242164c1908ea8a0ac48d43e3ac257",
       "archive_test_result": "pass",
-      "archive_org_status": "unknown"
+      "archive_org_status": "exact-match"
     },
     {
       "id": "pcg-1996-11",
@@ -163,7 +163,7 @@
       "archive_ratio_pct": 55.1,
       "archive_sha256": "fe4a25c890967d651cc87c24ab023526f3d5d3c1f46acd9db489d78f31305e10",
       "archive_test_result": "pass",
-      "archive_org_status": "unknown"
+      "archive_org_status": "exact-match"
     },
     {
       "id": "pcg-1996-12",
@@ -179,7 +179,7 @@
       "archive_ratio_pct": 62.7,
       "archive_sha256": "ea4397de13dddf24edd255c9055bbb142189d6b4a2e70691cc4dfb5219138f75",
       "archive_test_result": "pass",
-      "archive_org_status": "unknown"
+      "archive_org_status": "exact-match"
     },
     {
       "id": "pcg-1997-02",
@@ -195,7 +195,7 @@
       "archive_ratio_pct": 52.3,
       "archive_sha256": "0d3ac5c2812fc6b5697d2b4b65203c86dd0d8aafa3dcd8df88170487fe554ae7",
       "archive_test_result": "pass",
-      "archive_org_status": "unknown"
+      "archive_org_status": "exact-match"
     },
     {
       "id": "pcg-1997-04",
@@ -211,7 +211,7 @@
       "archive_ratio_pct": 54.7,
       "archive_sha256": "93133af7c98cb7bf9bc4403b165c63d8a507daf5f5b161fe71430de2854ae7cb",
       "archive_test_result": "pass",
-      "archive_org_status": "unknown"
+      "archive_org_status": "exact-match"
     },
     {
       "id": "pcg-1997-06",
@@ -227,7 +227,7 @@
       "archive_ratio_pct": 58.3,
       "archive_sha256": "65b33d3829e273966eccc5c8f122c8df2d53e161d0143e9793c33b22cf694cbe",
       "archive_test_result": "pass",
-      "archive_org_status": "unknown"
+      "archive_org_status": "exact-match"
     },
     {
       "id": "pcg-1997-07",
@@ -243,7 +243,7 @@
       "archive_ratio_pct": 61.7,
       "archive_sha256": "fe84d0cfd3ca0e5e830127ad59ee4b651b796e7459b2d623b90a7c999c616085",
       "archive_test_result": "pass",
-      "archive_org_status": "unknown"
+      "archive_org_status": "exact-match"
     },
     {
       "id": "pcg-1997-08",
@@ -259,7 +259,7 @@
       "archive_ratio_pct": 60.5,
       "archive_sha256": "26ef5c9d6065164ba5b95400a8ba6e3ae5b8500e7fe64393f730d0ff8045f460",
       "archive_test_result": "pass",
-      "archive_org_status": "unknown"
+      "archive_org_status": "exact-match"
     },
     {
       "id": "pcg-1997-09",
@@ -275,7 +275,7 @@
       "archive_ratio_pct": 67.2,
       "archive_sha256": "8baff8bd675cec1e0682b954a51d61fb7f265fbbb3e6d2c8e3094c9e04aefafc",
       "archive_test_result": "pass",
-      "archive_org_status": "unknown"
+      "archive_org_status": "exact-match"
     },
     {
       "id": "pcg-1997-11",
@@ -291,7 +291,7 @@
       "archive_ratio_pct": 67.3,
       "archive_sha256": "1509d0b7fb73d53e96c2835e07e5e7f395b21b88025547efd3ac3f6f0f4d2e64",
       "archive_test_result": "pass",
-      "archive_org_status": "unknown"
+      "archive_org_status": "different-rip"
     },
     {
       "id": "pcg-1997-12",
@@ -307,7 +307,7 @@
       "archive_ratio_pct": 70.2,
       "archive_sha256": "3ebb3fd2403c635b74752fa03b29dbb8915c9589169f617e0b3a4a3d7bf5a06d",
       "archive_test_result": "pass",
-      "archive_org_status": "unknown"
+      "archive_org_status": "mixed"
     },
     {
       "id": "pcg-1998-01",
@@ -323,7 +323,7 @@
       "archive_ratio_pct": "",
       "archive_sha256": "",
       "archive_test_result": "",
-      "archive_org_status": "unknown"
+      "archive_org_status": "available"
     },
     {
       "id": "pcg-1998-03",
@@ -339,7 +339,7 @@
       "archive_ratio_pct": 77.4,
       "archive_sha256": "8e5a8a98d1e8f282888eb806655b860e72611266c3d1f6c477b0392e812c4290",
       "archive_test_result": "pass",
-      "archive_org_status": "unknown"
+      "archive_org_status": "exact-match"
     },
     {
       "id": "pcg-1998-05",
@@ -355,7 +355,7 @@
       "archive_ratio_pct": 82.4,
       "archive_sha256": "efaee22d5260ea70b5a77f28a4b3d34e3bc417dab2a814fba66e167b387a3337",
       "archive_test_result": "pass",
-      "archive_org_status": "unknown"
+      "archive_org_status": "exact-match"
     },
     {
       "id": "pcg-1998-06",
@@ -371,7 +371,7 @@
       "archive_ratio_pct": 77.4,
       "archive_sha256": "813d5dd1250d88f177b8ffe13d627e9c0ef0e27790a62b476640a52b584ab4c8",
       "archive_test_result": "pass",
-      "archive_org_status": "unknown"
+      "archive_org_status": "exact-match"
     },
     {
       "id": "pcg-1998-07",
@@ -387,7 +387,7 @@
       "archive_ratio_pct": 74.4,
       "archive_sha256": "daebc4ecb884f38a7603812317acb460c56fd6e443a56a3ab79903c907d520f7",
       "archive_test_result": "pass",
-      "archive_org_status": "unknown"
+      "archive_org_status": "exact-match"
     },
     {
       "id": "pcg-1998-10",
@@ -403,7 +403,7 @@
       "archive_ratio_pct": 83.8,
       "archive_sha256": "1b4d98de37deece02484895672ca049888b0df6c7c48920f094eb2760b8cd164",
       "archive_test_result": "pass",
-      "archive_org_status": "unknown"
+      "archive_org_status": "mixed"
     },
     {
       "id": "pcg-1998-11",
@@ -419,7 +419,7 @@
       "archive_ratio_pct": 78.3,
       "archive_sha256": "23a1f0ce614b573ea86046f8cee354f7049073b80b25021da513efcf202768d3",
       "archive_test_result": "pass",
-      "archive_org_status": "unknown"
+      "archive_org_status": "different-rip"
     },
     {
       "id": "pcg-1999-01",
@@ -435,7 +435,7 @@
       "archive_ratio_pct": 77.0,
       "archive_sha256": "8942338087ee8c08426437d55cca3e2f9e76d03fa3a32513cb91252394c9fb26",
       "archive_test_result": "pass",
-      "archive_org_status": "unknown"
+      "archive_org_status": "different-rip"
     },
     {
       "id": "pcg-1999-02",
@@ -451,7 +451,7 @@
       "archive_ratio_pct": 86.3,
       "archive_sha256": "fc68a12431c9de3cb37d9cc386de6dfbb15a52d154ef6d595099559dcfab7c00",
       "archive_test_result": "pass",
-      "archive_org_status": "unknown"
+      "archive_org_status": "exact-match"
     },
     {
       "id": "pcg-1999-03",
@@ -467,7 +467,7 @@
       "archive_ratio_pct": "",
       "archive_sha256": "",
       "archive_test_result": "",
-      "archive_org_status": "unknown"
+      "archive_org_status": "available"
     },
     {
       "id": "pcg-1999-05",
@@ -483,7 +483,7 @@
       "archive_ratio_pct": 93.0,
       "archive_sha256": "b57abaaf70ba081ba14b17744fa2c178869977d5c4ccec8688b57f90e9e42ab6",
       "archive_test_result": "pass",
-      "archive_org_status": "unknown"
+      "archive_org_status": "different-rip"
     },
     {
       "id": "pcg-1999-06",
@@ -499,7 +499,7 @@
       "archive_ratio_pct": 86.4,
       "archive_sha256": "575aea5f2b60567f82ccc7cb595c038c1091afa40145e4d344fe225e2d2d17df",
       "archive_test_result": "pass",
-      "archive_org_status": "unknown"
+      "archive_org_status": "different-rip"
     },
     {
       "id": "pcg-1999-07",
@@ -515,7 +515,7 @@
       "archive_ratio_pct": 92.7,
       "archive_sha256": "d57a0623f0971aab9bca354c9e67d678ceee19b36c66c5e5336130ffaed94d6d",
       "archive_test_result": "pass",
-      "archive_org_status": "unknown"
+      "archive_org_status": "exact-match"
     },
     {
       "id": "pcg-1999-10",
@@ -531,7 +531,7 @@
       "archive_ratio_pct": 89.8,
       "archive_sha256": "627a2a8974c293aa1892a61fde4eba09a7dda00a6f68662faded6116bc559c98",
       "archive_test_result": "pass",
-      "archive_org_status": "unknown"
+      "archive_org_status": "exact-match"
     },
     {
       "id": "pcg-1999-11",
@@ -547,7 +547,7 @@
       "archive_ratio_pct": 91.7,
       "archive_sha256": "7706c4651892daf50d185a89f461cffc3801e48de2f85a3a27160c34d07f261c",
       "archive_test_result": "pass",
-      "archive_org_status": "unknown"
+      "archive_org_status": "different-rip"
     },
     {
       "id": "pcg-1999-12",
@@ -563,7 +563,7 @@
       "archive_ratio_pct": 86.3,
       "archive_sha256": "3f79698f678fe01fd0277c5b1bcf56e6424bebedc529d0fc5ade553180c2bb8d",
       "archive_test_result": "pass",
-      "archive_org_status": "unknown"
+      "archive_org_status": "different-rip"
     },
     {
       "id": "pcg-2000-03",
@@ -579,7 +579,7 @@
       "archive_ratio_pct": 93.8,
       "archive_sha256": "06ec3eae1e8735b1e3b8b21569bb880524d13d07f667aa9003d9889188749be4",
       "archive_test_result": "pass",
-      "archive_org_status": "unknown"
+      "archive_org_status": "exact-match"
     },
     {
       "id": "pcg-2000-04",
@@ -595,7 +595,7 @@
       "archive_ratio_pct": 93.1,
       "archive_sha256": "08960b6209c72990000de87ea3b7e7863808a2822dee4b41c49e76d976c5636e",
       "archive_test_result": "pass",
-      "archive_org_status": "unknown"
+      "archive_org_status": "exact-match"
     },
     {
       "id": "pcg-2000-06",
@@ -611,7 +611,7 @@
       "archive_ratio_pct": "",
       "archive_sha256": "",
       "archive_test_result": "",
-      "archive_org_status": "unknown"
+      "archive_org_status": "available"
     },
     {
       "id": "pcg-2000-08",
@@ -627,7 +627,7 @@
       "archive_ratio_pct": 94.3,
       "archive_sha256": "8fed6f664e171be4c86556ab9fd7740cbfa3589eb2bfdd13d13f1ba5b6a79e96",
       "archive_test_result": "pass",
-      "archive_org_status": "unknown"
+      "archive_org_status": "different-rip"
     },
     {
       "id": "pcg-2000-09",
@@ -643,7 +643,7 @@
       "archive_ratio_pct": 93.5,
       "archive_sha256": "0d54102302b05dfdaa4f49cd11cf1136bfb6ad8250d7970b5c2a56b92d1abab1",
       "archive_test_result": "pass",
-      "archive_org_status": "unknown"
+      "archive_org_status": "different-rip"
     },
     {
       "id": "pcg-2001-01",
@@ -659,7 +659,7 @@
       "archive_ratio_pct": "",
       "archive_sha256": "",
       "archive_test_result": "",
-      "archive_org_status": "unknown"
+      "archive_org_status": "available"
     },
     {
       "id": "pcg-2001-02",
@@ -675,7 +675,7 @@
       "archive_ratio_pct": 92.8,
       "archive_sha256": "5495451b66f7aa45e6acd9a4020a089b3c69e04d174302afd407dc12a6fdbc4d",
       "archive_test_result": "pass",
-      "archive_org_status": "unknown"
+      "archive_org_status": "exact-match"
     },
     {
       "id": "pcg-2001-03",
@@ -691,7 +691,7 @@
       "archive_ratio_pct": 95.3,
       "archive_sha256": "8863511e4e2483fdc23f828906ec4b16724ddbcd12fb1449bd1c8d6fa8d6695e",
       "archive_test_result": "pass",
-      "archive_org_status": "unknown"
+      "archive_org_status": "different-rip"
     },
     {
       "id": "pcg-2001-04",
@@ -707,7 +707,7 @@
       "archive_ratio_pct": 97.1,
       "archive_sha256": "bfc5322c9da2f5fb752cf34f8d9becf73d95f5978b5eec5cfd30587dcccca982",
       "archive_test_result": "pass",
-      "archive_org_status": "unknown"
+      "archive_org_status": "exact-match"
     },
     {
       "id": "pcg-2005-02",
@@ -723,7 +723,7 @@
       "archive_ratio_pct": "",
       "archive_sha256": "",
       "archive_test_result": "",
-      "archive_org_status": "unknown"
+      "archive_org_status": "available"
     }
   ],
   "duplicate_files": [],

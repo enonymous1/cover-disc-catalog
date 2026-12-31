@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.4.0",
+  "generator_version": "0.4.1",
   "disc": {
     "id": "pcg-2001-04",
     "title": "PC Gamer April 2001",
@@ -73,11 +73,27 @@
     "files_indexed": null
   },
   "archive_org_status": {
-    "status": "unknown",
-    "identifier": null,
-    "url": null,
-    "checked": null
+    "status": "exact-match",
+    "identifier": "pcgamer-coverdisc-2001-04",
+    "url": "https://archive.org/details/pcgamer-coverdisc-2001-04",
+    "checked": "2026-12-31",
+    "note": null,
+    "their_filename": "2001-04_-_Disc_7.1.iso",
+    "their_size_bytes": 780487680,
+    "their_crc32": "DCEC3D26",
+    "images": [
+      {
+        "filename": "PCG7_1.BIN",
+        "status": "exact-match",
+        "identifier": "pcgamer-coverdisc-2001-04",
+        "url": "https://archive.org/details/pcgamer-coverdisc-2001-04",
+        "their_filename": "2001-04_-_Disc_7.1.iso",
+        "their_size_bytes": 780487680,
+        "their_crc32": "DCEC3D26",
+        "note": null
+      }
+    ]
   },
-  "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+  "archive_url": "https://archive.org/details/pcgamer-coverdisc-2001-04",
   "scan_errors": []
 }

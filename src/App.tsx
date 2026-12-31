@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import {
+  archiveOrgCardBadge,
   archiveOrgStatusLabel,
   catalogStats,
   discSizeLabel,
@@ -29,7 +30,7 @@ import {
   type ThemeMode,
 } from "./lib/theme";
 
-const CATALOG_URL = `${import.meta.env.BASE_URL}catalog.json?v=0.4.0`;
+const CATALOG_URL = `${import.meta.env.BASE_URL}catalog.json?v=0.4.1`;
 
 function ThemeIcon({ mode }: { mode: ThemeMode }) {
   if (mode === "light") {
@@ -146,6 +147,9 @@ function DiscCard({ disc }: { disc: Disc }) {
         <p className="disc-date">
           {formatDate(disc.date)}
           {missing && <span className="status-badge">Missing</span>}
+          {archiveOrgCardBadge(disc) && (
+            <span className="status-badge ia-badge">{archiveOrgCardBadge(disc)}</span>
+          )}
         </p>
         <h3>
           <a href={`#/disc/${disc.id}`}>{discTitle(disc)}</a>
@@ -284,10 +288,88 @@ function DiscDetail({ disc }: { disc: Disc }) {
               target="_blank"
               rel="noopener noreferrer"
             >
-              Find this disc on the Internet Archive ↗
+              {disc.archive_org_status?.identifier
+                ? "This disc on the Internet Archive ↗"
+                : "Find this disc on the Internet Archive ↗"}
             </a>
           </p>
         )}
+        {disc.archive_org_status &&
+          disc.archive_org_status.status !== "unknown" && (
+            <div className="ia-status">
+              <p>
+                {archiveOrgStatusLabel(disc)}
+                {disc.archive_org_status.checked
+                  ? ` (checked ${disc.archive_org_status.checked} by size and CRC32 against archive.org item metadata)`
+                  : ""}
+                .
+              </p>
+              {(disc.archive_org_status.images ?? []).length > 0 ? (
+                <ul className="file-list">
+                  {(disc.archive_org_status.images ?? []).map((image) => (
+                    <li key={image.filename}>
+                      <span className="mono">{image.filename}</span>
+                      <span className="file-meta">
+                        {image.status === "exact-match"
+                          ? "Exact match"
+                          : image.status === "different-rip"
+                            ? "Different rip"
+                            : "Not found"}
+                        {image.their_filename ? (
+                          <>
+                            {" · theirs: "}
+                            <span className="mono">{image.their_filename}</span>
+                          </>
+                        ) : (
+                          ""
+                        )}
+                        {image.their_size_bytes !== null
+                          ? ` · ${formatBytes(image.their_size_bytes)}`
+                          : ""}
+                        {image.their_crc32 ? ` · CRC32 ${image.their_crc32}` : ""}
+                        {image.url && image.identifier ? (
+                          <>
+                            {" · "}
+                            <a href={image.url} target="_blank" rel="noopener noreferrer">
+                              {image.identifier} ↗
+                            </a>
+                          </>
+                        ) : (
+                          ""
+                        )}
+                        {image.note ? (
+                          <>
+                            <br />
+                            {image.note}
+                          </>
+                        ) : (
+                          ""
+                        )}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+              ) : disc.archive_org_status.their_filename ? (
+                <p className="file-meta">
+                  Theirs: <span className="mono">{disc.archive_org_status.their_filename}</span>
+                  {disc.archive_org_status.their_size_bytes != null
+                    ? ` · ${formatBytes(disc.archive_org_status.their_size_bytes)}`
+                    : ""}
+                  {disc.archive_org_status.their_crc32
+                    ? ` · CRC32 ${disc.archive_org_status.their_crc32}`
+                    : ""}
+                  {disc.archive_org_status.note ? (
+                    <>
+                      <br />
+                      {disc.archive_org_status.note}
+                    </>
+                  ) : (
+                    ""
+                  )}
+                </p>
+              ) : null}
+            </div>
+          )}
       </header>
 
       {disc.image_files.length > 0 && (
@@ -490,6 +572,14 @@ export default function App() {
                   <dt>Per-disc archives</dt>
                   <dd>{formatGiB(stats.archiveTotalBytes)}</dd>
                 </div>
+                {stats.archiveOrgComparedImages > 0 && (
+                  <div className="stat-ia">
+                    <dt>Archive.org exact</dt>
+                    <dd>
+                      {stats.archiveOrgExactImages}/{stats.archiveOrgComparedImages}
+                    </dd>
+                  </div>
+                )}
               </dl>
               {timeline.main.length > 0 && (
                 <div className="timeline" aria-label="Discs by year">
@@ -632,7 +722,7 @@ export default function App() {
         <section className="provenance" aria-label="About this catalog">
           <p>
             {catalog?.source === "collection"
-              ? "Catalog from the owner archive listing and per-disc recompress manifest dated 2026-12-30: 40 discs owned (20 ISO, 20 BIN/CUE), 5 empty folders treated as missing placeholders, exact image sizes, CRC32 values, and archive hashes. Contents are cataloged for two discs so far; the rest are pending an indexer run over the extracted images."
+              ? "Catalog from the owner archive listing and per-disc recompress manifest dated 2026-12-30: 40 discs owned (20 ISO, 20 BIN/CUE), 5 empty folders treated as missing placeholders, exact image sizes, CRC32 values, and archive hashes. Internet Archive status checked 2026-12-31 by size and CRC32: 29 of 42 images are exact matches there, 13 are the same disc in a different rip, none are missing there, and all 5 missing discs are available there. Contents are cataloged for two discs so far; the rest are pending an indexer run over the extracted images."
               : "Catalog generated by the disc-catalog indexer from disc image files."}{" "}
             No disc images are hosted here. Game and magazine names belong to their owners;
             this is a personal index with links to the{" "}
