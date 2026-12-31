@@ -124,7 +124,10 @@ result.
   open in a new tab with the source named, and the site CSP still
   fetches nothing external. There is no CI link checker: MobyGames
   bot-blocks automated fetches, so a checker would cry wolf; links
-  are re-verified by hand when the mapping changes.
+  are re-verified by hand when the mapping changes. Entries render
+  as title cards with generated monogram tiles (initials,
+  deterministic palette variant) and generic kind icons; no box
+  art, screenshots, brand logos, or hotlinked images anywhere.
 - **Static React viewer** (Vite, TypeScript strict, plain CSS, no
   router or state library). Search across titles, demos, extras,
   patches, file paths, image filenames, issue codes, and identified
@@ -149,13 +152,13 @@ result.
 
 ## Proof
 
-Numbers from the gate run that produced v0.6.0, not aspirations:
+Numbers from the gate run that produced v0.6.1, not aspirations:
 
 - Python: Ruff lint and format check clean, 84 pytest tests passing,
   including synthetic ISO 9660 and raw BIN fixtures built in-test (no
   binary fixtures, no real disc images in the repo),
   merge-preservation, duplicate-hash, and schema validation tests.
-- Web: TypeScript strict typecheck clean, 51 Vitest tests passing
+- Web: TypeScript strict typecheck clean, 54 Vitest tests passing
   (search, filter, sort, stats, timeline, theme logic, external-link,
   app-shell, screenshot-manifest, favicon, grid/list parity, table
   sorting, and description guards), Vite production build

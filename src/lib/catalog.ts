@@ -757,3 +757,28 @@ export function discNeighbors(discs: Disc[], id: string): DiscNeighbors {
     next: ordered[index + 1] ?? null,
   };
 }
+
+/** Generated monogram for a title card: initials of the first two
+ * significant words, suffixes like demo/trial stripped. No artwork,
+ * no logos, just type in the site palette. */
+export function monogramInitials(title: string): string {
+  const cleaned = title
+    .replace(/\b(demo|trial|shareware)\b/gi, " ")
+    .replace(/[^A-Za-z0-9 ]/g, " ");
+  const words = cleaned.split(/\s+/).filter((word) => word && !/^(the|a|an|of)$/i.test(word));
+  if (words.length === 0) return "?";
+  return words
+    .slice(0, 2)
+    .map((word) => (word[0] ?? "?").toUpperCase())
+    .join("");
+}
+
+/** Deterministic tile color variant (0-5) from the title, stable
+ * across renders and visits, within the one site palette. */
+export function tileVariant(title: string): number {
+  let hash = 0;
+  for (let i = 0; i < title.length; i += 1) {
+    hash = (hash * 31 + title.charCodeAt(i)) >>> 0;
+  }
+  return hash % 6;
+}

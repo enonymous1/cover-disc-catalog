@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState, type ReactElement } from "react";
 import {
   archiveOrgCardBadge,
   archiveOrgStatusLabel,
@@ -16,6 +16,7 @@ import {
   hasDerivedContents,
   issueMetaLabel,
   loadViewMode,
+  monogramInitials,
   parseRoute,
   queryCatalog,
   saveViewMode,
@@ -23,6 +24,7 @@ import {
   sortListingFiles,
   spineLabel,
   timelineBarHeights,
+  tileVariant,
   timelineGroups,
   trackLayoutSummary,
   type Catalog,
@@ -45,7 +47,7 @@ import {
   type ThemeMode,
 } from "./lib/theme";
 
-const CATALOG_URL = `${import.meta.env.BASE_URL}catalog.json?v=0.6.0`;
+const CATALOG_URL = `${import.meta.env.BASE_URL}catalog.json?v=0.6.1`;
 
 function ThemeIcon({ mode }: { mode: ThemeMode }) {
   if (mode === "light") {
@@ -202,43 +204,123 @@ function DiscCard({ disc }: { disc: Disc }) {
   );
 }
 
-function ContentSection({ title, items }: { title: string; items: string[] }) {
+type TitleCardKind = "demo" | "extra" | "patch" | "video" | "tool" | "other";
+
+function KindIcon({ kind }: { kind: TitleCardKind }) {
+  const paths: Record<TitleCardKind, ReactElement> = {
+    demo: <path d="M8 5v14l11-7z" fill="currentColor" stroke="none" />,
+    video: (
+      <>
+        <rect x="3" y="6" width="18" height="12" rx="2" />
+        <path d="M10 9.5v5l4.5-2.5z" fill="currentColor" stroke="none" />
+      </>
+    ),
+    tool: <path d="M14.5 6.5a4 4 0 0 1 5.2-3.8l-2.6 2.6 1 2.4 2.4 1a4 4 0 0 1-5 4L7 21.2a2 2 0 0 1-2.8-2.8l8.5-8.5a4 4 0 0 1 1.8-3.4z" />,
+    patch: (
+      <>
+        <rect x="3" y="8" width="18" height="8" rx="4" transform="rotate(-30 12 12)" />
+        <circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none" />
+      </>
+    ),
+    extra: <path d="M12 3l2.2 5.3L20 9l-4.2 3.9 1.1 5.8L12 15.9l-4.9 2.8 1.1-5.8L4 9l5.8-.7z" />,
+    other: <circle cx="12" cy="12" r="8" />,
+  };
+  return (
+    <svg
+      className="kind-icon"
+      viewBox="0 0 24 24"
+      width="15"
+      height="15"
+      aria-hidden="true"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.8"
+      strokeLinejoin="round"
+    >
+      {paths[kind]}
+    </svg>
+  );
+}
+
+interface TitleCardProps {
+  title: string;
+  kind: TitleCardKind;
+  kindLabel: string;
+  confidence?: "confirmed" | "likely";
+  sourceName?: string | undefined;
+  link?: { url: string; source: string } | undefined;
+  subline?: string;
+}
+
+function TitleCard({ title, kind, kindLabel, confidence, sourceName, link, subline }: TitleCardProps) {
+  const body = (
+    <>
+      <span className={`monogram-tile tile-${tileVariant(title)}`} aria-hidden="true">
+        {monogramInitials(title)}
+      </span>
+      <span className="title-card-body">
+        <span className="title-card-header">
+          {title}
+          {link && <span aria-hidden="true"> ↗</span>}
+        </span>
+        <span className="title-card-meta">
+          <KindIcon kind={kind} />
+          <span className="description-kind">{kindLabel}</span>
+          {confidence === "likely" && <span className="confidence-label">likely</span>}
+          {sourceName && <span className="title-card-source">{sourceName}</span>}
+          {subline && <span className="mono derived-name">{subline}</span>}
+        </span>
+      </span>
+    </>
+  );
+  return (
+    <li>
+      {link ? (
+        <a
+          className="title-card is-linked"
+          href={link.url}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label={`${title} on ${link.source} (opens in a new tab)`}
+        >
+          {body}
+        </a>
+      ) : (
+        <div className="title-card">{body}</div>
+      )}
+    </li>
+  );
+}
+
+function ContentSection({
+  title,
+  items,
+  kind,
+}: {
+  title: string;
+  items: string[];
+  kind: TitleCardKind;
+}) {
   if (items.length === 0) return null;
   return (
     <section className="detail-section" aria-label={title}>
       <h3>
         {title} <span className="section-count">({items.length})</span>
       </h3>
-      <ul className="content-list">
+      <ul className="title-card-grid">
         {items.map((item) => (
-          <li key={item}>{item}</li>
+          <TitleCard key={item} title={item} kind={kind} kindLabel={kind} />
         ))}
       </ul>
     </section>
   );
 }
 
-function DerivedItemRow({ item }: { item: DerivedItem }) {
-  return (
-    <li>
-      {item.link ? (
-        <a
-          className="title-link"
-          href={item.link.url}
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label={`${item.title} on ${item.link.source} (opens in a new tab)`}
-        >
-          {item.title} <span aria-hidden="true">↗</span>
-        </a>
-      ) : (
-        item.title
-      )}{" "}
-      <span className="mono derived-name">{item.name}</span>
-      {item.confidence === "likely" && <span className="confidence-label">likely</span>}
-      {item.link && <span className="description-basis">{item.link.source}</span>}
-    </li>
-  );
+function derivedCardKind(item: DerivedItem): TitleCardKind {
+  if (item.kind === "demo" || item.kind === "full game") return "demo";
+  if (item.kind === "patch") return "patch";
+  if (item.kind === "video") return "video";
+  return "tool";
 }
 
 function DerivedSection({ title, items }: { title: string; items: DerivedItem[] }) {
@@ -248,9 +330,18 @@ function DerivedSection({ title, items }: { title: string; items: DerivedItem[] 
       <h3>
         {title} <span className="section-count">({items.length})</span>
       </h3>
-      <ul className="content-list">
+      <ul className="title-card-grid">
         {items.map((item) => (
-          <DerivedItemRow key={`${item.name}-${item.title}`} item={item} />
+          <TitleCard
+            key={`${item.name}-${item.title}`}
+            title={item.title}
+            kind={derivedCardKind(item)}
+            kindLabel={item.kind}
+            confidence={item.confidence}
+            sourceName={item.link?.source}
+            link={item.link}
+            subline={item.name}
+          />
         ))}
       </ul>
     </section>
@@ -275,7 +366,7 @@ function LazyListing({ disc }: { disc: Disc }) {
   const load = () => {
     if (!disc.listing_file || loading) return;
     setLoading(true);
-    fetch(`${import.meta.env.BASE_URL}${disc.listing_file}?v=0.6.0`)
+    fetch(`${import.meta.env.BASE_URL}${disc.listing_file}?v=0.6.1`)
       .then((response) => {
         if (!response.ok) throw new Error(`listing returned ${response.status}`);
         return response.json() as Promise<ListingPayload>;
@@ -865,9 +956,9 @@ function DiscDetail({ disc, discs }: { disc: Disc; discs: Disc[] }) {
 
       {hasCatalogedContents(disc) ? (
         <>
-          <ContentSection title="Demos" items={disc.demos} />
-          <ContentSection title="Extras" items={disc.extras} />
-          <ContentSection title="Patches" items={disc.patches} />
+          <ContentSection title="Demos" items={disc.demos} kind="demo" />
+          <ContentSection title="Extras" items={disc.extras} kind="extra" />
+          <ContentSection title="Patches" items={disc.patches} kind="patch" />
           <p className="hint">
             Hand-entered lists for this disc, kept as the authoritative record. Identified
             contents below mostly duplicate them, so no derived list is shown alongside.

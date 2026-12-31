@@ -15,12 +15,14 @@ import {
   groupFiles,
   issueMetaLabel,
   loadViewMode,
+  monogramInitials,
   parseRoute,
   queryCatalog,
   saveViewMode,
   sortDiscsForTable,
   sortListingFiles,
   spineLabel,
+  tileVariant,
   timelineBarHeights,
   timelineGroups,
   trackLayoutSummary,
@@ -373,7 +375,7 @@ describe("timeline bars and polish guards (v0.3.1)", () => {
   it("favicon links are present, versioned, and the files exist", () => {
     const html = readFileSync(join(ROOT, "index.html"), "utf8");
     for (const file of ["favicon.svg", "favicon-32.png", "apple-touch-icon.png"]) {
-      expect(html, file).toContain(`${file}?v=0.6.0`);
+      expect(html, file).toContain(`${file}?v=0.6.1`);
       expect(existsSync(join(ROOT, "public", file)), file).toBe(true);
     }
     expect(html).toContain('rel="apple-touch-icon"');
@@ -677,7 +679,7 @@ describe("card spine year and issue meta (v0.5.2)", () => {
   });
 });
 
-describe("derived contents and curated links (v0.6.0)", () => {
+describe("derived contents and curated links (v0.6.1)", () => {
   const catalog = JSON.parse(
     readFileSync(join(ROOT, "public", "catalog.json"), "utf8"),
   ) as Catalog;
@@ -729,5 +731,33 @@ describe("derived contents and curated links (v0.6.0)", () => {
     const app = readFileSync(join(ROOT, "src", "App.tsx"), "utf8");
     expect(app).toContain('className="title-link"');
     expect(app).toContain("opens in a new tab");
+  });
+});
+
+describe("title cards (v0.6.1)", () => {
+  it("monograms strip demo suffixes and skip articles", () => {
+    expect(monogramInitials("Brain Dead 13 demo")).toBe("BD");
+    expect(monogramInitials("The Journeyman Project 2: Buried in Time demo")).toBe("JP");
+    expect(monogramInitials("WinZip")).toBe("W");
+    expect(monogramInitials("demo")).toBe("?");
+  });
+
+  it("tile variant is deterministic and in range", () => {
+    for (const title of ["Brain Dead 13 demo", "WinZip", "Quake II demo"]) {
+      expect(tileVariant(title)).toBe(tileVariant(title));
+      expect(tileVariant(title)).toBeGreaterThanOrEqual(0);
+      expect(tileVariant(title)).toBeLessThan(6);
+    }
+  });
+
+  it("linked cards are whole-card external links, unlinked are not anchors", () => {
+    const app = readFileSync(join(ROOT, "src", "App.tsx"), "utf8");
+    expect(app).toContain('className="title-card is-linked"');
+    expect(app).toContain('className="title-card"');
+    expect(app).toContain("monogram-tile");
+    expect(app).toContain("KindIcon");
+    const css = readFileSync(join(ROOT, "src", "styles.css"), "utf8");
+    expect(css).toContain(".title-card-grid");
+    expect(css).toContain("a.title-card.is-linked:focus-visible");
   });
 });

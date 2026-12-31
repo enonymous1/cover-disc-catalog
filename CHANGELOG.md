@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.6.1 (2026-12-31)
+
+- Title cards: Demos, Extras, and Patches entries (derived and
+  hand-entered alike) render as small cards with a generated
+  monogram tile (title initials, deterministic color variant within
+  the site palette), title header, kind icon and badge, likely
+  label where applicable, and link source where linked. No box art,
+  screenshots, brand logos, or hotlinked images. The whole card is
+  the link when a curated URL exists; unlinked titles are plain
+  non-interactive cards. Generic inline SVG icons by kind (demo,
+  tool, video, patch, extra), drawn in site style.
+
 ## 0.6.0 (2026-12-31)
 
 - Derived Demos, Extras, and Patches sections for every owned disc,
