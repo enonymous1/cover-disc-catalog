@@ -375,7 +375,7 @@ describe("timeline bars and polish guards (v0.3.1)", () => {
   it("favicon links are present, versioned, and the files exist", () => {
     const html = readFileSync(join(ROOT, "index.html"), "utf8");
     for (const file of ["favicon.svg", "favicon-32.png", "apple-touch-icon.png"]) {
-      expect(html, file).toContain(`${file}?v=0.6.1`);
+      expect(html, file).toContain(`${file}?v=0.6.2`);
       expect(existsSync(join(ROOT, "public", file)), file).toBe(true);
     }
     expect(html).toContain('rel="apple-touch-icon"');

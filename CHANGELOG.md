@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.6.2 (2026-12-31)
+
+- README refresh audited against v0.6.1 reality: CI and license
+  badges added, repo link beside the live demo, detail screenshot
+  caption corrected to the title-card view it shows, the stale
+  hand-lists-only paragraph replaced with the derived-lists record
+  (216 demos, 318 extras, 44 patches effective), proof numbers
+  restated for this gate run, and the copyright note now states the
+  no box art, screenshots, or brand logos rule. No UI or data
+  change; version bump and cache-bust strings only.
+
 ## 0.6.1 (2026-12-31)
 
 - Title cards: Demos, Extras, and Patches entries (derived and

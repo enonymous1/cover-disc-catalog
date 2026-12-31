@@ -1,12 +1,16 @@
 # Cover Disc Catalog
 
+[![CI and Pages](https://github.com/enonymous1/cover-disc-catalog/actions/workflows/pages.yml/badge.svg)](https://github.com/enonymous1/cover-disc-catalog/actions/workflows/pages.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 A searchable catalog of magazine cover discs: what demos, extras, and
 patches were on each disc, plus the full file listing once a disc image
 has been indexed. Downloads live on the Internet Archive. This project
 hosts metadata and links only, never disc images.
 
 **Live demo:** https://enonymous1.github.io/cover-disc-catalog/
-(GitHub Pages, deployed by GitHub Actions)
+(GitHub Pages, deployed by GitHub Actions) ·
+**Repo:** https://github.com/enonymous1/cover-disc-catalog
 
 **Stack, in job-post words:** Python 3.12 data pipeline and CLI,
 ISO 9660 and raw BIN parsing, schema validation, TypeScript, React 19, Vite,
@@ -37,10 +41,11 @@ is remembered; both views show the same filtered discs:
   <a href="screenshots/list-mobile-dark.png"><img src="screenshots/list-mobile-dark.png" alt="Cover Disc Catalog list view, mobile, dark theme" width="32%"></a>
 </p>
 
-Disc detail view, dark, July 1995 contents with identified folders:
+Disc detail view, dark, July 1995 Demos and Extras as title cards
+with identified folders and curated links:
 
 <p>
-  <a href="screenshots/detail-desktop-dark.png"><img src="screenshots/detail-desktop-dark.png" alt="Disc detail page for PC Gamer July 1995 showing identified contents folders, desktop, dark theme" width="80%"></a>
+  <a href="screenshots/detail-desktop-dark.png"><img src="screenshots/detail-desktop-dark.png" alt="Disc detail page for PC Gamer July 1995 showing Demos and Extras title cards with monogram tiles and MobyGames links, desktop, dark theme" width="80%"></a>
 </p>
 
 Screenshot device, viewport, DPR, touch, and user agent details are
@@ -152,7 +157,7 @@ result.
 
 ## Proof
 
-Numbers from the gate run that produced v0.6.1, not aspirations:
+Numbers from the gate run that produced v0.6.2, not aspirations:
 
 - Python: Ruff lint and format check clean, 84 pytest tests passing,
   including synthetic ISO 9660 and raw BIN fixtures built in-test (no
@@ -288,12 +293,15 @@ listing. Counts reconcile in the labels themselves: entries indexed
 means files plus folders (July 1995: 2,569 entries, 2,471 files
 plus 98 folders), guard-tested for every disc.
 
-Demo, extra, and patch lists remain hand-cataloged for two discs
-only, November 1996 (issue 2.10) and April 2001 (issue 7.1),
+Demo, extra, and patch lists are hand-cataloged for two discs,
+November 1996 (issue 2.10) and April 2001 (issue 7.1),
 transcribed from the Internet Archive collection page,
 https://archive.org/details/pc-gamer-demo-disc-collection
-The scan does not invent demo names for the other discs; their
-contents are the grouped summary and full listing instead.
+Those hand lists stay authoritative. The other 38 owned discs
+derive their lists from identified contents (216 demos, 318
+extras, and 44 patches effective collection-wide), with likely
+identifications labeled and unidentified folders counted in a
+per-disc coverage note, never given invented names.
 
 ## Internet Archive comparison (2026-12-31)
 
@@ -516,7 +524,9 @@ deploys to GitHub Pages in a third. See `docs/workflows.md`.
 ## Copyright note
 
 This catalog is metadata and links: disc contents lists, file names,
-sizes, and hashes, plus links to the Internet Archive. No disc images
-or game files are hosted in this repository or on the site. Game,
+sizes, and hashes, plus links to the Internet Archive and curated
+title pages. No disc images or game files are hosted in this
+repository or on the site, and title cards use generated monogram
+tiles: no box art, game screenshots, or brand logos anywhere. Game,
 magazine, and company names belong to their owners. The code is MIT
 licensed; that license covers the code, not the cataloged works.
