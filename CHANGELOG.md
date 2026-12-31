@@ -1,5 +1,26 @@
 # Changelog
 
+## 0.5.3 (2026-12-31)
+
+- Ingestion scripts archived in `scripts/` for reference and
+  reuse: `recompress-pc-gamer.ps1` byte-identical to the file run
+  on 2026-12-30 (parameterized, `F:\xfer` defaults, deletes
+  nothing, tests the original archive before extracting, skips
+  existing outputs), `scan-pc-gamer.ps1` confirmed byte-identical
+  to its delivered copy, and new `copy-sidecars-pc-gamer.ps1`,
+  which copies the 40 per-disc JSON sidecars beside their
+  matching `.7z` archives plus manifest and DAT into `_review`,
+  hash-verifying every copy against the repo source and exiting
+  nonzero on mismatch. Repo `data/exports/` stays canonical;
+  beside-archive copies are generated and never hand-edited.
+  All three scripts are ASCII-only and guard-tested.
+- `docs/ingestion-history.md`: the pipeline in order (solid
+  archive, per-disc recompress, exact inventory, archive.org CRC
+  comparison, indexer scan, catalog and exports) with inputs,
+  outputs, commands, measured results, and lessons, linked from
+  the README provenance and scripts sections. No UI change;
+  exports regenerated for the version stamp only.
+
 ## 0.5.2 (2026-12-31)
 
 - Card spine consistency: the jewel-case spine now always shows the

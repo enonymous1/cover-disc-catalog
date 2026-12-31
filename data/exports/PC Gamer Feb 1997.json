@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.5.2",
+  "generator_version": "0.5.3",
   "disc": {
     "id": "pcg-1997-02",
     "title": "PC Gamer February 1997",

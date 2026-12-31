@@ -124,9 +124,9 @@ result.
 
 ## Proof
 
-Numbers from the gate run that produced v0.5.2, not aspirations:
+Numbers from the gate run that produced v0.5.3, not aspirations:
 
-- Python: Ruff lint and format check clean, 80 pytest tests passing,
+- Python: Ruff lint and format check clean, 82 pytest tests passing,
   including synthetic ISO 9660 and raw BIN fixtures built in-test (no
   binary fixtures, no real disc images in the repo),
   merge-preservation, duplicate-hash, and schema validation tests.
@@ -166,6 +166,12 @@ Numbers from the gate run that produced v0.5.2, not aspirations:
   on detail pages are real filter buttons over the top-level rows.
 
 ## Collection data and provenance
+
+The full pipeline, in order with inputs, outputs, and lessons, is
+recorded in [docs/ingestion-history.md](docs/ingestion-history.md),
+and the Windows scripts that ran it are archived in `scripts/`
+(see Ingestion scripts below) so the ingestion can be followed or
+adapted.
 
 The shipped catalog is the owner's real stash, built on 2026-12-30
 from a 7-Zip listing export of one existing archive, `PC Gamer.7z`
@@ -280,6 +286,59 @@ and sleeve scans, which existing items most often lack, or alternate
 rips paired with dump logs. Archive.org is public and takedown-able,
 so it is a preservation record, not the backup; the per-disc
 archives in private storage remain the backup.
+
+## Ingestion scripts
+
+Three Windows PowerShell scripts in `scripts/` carry the stash
+from one solid archive to a self-describing per-disc backup. All
+are ASCII-only, PowerShell 5.1, parameterized with defaults
+matching the owner's `F:\xfer` layout, delete nothing, print
+progress, and are guard-tested. The step-by-step record, with
+measured results and lessons, is
+[docs/ingestion-history.md](docs/ingestion-history.md).
+
+`scripts/recompress-pc-gamer.ps1` (archived byte-identical to the
+file run on 2026-12-30) lists and tests the original solid
+archive, stops before extraction if the test fails, extracts,
+recompresses each disc folder into its own tested, SHA-256 hashed
+archive, skips existing outputs, and writes the `_review` listing,
+manifest, and summary. Exit 0 clean, 1 fatal setup error, 2
+per-disc failures:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File 'F:\xfer\recompress-pc-gamer.ps1'
+```
+
+`scripts/scan-pc-gamer.ps1` runs the indexer over the extracted
+disc folders in one command, writing `scan-output.json`,
+`scan.log`, and `scan-summary.txt` to the review folder. Exit 0
+clean, 1 setup error or no disc images found, 2 per-disc errors
+or zero discs indexed:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File 'F:\xfer\scan-pc-gamer.ps1'
+```
+
+`scripts/copy-sidecars-pc-gamer.ps1` copies the generated exports
+beside the disc archives so the backup folder is self-describing:
+each per-disc JSON sidecar next to its matching `.7z`, plus
+`manifest.csv`, `manifest.json`, and `cover-discs.dat` into the
+`_review` subfolder. The repo `data/exports/` copies stay
+canonical and guard-tested; the beside-archive copies are
+generated, hash-verified against the repo source on every run,
+and never hand-edited. Rerun the script after any catalog update.
+It overwrites only its own sidecar copies, never archives, and
+exits nonzero on mismatch. Exit 0 all matched and verified, 1
+setup error, 2 mismatches:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File 'F:\xfer\copy-sidecars-pc-gamer.ps1'
+```
+
+Save each script to `F:\xfer\` first, or run it from the repo and
+pass path parameters (`-Archive`, `-WorkDir`, `-OutDir`,
+`-ExtractedDir`, `-RepoPath`, `-ArchiveDir`) for a different
+layout.
 
 ## Run the indexer
 

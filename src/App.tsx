@@ -41,7 +41,7 @@ import {
   type ThemeMode,
 } from "./lib/theme";
 
-const CATALOG_URL = `${import.meta.env.BASE_URL}catalog.json?v=0.5.2`;
+const CATALOG_URL = `${import.meta.env.BASE_URL}catalog.json?v=0.5.3`;
 
 function ThemeIcon({ mode }: { mode: ThemeMode }) {
   if (mode === "light") {
@@ -230,7 +230,7 @@ function LazyListing({ disc }: { disc: Disc }) {
   const load = () => {
     if (!disc.listing_file || loading) return;
     setLoading(true);
-    fetch(`${import.meta.env.BASE_URL}${disc.listing_file}?v=0.5.2`)
+    fetch(`${import.meta.env.BASE_URL}${disc.listing_file}?v=0.5.3`)
       .then((response) => {
         if (!response.ok) throw new Error(`listing returned ${response.status}`);
         return response.json() as Promise<ListingPayload>;

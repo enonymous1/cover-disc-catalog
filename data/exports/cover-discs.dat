@@ -3,7 +3,7 @@
 	<header>
 		<name>PC Gamer Cover Discs (personal collection)</name>
 		<description>Cover Disc Catalog export, schema 4</description>
-		<version>0.5.2</version>
+		<version>0.5.3</version>
 		<author>Justin Lyons</author>
 	</header>
 	<game name="PC Gamer July 1995">

@@ -144,6 +144,48 @@ def test_scan_script_is_ascii_and_documented() -> None:
     assert "F:\\xfer\\pc-gamer-work\\extracted" in text
 
 
+def test_recompress_script_is_ascii_and_safe() -> None:
+    """Archived exactly as run 2026-12-30; safety properties pinned."""
+    script = ROOT / "scripts" / "recompress-pc-gamer.ps1"
+    raw = script.read_bytes()
+    assert all(byte < 128 for byte in raw), "recompress script must be ASCII-only"
+    text = raw.decode("ascii")
+    assert text.count("{") == text.count("}")
+    assert text.count("(") == text.count(")")
+    # Parameterized, defaults matching the layout the owner ran.
+    for default in (
+        "F:\\xfer\\PC Gamer.7z",
+        "F:\\xfer\\pc-gamer-work",
+        "F:\\xfer\\pc-gamer-per-disc",
+        "C:\\Program Files\\7-Zip\\7z.exe",
+    ):
+        assert default in text, default
+    # Deletes nothing, tests the original before extracting, skips
+    # existing outputs, and documents its exit codes in behavior.
+    assert "Remove-Item" not in text
+    assert "Nothing was deleted" in text
+    assert text.index("testing the original archive") < text.index("extracting to work")
+    assert "archive exists, skipping compression" in text
+    assert "exit 1" in text and "exit 2" in text and "exit 0" in text
+
+
+def test_copy_sidecars_script_is_ascii_and_safe() -> None:
+    script = ROOT / "scripts" / "copy-sidecars-pc-gamer.ps1"
+    raw = script.read_bytes()
+    assert all(byte < 128 for byte in raw), "copy script must be ASCII-only"
+    text = raw.decode("ascii")
+    assert text.count("{") == text.count("}")
+    assert text.count("(") == text.count(")")
+    assert "F:\\xfer\\cover-disc-catalog" in text
+    assert "F:\\xfer\\pc-gamer-per-disc" in text
+    # Copies only its own generated files, deletes nothing, verifies
+    # hashes, and fails nonzero on mismatch.
+    assert "Remove-Item" not in text
+    assert "Get-FileHash" in text
+    assert "never hand-edit" in text.lower()
+    assert "exit 1" in text and "exit 2" in text and "exit 0" in text
+
+
 def test_archive_org_status_counts_and_deep_links() -> None:
     import json
     from collections import Counter

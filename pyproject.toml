@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "cover-disc-catalog"
-version = "0.5.2"
+version = "0.5.3"
 description = "Index cover-disc ISO images into a catalog JSON for the Cover Disc Catalog viewer."
 readme = "README.md"
 requires-python = ">=3.12"
