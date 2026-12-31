@@ -73,11 +73,14 @@ def test_collection_catalog_is_honest() -> None:
         "2005-02",
     }
     for disc in discs:
-        # Exact image data comes from the listing and manifest; file
-        # listings inside the images are still not invented.
-        assert disc["sha256"] is None
+        # Raw file listings ship as lazy per-disc JSON, never in the
+        # catalog bundle; the catalog carries grouped summaries.
         assert disc["files"] == []
         assert disc["archive_url"].startswith("https://archive.org/")
+    assert catalog["scan"]["date"] == "2026-12-31"
+    assert catalog["scan"]["discs_indexed"] == 40
+    assert catalog["scan"]["files_listed"] == 85519
+    assert catalog["scan"]["duplicates"]["shared_contents"] == 4525
     assert sum(disc["size_bytes"] for disc in owned) == 28_073_021_319
     assert sum(disc["archive"]["archive_bytes"] for disc in owned) == 21_346_092_151
     assert sum(1 for disc in owned if disc["format"] == "iso") == 20
@@ -98,9 +101,22 @@ def test_collection_catalog_is_honest() -> None:
         assert disc["size_bytes"] is None
         assert disc["image_files"] == []
         assert disc["archive"] is None
-    # Contents are cataloged only where a source lists them.
+    # Hand-cataloged demo lists exist only where a source lists them;
+    # scanned contents summaries cover every owned disc.
     cataloged = {disc["id"] for disc in discs if disc["demos"]}
     assert cataloged == {"pcg-1996-11", "pcg-2001-04"}
+    assert sum(disc["files_indexed"] for disc in owned) == 85519
+    for disc in owned:
+        assert disc["indexed"] is True
+        assert disc["contents_summary"]["total_entries"] == disc["files_indexed"]
+        assert disc["listing_file"] == f"disc-files/{disc['id']}.json"
+        assert (ROOT / "public" / disc["listing_file"]).exists()
+        for item in disc["image_files"]:
+            assert len(item["md5"]) == 32
+            assert len(item["sha1"]) == 40
+            assert len(item["sha256"]) == 64
+            if item["accounting"]:
+                assert item["accounting"]["image_bytes"] == item["size_bytes"]
 
 
 def test_exports_match_catalog(tmp_path) -> None:

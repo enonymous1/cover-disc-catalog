@@ -1,5 +1,34 @@
 # Changelog
 
+## 0.5.0 (2026-12-31)
+
+- Full indexer scan folded in: all 40 owned discs indexed, 85,519
+  file entries listed, volume labels, cue track layouts (May 1996
+  and May 1998 confirmed multi-track with audio), sector/padding
+  accounting, and CRC32/MD5/SHA1/SHA-256 on all 63 image files.
+  Every scanned CRC32 and size cross-checked against the archive
+  listing record; hand metadata and Internet Archive status
+  preserved. The DAT now carries MD5 and SHA1 for every rom.
+- Reconciliation fix: the raw scan reported 52 discs against 45
+  known folders. Nine discs carry generic image names
+  (`PC_GAMER.ISO`, `Image.iso`) and filename matching mismerged two
+  scans and duplicated seven entries. All seven extras accounted
+  for by name and cause; matching now leads with exact image
+  identity (CRC32 plus size), then SHA-256, then folder title date,
+  and a shared filename never decides. Regression test reproduces
+  the generic-name case. Folded catalog stays 45 discs.
+- Listing granularity, explicit and labeled: the catalog carries
+  grouped contents summaries (category totals plus top-level rows)
+  at 575 KB raw, about 46 KB gzipped; full per-file listings ship
+  as 40 lazy `public/disc-files/<id>.json` files (22 MB raw) loaded
+  from the detail page on request with in-browser filtering and a
+  labeled render cap. Search covers top-level contents names.
+- Duplicates summary: 4,525 shared file contents, 35,157
+  occurrences, method and examples in the catalog and manifest;
+  the full list stays in the scan output. Sidecars carry contents
+  summaries; exports regenerated guard-tested byte-identical.
+- Stats strip shows files listed; provenance records the scan.
+
 ## 0.4.1 (2026-12-31)
 
 - Internet Archive status folded in from the 2026-12-31 CRC

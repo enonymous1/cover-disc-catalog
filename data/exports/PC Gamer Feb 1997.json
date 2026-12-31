@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.4.1",
+  "generator_version": "0.5.0",
   "disc": {
     "id": "pcg-1997-02",
     "title": "PC Gamer February 1997",
@@ -13,8 +13,8 @@
     "format": "iso",
     "multi_image": false,
     "size_bytes": 636827648,
-    "volume_label": null,
-    "indexed": false,
+    "volume_label": "PSDEMO",
+    "indexed": true,
     "notes": null
   },
   "archive_file": "PC Gamer Feb 1997.7z",
@@ -29,8 +29,17 @@
       "filename": "PSDEMO.ISO",
       "size_bytes": 636827648,
       "crc32": "DDE4534A",
-      "sha256": null,
-      "modified": "2024-03-11T01:05:44"
+      "sha256": "9ebf0c2cab59f8a5eb513bce8c6b0c6f8ed4705cdb02ae964bbf0b6c7ba7a600",
+      "modified": "2024-03-11T01:05:44",
+      "md5": "025ab34ff6a713a9f39de2f5c8e89c18",
+      "sha1": "ea40accec39c962090b5ca14f53243d4a3d50a30",
+      "accounting": {
+        "image_bytes": 636827648,
+        "file_bytes_on_disc": 632638064,
+        "padding_bytes": 4189584,
+        "sector_count": 310951,
+        "sector_size": 2048
+      }
     }
   ],
   "track_layout": null,
@@ -38,7 +47,824 @@
     "demos": [],
     "extras": [],
     "patches": [],
-    "files_indexed": null
+    "files_indexed": 3269,
+    "contents_summary": {
+      "granularity": "top-level",
+      "total_entries": 3269,
+      "total_files": 3135,
+      "total_directories": 134,
+      "file_bytes": 632638064,
+      "categories": [
+        {
+          "category": "other",
+          "files": 2302,
+          "bytes": 370551474
+        },
+        {
+          "category": "video",
+          "files": 38,
+          "bytes": 99028663
+        },
+        {
+          "category": "executable",
+          "files": 92,
+          "bytes": 40230447
+        },
+        {
+          "category": "image",
+          "files": 336,
+          "bytes": 34613319
+        },
+        {
+          "category": "audio",
+          "files": 228,
+          "bytes": 29519051
+        },
+        {
+          "category": "installer",
+          "files": 28,
+          "bytes": 23653177
+        },
+        {
+          "category": "patch",
+          "files": 23,
+          "bytes": 18605337
+        },
+        {
+          "category": "archive",
+          "files": 13,
+          "bytes": 14236969
+        },
+        {
+          "category": "docs",
+          "files": 75,
+          "bytes": 2199627
+        }
+      ],
+      "top_level": [
+        {
+          "name": "LSL7",
+          "kind": "folder",
+          "files": 229,
+          "directories": 9,
+          "bytes": 88502010,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "UGROUND",
+          "kind": "folder",
+          "files": 363,
+          "directories": 3,
+          "bytes": 64156110,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "FORK",
+          "kind": "folder",
+          "files": 14,
+          "directories": 2,
+          "bytes": 59764643,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "SKYNET",
+          "kind": "folder",
+          "files": 405,
+          "directories": 2,
+          "bytes": 50354572,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "PSDEMO",
+          "kind": "folder",
+          "files": 21,
+          "directories": 1,
+          "bytes": 37827981,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "DAT",
+          "kind": "folder",
+          "files": 3,
+          "directories": 1,
+          "bytes": 35148730,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "JF3DEMO",
+          "kind": "folder",
+          "files": 236,
+          "directories": 3,
+          "bytes": 30425048,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "MERCS",
+          "kind": "folder",
+          "files": 24,
+          "directories": 1,
+          "bytes": 28292675,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "DIRECTX",
+          "kind": "folder",
+          "files": 642,
+          "directories": 36,
+          "bytes": 24913044,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "LEGENDS",
+          "kind": "folder",
+          "files": 24,
+          "directories": 1,
+          "bytes": 23387479,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "MPLAYER",
+          "kind": "folder",
+          "files": 21,
+          "directories": 2,
+          "bytes": 22141455,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "AOLINSTL",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 21243278,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "BGA_DEMO",
+          "kind": "folder",
+          "files": 151,
+          "directories": 4,
+          "bytes": 19407424,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "PATCHES",
+          "kind": "folder",
+          "files": 19,
+          "directories": 1,
+          "bytes": 17034129,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "BUILDER",
+          "kind": "folder",
+          "files": 52,
+          "directories": 2,
+          "bytes": 16843523,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "DXSETUP",
+          "kind": "folder",
+          "files": 348,
+          "directories": 23,
+          "bytes": 14748793,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "CD_NODX",
+          "kind": "folder",
+          "files": 15,
+          "directories": 2,
+          "bytes": 8912476,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "MVDEMO",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 8500009,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "SOCCER",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 7913312,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "EXTPLAY",
+          "kind": "folder",
+          "files": 82,
+          "directories": 8,
+          "bytes": 7586452,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "RAMPAGE",
+          "kind": "folder",
+          "files": 9,
+          "directories": 1,
+          "bytes": 6686764,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "DEMO",
+          "kind": "folder",
+          "files": 251,
+          "directories": 13,
+          "bytes": 6675980,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "WELCOME.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 5449019,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "TOMBRAID",
+          "kind": "folder",
+          "files": 13,
+          "directories": 2,
+          "bytes": 4826189,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "HARPOON",
+          "kind": "folder",
+          "files": 14,
+          "directories": 1,
+          "bytes": 4501020,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "BUG_DEMO",
+          "kind": "folder",
+          "files": 11,
+          "directories": 1,
+          "bytes": 4444726,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "QUAKE",
+          "kind": "folder",
+          "files": 9,
+          "directories": 1,
+          "bytes": 2591072,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "_SETUP.LIB",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 2002226,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "DOOM2",
+          "kind": "folder",
+          "files": 11,
+          "directories": 1,
+          "bytes": 1987253,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "SP256",
+          "kind": "folder",
+          "files": 32,
+          "directories": 1,
+          "bytes": 1291840,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "DARKFORC",
+          "kind": "folder",
+          "files": 15,
+          "directories": 1,
+          "bytes": 1132794,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "SP16",
+          "kind": "folder",
+          "files": 31,
+          "directories": 1,
+          "bytes": 545478,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "SMK",
+          "kind": "folder",
+          "files": 10,
+          "directories": 1,
+          "bytes": 490755,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "_INST32I.EX_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 296021,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "WAR2",
+          "kind": "folder",
+          "files": 8,
+          "directories": 1,
+          "bytes": 290356,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "UNINST.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 261632,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "REGISTER.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 251904,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "AUTORUN.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 186368,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "DUKE3D",
+          "kind": "folder",
+          "files": 9,
+          "directories": 1,
+          "bytes": 150289,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "EREG.BMP",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 114998,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "_ISRES.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 88576,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "SETUP.INS",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 81590,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "VIDDLL.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 78336,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "EXIT.WAV",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 77868,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "DSET.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 76288,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "DENIED.WAV",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 75820,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "INSTALL.WAV",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 71724,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "UNINST.WAV",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 65580,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "BUTTON.WAV",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 59436,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "SETUP.BMP",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 57078,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "SPLASH.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 52736,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "LAUNCH",
+          "kind": "folder",
+          "files": 4,
+          "directories": 1,
+          "bytes": 48491,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "M2SETUP.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 47104,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "DSETUPE.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 46080,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "DSETUPJ.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 46080,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "DSETUP6E.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 45104,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "MORE.WAV",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 45100,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "DSETUP6J.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 44848,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "GIDDIWIN",
+          "kind": "folder",
+          "files": 13,
+          "directories": 1,
+          "bytes": 42941,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "INSTALL.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 39424,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "SPLASH.WAV",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 28268,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "SETUP.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 24624,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "DSETUP.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 24576,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "MIDIDLL.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 20480,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "ADSET.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 19968,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "CFGS",
+          "kind": "folder",
+          "files": 4,
+          "directories": 1,
+          "bytes": 11348,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "HELP.TXT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 10262,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "_SETUP.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 9728,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "MENU.BAT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 8930,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "_ISDEL.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 7680,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "SETUP.PKG",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 1021,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "SETUP.LST",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 881,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "PRODUCT.INI",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 210,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "AUTORUN.INF",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 50,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "WAIL32.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 7,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        },
+        {
+          "name": "MEK",
+          "kind": "folder",
+          "files": 0,
+          "directories": 1,
+          "bytes": 0,
+          "source_images": [
+            "PSDEMO.ISO"
+          ]
+        }
+      ]
+    },
+    "listing_file": "disc-files/pcg-1997-02.json"
   },
   "archive_org_status": {
     "status": "exact-match",

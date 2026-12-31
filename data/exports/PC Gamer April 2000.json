@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.4.1",
+  "generator_version": "0.5.0",
   "disc": {
     "id": "pcg-2000-04",
     "title": "PC Gamer April 2000",
@@ -13,8 +13,8 @@
     "format": "bin-cue",
     "multi_image": false,
     "size_bytes": 742808712,
-    "volume_label": null,
-    "indexed": false,
+    "volume_label": "PCG5_7",
+    "indexed": true,
     "notes": null
   },
   "archive_file": "PC Gamer April 2000.7z",
@@ -29,23 +29,331 @@
       "filename": "PCG5_7.BIN",
       "size_bytes": 742808640,
       "crc32": "8EFCBC44",
-      "sha256": null,
-      "modified": "2024-03-11T12:07:20"
+      "sha256": "4f766371fd368e6e79a2db96215263863c570efb2fe0befb042d70f2ed2932a3",
+      "modified": "2024-03-11T12:07:20",
+      "md5": "6c1dc2278d91145297e874d20c6e6bea",
+      "sha1": "d5c99759b97fe2201341dc3042db3d2275549f83",
+      "accounting": {
+        "image_bytes": 742808640,
+        "file_bytes_on_disc": 645309788,
+        "padding_bytes": 97498852,
+        "sector_count": 315820,
+        "sector_size": 2352
+      }
     },
     {
       "filename": "PCG5_7.CUE",
       "size_bytes": 72,
       "crc32": "74FE924A",
-      "sha256": null,
-      "modified": "2024-03-11T12:07:20"
+      "sha256": "8fa854477034546e1cca47764f5dc34a9be8d40d17ec7d38746714512163c652",
+      "modified": "2024-03-11T12:07:20",
+      "md5": "42503c171ef829fffa4e13a50abf173f",
+      "sha1": "29808784ccd3ac9839c21da180b99a8890f153a8",
+      "accounting": null
     }
   ],
-  "track_layout": null,
+  "track_layout": [
+    {
+      "files": [
+        {
+          "filename": "PCG5_7.BIN",
+          "file_type": "BINARY",
+          "tracks": [
+            {
+              "number": 1,
+              "mode": "MODE2/2352",
+              "kind": "data",
+              "pregap_frames": null,
+              "index_frames": {
+                "01": 0
+              }
+            }
+          ]
+        }
+      ],
+      "track_count": 1,
+      "data_tracks": 1,
+      "audio_tracks": 0,
+      "cue_filename": "PCG5_7.CUE"
+    }
+  ],
   "contents": {
     "demos": [],
     "extras": [],
     "patches": [],
-    "files_indexed": null
+    "files_indexed": 359,
+    "contents_summary": {
+      "granularity": "top-level",
+      "total_entries": 359,
+      "total_files": 322,
+      "total_directories": 37,
+      "file_bytes": 645309788,
+      "categories": [
+        {
+          "category": "executable",
+          "files": 37,
+          "bytes": 421382883
+        },
+        {
+          "category": "other",
+          "files": 149,
+          "bytes": 98661485
+        },
+        {
+          "category": "archive",
+          "files": 64,
+          "bytes": 83484297
+        },
+        {
+          "category": "patch",
+          "files": 8,
+          "bytes": 30287447
+        },
+        {
+          "category": "image",
+          "files": 29,
+          "bytes": 5803257
+        },
+        {
+          "category": "installer",
+          "files": 8,
+          "bytes": 3003723
+        },
+        {
+          "category": "audio",
+          "files": 5,
+          "bytes": 2512198
+        },
+        {
+          "category": "docs",
+          "files": 22,
+          "bytes": 174498
+        }
+      ],
+      "top_level": [
+        {
+          "name": "thief2",
+          "kind": "folder",
+          "files": 2,
+          "directories": 1,
+          "bytes": 136896452,
+          "source_images": [
+            "PCG5_7.BIN"
+          ]
+        },
+        {
+          "name": "ADDONS",
+          "kind": "folder",
+          "files": 41,
+          "directories": 11,
+          "bytes": 119752300,
+          "source_images": [
+            "PCG5_7.BIN"
+          ]
+        },
+        {
+          "name": "sof",
+          "kind": "folder",
+          "files": 2,
+          "directories": 1,
+          "bytes": 99670853,
+          "source_images": [
+            "PCG5_7.BIN"
+          ]
+        },
+        {
+          "name": "ELINK",
+          "kind": "folder",
+          "files": 184,
+          "directories": 9,
+          "bytes": 53960424,
+          "source_images": [
+            "PCG5_7.BIN"
+          ]
+        },
+        {
+          "name": "c&c",
+          "kind": "folder",
+          "files": 2,
+          "directories": 1,
+          "bytes": 44527183,
+          "source_images": [
+            "PCG5_7.BIN"
+          ]
+        },
+        {
+          "name": "links2000",
+          "kind": "folder",
+          "files": 2,
+          "directories": 1,
+          "bytes": 43129382,
+          "source_images": [
+            "PCG5_7.BIN"
+          ]
+        },
+        {
+          "name": "Majesty",
+          "kind": "folder",
+          "files": 21,
+          "directories": 1,
+          "bytes": 40430786,
+          "source_images": [
+            "PCG5_7.BIN"
+          ]
+        },
+        {
+          "name": "Patches",
+          "kind": "folder",
+          "files": 7,
+          "directories": 1,
+          "bytes": 29977791,
+          "source_images": [
+            "PCG5_7.BIN"
+          ]
+        },
+        {
+          "name": "testdrive6",
+          "kind": "folder",
+          "files": 2,
+          "directories": 1,
+          "bytes": 28365503,
+          "source_images": [
+            "PCG5_7.BIN"
+          ]
+        },
+        {
+          "name": "MetalFatigue",
+          "kind": "folder",
+          "files": 2,
+          "directories": 1,
+          "bytes": 24243263,
+          "source_images": [
+            "PCG5_7.BIN"
+          ]
+        },
+        {
+          "name": "Engine",
+          "kind": "folder",
+          "files": 28,
+          "directories": 5,
+          "bytes": 6565168,
+          "source_images": [
+            "PCG5_7.BIN"
+          ]
+        },
+        {
+          "name": "DIRECTX",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 6311904,
+          "source_images": [
+            "PCG5_7.BIN"
+          ]
+        },
+        {
+          "name": "Coconut",
+          "kind": "folder",
+          "files": 15,
+          "directories": 1,
+          "bytes": 3432034,
+          "source_images": [
+            "PCG5_7.BIN"
+          ]
+        },
+        {
+          "name": "pcgamer.exe",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 2331136,
+          "source_images": [
+            "PCG5_7.BIN"
+          ]
+        },
+        {
+          "name": "pcgamer2.exe",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 2294784,
+          "source_images": [
+            "PCG5_7.BIN"
+          ]
+        },
+        {
+          "name": "Databases",
+          "kind": "folder",
+          "files": 5,
+          "directories": 1,
+          "bytes": 2251339,
+          "source_images": [
+            "PCG5_7.BIN"
+          ]
+        },
+        {
+          "name": "WINZIP",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 943835,
+          "source_images": [
+            "PCG5_7.BIN"
+          ]
+        },
+        {
+          "name": "startdisc.exe",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 214016,
+          "source_images": [
+            "PCG5_7.BIN"
+          ]
+        },
+        {
+          "name": "LICENSE.TXT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 7337,
+          "source_images": [
+            "PCG5_7.BIN"
+          ]
+        },
+        {
+          "name": "PCG-READ.TXT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 3485,
+          "source_images": [
+            "PCG5_7.BIN"
+          ]
+        },
+        {
+          "name": "PCGICON.ICO",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 766,
+          "source_images": [
+            "PCG5_7.BIN"
+          ]
+        },
+        {
+          "name": "AUTORUN.INF",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 47,
+          "source_images": [
+            "PCG5_7.BIN"
+          ]
+        }
+      ]
+    },
+    "listing_file": "disc-files/pcg-2000-04.json"
   },
   "archive_org_status": {
     "status": "exact-match",

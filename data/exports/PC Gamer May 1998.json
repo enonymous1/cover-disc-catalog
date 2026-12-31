@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.4.1",
+  "generator_version": "0.5.0",
   "disc": {
     "id": "pcg-1998-05",
     "title": "PC Gamer May 1998",
@@ -13,8 +13,8 @@
     "format": "bin-cue",
     "multi_image": false,
     "size_bytes": 783138651,
-    "volume_label": null,
-    "indexed": false,
+    "volume_label": "PCGAMER3_14",
+    "indexed": true,
     "notes": null
   },
   "archive_file": "PC Gamer May 1998.7z",
@@ -29,23 +29,485 @@
       "filename": "PCGAMER3_14.BIN",
       "size_bytes": 783138384,
       "crc32": "F3313BF4",
-      "sha256": null,
-      "modified": "2024-03-12T12:18:18"
+      "sha256": "2e9bbb4b7cce44c47663820d2aac790bc959b01499905f5e7d45bee7a2de58ef",
+      "modified": "2024-03-12T12:18:18",
+      "md5": "b90b2012efcad06bf399d4c20039454d",
+      "sha1": "fca8ca4b60322017e7f678b6befdcb66ad603377",
+      "accounting": {
+        "image_bytes": 783138384,
+        "file_bytes_on_disc": 617565815,
+        "padding_bytes": 165572569,
+        "sector_count": 332967,
+        "sector_size": 2352
+      }
     },
     {
       "filename": "PCGAMER3_14.CUE",
       "size_bytes": 267,
       "crc32": "87237E47",
-      "sha256": null,
-      "modified": "2024-03-12T12:18:20"
+      "sha256": "61f7d988d2162a928484bd469861e19b4f9fd68f73587c6fb6e5163f7cf6e8eb",
+      "modified": "2024-03-12T12:18:20",
+      "md5": "feae252a39f994d77547c20a7cb22076",
+      "sha1": "476359f2e47f8df1588733e86c5fac9756aae475",
+      "accounting": null
     }
   ],
-  "track_layout": null,
+  "track_layout": [
+    {
+      "files": [
+        {
+          "filename": "PCGAMER3_14.BIN",
+          "file_type": "BINARY",
+          "tracks": [
+            {
+              "number": 1,
+              "mode": "MODE1/2352",
+              "kind": "data",
+              "pregap_frames": null,
+              "index_frames": {
+                "01": 0
+              }
+            },
+            {
+              "number": 2,
+              "mode": "AUDIO",
+              "kind": "audio",
+              "pregap_frames": 150,
+              "index_frames": {
+                "01": 302742
+              }
+            },
+            {
+              "number": 3,
+              "mode": "AUDIO",
+              "kind": "audio",
+              "pregap_frames": null,
+              "index_frames": {
+                "00": 312342,
+                "01": 312492
+              }
+            },
+            {
+              "number": 4,
+              "mode": "AUDIO",
+              "kind": "audio",
+              "pregap_frames": null,
+              "index_frames": {
+                "00": 321867,
+                "01": 322017
+              }
+            }
+          ]
+        }
+      ],
+      "track_count": 4,
+      "data_tracks": 1,
+      "audio_tracks": 3,
+      "cue_filename": "PCGAMER3_14.CUE"
+    }
+  ],
   "contents": {
     "demos": [],
     "extras": [],
     "patches": [],
-    "files_indexed": null
+    "files_indexed": 1257,
+    "contents_summary": {
+      "granularity": "top-level",
+      "total_entries": 1257,
+      "total_files": 1167,
+      "total_directories": 90,
+      "file_bytes": 617565815,
+      "categories": [
+        {
+          "category": "executable",
+          "files": 83,
+          "bytes": 244216727
+        },
+        {
+          "category": "other",
+          "files": 742,
+          "bytes": 211320740
+        },
+        {
+          "category": "archive",
+          "files": 55,
+          "bytes": 102794661
+        },
+        {
+          "category": "patch",
+          "files": 14,
+          "bytes": 17599357
+        },
+        {
+          "category": "video",
+          "files": 2,
+          "bytes": 13601794
+        },
+        {
+          "category": "docs",
+          "files": 43,
+          "bytes": 12459618
+        },
+        {
+          "category": "image",
+          "files": 206,
+          "bytes": 9150427
+        },
+        {
+          "category": "audio",
+          "files": 1,
+          "bytes": 3844234
+        },
+        {
+          "category": "installer",
+          "files": 21,
+          "bytes": 2578257
+        }
+      ],
+      "top_level": [
+        {
+          "name": "QFG5DEMO",
+          "kind": "folder",
+          "files": 21,
+          "directories": 1,
+          "bytes": 64115743,
+          "source_images": [
+            "PCGAMER3_14.BIN"
+          ]
+        },
+        {
+          "name": "ADDONS",
+          "kind": "folder",
+          "files": 58,
+          "directories": 13,
+          "bytes": 59718441,
+          "source_images": [
+            "PCGAMER3_14.BIN"
+          ]
+        },
+        {
+          "name": "MOTS",
+          "kind": "folder",
+          "files": 54,
+          "directories": 8,
+          "bytes": 48904809,
+          "source_images": [
+            "PCGAMER3_14.BIN"
+          ]
+        },
+        {
+          "name": "ARSENAL",
+          "kind": "folder",
+          "files": 157,
+          "directories": 16,
+          "bytes": 46678522,
+          "source_images": [
+            "PCGAMER3_14.BIN"
+          ]
+        },
+        {
+          "name": "MSPRING",
+          "kind": "folder",
+          "files": 85,
+          "directories": 9,
+          "bytes": 41676635,
+          "source_images": [
+            "PCGAMER3_14.BIN"
+          ]
+        },
+        {
+          "name": "FORSAKEN",
+          "kind": "folder",
+          "files": 17,
+          "directories": 1,
+          "bytes": 38254921,
+          "source_images": [
+            "PCGAMER3_14.BIN"
+          ]
+        },
+        {
+          "name": "TA",
+          "kind": "folder",
+          "files": 22,
+          "directories": 5,
+          "bytes": 30039915,
+          "source_images": [
+            "PCGAMER3_14.BIN"
+          ]
+        },
+        {
+          "name": "LONGBOW2",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 29601315,
+          "source_images": [
+            "PCGAMER3_14.BIN"
+          ]
+        },
+        {
+          "name": "EARTHL",
+          "kind": "folder",
+          "files": 191,
+          "directories": 10,
+          "bytes": 29276626,
+          "source_images": [
+            "PCGAMER3_14.BIN"
+          ]
+        },
+        {
+          "name": "BOOTMARK",
+          "kind": "folder",
+          "files": 126,
+          "directories": 7,
+          "bytes": 28735249,
+          "source_images": [
+            "PCGAMER3_14.BIN"
+          ]
+        },
+        {
+          "name": "MEDIA",
+          "kind": "folder",
+          "files": 124,
+          "directories": 6,
+          "bytes": 27172131,
+          "source_images": [
+            "PCGAMER3_14.BIN"
+          ]
+        },
+        {
+          "name": "URACEPRO",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 26271902,
+          "source_images": [
+            "PCGAMER3_14.BIN"
+          ]
+        },
+        {
+          "name": "PBOAT",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 22699165,
+          "source_images": [
+            "PCGAMER3_14.BIN"
+          ]
+        },
+        {
+          "name": "FFDEMO",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 21425152,
+          "source_images": [
+            "PCGAMER3_14.BIN"
+          ]
+        },
+        {
+          "name": "CROCDEMO",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 16800003,
+          "source_images": [
+            "PCGAMER3_14.BIN"
+          ]
+        },
+        {
+          "name": "DIRECTX",
+          "kind": "folder",
+          "files": 274,
+          "directories": 3,
+          "bytes": 15989438,
+          "source_images": [
+            "PCGAMER3_14.BIN"
+          ]
+        },
+        {
+          "name": "MOTS-B",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 14645065,
+          "source_images": [
+            "PCGAMER3_14.BIN"
+          ]
+        },
+        {
+          "name": "ADRENIX",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 14362172,
+          "source_images": [
+            "PCGAMER3_14.BIN"
+          ]
+        },
+        {
+          "name": "BOSDEMO",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 14028288,
+          "source_images": [
+            "PCGAMER3_14.BIN"
+          ]
+        },
+        {
+          "name": "PATCHES",
+          "kind": "folder",
+          "files": 10,
+          "directories": 1,
+          "bytes": 13335910,
+          "source_images": [
+            "PCGAMER3_14.BIN"
+          ]
+        },
+        {
+          "name": "FLDEMO",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 7823872,
+          "source_images": [
+            "PCGAMER3_14.BIN"
+          ]
+        },
+        {
+          "name": "beatnik-plugin-1_1_7.exe",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 1981149,
+          "source_images": [
+            "PCGAMER3_14.BIN"
+          ]
+        },
+        {
+          "name": "START95.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 1596849,
+          "source_images": [
+            "PCGAMER3_14.BIN"
+          ]
+        },
+        {
+          "name": "START31.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 1320235,
+          "source_images": [
+            "PCGAMER3_14.BIN"
+          ]
+        },
+        {
+          "name": "XTRAS",
+          "kind": "folder",
+          "files": 7,
+          "directories": 1,
+          "bytes": 499968,
+          "source_images": [
+            "PCGAMER3_14.BIN"
+          ]
+        },
+        {
+          "name": "V12LIB.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 211076,
+          "source_images": [
+            "PCGAMER3_14.BIN"
+          ]
+        },
+        {
+          "name": "V12BASE.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 146880,
+          "source_images": [
+            "PCGAMER3_14.BIN"
+          ]
+        },
+        {
+          "name": "DSETUP.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 127488,
+          "source_images": [
+            "PCGAMER3_14.BIN"
+          ]
+        },
+        {
+          "name": "DSETUP16.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 63056,
+          "source_images": [
+            "PCGAMER3_14.BIN"
+          ]
+        },
+        {
+          "name": "DSETUP32.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 41984,
+          "source_images": [
+            "PCGAMER3_14.BIN"
+          ]
+        },
+        {
+          "name": "PCG-READ.TXT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 8343,
+          "source_images": [
+            "PCGAMER3_14.BIN"
+          ]
+        },
+        {
+          "name": "LICENSE.TXT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 7337,
+          "source_images": [
+            "PCGAMER3_14.BIN"
+          ]
+        },
+        {
+          "name": "_SETUP.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 6128,
+          "source_images": [
+            "PCGAMER3_14.BIN"
+          ]
+        },
+        {
+          "name": "AUTORUN.INF",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 48,
+          "source_images": [
+            "PCGAMER3_14.BIN"
+          ]
+        }
+      ]
+    },
+    "listing_file": "disc-files/pcg-1998-05.json"
   },
   "archive_org_status": {
     "status": "exact-match",

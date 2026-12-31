@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.4.1",
+  "generator_version": "0.5.0",
   "disc": {
     "id": "pcg-1996-01",
     "title": "PC Gamer January 1996",
@@ -13,8 +13,8 @@
     "format": "iso",
     "multi_image": false,
     "size_bytes": 641359872,
-    "volume_label": null,
-    "indexed": false,
+    "volume_label": "SP",
+    "indexed": true,
     "notes": null
   },
   "archive_file": "PC Gamer January 1996.7z",
@@ -29,8 +29,17 @@
       "filename": "SP.ISO",
       "size_bytes": 641359872,
       "crc32": "540AB031",
-      "sha256": null,
-      "modified": "2024-03-12T15:43:16"
+      "sha256": "2801fa11f5654e1abfbd0f644ae624de41e10fd320e15acfadc764b4a466787f",
+      "modified": "2024-03-12T15:43:16",
+      "md5": "6fee1267779af1c32fe187334ce696e2",
+      "sha1": "162cfc4aa36b36d409363537d4d52baf1dbbeffc",
+      "accounting": {
+        "image_bytes": 641359872,
+        "file_bytes_on_disc": 637353981,
+        "padding_bytes": 4005891,
+        "sector_count": 313164,
+        "sector_size": 2048
+      }
     }
   ],
   "track_layout": null,
@@ -38,7 +47,674 @@
     "demos": [],
     "extras": [],
     "patches": [],
-    "files_indexed": null
+    "files_indexed": 3248,
+    "contents_summary": {
+      "granularity": "top-level",
+      "total_entries": 3248,
+      "total_files": 3090,
+      "total_directories": 158,
+      "file_bytes": 637353981,
+      "categories": [
+        {
+          "category": "other",
+          "files": 1581,
+          "bytes": 397881343
+        },
+        {
+          "category": "video",
+          "files": 56,
+          "bytes": 114971232
+        },
+        {
+          "category": "image",
+          "files": 898,
+          "bytes": 46614283
+        },
+        {
+          "category": "executable",
+          "files": 165,
+          "bytes": 36550165
+        },
+        {
+          "category": "audio",
+          "files": 250,
+          "bytes": 17598165
+        },
+        {
+          "category": "archive",
+          "files": 28,
+          "bytes": 16338771
+        },
+        {
+          "category": "installer",
+          "files": 25,
+          "bytes": 3550916
+        },
+        {
+          "category": "patch",
+          "files": 20,
+          "bytes": 3437653
+        },
+        {
+          "category": "docs",
+          "files": 67,
+          "bytes": 411453
+        }
+      ],
+      "top_level": [
+        {
+          "name": "HOYLE",
+          "kind": "folder",
+          "files": 21,
+          "directories": 1,
+          "bytes": 136499326,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "FRANK",
+          "kind": "folder",
+          "files": 533,
+          "directories": 22,
+          "bytes": 98037129,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "CRUSADER",
+          "kind": "folder",
+          "files": 80,
+          "directories": 7,
+          "bytes": 93674361,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "WC4DEMO",
+          "kind": "folder",
+          "files": 37,
+          "directories": 3,
+          "bytes": 62715224,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "CYBERSPD",
+          "kind": "folder",
+          "files": 692,
+          "directories": 26,
+          "bytes": 43284907,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "ICEBREAK",
+          "kind": "folder",
+          "files": 266,
+          "directories": 30,
+          "bytes": 36931420,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "STEEL",
+          "kind": "folder",
+          "files": 350,
+          "directories": 6,
+          "bytes": 30932788,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "TBDEMO",
+          "kind": "folder",
+          "files": 128,
+          "directories": 6,
+          "bytes": 17170821,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "ALUNSER",
+          "kind": "folder",
+          "files": 248,
+          "directories": 6,
+          "bytes": 16344858,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "SHOCK",
+          "kind": "folder",
+          "files": 271,
+          "directories": 2,
+          "bytes": 15256733,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "GENIE",
+          "kind": "folder",
+          "files": 121,
+          "directories": 3,
+          "bytes": 14229845,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "RESOURCE.SFX",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 10428006,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "DATA",
+          "kind": "folder",
+          "files": 72,
+          "directories": 1,
+          "bytes": 6642416,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "DERBY",
+          "kind": "folder",
+          "files": 16,
+          "directories": 1,
+          "bytes": 5560945,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "RESSCI.000",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 5004165,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "RESOURCE.AUD",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 4987331,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "SU27",
+          "kind": "folder",
+          "files": 53,
+          "directories": 5,
+          "bytes": 4967582,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "AIRPOWER",
+          "kind": "folder",
+          "files": 5,
+          "directories": 1,
+          "bytes": 4847516,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "GREEDEMO",
+          "kind": "folder",
+          "files": 5,
+          "directories": 1,
+          "bytes": 4535056,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "DOGZ",
+          "kind": "folder",
+          "files": 21,
+          "directories": 1,
+          "bytes": 4141234,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "DATA.A00",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 3757361,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "PATCHES",
+          "kind": "folder",
+          "files": 18,
+          "directories": 1,
+          "bytes": 3409574,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "BOWLING",
+          "kind": "folder",
+          "files": 5,
+          "directories": 1,
+          "bytes": 2267484,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "DOOM",
+          "kind": "folder",
+          "files": 14,
+          "directories": 5,
+          "bytes": 2033594,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "PCG14.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 1550782,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "PLAYNET",
+          "kind": "folder",
+          "files": 7,
+          "directories": 1,
+          "bytes": 1474076,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "INSTALL",
+          "kind": "folder",
+          "files": 63,
+          "directories": 19,
+          "bytes": 1368244,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "SOUND",
+          "kind": "folder",
+          "files": 7,
+          "directories": 1,
+          "bytes": 1219981,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "SIERRAH.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 923061,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "DESCENT",
+          "kind": "folder",
+          "files": 11,
+          "directories": 3,
+          "bytes": 799902,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "SIERRAWH.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 786080,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "HERETIC",
+          "kind": "folder",
+          "files": 11,
+          "directories": 4,
+          "bytes": 337411,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "SETUP.SOL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 318081,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "PWPCGAME.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 210558,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "SETSNDE.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 161281,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "INSTALL.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 149412,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "SCIDLL.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 143642,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "PWPCINTR.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 133950,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "DEARJ.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 39441,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "SETUP.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 26016,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "INST.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 13238,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "SIERRA.ERR",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 8474,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "HELP.TXT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 8456,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "RESMAP.000",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 3403,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "RESMDT.000",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 3403,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "RUNSP.BAT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 3388,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "RUNPBALL.BAT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 3379,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "SIERRA.INF",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 1919,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "README.NOW",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 1898,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "LANGUAGE.INF",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 1283,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "STATUS.ME",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 1043,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "PWPC.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 824,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "TORIN.ICO",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 766,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "INSTALL.NFO",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 458,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "BOOT.NFO",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 213,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "RESOURCE.WIN",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 93,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "TORDEMO",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 59,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "PCG.BAT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 33,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "INSTSP.BAT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 30,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "INSTPINB.BAT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 27,
+          "source_images": [
+            "SP.ISO"
+          ]
+        },
+        {
+          "name": "PINBALL",
+          "kind": "folder",
+          "files": 0,
+          "directories": 1,
+          "bytes": 0,
+          "source_images": [
+            "SP.ISO"
+          ]
+        }
+      ]
+    },
+    "listing_file": "disc-files/pcg-1996-01.json"
   },
   "archive_org_status": {
     "status": "exact-match",

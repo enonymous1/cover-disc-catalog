@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.4.1",
+  "generator_version": "0.5.0",
   "disc": {
     "id": "pcg-1998-11",
     "title": "PC Gamer November 1998",
@@ -13,8 +13,8 @@
     "format": "bin-cue",
     "multi_image": false,
     "size_bytes": 686141980,
-    "volume_label": null,
-    "indexed": false,
+    "volume_label": "PCGAMER4_5",
+    "indexed": true,
     "notes": null
   },
   "archive_file": "PC Gamer Nov 1998.7z",
@@ -29,23 +29,426 @@
       "filename": "PCGAMER4_5.BIN",
       "size_bytes": 686141904,
       "crc32": "4CBC0ABD",
-      "sha256": null,
-      "modified": "2024-03-11T01:35:04"
+      "sha256": "8f5640bfbdb02e48e4d8464a64cf8ed5b6726a1abef84a58e8ccd4621700bcf4",
+      "modified": "2024-03-11T01:35:04",
+      "md5": "11e8a1855b59903720f57d417cbb9564",
+      "sha1": "fa7462aceb68dd9c7673369fc37ef18374d9cd2c",
+      "accounting": {
+        "image_bytes": 686141904,
+        "file_bytes_on_disc": 594320775,
+        "padding_bytes": 91821129,
+        "sector_count": 291727,
+        "sector_size": 2352
+      }
     },
     {
       "filename": "PCGAMER4_5.CUE",
       "size_bytes": 76,
       "crc32": "C19D9740",
-      "sha256": null,
-      "modified": "2024-03-11T01:35:06"
+      "sha256": "c7f50ce4f6a08cb2fef2d934b16a9d26ea639e3b727b5a4ee6d9845086dc9038",
+      "modified": "2024-03-11T01:35:06",
+      "md5": "74c2b5aa7abfbcfe3447ac0627892fcb",
+      "sha1": "68473a4bb312be00234543db05bae2dc62806deb",
+      "accounting": null
     }
   ],
-  "track_layout": null,
+  "track_layout": [
+    {
+      "files": [
+        {
+          "filename": "PCGAMER4_5.BIN",
+          "file_type": "BINARY",
+          "tracks": [
+            {
+              "number": 1,
+              "mode": "MODE2/2352",
+              "kind": "data",
+              "pregap_frames": null,
+              "index_frames": {
+                "01": 0
+              }
+            }
+          ]
+        }
+      ],
+      "track_count": 1,
+      "data_tracks": 1,
+      "audio_tracks": 0,
+      "cue_filename": "PCGAMER4_5.CUE"
+    }
+  ],
   "contents": {
     "demos": [],
     "extras": [],
     "patches": [],
-    "files_indexed": null
+    "files_indexed": 1783,
+    "contents_summary": {
+      "granularity": "top-level",
+      "total_entries": 1783,
+      "total_files": 1691,
+      "total_directories": 92,
+      "file_bytes": 594320775,
+      "categories": [
+        {
+          "category": "executable",
+          "files": 65,
+          "bytes": 214108332
+        },
+        {
+          "category": "archive",
+          "files": 47,
+          "bytes": 144878540
+        },
+        {
+          "category": "other",
+          "files": 793,
+          "bytes": 114988788
+        },
+        {
+          "category": "patch",
+          "files": 15,
+          "bytes": 46402184
+        },
+        {
+          "category": "image",
+          "files": 607,
+          "bytes": 35269257
+        },
+        {
+          "category": "audio",
+          "files": 42,
+          "bytes": 19789426
+        },
+        {
+          "category": "docs",
+          "files": 104,
+          "bytes": 16389888
+        },
+        {
+          "category": "video",
+          "files": 1,
+          "bytes": 1698936
+        },
+        {
+          "category": "installer",
+          "files": 17,
+          "bytes": 795424
+        }
+      ],
+      "top_level": [
+        {
+          "name": "ADDONS",
+          "kind": "folder",
+          "files": 34,
+          "directories": 17,
+          "bytes": 89513451,
+          "source_images": [
+            "PCGAMER4_5.BIN"
+          ]
+        },
+        {
+          "name": "ELINK",
+          "kind": "folder",
+          "files": 538,
+          "directories": 16,
+          "bytes": 56276738,
+          "source_images": [
+            "PCGAMER4_5.BIN"
+          ]
+        },
+        {
+          "name": "ARESDEMO",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 52738560,
+          "source_images": [
+            "PCGAMER4_5.BIN"
+          ]
+        },
+        {
+          "name": "WESTDEMO",
+          "kind": "folder",
+          "files": 474,
+          "directories": 2,
+          "bytes": 48400899,
+          "source_images": [
+            "PCGAMER4_5.BIN"
+          ]
+        },
+        {
+          "name": "ARMYMEN",
+          "kind": "folder",
+          "files": 187,
+          "directories": 25,
+          "bytes": 43720844,
+          "source_images": [
+            "PCGAMER4_5.BIN"
+          ]
+        },
+        {
+          "name": "MSPRING",
+          "kind": "folder",
+          "files": 85,
+          "directories": 9,
+          "bytes": 41676635,
+          "source_images": [
+            "PCGAMER4_5.BIN"
+          ]
+        },
+        {
+          "name": "PATCHES",
+          "kind": "folder",
+          "files": 13,
+          "directories": 1,
+          "bytes": 36448392,
+          "source_images": [
+            "PCGAMER4_5.BIN"
+          ]
+        },
+        {
+          "name": "RSIXDEMO",
+          "kind": "folder",
+          "files": 14,
+          "directories": 1,
+          "bytes": 34835326,
+          "source_images": [
+            "PCGAMER4_5.BIN"
+          ]
+        },
+        {
+          "name": "CM.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 30701932,
+          "source_images": [
+            "PCGAMER4_5.BIN"
+          ]
+        },
+        {
+          "name": "F16DEMO",
+          "kind": "folder",
+          "files": 18,
+          "directories": 1,
+          "bytes": 23680567,
+          "source_images": [
+            "PCGAMER4_5.BIN"
+          ]
+        },
+        {
+          "name": "MCMDEMO",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 19928112,
+          "source_images": [
+            "PCGAMER4_5.BIN"
+          ]
+        },
+        {
+          "name": "GAMEDAY",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 18723104,
+          "source_images": [
+            "PCGAMER4_5.BIN"
+          ]
+        },
+        {
+          "name": "DIRECTX",
+          "kind": "folder",
+          "files": 274,
+          "directories": 3,
+          "bytes": 15989438,
+          "source_images": [
+            "PCGAMER4_5.BIN"
+          ]
+        },
+        {
+          "name": "KMDEMO",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 15710017,
+          "source_images": [
+            "PCGAMER4_5.BIN"
+          ]
+        },
+        {
+          "name": "UADEMO",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 13620264,
+          "source_images": [
+            "PCGAMER4_5.BIN"
+          ]
+        },
+        {
+          "name": "SANCTUM",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 12600037,
+          "source_images": [
+            "PCGAMER4_5.BIN"
+          ]
+        },
+        {
+          "name": "Hexplore",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 11916914,
+          "source_images": [
+            "PCGAMER4_5.BIN"
+          ]
+        },
+        {
+          "name": "CMCOLOR",
+          "kind": "folder",
+          "files": 2,
+          "directories": 1,
+          "bytes": 7780817,
+          "source_images": [
+            "PCGAMER4_5.BIN"
+          ]
+        },
+        {
+          "name": "CROPDEMO",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 7133534,
+          "source_images": [
+            "PCGAMER4_5.BIN"
+          ]
+        },
+        {
+          "name": "DATABASE",
+          "kind": "folder",
+          "files": 13,
+          "directories": 1,
+          "bytes": 5745152,
+          "source_images": [
+            "PCGAMER4_5.BIN"
+          ]
+        },
+        {
+          "name": "PCGAMER.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 3987331,
+          "source_images": [
+            "PCGAMER4_5.BIN"
+          ]
+        },
+        {
+          "name": "CMGAMES",
+          "kind": "folder",
+          "files": 20,
+          "directories": 6,
+          "bytes": 2150747,
+          "source_images": [
+            "PCGAMER4_5.BIN"
+          ]
+        },
+        {
+          "name": "WINZIP",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 709120,
+          "source_images": [
+            "PCGAMER4_5.BIN"
+          ]
+        },
+        {
+          "name": "SKY32V3C.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 258048,
+          "source_images": [
+            "PCGAMER4_5.BIN"
+          ]
+        },
+        {
+          "name": "Whee.wav",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 44156,
+          "source_images": [
+            "PCGAMER4_5.BIN"
+          ]
+        },
+        {
+          "name": "BUTTON2.WAV",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 13908,
+          "source_images": [
+            "PCGAMER4_5.BIN"
+          ]
+        },
+        {
+          "name": "LICENSE.TXT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 7337,
+          "source_images": [
+            "PCGAMER4_5.BIN"
+          ]
+        },
+        {
+          "name": "BUTTON.WAV",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 4604,
+          "source_images": [
+            "PCGAMER4_5.BIN"
+          ]
+        },
+        {
+          "name": "PCG-READ.TXT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 3983,
+          "source_images": [
+            "PCGAMER4_5.BIN"
+          ]
+        },
+        {
+          "name": "ICON.ICO",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 766,
+          "source_images": [
+            "PCGAMER4_5.BIN"
+          ]
+        },
+        {
+          "name": "AUTORUN.INF",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 42,
+          "source_images": [
+            "PCGAMER4_5.BIN"
+          ]
+        }
+      ]
+    },
+    "listing_file": "disc-files/pcg-1998-11.json"
   },
   "archive_org_status": {
     "status": "different-rip",

@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.4.1",
+  "generator_version": "0.5.0",
   "disc": {
     "id": "pcg-1995-07",
     "title": "PC Gamer July 1995",
@@ -13,8 +13,8 @@
     "format": "iso",
     "multi_image": false,
     "size_bytes": 478828544,
-    "volume_label": null,
-    "indexed": false,
+    "volume_label": "PC_GAMER",
+    "indexed": true,
     "notes": null
   },
   "archive_file": "PC Gamer July 1995.7z",
@@ -29,8 +29,17 @@
       "filename": "PC_GAMER.ISO",
       "size_bytes": 478828544,
       "crc32": "DA110687",
-      "sha256": null,
-      "modified": "2024-03-11T22:30:30"
+      "sha256": "4d9dc3cecf4e183c5f2fe3b4f2181f3260bcbc534e388916e5e394e9e8408978",
+      "modified": "2024-03-11T22:30:30",
+      "md5": "1d9f6dc988b5970ebf848d8e9398220d",
+      "sha1": "432ee56d8517a912288037f81bf6c34c0573e9b9",
+      "accounting": {
+        "image_bytes": 478828544,
+        "file_bytes_on_disc": 475295968,
+        "padding_bytes": 3532576,
+        "sector_count": 233803,
+        "sector_size": 2048
+      }
     }
   ],
   "track_layout": null,
@@ -38,7 +47,704 @@
     "demos": [],
     "extras": [],
     "patches": [],
-    "files_indexed": null
+    "files_indexed": 2569,
+    "contents_summary": {
+      "granularity": "top-level",
+      "total_entries": 2569,
+      "total_files": 2471,
+      "total_directories": 98,
+      "file_bytes": 475295968,
+      "categories": [
+        {
+          "category": "other",
+          "files": 1639,
+          "bytes": 318120073
+        },
+        {
+          "category": "video",
+          "files": 6,
+          "bytes": 74959186
+        },
+        {
+          "category": "image",
+          "files": 429,
+          "bytes": 28077235
+        },
+        {
+          "category": "executable",
+          "files": 128,
+          "bytes": 13942668
+        },
+        {
+          "category": "audio",
+          "files": 113,
+          "bytes": 12997494
+        },
+        {
+          "category": "patch",
+          "files": 27,
+          "bytes": 12437625
+        },
+        {
+          "category": "archive",
+          "files": 20,
+          "bytes": 11699959
+        },
+        {
+          "category": "installer",
+          "files": 21,
+          "bytes": 2419112
+        },
+        {
+          "category": "docs",
+          "files": 88,
+          "bytes": 642616
+        }
+      ],
+      "top_level": [
+        {
+          "name": "BRAIN13",
+          "kind": "folder",
+          "files": 66,
+          "directories": 1,
+          "bytes": 135942587,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "BITDATA",
+          "kind": "folder",
+          "files": 46,
+          "directories": 6,
+          "bytes": 129273072,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "PUNKGRUB",
+          "kind": "folder",
+          "files": 167,
+          "directories": 6,
+          "bytes": 49228571,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "SHGMDEMO",
+          "kind": "folder",
+          "files": 280,
+          "directories": 12,
+          "bytes": 27335818,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "HODJPODJ",
+          "kind": "folder",
+          "files": 195,
+          "directories": 4,
+          "bytes": 23905874,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "GENIE",
+          "kind": "folder",
+          "files": 122,
+          "directories": 3,
+          "bytes": 14228127,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "DAY",
+          "kind": "folder",
+          "files": 6,
+          "directories": 1,
+          "bytes": 12446188,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "PATCHES",
+          "kind": "folder",
+          "files": 25,
+          "directories": 1,
+          "bytes": 12405352,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "BCRACERS",
+          "kind": "folder",
+          "files": 250,
+          "directories": 14,
+          "bytes": 9377247,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "IMAGINE",
+          "kind": "folder",
+          "files": 58,
+          "directories": 2,
+          "bytes": 8611502,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "SND",
+          "kind": "folder",
+          "files": 342,
+          "directories": 1,
+          "bytes": 6652792,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "PRINCE",
+          "kind": "folder",
+          "files": 230,
+          "directories": 1,
+          "bytes": 5356609,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "SSFII",
+          "kind": "folder",
+          "files": 12,
+          "directories": 1,
+          "bytes": 4285103,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "TERMINAL",
+          "kind": "folder",
+          "files": 8,
+          "directories": 1,
+          "bytes": 3690164,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "DOOM",
+          "kind": "folder",
+          "files": 27,
+          "directories": 5,
+          "bytes": 2998520,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "FULL.ARK",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 2929819,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "WARRIORS.ARK",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 2929819,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "PCX",
+          "kind": "folder",
+          "files": 54,
+          "directories": 1,
+          "bytes": 2225728,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "DAT",
+          "kind": "folder",
+          "files": 13,
+          "directories": 1,
+          "bytes": 2050072,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "BRU",
+          "kind": "folder",
+          "files": 48,
+          "directories": 1,
+          "bytes": 1866710,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "ROOT",
+          "kind": "folder",
+          "files": 38,
+          "directories": 1,
+          "bytes": 1675776,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "DAN",
+          "kind": "folder",
+          "files": 48,
+          "directories": 1,
+          "bytes": 1640918,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "PCG8.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 1522091,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "WINVIDEO",
+          "kind": "folder",
+          "files": 55,
+          "directories": 1,
+          "bytes": 1434222,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "BITSETUP.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 1275264,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "SCREENSH",
+          "kind": "folder",
+          "files": 23,
+          "directories": 1,
+          "bytes": 1227546,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "PLAYNET",
+          "kind": "folder",
+          "files": 6,
+          "directories": 1,
+          "bytes": 1046871,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "ANM",
+          "kind": "folder",
+          "files": 5,
+          "directories": 1,
+          "bytes": 993838,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "PIC",
+          "kind": "folder",
+          "files": 62,
+          "directories": 1,
+          "bytes": 975476,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "CHEATS",
+          "kind": "folder",
+          "files": 28,
+          "directories": 8,
+          "bytes": 939608,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "VPOOL",
+          "kind": "folder",
+          "files": 73,
+          "directories": 1,
+          "bytes": 877461,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "PER",
+          "kind": "folder",
+          "files": 26,
+          "directories": 1,
+          "bytes": 667313,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "DOT",
+          "kind": "folder",
+          "files": 9,
+          "directories": 1,
+          "bytes": 531494,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "FAS",
+          "kind": "folder",
+          "files": 4,
+          "directories": 1,
+          "bytes": 493761,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "SNDS",
+          "kind": "folder",
+          "files": 6,
+          "directories": 1,
+          "bytes": 395010,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "FX",
+          "kind": "folder",
+          "files": 12,
+          "directories": 1,
+          "bytes": 379444,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "EDT",
+          "kind": "folder",
+          "files": 2,
+          "directories": 1,
+          "bytes": 267720,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "SPC",
+          "kind": "folder",
+          "files": 15,
+          "directories": 1,
+          "bytes": 169084,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "README",
+          "kind": "folder",
+          "files": 7,
+          "directories": 1,
+          "bytes": 159247,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "PRC",
+          "kind": "folder",
+          "files": 6,
+          "directories": 1,
+          "bytes": 151552,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "MPK",
+          "kind": "folder",
+          "files": 22,
+          "directories": 1,
+          "bytes": 140373,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "MSK",
+          "kind": "folder",
+          "files": 22,
+          "directories": 1,
+          "bytes": 133321,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "DRV",
+          "kind": "folder",
+          "files": 5,
+          "directories": 1,
+          "bytes": 117569,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "MISC",
+          "kind": "folder",
+          "files": 5,
+          "directories": 1,
+          "bytes": 109322,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "MDI",
+          "kind": "folder",
+          "files": 2,
+          "directories": 1,
+          "bytes": 43288,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "BITMPC.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 37712,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "INSTALL.COM",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 34857,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "BIN",
+          "kind": "folder",
+          "files": 19,
+          "directories": 1,
+          "bytes": 20681,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "XCOPY.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 19392,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "MENU.BAT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 15924,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "SPLAY.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 15246,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "DEMO.MSG",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 14983,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "README.1ST",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 13262,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "DEARK.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 7467,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "README.TXT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 4776,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "RUNWARR.BAT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 2456,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "PCG.BAT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 1795,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "INSTWARR.BAT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 51,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "PICTDATA",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 26,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "CGBSDATA",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 20,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "CGMBDATA",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 20,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "DEMODATA",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 20,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "INVDATA",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 19,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        },
+        {
+          "name": "VERSION",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 18,
+          "source_images": [
+            "PC_GAMER.ISO"
+          ]
+        }
+      ]
+    },
+    "listing_file": "disc-files/pcg-1995-07.json"
   },
   "archive_org_status": {
     "status": "exact-match",

@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.4.1",
+  "generator_version": "0.5.0",
   "disc": {
     "id": "pcg-1997-06",
     "title": "PC Gamer June 1997",
@@ -13,8 +13,8 @@
     "format": "iso",
     "multi_image": false,
     "size_bytes": 582574080,
-    "volume_label": null,
-    "indexed": false,
+    "volume_label": "DEMO2FLAV1",
+    "indexed": true,
     "notes": null
   },
   "archive_file": "PC Gamer June 1997.7z",
@@ -29,8 +29,17 @@
       "filename": "DEMO2FLAV1.ISO",
       "size_bytes": 582574080,
       "crc32": "0A2C26EA",
-      "sha256": null,
-      "modified": "2024-03-12T14:00:34"
+      "sha256": "5f8c445f70ded763a8786300e76a185d20819e27f8fd028baff6a5e5afe2b291",
+      "modified": "2024-03-12T14:00:34",
+      "md5": "8f0136b0e200b115ac91965c71fa1a32",
+      "sha1": "d4a9fc4a7ba65e962a0a48e88c3dbf9949a0207b",
+      "accounting": {
+        "image_bytes": 582574080,
+        "file_bytes_on_disc": 576749106,
+        "padding_bytes": 5824974,
+        "sector_count": 284460,
+        "sector_size": 2048
+      }
     }
   ],
   "track_layout": null,
@@ -38,7 +47,394 @@
     "demos": [],
     "extras": [],
     "patches": [],
-    "files_indexed": null
+    "files_indexed": 4112,
+    "contents_summary": {
+      "granularity": "top-level",
+      "total_entries": 4112,
+      "total_files": 3922,
+      "total_directories": 190,
+      "file_bytes": 576749106,
+      "categories": [
+        {
+          "category": "other",
+          "files": 3256,
+          "bytes": 373627138
+        },
+        {
+          "category": "executable",
+          "files": 76,
+          "bytes": 67248776
+        },
+        {
+          "category": "video",
+          "files": 14,
+          "bytes": 61131744
+        },
+        {
+          "category": "installer",
+          "files": 24,
+          "bytes": 23065042
+        },
+        {
+          "category": "patch",
+          "files": 25,
+          "bytes": 19817826
+        },
+        {
+          "category": "audio",
+          "files": 285,
+          "bytes": 12637727
+        },
+        {
+          "category": "image",
+          "files": 117,
+          "bytes": 11170435
+        },
+        {
+          "category": "archive",
+          "files": 10,
+          "bytes": 7483092
+        },
+        {
+          "category": "docs",
+          "files": 115,
+          "bytes": 567326
+        }
+      ],
+      "top_level": [
+        {
+          "name": "HOSPDEMO",
+          "kind": "folder",
+          "files": 948,
+          "directories": 41,
+          "bytes": 114836787,
+          "source_images": [
+            "DEMO2FLAV1.ISO"
+          ]
+        },
+        {
+          "name": "I76DEMO",
+          "kind": "folder",
+          "files": 478,
+          "directories": 26,
+          "bytes": 72150953,
+          "source_images": [
+            "DEMO2FLAV1.ISO"
+          ]
+        },
+        {
+          "name": "FPSGOLF",
+          "kind": "folder",
+          "files": 27,
+          "directories": 2,
+          "bytes": 55575235,
+          "source_images": [
+            "DEMO2FLAV1.ISO"
+          ]
+        },
+        {
+          "name": "FBPRO97",
+          "kind": "folder",
+          "files": 664,
+          "directories": 32,
+          "bytes": 49627110,
+          "source_images": [
+            "DEMO2FLAV1.ISO"
+          ]
+        },
+        {
+          "name": "BANZAI",
+          "kind": "folder",
+          "files": 812,
+          "directories": 32,
+          "bytes": 37792212,
+          "source_images": [
+            "DEMO2FLAV1.ISO"
+          ]
+        },
+        {
+          "name": "MEDIA",
+          "kind": "folder",
+          "files": 35,
+          "directories": 4,
+          "bytes": 28880632,
+          "source_images": [
+            "DEMO2FLAV1.ISO"
+          ]
+        },
+        {
+          "name": "MDDEMO",
+          "kind": "folder",
+          "files": 455,
+          "directories": 25,
+          "bytes": 23548322,
+          "source_images": [
+            "DEMO2FLAV1.ISO"
+          ]
+        },
+        {
+          "name": "AOL",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 21243278,
+          "source_images": [
+            "DEMO2FLAV1.ISO"
+          ]
+        },
+        {
+          "name": "WARDEMO",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 20999965,
+          "source_images": [
+            "DEMO2FLAV1.ISO"
+          ]
+        },
+        {
+          "name": "PATCHES",
+          "kind": "folder",
+          "files": 22,
+          "directories": 1,
+          "bytes": 18761679,
+          "source_images": [
+            "DEMO2FLAV1.ISO"
+          ]
+        },
+        {
+          "name": "XCARFULL",
+          "kind": "folder",
+          "files": 340,
+          "directories": 9,
+          "bytes": 18160270,
+          "source_images": [
+            "DEMO2FLAV1.ISO"
+          ]
+        },
+        {
+          "name": "DUKE3D",
+          "kind": "folder",
+          "files": 9,
+          "directories": 2,
+          "bytes": 16246058,
+          "source_images": [
+            "DEMO2FLAV1.ISO"
+          ]
+        },
+        {
+          "name": "OUTLAWS",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 14092939,
+          "source_images": [
+            "DEMO2FLAV1.ISO"
+          ]
+        },
+        {
+          "name": "PODDEMO",
+          "kind": "folder",
+          "files": 16,
+          "directories": 1,
+          "bytes": 13328413,
+          "source_images": [
+            "DEMO2FLAV1.ISO"
+          ]
+        },
+        {
+          "name": "PODMMX",
+          "kind": "folder",
+          "files": 16,
+          "directories": 1,
+          "bytes": 13328412,
+          "source_images": [
+            "DEMO2FLAV1.ISO"
+          ]
+        },
+        {
+          "name": "XCARDEMO",
+          "kind": "folder",
+          "files": 16,
+          "directories": 1,
+          "bytes": 11540339,
+          "source_images": [
+            "DEMO2FLAV1.ISO"
+          ]
+        },
+        {
+          "name": "KRONDOR",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 10537992,
+          "source_images": [
+            "DEMO2FLAV1.ISO"
+          ]
+        },
+        {
+          "name": "SCARDEMO",
+          "kind": "folder",
+          "files": 16,
+          "directories": 1,
+          "bytes": 8135916,
+          "source_images": [
+            "DEMO2FLAV1.ISO"
+          ]
+        },
+        {
+          "name": "KKNDDEMO",
+          "kind": "folder",
+          "files": 16,
+          "directories": 1,
+          "bytes": 7149500,
+          "source_images": [
+            "DEMO2FLAV1.ISO"
+          ]
+        },
+        {
+          "name": "KKND",
+          "kind": "folder",
+          "files": 4,
+          "directories": 1,
+          "bytes": 5730940,
+          "source_images": [
+            "DEMO2FLAV1.ISO"
+          ]
+        },
+        {
+          "name": "QUAKE",
+          "kind": "folder",
+          "files": 11,
+          "directories": 1,
+          "bytes": 5420608,
+          "source_images": [
+            "DEMO2FLAV1.ISO"
+          ]
+        },
+        {
+          "name": "PALACE",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 3300030,
+          "source_images": [
+            "DEMO2FLAV1.ISO"
+          ]
+        },
+        {
+          "name": "LYMDEMO",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 2926816,
+          "source_images": [
+            "DEMO2FLAV1.ISO"
+          ]
+        },
+        {
+          "name": "START95.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 1479419,
+          "source_images": [
+            "DEMO2FLAV1.ISO"
+          ]
+        },
+        {
+          "name": "START31.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 1003049,
+          "source_images": [
+            "DEMO2FLAV1.ISO"
+          ]
+        },
+        {
+          "name": "WAR2",
+          "kind": "folder",
+          "files": 8,
+          "directories": 1,
+          "bytes": 284837,
+          "source_images": [
+            "DEMO2FLAV1.ISO"
+          ]
+        },
+        {
+          "name": "DOOM2",
+          "kind": "folder",
+          "files": 8,
+          "directories": 1,
+          "bytes": 249800,
+          "source_images": [
+            "DEMO2FLAV1.ISO"
+          ]
+        },
+        {
+          "name": "V12LIB.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 211076,
+          "source_images": [
+            "DEMO2FLAV1.ISO"
+          ]
+        },
+        {
+          "name": "V12BASE.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 146880,
+          "source_images": [
+            "DEMO2FLAV1.ISO"
+          ]
+        },
+        {
+          "name": "REDALERT",
+          "kind": "folder",
+          "files": 8,
+          "directories": 1,
+          "bytes": 40854,
+          "source_images": [
+            "DEMO2FLAV1.ISO"
+          ]
+        },
+        {
+          "name": "LEGALESE.TXT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 10584,
+          "source_images": [
+            "DEMO2FLAV1.ISO"
+          ]
+        },
+        {
+          "name": "MENU.BAT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 8153,
+          "source_images": [
+            "DEMO2FLAV1.ISO"
+          ]
+        },
+        {
+          "name": "AUTORUN.INF",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 48,
+          "source_images": [
+            "DEMO2FLAV1.ISO"
+          ]
+        }
+      ]
+    },
+    "listing_file": "disc-files/pcg-1997-06.json"
   },
   "archive_org_status": {
     "status": "exact-match",

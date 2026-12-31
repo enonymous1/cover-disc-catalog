@@ -240,6 +240,32 @@ def validate_disc(disc: dict[str, Any], where: str) -> None:
     scan_errors = disc.get("scan_errors", [])
     if not isinstance(scan_errors, list) or not all(isinstance(e, str) for e in scan_errors):
         raise CatalogError(f"{where}: scan_errors must be a list of strings")
+    files_indexed = disc.get("files_indexed")
+    if files_indexed is not None and (
+        not isinstance(files_indexed, int) or isinstance(files_indexed, bool) or files_indexed < 0
+    ):
+        raise CatalogError(f"{where}: files_indexed must be a non-negative integer or null")
+    summary = disc.get("contents_summary")
+    if summary is not None:
+        if not isinstance(summary, dict):
+            raise CatalogError(f"{where}: contents_summary must be an object or null")
+        for key in ("total_entries", "total_files", "total_directories", "file_bytes"):
+            value = summary.get(key)
+            if not isinstance(value, int) or isinstance(value, bool) or value < 0:
+                raise CatalogError(f"{where}: contents_summary {key} must be a non-negative int")
+        if files_indexed is not None and summary.get("total_entries") != files_indexed:
+            raise CatalogError(f"{where}: contents_summary total_entries must equal files_indexed")
+        for key in ("categories", "top_level"):
+            if not isinstance(summary.get(key), list):
+                raise CatalogError(f"{where}: contents_summary {key} must be a list")
+        for entry in summary.get("top_level", []):
+            if not isinstance(entry, dict) or not isinstance(entry.get("name"), str):
+                raise CatalogError(f"{where}: contents_summary top_level entries need a name")
+    listing_file = disc.get("listing_file")
+    if listing_file is not None and not (
+        isinstance(listing_file, str) and re.match(r"^disc-files/[a-z0-9-]+\.json$", listing_file)
+    ):
+        raise CatalogError(f"{where}: listing_file must be disc-files/<id>.json or null")
     archive = disc.get("archive")
     if archive is not None:
         if not isinstance(archive, dict):
@@ -319,7 +345,14 @@ def normalize_disc(raw: dict[str, Any]) -> dict[str, Any]:
     disc["format"] = raw.get("format")
     disc["issue_code"] = raw.get("issue_code")
     image_files = raw.get("image_files")
-    disc["image_files"] = list(image_files) if isinstance(image_files, list) else []
+    disc["image_files"] = []
+    if isinstance(image_files, list):
+        for item in image_files:
+            if isinstance(item, dict):
+                item = dict(item)
+                for key in ("crc32", "sha256", "md5", "sha1", "modified", "accounting"):
+                    item.setdefault(key, None)
+            disc["image_files"].append(item)
     disc["multi_image"] = bool(raw.get("multi_image", False))
     disc["archive"] = raw.get("archive")
     disc["archive_file"] = raw.get("archive_file")
@@ -333,6 +366,9 @@ def normalize_disc(raw: dict[str, Any]) -> dict[str, Any]:
     }
     disc["scan_errors"] = list(raw.get("scan_errors") or [])
     disc["indexed"] = bool(raw.get("indexed", False))
+    disc["files_indexed"] = raw.get("files_indexed")
+    disc["contents_summary"] = raw.get("contents_summary")
+    disc["listing_file"] = raw.get("listing_file")
     if raw.get("duplicate_hash"):
         disc["duplicate_hash"] = True
     files = raw.get("files")
@@ -640,46 +676,258 @@ def find_duplicate_files(
     return duplicates, method
 
 
+def summarize_contents(files: list[dict[str, Any]]) -> dict[str, Any]:
+    """Grouped contents summary shipped in the catalog in place of raw files.
+
+    Granularity is explicit: category totals plus one row per top-level
+    entry (folder or root file) with file counts and bytes. The full
+    per-file listing ships separately as a lazy per-disc JSON file, so
+    the catalog bundle stays small without silently truncating anything.
+    """
+    categories: dict[str, dict[str, int]] = {}
+    top_level: dict[str, dict[str, Any]] = {}
+    total_files = 0
+    total_directories = 0
+    file_bytes = 0
+    for item in files:
+        top_name = item["path"].split("/", 1)[0]
+        group = top_level.setdefault(
+            top_name,
+            {
+                "name": top_name,
+                "kind": "folder" if "/" in item["path"] or item["is_directory"] else "file",
+                "files": 0,
+                "directories": 0,
+                "bytes": 0,
+                "source_images": set(),
+            },
+        )
+        if item.get("source_image"):
+            group["source_images"].add(item["source_image"])
+        if item["is_directory"]:
+            total_directories += 1
+            group["directories"] += 1
+            continue
+        total_files += 1
+        file_bytes += item["size_bytes"]
+        group["files"] += 1
+        group["bytes"] += item["size_bytes"]
+        category = categories.setdefault(item.get("category") or "other", {"files": 0, "bytes": 0})
+        category["files"] += 1
+        category["bytes"] += item["size_bytes"]
+    return {
+        "granularity": "top-level",
+        "total_entries": len(files),
+        "total_files": total_files,
+        "total_directories": total_directories,
+        "file_bytes": file_bytes,
+        "categories": [
+            {"category": name, "files": values["files"], "bytes": values["bytes"]}
+            for name, values in sorted(categories.items(), key=lambda kv: (-kv[1]["bytes"], kv[0]))
+        ],
+        "top_level": [
+            {
+                "name": group["name"],
+                "kind": group["kind"],
+                "files": group["files"],
+                "directories": group["directories"],
+                "bytes": group["bytes"],
+                "source_images": sorted(group["source_images"]),
+            }
+            for group in sorted(top_level.values(), key=lambda g: (-g["bytes"], g["name"].lower()))
+        ],
+    }
+
+
+def compact_disc_files(disc: dict[str, Any]) -> dict[str, Any]:
+    """Replace a disc's raw file list with its contents summary in place."""
+    files = disc.get("files") or []
+    if files:
+        disc["contents_summary"] = summarize_contents(files)
+        disc["files_indexed"] = len(files)
+        disc["listing_file"] = f"disc-files/{disc['id']}.json"
+        disc["files"] = []
+    elif disc.get("indexed") and disc.get("files_indexed") is None:
+        disc["files_indexed"] = 0
+    return disc
+
+
+def duplicate_summary(
+    duplicates: list[dict[str, Any]], method: dict[str, Any] | None
+) -> dict[str, Any] | None:
+    """Summary of cross-disc duplicate files; the full list stays in scan output."""
+    if not duplicates and method is None:
+        return None
+
+    def example(dup: dict[str, Any]) -> dict[str, Any]:
+        occurrences = dup.get("occurrences", [])
+        return {
+            "path": occurrences[0]["path"] if occurrences else "",
+            "size_bytes": dup.get("size_bytes"),
+            "occurrences": len(occurrences),
+            "discs": len({o["disc_id"] for o in occurrences}),
+        }
+
+    by_spread = sorted(
+        duplicates,
+        key=lambda d: (-len({o["disc_id"] for o in d.get("occurrences", [])}), -d["size_bytes"]),
+    )[:5]
+    by_size = sorted(duplicates, key=lambda d: -d["size_bytes"])[:5]
+    return {
+        "shared_contents": len(duplicates),
+        "occurrences": sum(len(d.get("occurrences", [])) for d in duplicates),
+        "method": method,
+        "most_widespread": [example(d) for d in by_spread],
+        "largest": [example(d) for d in by_size],
+    }
+
+
+_MONTH_TOKENS = {
+    "jan": 1,
+    "january": 1,
+    "feb": 2,
+    "february": 2,
+    "mar": 3,
+    "march": 3,
+    "apr": 4,
+    "april": 4,
+    "may": 5,
+    "jun": 6,
+    "june": 6,
+    "jul": 7,
+    "july": 7,
+    "aug": 8,
+    "august": 8,
+    "sep": 9,
+    "sept": 9,
+    "september": 9,
+    "oct": 10,
+    "october": 10,
+    "nov": 11,
+    "november": 11,
+    "dec": 12,
+    "december": 12,
+}
+
+
+def _title_date(title: str | None) -> str | None:
+    """Extract YYYY-MM from a folder title like 'PC Gamer Oct 1995', if present."""
+    if not title:
+        return None
+    tokens = re.findall(r"[a-z]+|[0-9]{4}", title.lower())
+    month = next((_MONTH_TOKENS[t] for t in tokens if t in _MONTH_TOKENS), None)
+    year = next((t for t in tokens if t.isdigit()), None)
+    return f"{year}-{month:02d}" if month and year else None
+
+
+def image_identities(disc: dict[str, Any]) -> set[tuple[str, int]]:
+    """Exact image identities: (CRC32, size) for data images that carry both."""
+    return {
+        (item["crc32"].upper(), item["size_bytes"])
+        for item in disc.get("image_files", [])
+        if item.get("crc32") and isinstance(item.get("size_bytes"), int)
+    }
+
+
 def merge_discs(
     hand_discs: list[dict[str, Any]], scanned_discs: list[dict[str, Any]]
 ) -> list[dict[str, Any]]:
     """Merge scanned records into hand metadata, filling blanks only.
 
-    Matching is by SHA-256 when the hand record carries one, otherwise by
-    source filename. Hand fields are preserved exactly; a scanned value
-    only lands where the hand record is blank. Hand discs with no scan
-    and scanned discs with no hand record both survive.
+    Matching, strongest first: exact image identity (CRC32 plus size),
+    SHA-256, folder title date or exact title, and only then a source
+    filename that is unique on both sides. Generic image names such as
+    PC_GAMER.ISO or Image.iso repeat across discs, so a shared filename
+    alone must never decide a match; the 2026-12-31 scan proved that
+    mismerges discs and duplicates entries. Hand fields are preserved
+    exactly; a scanned value only lands where the hand record is blank.
+    Hand discs with no scan and scanned discs with no hand record both
+    survive.
     """
     merged: list[dict[str, Any]] = []
     used_scans: set[int] = set()
-    by_hash = {disc["sha256"]: i for i, disc in enumerate(scanned_discs) if disc.get("sha256")}
-    by_name: dict[str, int] = {}
-    by_title: dict[str, int] = {}
-    for i, disc in enumerate(scanned_discs):
-        names = [disc.get("source_filename")] + [
-            item.get("filename") for item in disc.get("image_files", [])
-        ]
-        for name in names:
-            if name:
-                by_name.setdefault(name.lower(), i)
-        if disc.get("title"):
-            by_title.setdefault(disc["title"].lower(), i)
+
+    def filename_counts(discs: list[dict[str, Any]]) -> dict[str, int]:
+        counts: dict[str, int] = {}
+        for disc in discs:
+            names = {
+                name.lower()
+                for name in [disc.get("source_filename")]
+                + [item.get("filename") for item in disc.get("image_files", [])]
+                if name
+            }
+            for name in names:
+                counts[name] = counts.get(name, 0) + 1
+        return counts
+
+    hand_name_counts = filename_counts(hand_discs)
+    scan_name_counts = filename_counts(scanned_discs)
+
+    def find_match(hand: dict[str, Any]) -> int | None:
+        candidates = [i for i in range(len(scanned_discs)) if i not in used_scans]
+        identities = image_identities(hand)
+        if identities:
+            exact = [i for i in candidates if identities & image_identities(scanned_discs[i])]
+            if len(exact) == 1:
+                return exact[0]
+            if len(exact) > 1:
+                # Prefer the candidate sharing the most image identities.
+                exact.sort(key=lambda i: -len(identities & image_identities(scanned_discs[i])))
+                best = len(identities & image_identities(scanned_discs[exact[0]]))
+                tied = [
+                    i for i in exact if len(identities & image_identities(scanned_discs[i])) == best
+                ]
+                if len(tied) == 1:
+                    return tied[0]
+        if hand.get("sha256"):
+            for i in candidates:
+                if scanned_discs[i].get("sha256") == hand["sha256"]:
+                    return i
+        hand_date = (hand.get("date") or "")[:7] or _title_date(hand.get("title"))
+        if hand_date:
+            dated = [
+                i
+                for i in candidates
+                if (
+                    (scanned_discs[i].get("date") or "")[:7]
+                    or _title_date(scanned_discs[i].get("title"))
+                )
+                == hand_date
+            ]
+            if len(dated) == 1:
+                return dated[0]
+        if hand.get("title"):
+            titled = [
+                i
+                for i in candidates
+                if (scanned_discs[i].get("title") or "").lower() == hand["title"].lower()
+            ]
+            if len(titled) == 1:
+                return titled[0]
+        hand_names = {
+            name.lower()
+            for name in [hand.get("source_filename")]
+            + [item.get("filename") for item in hand.get("image_files", [])]
+            if name
+        }
+        for name in sorted(hand_names):
+            if hand_name_counts.get(name) != 1 or scan_name_counts.get(name) != 1:
+                continue
+            for i in candidates:
+                scan_names = {
+                    item_name.lower()
+                    for item_name in [scanned_discs[i].get("source_filename")]
+                    + [item.get("filename") for item in scanned_discs[i].get("image_files", [])]
+                    if item_name
+                }
+                if name in scan_names:
+                    return i
+        return None
+
     for hand in hand_discs:
         disc = normalize_disc(hand)
-        match_index = None
-        if disc.get("sha256") and disc["sha256"] in by_hash:
-            match_index = by_hash[disc["sha256"]]
-        if match_index is None:
-            hand_names = [disc.get("source_filename")] + [
-                item.get("filename") for item in disc.get("image_files", [])
-            ]
-            for name in hand_names:
-                if name and name.lower() in by_name:
-                    match_index = by_name[name.lower()]
-                    break
-        if match_index is None and disc.get("title"):
-            match_index = by_title.get(disc["title"].lower())
-        if match_index is not None and match_index not in used_scans:
+        match_index = find_match(disc)
+        if match_index is not None:
             used_scans.add(match_index)
             scanned = scanned_discs[match_index]
             for field_name in HAND_FIELDS:
@@ -692,6 +940,9 @@ def merge_discs(
                 "format",
                 "issue_code",
                 "volume_label",
+                "files_indexed",
+                "contents_summary",
+                "listing_file",
             ):
                 if _is_blank(disc.get(field_name)):
                     disc[field_name] = scanned.get(field_name)
@@ -701,6 +952,8 @@ def merge_discs(
             else:
                 # Fill blank per-image fields (hashes, accounting) from
                 # the scan by filename; recorded values never change.
+                # Filename is safe here because the disc match itself was
+                # decided by identity, date, or a unique name.
                 scanned_by_name = {
                     item["filename"].lower(): item for item in scanned.get("image_files", [])
                 }
@@ -733,13 +986,21 @@ def build_catalog(
     duplicate_files: list[dict[str, Any]] | None = None,
     duplicate_method: dict[str, Any] | None = None,
     scan_errors: list[str] | None = None,
+    scan: dict[str, Any] | None = None,
 ) -> tuple[dict[str, Any], list[str]]:
+    discs = [compact_disc_files(disc) for disc in merge_discs(hand_discs, scanned_discs)]
+    if scan is None and (duplicate_files or duplicate_method):
+        scan = {
+            "date": None,
+            "discs_indexed": sum(1 for disc in discs if disc.get("indexed")),
+            "files_listed": sum(disc.get("files_indexed") or 0 for disc in discs),
+            "duplicates": duplicate_summary(duplicate_files or [], duplicate_method),
+        }
     catalog = {
         "schema_version": SCHEMA_VERSION,
         "source": source,
-        "discs": merge_discs(hand_discs, scanned_discs),
-        "duplicate_files": duplicate_files or [],
-        "duplicate_method": duplicate_method,
+        "discs": discs,
+        "scan": scan,
         "scan_errors": scan_errors or [],
     }
     warnings = validate_catalog(catalog)

@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.4.1",
+  "generator_version": "0.5.0",
   "disc": {
     "id": "pcg-1997-12",
     "title": "PC Gamer December 1997",
@@ -13,8 +13,8 @@
     "format": "bin-cue",
     "multi_image": true,
     "size_bytes": 1514572898,
-    "volume_label": null,
-    "indexed": false,
+    "volume_label": "PCG3_9_1",
+    "indexed": true,
     "notes": "Archive folder is about 1.4 GB. Exact file makeup is not indexed yet."
   },
   "archive_file": "PC Gamer Dec 1997.7z",
@@ -29,37 +29,938 @@
       "filename": "PCG3_9_1.BIN",
       "size_bytes": 744946608,
       "crc32": "AF90F85E",
-      "sha256": null,
-      "modified": "2024-03-11T01:27:14"
+      "sha256": "3935357af3804b5d925e850c4d2727eb5723307587627a94890db1ec31fe6208",
+      "modified": "2024-03-11T01:27:14",
+      "md5": "4f273e7da070d2d7b6db1f898b5eca00",
+      "sha1": "3dd4affd905b3ec963c803d66f91afe0f61150b5",
+      "accounting": {
+        "image_bytes": 744946608,
+        "file_bytes_on_disc": 642543119,
+        "padding_bytes": 102403489,
+        "sector_count": 316729,
+        "sector_size": 2352
+      }
     },
     {
       "filename": "PCG3_9_1.CUE",
       "size_bytes": 74,
       "crc32": "21D65530",
-      "sha256": null,
-      "modified": "2024-03-11T01:27:14"
+      "sha256": "6751e4b187773c5683e96c44e4235ebbb00b2a58b0d95dd21160999775671c80",
+      "modified": "2024-03-11T01:27:14",
+      "md5": "204a8241f8e8f8ef911463faddc69201",
+      "sha1": "890e8d25569a00544119b3afde9ab35761b9e1dd",
+      "accounting": null
     },
     {
       "filename": "RBSII1.BIN",
       "size_bytes": 769626144,
       "crc32": "40607229",
-      "sha256": null,
-      "modified": "2024-03-11T12:24:48"
+      "sha256": "d45fbdc226bcaa704de78991878db10e16e3a7d2ab6a6dec6a90358e8027fbff",
+      "modified": "2024-03-11T12:24:48",
+      "md5": "8b3a4e6cab8df407b334edfee17536a4",
+      "sha1": "dc9e8e4c6b0effd0d085c90e4a330b2f4bde695f",
+      "accounting": {
+        "image_bytes": 769626144,
+        "file_bytes_on_disc": 665657015,
+        "padding_bytes": 103969129,
+        "sector_count": 327222,
+        "sector_size": 2352
+      }
     },
     {
       "filename": "RBSII1.CUE",
       "size_bytes": 72,
       "crc32": "867ADAB1",
-      "sha256": null,
-      "modified": "2024-03-11T12:24:48"
+      "sha256": "93c508c658d9891a3f5829406a2153ec671b6d486082257a0acf15cf60e8b856",
+      "modified": "2024-03-11T12:24:48",
+      "md5": "172550a5973b930d4c179136df22158a",
+      "sha1": "0b6c9529ae43e8574401284d6dbb7140afabd806",
+      "accounting": null
     }
   ],
-  "track_layout": null,
+  "track_layout": [
+    {
+      "files": [
+        {
+          "filename": "PCG3_9_1.BIN",
+          "file_type": "BINARY",
+          "tracks": [
+            {
+              "number": 1,
+              "mode": "MODE2/2352",
+              "kind": "data",
+              "pregap_frames": null,
+              "index_frames": {
+                "01": 0
+              }
+            }
+          ]
+        }
+      ],
+      "track_count": 1,
+      "data_tracks": 1,
+      "audio_tracks": 0,
+      "cue_filename": "PCG3_9_1.CUE"
+    },
+    {
+      "files": [
+        {
+          "filename": "RBSII1.BIN",
+          "file_type": "BINARY",
+          "tracks": [
+            {
+              "number": 1,
+              "mode": "MODE2/2352",
+              "kind": "data",
+              "pregap_frames": null,
+              "index_frames": {
+                "01": 0
+              }
+            }
+          ]
+        }
+      ],
+      "track_count": 1,
+      "data_tracks": 1,
+      "audio_tracks": 0,
+      "cue_filename": "RBSII1.CUE"
+    }
+  ],
   "contents": {
     "demos": [],
     "extras": [],
     "patches": [],
-    "files_indexed": null
+    "files_indexed": 8213,
+    "contents_summary": {
+      "granularity": "top-level",
+      "total_entries": 8213,
+      "total_files": 7913,
+      "total_directories": 300,
+      "file_bytes": 1308200134,
+      "categories": [
+        {
+          "category": "other",
+          "files": 5420,
+          "bytes": 625260311
+        },
+        {
+          "category": "executable",
+          "files": 122,
+          "bytes": 295547394
+        },
+        {
+          "category": "audio",
+          "files": 1353,
+          "bytes": 102462477
+        },
+        {
+          "category": "archive",
+          "files": 34,
+          "bytes": 87625220
+        },
+        {
+          "category": "video",
+          "files": 23,
+          "bytes": 78051964
+        },
+        {
+          "category": "image",
+          "files": 690,
+          "bytes": 66292889
+        },
+        {
+          "category": "patch",
+          "files": 24,
+          "bytes": 25451674
+        },
+        {
+          "category": "installer",
+          "files": 38,
+          "bytes": 15767142
+        },
+        {
+          "category": "docs",
+          "files": 209,
+          "bytes": 11741063
+        }
+      ],
+      "top_level": [
+        {
+          "name": "HORR",
+          "kind": "folder",
+          "files": 1636,
+          "directories": 14,
+          "bytes": 194885638,
+          "source_images": [
+            "PCG3_9_1.BIN"
+          ]
+        },
+        {
+          "name": "STORE",
+          "kind": "folder",
+          "files": 9,
+          "directories": 1,
+          "bytes": 81956827,
+          "source_images": [
+            "RBSII1.BIN"
+          ]
+        },
+        {
+          "name": "Dkedemo",
+          "kind": "folder",
+          "files": 1286,
+          "directories": 62,
+          "bytes": 78294939,
+          "source_images": [
+            "RBSII1.BIN"
+          ]
+        },
+        {
+          "name": "Clusters",
+          "kind": "folder",
+          "files": 12,
+          "directories": 1,
+          "bytes": 69654913,
+          "source_images": [
+            "RBSII1.BIN"
+          ]
+        },
+        {
+          "name": "GOLFPRO",
+          "kind": "folder",
+          "files": 1329,
+          "directories": 10,
+          "bytes": 69397275,
+          "source_images": [
+            "RBSII1.BIN"
+          ]
+        },
+        {
+          "name": "ZGI_DEMO",
+          "kind": "folder",
+          "files": 241,
+          "directories": 6,
+          "bytes": 49907087,
+          "source_images": [
+            "PCG3_9_1.BIN"
+          ]
+        },
+        {
+          "name": "MSPRING",
+          "kind": "folder",
+          "files": 85,
+          "directories": 9,
+          "bytes": 41676635,
+          "source_images": [
+            "RBSII1.BIN"
+          ]
+        },
+        {
+          "name": "MEDIA",
+          "kind": "folder",
+          "files": 49,
+          "directories": 8,
+          "bytes": 41208474,
+          "source_images": [
+            "PCG3_9_1.BIN",
+            "RBSII1.BIN"
+          ]
+        },
+        {
+          "name": "EARTHL",
+          "kind": "folder",
+          "files": 72,
+          "directories": 17,
+          "bytes": 40510619,
+          "source_images": [
+            "RBSII1.BIN"
+          ]
+        },
+        {
+          "name": "INCDEMO",
+          "kind": "folder",
+          "files": 738,
+          "directories": 54,
+          "bytes": 38829361,
+          "source_images": [
+            "PCG3_9_1.BIN"
+          ]
+        },
+        {
+          "name": "MOTORACE",
+          "kind": "folder",
+          "files": 28,
+          "directories": 5,
+          "bytes": 36968780,
+          "source_images": [
+            "RBSII1.BIN"
+          ]
+        },
+        {
+          "name": "DIRECTX",
+          "kind": "folder",
+          "files": 550,
+          "directories": 6,
+          "bytes": 31966938,
+          "source_images": [
+            "PCG3_9_1.BIN",
+            "RBSII1.BIN"
+          ]
+        },
+        {
+          "name": "PPTSDEMO",
+          "kind": "folder",
+          "files": 284,
+          "directories": 21,
+          "bytes": 30981011,
+          "source_images": [
+            "PCG3_9_1.BIN"
+          ]
+        },
+        {
+          "name": "CWG2DEMO",
+          "kind": "folder",
+          "files": 44,
+          "directories": 3,
+          "bytes": 29736047,
+          "source_images": [
+            "PCG3_9_1.BIN"
+          ]
+        },
+        {
+          "name": "NSTRIKE",
+          "kind": "folder",
+          "files": 50,
+          "directories": 9,
+          "bytes": 29180612,
+          "source_images": [
+            "PCG3_9_1.BIN"
+          ]
+        },
+        {
+          "name": "TNPDEMO",
+          "kind": "folder",
+          "files": 906,
+          "directories": 25,
+          "bytes": 28845065,
+          "source_images": [
+            "PCG3_9_1.BIN"
+          ]
+        },
+        {
+          "name": "HEROES2",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 27322171,
+          "source_images": [
+            "RBSII1.BIN"
+          ]
+        },
+        {
+          "name": "SP3_DEMO",
+          "kind": "folder",
+          "files": 8,
+          "directories": 1,
+          "bytes": 27321300,
+          "source_images": [
+            "PCG3_9_1.BIN"
+          ]
+        },
+        {
+          "name": "LINKSLS",
+          "kind": "folder",
+          "files": 54,
+          "directories": 2,
+          "bytes": 24682121,
+          "source_images": [
+            "RBSII1.BIN"
+          ]
+        },
+        {
+          "name": "NEBULA",
+          "kind": "folder",
+          "files": 183,
+          "directories": 3,
+          "bytes": 23714077,
+          "source_images": [
+            "PCG3_9_1.BIN"
+          ]
+        },
+        {
+          "name": "PATCHES",
+          "kind": "folder",
+          "files": 20,
+          "directories": 1,
+          "bytes": 23287806,
+          "source_images": [
+            "RBSII1.BIN"
+          ]
+        },
+        {
+          "name": "I76DEMO",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 21473259,
+          "source_images": [
+            "RBSII1.BIN"
+          ]
+        },
+        {
+          "name": "QUAKE",
+          "kind": "folder",
+          "files": 12,
+          "directories": 6,
+          "bytes": 21430575,
+          "source_images": [
+            "RBSII1.BIN"
+          ]
+        },
+        {
+          "name": "JACK3",
+          "kind": "folder",
+          "files": 2,
+          "directories": 1,
+          "bytes": 20253009,
+          "source_images": [
+            "PCG3_9_1.BIN"
+          ]
+        },
+        {
+          "name": "7thdemo",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 18441914,
+          "source_images": [
+            "PCG3_9_1.BIN"
+          ]
+        },
+        {
+          "name": "BLOOD",
+          "kind": "folder",
+          "files": 3,
+          "directories": 1,
+          "bytes": 17574207,
+          "source_images": [
+            "RBSII1.BIN"
+          ]
+        },
+        {
+          "name": "DADEMO",
+          "kind": "folder",
+          "files": 16,
+          "directories": 1,
+          "bytes": 16286915,
+          "source_images": [
+            "PCG3_9_1.BIN"
+          ]
+        },
+        {
+          "name": "MOWDEMO",
+          "kind": "folder",
+          "files": 3,
+          "directories": 1,
+          "bytes": 16023146,
+          "source_images": [
+            "PCG3_9_1.BIN"
+          ]
+        },
+        {
+          "name": "TOMBRAID",
+          "kind": "folder",
+          "files": 37,
+          "directories": 3,
+          "bytes": 15744107,
+          "source_images": [
+            "RBSII1.BIN"
+          ]
+        },
+        {
+          "name": "Worms2",
+          "kind": "folder",
+          "files": 16,
+          "directories": 1,
+          "bytes": 14492428,
+          "source_images": [
+            "PCG3_9_1.BIN"
+          ]
+        },
+        {
+          "name": "SWDEMO",
+          "kind": "folder",
+          "files": 12,
+          "directories": 1,
+          "bytes": 13157731,
+          "source_images": [
+            "RBSII1.BIN"
+          ]
+        },
+        {
+          "name": "HEXEN2",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 12244480,
+          "source_images": [
+            "RBSII1.BIN"
+          ]
+        },
+        {
+          "name": "ENT",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 11514880,
+          "source_images": [
+            "PCG3_9_1.BIN"
+          ]
+        },
+        {
+          "name": "BBMOGUL",
+          "kind": "folder",
+          "files": 11,
+          "directories": 1,
+          "bytes": 11121261,
+          "source_images": [
+            "PCG3_9_1.BIN"
+          ]
+        },
+        {
+          "name": "SHIPWRCK",
+          "kind": "folder",
+          "files": 7,
+          "directories": 1,
+          "bytes": 10530255,
+          "source_images": [
+            "PCG3_9_1.BIN"
+          ]
+        },
+        {
+          "name": "GAMECLUB",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 10270485,
+          "source_images": [
+            "PCG3_9_1.BIN"
+          ]
+        },
+        {
+          "name": "MDK",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 7732307,
+          "source_images": [
+            "RBSII1.BIN"
+          ]
+        },
+        {
+          "name": "BYZANTIN",
+          "kind": "folder",
+          "files": 2,
+          "directories": 1,
+          "bytes": 7531188,
+          "source_images": [
+            "PCG3_9_1.BIN"
+          ]
+        },
+        {
+          "name": "DRIVERS",
+          "kind": "folder",
+          "files": 102,
+          "directories": 6,
+          "bytes": 7098183,
+          "source_images": [
+            "PCG3_9_1.BIN"
+          ]
+        },
+        {
+          "name": "SHADOWS",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 6965760,
+          "source_images": [
+            "RBSII1.BIN"
+          ]
+        },
+        {
+          "name": "HEAT",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 5217238,
+          "source_images": [
+            "RBSII1.BIN"
+          ]
+        },
+        {
+          "name": "PALACE",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 4394944,
+          "source_images": [
+            "RBSII1.BIN"
+          ]
+        },
+        {
+          "name": "DUKE3D",
+          "kind": "folder",
+          "files": 5,
+          "directories": 1,
+          "bytes": 3191292,
+          "source_images": [
+            "RBSII1.BIN"
+          ]
+        },
+        {
+          "name": "Install",
+          "kind": "folder",
+          "files": 6,
+          "directories": 1,
+          "bytes": 2836862,
+          "source_images": [
+            "RBSII1.BIN"
+          ]
+        },
+        {
+          "name": "SETUP31",
+          "kind": "folder",
+          "files": 16,
+          "directories": 1,
+          "bytes": 2468693,
+          "source_images": [
+            "PCG3_9_1.BIN"
+          ]
+        },
+        {
+          "name": "SETUP95",
+          "kind": "folder",
+          "files": 16,
+          "directories": 1,
+          "bytes": 2081423,
+          "source_images": [
+            "PCG3_9_1.BIN"
+          ]
+        },
+        {
+          "name": "EVIL.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 1720320,
+          "source_images": [
+            "PCG3_9_1.BIN"
+          ]
+        },
+        {
+          "name": "RESIDENTEVIL.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 984064,
+          "source_images": [
+            "PCG3_9_1.BIN"
+          ]
+        },
+        {
+          "name": "Sword2",
+          "kind": "folder",
+          "files": 9,
+          "directories": 1,
+          "bytes": 891137,
+          "source_images": [
+            "RBSII1.BIN"
+          ]
+        },
+        {
+          "name": "DOOM2",
+          "kind": "folder",
+          "files": 7,
+          "directories": 1,
+          "bytes": 871713,
+          "source_images": [
+            "RBSII1.BIN"
+          ]
+        },
+        {
+          "name": "LAUNCH.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 662528,
+          "source_images": [
+            "PCG3_9_1.BIN"
+          ]
+        },
+        {
+          "name": "SETUP.BMP",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 552956,
+          "source_images": [
+            "PCG3_9_1.BIN"
+          ]
+        },
+        {
+          "name": "Smacks",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 490412,
+          "source_images": [
+            "RBSII1.BIN"
+          ]
+        },
+        {
+          "name": "AutoRun.exe",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 304640,
+          "source_images": [
+            "RBSII1.BIN"
+          ]
+        },
+        {
+          "name": "WAR2",
+          "kind": "folder",
+          "files": 8,
+          "directories": 1,
+          "bytes": 295476,
+          "source_images": [
+            "RBSII1.BIN"
+          ]
+        },
+        {
+          "name": "SETUP.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 264192,
+          "source_images": [
+            "RBSII1.BIN"
+          ]
+        },
+        {
+          "name": "DSETUP.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 127488,
+          "source_images": [
+            "PCG3_9_1.BIN"
+          ]
+        },
+        {
+          "name": "dsetup.dll",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 127488,
+          "source_images": [
+            "RBSII1.BIN"
+          ]
+        },
+        {
+          "name": "DSETUP16.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 63056,
+          "source_images": [
+            "PCG3_9_1.BIN"
+          ]
+        },
+        {
+          "name": "dsetup16.dll",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 63056,
+          "source_images": [
+            "RBSII1.BIN"
+          ]
+        },
+        {
+          "name": "UNINSTALL.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 48640,
+          "source_images": [
+            "PCG3_9_1.BIN"
+          ]
+        },
+        {
+          "name": "DSETUPE.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 46080,
+          "source_images": [
+            "PCG3_9_1.BIN"
+          ]
+        },
+        {
+          "name": "DSETUPJ.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 46080,
+          "source_images": [
+            "PCG3_9_1.BIN"
+          ]
+        },
+        {
+          "name": "DSETUP6E.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 45104,
+          "source_images": [
+            "PCG3_9_1.BIN"
+          ]
+        },
+        {
+          "name": "DSETUP6J.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 44848,
+          "source_images": [
+            "PCG3_9_1.BIN"
+          ]
+        },
+        {
+          "name": "DSETUP32.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 41984,
+          "source_images": [
+            "PCG3_9_1.BIN"
+          ]
+        },
+        {
+          "name": "dsetup32.dll",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 41984,
+          "source_images": [
+            "RBSII1.BIN"
+          ]
+        },
+        {
+          "name": "CHECKER.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 18432,
+          "source_images": [
+            "PCG3_9_1.BIN"
+          ]
+        },
+        {
+          "name": "BOOTMARK.TXT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 15791,
+          "source_images": [
+            "PCG3_9_1.BIN"
+          ]
+        },
+        {
+          "name": "PCG-READ.TXT",
+          "kind": "file",
+          "files": 2,
+          "directories": 0,
+          "bytes": 7446,
+          "source_images": [
+            "PCG3_9_1.BIN",
+            "RBSII1.BIN"
+          ]
+        },
+        {
+          "name": "LICENSE.TXT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 7337,
+          "source_images": [
+            "PCG3_9_1.BIN"
+          ]
+        },
+        {
+          "name": "FONT2.TIM",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 6688,
+          "source_images": [
+            "PCG3_9_1.BIN"
+          ]
+        },
+        {
+          "name": "README.TXT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 5903,
+          "source_images": [
+            "PCG3_9_1.BIN"
+          ]
+        },
+        {
+          "name": "Install.inf",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 793,
+          "source_images": [
+            "RBSII1.BIN"
+          ]
+        },
+        {
+          "name": "Bio.bat",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 144,
+          "source_images": [
+            "RBSII1.BIN"
+          ]
+        },
+        {
+          "name": "Readme.txt",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 86,
+          "source_images": [
+            "RBSII1.BIN"
+          ]
+        },
+        {
+          "name": "AUTORUN.INF",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 30,
+          "source_images": [
+            "PCG3_9_1.BIN"
+          ]
+        }
+      ]
+    },
+    "listing_file": "disc-files/pcg-1997-12.json"
   },
   "archive_org_status": {
     "status": "mixed",

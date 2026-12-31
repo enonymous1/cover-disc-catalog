@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.4.1",
+  "generator_version": "0.5.0",
   "disc": {
     "id": "pcg-1996-06",
     "title": "PC Gamer June 1996",
@@ -14,7 +14,7 @@
     "multi_image": false,
     "size_bytes": 534200320,
     "volume_label": null,
-    "indexed": false,
+    "indexed": true,
     "notes": null
   },
   "archive_file": "PC Gamer June 1996.7z",
@@ -29,8 +29,17 @@
       "filename": "Image.iso",
       "size_bytes": 534200320,
       "crc32": "1ED8C0B9",
-      "sha256": null,
-      "modified": "2024-03-12T16:50:28"
+      "sha256": "bd8f01af65fe1f50661bb0ccaf291c3aedad424bd6f72f0f8a10793a4aa98246",
+      "modified": "2024-03-12T16:50:28",
+      "md5": "b402c38b503f1176fd9ea52a3c6b913d",
+      "sha1": "264ca4a412f1e6b7f50dc6b81e8218ff222cabc5",
+      "accounting": {
+        "image_bytes": 534200320,
+        "file_bytes_on_disc": 530770310,
+        "padding_bytes": 3430010,
+        "sector_count": 260840,
+        "sector_size": 2048
+      }
     }
   ],
   "track_layout": null,
@@ -38,7 +47,1144 @@
     "demos": [],
     "extras": [],
     "patches": [],
-    "files_indexed": null
+    "files_indexed": 2655,
+    "contents_summary": {
+      "granularity": "top-level",
+      "total_entries": 2655,
+      "total_files": 2564,
+      "total_directories": 91,
+      "file_bytes": 530770310,
+      "categories": [
+        {
+          "category": "other",
+          "files": 1839,
+          "bytes": 362917730
+        },
+        {
+          "category": "video",
+          "files": 22,
+          "bytes": 71977640
+        },
+        {
+          "category": "image",
+          "files": 325,
+          "bytes": 28877393
+        },
+        {
+          "category": "executable",
+          "files": 93,
+          "bytes": 20210577
+        },
+        {
+          "category": "archive",
+          "files": 11,
+          "bytes": 14984242
+        },
+        {
+          "category": "patch",
+          "files": 24,
+          "bytes": 14778652
+        },
+        {
+          "category": "audio",
+          "files": 182,
+          "bytes": 13720690
+        },
+        {
+          "category": "installer",
+          "files": 21,
+          "bytes": 3051934
+        },
+        {
+          "category": "docs",
+          "files": 47,
+          "bytes": 251452
+        }
+      ],
+      "top_level": [
+        {
+          "name": "LEV06",
+          "kind": "folder",
+          "files": 34,
+          "directories": 1,
+          "bytes": 75534930,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "UGROUND",
+          "kind": "folder",
+          "files": 364,
+          "directories": 3,
+          "bytes": 53859950,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "OPEN",
+          "kind": "folder",
+          "files": 42,
+          "directories": 1,
+          "bytes": 52272408,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "CREDITS",
+          "kind": "folder",
+          "files": 74,
+          "directories": 1,
+          "bytes": 52161784,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "TIMEGATE",
+          "kind": "folder",
+          "files": 158,
+          "directories": 1,
+          "bytes": 47455645,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "ARDEMO",
+          "kind": "folder",
+          "files": 17,
+          "directories": 1,
+          "bytes": 46616956,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "ROADWAR",
+          "kind": "folder",
+          "files": 804,
+          "directories": 23,
+          "bytes": 31552536,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "STORM",
+          "kind": "folder",
+          "files": 249,
+          "directories": 17,
+          "bytes": 28228576,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "ALFDEMO",
+          "kind": "folder",
+          "files": 5,
+          "directories": 1,
+          "bytes": 25445804,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "AEDEMO",
+          "kind": "folder",
+          "files": 276,
+          "directories": 13,
+          "bytes": 20825351,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "PATCHES",
+          "kind": "folder",
+          "files": 24,
+          "directories": 1,
+          "bytes": 14778652,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "DECATHLN",
+          "kind": "folder",
+          "files": 7,
+          "directories": 1,
+          "bytes": 13940595,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "SEEK",
+          "kind": "folder",
+          "files": 24,
+          "directories": 1,
+          "bytes": 12201577,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "ICI",
+          "kind": "folder",
+          "files": 18,
+          "directories": 1,
+          "bytes": 10628676,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "DIGITAL",
+          "kind": "folder",
+          "files": 87,
+          "directories": 1,
+          "bytes": 7895699,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "AOLMOV.AVI",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 5795846,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "STRIFE",
+          "kind": "folder",
+          "files": 9,
+          "directories": 1,
+          "bytes": 5154065,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "BRRDEMO",
+          "kind": "folder",
+          "files": 126,
+          "directories": 11,
+          "bytes": 4524808,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "STARS",
+          "kind": "folder",
+          "files": 9,
+          "directories": 1,
+          "bytes": 4325490,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "VSNOOKER",
+          "kind": "folder",
+          "files": 64,
+          "directories": 1,
+          "bytes": 2775388,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "DOOM2",
+          "kind": "folder",
+          "files": 9,
+          "directories": 1,
+          "bytes": 2281014,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "AOLINSTL",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 1919868,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "DRIVERS",
+          "kind": "folder",
+          "files": 6,
+          "directories": 1,
+          "bytes": 1521541,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "LAUNCH",
+          "kind": "folder",
+          "files": 13,
+          "directories": 1,
+          "bytes": 1274327,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "AOL.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 1259309,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "SYSTM",
+          "kind": "folder",
+          "files": 25,
+          "directories": 1,
+          "bytes": 842187,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "0000OFFC.WA_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 724469,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "HERETIC",
+          "kind": "folder",
+          "files": 9,
+          "directories": 1,
+          "bytes": 705924,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "HEXEN",
+          "kind": "folder",
+          "files": 7,
+          "directories": 1,
+          "bytes": 458527,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "JUKEFX.WA_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 424122,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "ESTEXAL.WA_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 397590,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "DESCENT",
+          "kind": "folder",
+          "files": 12,
+          "directories": 1,
+          "bytes": 352834,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "ESTELEV.WA_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 291976,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "WARCRAFT",
+          "kind": "folder",
+          "files": 7,
+          "directories": 1,
+          "bytes": 288032,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "REVIEWS5.M1_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 188016,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "AUTORUN.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 186368,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "PCGAMER.EX_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 130750,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "WINGDE.DL_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 87460,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "IR32.DL_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 81475,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MVCL13W.DL_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 79267,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MSVIDEO.DL_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 73848,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "BKISSUE5.M1_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 65094,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "AVIFILE.DL_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 57570,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "_MSTEST.EX_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 55370,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "INDEO.DR_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 49844,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "SUPPORT",
+          "kind": "folder",
+          "files": 5,
+          "directories": 1,
+          "bytes": 47894,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "WING.DL_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 47327,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MCIAVI.DR_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 45479,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "AVICAP.DL_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 44171,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "LAUNCHER.EX_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 43735,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MSCOMSTF.DL_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 41320,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MSINSSTF.DL_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 40805,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "ARTICLE5.M1_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 38273,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "ICCVID.DR_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 36602,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MSACM.DL_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 33633,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MVFS13W.DL_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 31203,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MVSR13W.DL_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 30092,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "IR21_R.DL_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 29161,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MVTL13W.DL_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 27522,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "UGROUND5.M1_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 26383,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "SETUP.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 24624,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MSVIDC.DR_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 23018,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MENU.BM_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 22185,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "QUITBOX.BM_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 22185,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "QUITNO.BM_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 22185,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "QUITYES.BM_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 22185,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MINDINFO.BM_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 21050,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "ROLODEX5.M1_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 18561,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "SETUPHLP.DL_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 18127,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MENULEVR.WA_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 16766,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MSDETSTF.DL_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 14949,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MSACM.DR_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 14235,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "SETUPAPI.IN_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 13459,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "PCGMR01.UN_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 12978,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "README.TXT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 12716,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "IMAADPCM.AC_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 10696,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "RBL2DEMO.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 9736,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MSCUISTF.DL_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 9244,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MSSHLSTF.DL_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 9226,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "CTL3D.DL_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 9150,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MSADPCM.AC_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 9010,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MAP_WIN.HL_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 8412,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "ACMCMPRS.DL_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 7776,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MSCPYDIS.DL_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 7770,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "SETUP.MS_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 7601,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "_MSSETUP.EX_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 7543,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MENU.BAT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 6060,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MSRLE.DR_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 6041,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "WINGDIB.DR_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 5144,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "SETUP.INF",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 5137,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MSDETECT.IN_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 4726,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "DISPDIB.DL_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 4257,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MSUILSTF.DL_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 3970,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "WINGPAL.WN_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 3326,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "RUNLIB.DL_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 3214,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "PROFDISP.EX_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 2794,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MENULEVR.BM_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 2652,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "RUNTASK.MO_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 2506,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "PROFWING.EX_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 2402,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MSCPYDIS.IN_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 2011,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "SETUP.IN_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 1755,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "DVA.38_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 1162,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MSSHARED.IN_",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 1151,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "SETUP.LST",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 737,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "INSTALL.BAT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 682,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "AUTORUN.INF",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 50,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "README.BAT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 25,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "_GUARD",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 3,
+          "source_images": [
+            "Image.iso"
+          ]
+        }
+      ]
+    },
+    "listing_file": "disc-files/pcg-1996-06.json"
   },
   "archive_org_status": {
     "status": "exact-match",

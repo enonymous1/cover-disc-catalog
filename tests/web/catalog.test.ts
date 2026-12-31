@@ -15,6 +15,7 @@ import {
   timelineBarHeights,
   timelineGroups,
   trackLayoutSummary,
+  type Catalog,
   type Disc,
 } from "../../src/lib/catalog";
 import { isThemeMode, loadThemeMode, resolveTheme } from "../../src/lib/theme";
@@ -362,7 +363,7 @@ describe("timeline bars and polish guards (v0.3.1)", () => {
   it("favicon links are present, versioned, and the files exist", () => {
     const html = readFileSync(join(ROOT, "index.html"), "utf8");
     for (const file of ["favicon.svg", "favicon-32.png", "apple-touch-icon.png"]) {
-      expect(html, file).toContain(`${file}?v=0.4.1`);
+      expect(html, file).toContain(`${file}?v=0.5.0`);
       expect(existsSync(join(ROOT, "public", file)), file).toBe(true);
     }
     expect(html).toContain('rel="apple-touch-icon"');
@@ -431,5 +432,64 @@ describe("archive.org status in shipped catalog (v0.4.1)", () => {
     );
     expect(mixed.map((entry) => entry.id).sort()).toEqual(["pcg-1997-12", "pcg-1998-10"]);
     expect(archiveOrgStatusLabel(mixed[0] as Disc)).toContain("One image exact");
+  });
+});
+
+describe("full scan folded in (v0.5.0)", () => {
+  const catalog = JSON.parse(
+    readFileSync(join(ROOT, "public", "catalog.json"), "utf8"),
+  ) as Catalog;
+
+  it("stays 45 discs with all 40 owned indexed and 85519 entries listed", () => {
+    expect(catalog.discs).toHaveLength(45);
+    const stats = catalogStats(catalog.discs);
+    expect(stats.owned).toBe(40);
+    expect(stats.indexedDiscs).toBe(40);
+    expect(stats.filesIndexed).toBe(85519);
+    expect(catalog.scan?.date).toBe("2026-12-31");
+    expect(catalog.scan?.files_listed).toBe(85519);
+    expect(catalog.scan?.duplicates?.shared_contents).toBe(4525);
+    expect(catalog.scan?.duplicates?.occurrences).toBe(35157);
+  });
+
+  it("ships grouped summaries and lazy listings, not raw file lists", () => {
+    for (const entry of catalog.discs) {
+      expect(entry.files, entry.id).toEqual([]);
+      if (entry.status === "owned") {
+        expect(entry.contents_summary?.granularity, entry.id).toBe("top-level");
+        expect(entry.contents_summary?.total_entries, entry.id).toBe(entry.files_indexed);
+        expect(entry.listing_file, entry.id).toBe(`disc-files/${entry.id}.json`);
+        expect(existsSync(join(ROOT, "public", entry.listing_file as string)), entry.id).toBe(true);
+        for (const image of entry.image_files) {
+          expect(image.md5, `${entry.id} ${image.filename}`).toMatch(/^[0-9a-f]{32}$/);
+          expect(image.sha1, `${entry.id} ${image.filename}`).toMatch(/^[0-9a-f]{40}$/);
+          expect(image.sha256, `${entry.id} ${image.filename}`).toMatch(/^[0-9a-f]{64}$/);
+        }
+      }
+    }
+  });
+
+  it("generic-name discs carry their own scan, not a sibling disc scan", () => {
+    const byId = new Map(catalog.discs.map((entry) => [entry.id, entry]));
+    // July 1995 and June 1996 were the mismerged pair in the raw scan.
+    expect(byId.get("pcg-1995-07")?.files_indexed).toBe(2569);
+    expect(byId.get("pcg-1995-12")?.files_indexed).toBe(2388);
+    expect(byId.get("pcg-1996-06")?.files_indexed).toBe(2655);
+    expect(byId.get("pcg-1996-08")?.files_indexed).toBe(1725);
+    for (const entry of catalog.discs) {
+      for (const image of entry.image_files) {
+        if (image.accounting) {
+          expect(image.accounting.image_bytes, `${entry.id} ${image.filename}`).toBe(
+            image.size_bytes,
+          );
+        }
+      }
+    }
+  });
+
+  it("search reaches top-level contents names", () => {
+    const base = { year: "all", contentType: "files" as const, status: "all" as const, sort: "date-asc" as const };
+    const hits = queryCatalog(catalog.discs, { ...base, search: "brain13" });
+    expect(hits.map((entry) => entry.id)).toContain("pcg-1995-07");
   });
 });

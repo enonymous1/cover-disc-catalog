@@ -46,7 +46,11 @@ def sidecar_record(disc: dict[str, Any]) -> dict[str, Any]:
         "demos": disc.get("demos", []),
         "extras": disc.get("extras", []),
         "patches": disc.get("patches", []),
-        "files_indexed": len(disc.get("files", [])) if disc.get("indexed") else None,
+        "files_indexed": disc.get("files_indexed")
+        if disc.get("files_indexed") is not None
+        else (len(disc.get("files", [])) if disc.get("indexed") else None),
+        "contents_summary": disc.get("contents_summary"),
+        "listing_file": disc.get("listing_file"),
     }
     return {
         "sidecar_schema_version": 1,
@@ -171,8 +175,7 @@ def export_sidecars(catalog: dict[str, Any], out_dir: Path) -> dict[str, int]:
         "generator_version": __version__,
         "disc_count": len(discs),
         "discs": manifest_rows(discs),
-        "duplicate_files": catalog.get("duplicate_files", []),
-        "duplicate_method": catalog.get("duplicate_method"),
+        "scan": catalog.get("scan"),
     }
     (out_dir / "manifest.json").write_text(_json_text(manifest), encoding="utf-8")
     (out_dir / "manifest.csv").write_text(manifest_csv(discs), encoding="utf-8", newline="")

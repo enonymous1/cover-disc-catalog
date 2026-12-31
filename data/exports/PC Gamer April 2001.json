@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.4.1",
+  "generator_version": "0.5.0",
   "disc": {
     "id": "pcg-2001-04",
     "title": "PC Gamer April 2001",
@@ -13,8 +13,8 @@
     "format": "bin-cue",
     "multi_image": false,
     "size_bytes": 780487752,
-    "volume_label": null,
-    "indexed": false,
+    "volume_label": "PCG7_1",
+    "indexed": true,
     "notes": null
   },
   "archive_file": "PC Gamer April 2001.7z",
@@ -29,18 +29,54 @@
       "filename": "PCG7_1.BIN",
       "size_bytes": 780487680,
       "crc32": "DCEC3D26",
-      "sha256": null,
-      "modified": "2024-03-11T12:00:14"
+      "sha256": "890abc7f7f1b8efc9d46328a95467246adaaa050cf85cb07a42a310cc8a08fc0",
+      "modified": "2024-03-11T12:00:14",
+      "md5": "3448f2f054804ad1b634d52bdb28f5c0",
+      "sha1": "6e820db7a07067c9182d8fa60147ee6d555ce480",
+      "accounting": {
+        "image_bytes": 780487680,
+        "file_bytes_on_disc": 678865467,
+        "padding_bytes": 101622213,
+        "sector_count": 331840,
+        "sector_size": 2352
+      }
     },
     {
       "filename": "PCG7_1.CUE",
       "size_bytes": 72,
       "crc32": "0246EF31",
-      "sha256": null,
-      "modified": "2024-03-11T12:00:14"
+      "sha256": "34b38c67a9568473b21d5feb03e33a7f5c0ad3ce54b9456361785642082929d9",
+      "modified": "2024-03-11T12:00:14",
+      "md5": "d1beaaefa574bef2ad4d6dffbe83b19e",
+      "sha1": "3fadc8180c90ff24b8c4d4b299c2740cebc8e78f",
+      "accounting": null
     }
   ],
-  "track_layout": null,
+  "track_layout": [
+    {
+      "files": [
+        {
+          "filename": "PCG7_1.BIN",
+          "file_type": "BINARY",
+          "tracks": [
+            {
+              "number": 1,
+              "mode": "MODE2/2352",
+              "kind": "data",
+              "pregap_frames": null,
+              "index_frames": {
+                "01": 0
+              }
+            }
+          ]
+        }
+      ],
+      "track_count": 1,
+      "data_tracks": 1,
+      "audio_tracks": 0,
+      "cue_filename": "PCG7_1.CUE"
+    }
+  ],
   "contents": {
     "demos": [
       "No One Lives Forever",
@@ -70,7 +106,134 @@
       "SWAT 3 Close Quarters",
       "Tread Marks"
     ],
-    "files_indexed": null
+    "files_indexed": 265,
+    "contents_summary": {
+      "granularity": "top-level",
+      "total_entries": 265,
+      "total_files": 237,
+      "total_directories": 28,
+      "file_bytes": 678865467,
+      "categories": [
+        {
+          "category": "executable",
+          "files": 37,
+          "bytes": 562721284
+        },
+        {
+          "category": "archive",
+          "files": 11,
+          "bytes": 68297693
+        },
+        {
+          "category": "other",
+          "files": 130,
+          "bytes": 18062165
+        },
+        {
+          "category": "patch",
+          "files": 4,
+          "bytes": 13163212
+        },
+        {
+          "category": "video",
+          "files": 5,
+          "bytes": 7877350
+        },
+        {
+          "category": "installer",
+          "files": 6,
+          "bytes": 3764112
+        },
+        {
+          "category": "audio",
+          "files": 5,
+          "bytes": 2512198
+        },
+        {
+          "category": "image",
+          "files": 17,
+          "bytes": 1600895
+        },
+        {
+          "category": "docs",
+          "files": 22,
+          "bytes": 866558
+        }
+      ],
+      "top_level": [
+        {
+          "name": "Software",
+          "kind": "folder",
+          "files": 214,
+          "directories": 27,
+          "bytes": 666348856,
+          "source_images": [
+            "PCG7_1.BIN"
+          ]
+        },
+        {
+          "name": "Data",
+          "kind": "folder",
+          "files": 18,
+          "directories": 1,
+          "bytes": 11256603,
+          "source_images": [
+            "PCG7_1.BIN"
+          ]
+        },
+        {
+          "name": "PCGCD.exe",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 622533,
+          "source_images": [
+            "PCG7_1.BIN"
+          ]
+        },
+        {
+          "name": "PCGamer.exe",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 609706,
+          "source_images": [
+            "PCG7_1.BIN"
+          ]
+        },
+        {
+          "name": "JSTART.exe",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 24576,
+          "source_images": [
+            "PCG7_1.BIN"
+          ]
+        },
+        {
+          "name": "PCG-READ.TXT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 3148,
+          "source_images": [
+            "PCG7_1.BIN"
+          ]
+        },
+        {
+          "name": "autorun.inf",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 45,
+          "source_images": [
+            "PCG7_1.BIN"
+          ]
+        }
+      ]
+    },
+    "listing_file": "disc-files/pcg-2001-04.json"
   },
   "archive_org_status": {
     "status": "exact-match",

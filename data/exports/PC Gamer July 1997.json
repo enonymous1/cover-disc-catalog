@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.4.1",
+  "generator_version": "0.5.0",
   "disc": {
     "id": "pcg-1997-07",
     "title": "PC Gamer July 1997",
@@ -13,8 +13,8 @@
     "format": "iso",
     "multi_image": false,
     "size_bytes": 626614272,
-    "volume_label": null,
-    "indexed": false,
+    "volume_label": "XCOM DEMO",
+    "indexed": true,
     "notes": null
   },
   "archive_file": "PC Gamer July 1997.7z",
@@ -29,8 +29,17 @@
       "filename": "XCOM DEMO.ISO",
       "size_bytes": 626614272,
       "crc32": "0D1A1122",
-      "sha256": null,
-      "modified": "2024-03-12T14:17:58"
+      "sha256": "b09ccb86dabeb5c0da29c8a74bb4ef68272e3cf011c69a4cce8d63c149f24f7a",
+      "modified": "2024-03-12T14:17:58",
+      "md5": "8e9c62efff499fdf7f6017f1298f0e96",
+      "sha1": "09a0d3e3bf9f1c15dc8ef85f228874180d97a04e",
+      "accounting": {
+        "image_bytes": 626614272,
+        "file_bytes_on_disc": 621943642,
+        "padding_bytes": 4670630,
+        "sector_count": 305964,
+        "sector_size": 2048
+      }
     }
   ],
   "track_layout": null,
@@ -38,7 +47,424 @@
     "demos": [],
     "extras": [],
     "patches": [],
-    "files_indexed": null
+    "files_indexed": 2899,
+    "contents_summary": {
+      "granularity": "top-level",
+      "total_entries": 2899,
+      "total_files": 2738,
+      "total_directories": 161,
+      "file_bytes": 621943642,
+      "categories": [
+        {
+          "category": "other",
+          "files": 2304,
+          "bytes": 466255679
+        },
+        {
+          "category": "executable",
+          "files": 62,
+          "bytes": 47904868
+        },
+        {
+          "category": "video",
+          "files": 6,
+          "bytes": 29495304
+        },
+        {
+          "category": "patch",
+          "files": 27,
+          "bytes": 27424073
+        },
+        {
+          "category": "installer",
+          "files": 20,
+          "bytes": 22446340
+        },
+        {
+          "category": "image",
+          "files": 118,
+          "bytes": 14815633
+        },
+        {
+          "category": "audio",
+          "files": 140,
+          "bytes": 9454454
+        },
+        {
+          "category": "archive",
+          "files": 14,
+          "bytes": 3497782
+        },
+        {
+          "category": "docs",
+          "files": 47,
+          "bytes": 649509
+        }
+      ],
+      "top_level": [
+        {
+          "name": "COMI",
+          "kind": "folder",
+          "files": 401,
+          "directories": 24,
+          "bytes": 107270349,
+          "source_images": [
+            "XCOM DEMO.ISO"
+          ]
+        },
+        {
+          "name": "KAINDEMO",
+          "kind": "folder",
+          "files": 13,
+          "directories": 2,
+          "bytes": 67333364,
+          "source_images": [
+            "XCOM DEMO.ISO"
+          ]
+        },
+        {
+          "name": "TIMEDEMO",
+          "kind": "folder",
+          "files": 471,
+          "directories": 23,
+          "bytes": 65127181,
+          "source_images": [
+            "XCOM DEMO.ISO"
+          ]
+        },
+        {
+          "name": "X-COMD~1",
+          "kind": "folder",
+          "files": 474,
+          "directories": 36,
+          "bytes": 57880088,
+          "source_images": [
+            "XCOM DEMO.ISO"
+          ]
+        },
+        {
+          "name": "CARMDEMO",
+          "kind": "folder",
+          "files": 16,
+          "directories": 1,
+          "bytes": 36070623,
+          "source_images": [
+            "XCOM DEMO.ISO"
+          ]
+        },
+        {
+          "name": "OUTPOST2",
+          "kind": "folder",
+          "files": 11,
+          "directories": 1,
+          "bytes": 35604253,
+          "source_images": [
+            "XCOM DEMO.ISO"
+          ]
+        },
+        {
+          "name": "MEDIA",
+          "kind": "folder",
+          "files": 35,
+          "directories": 4,
+          "bytes": 28911400,
+          "source_images": [
+            "XCOM DEMO.ISO"
+          ]
+        },
+        {
+          "name": "PATCHES",
+          "kind": "folder",
+          "files": 24,
+          "directories": 1,
+          "bytes": 26360684,
+          "source_images": [
+            "XCOM DEMO.ISO"
+          ]
+        },
+        {
+          "name": "FRAGDEMO",
+          "kind": "folder",
+          "files": 16,
+          "directories": 1,
+          "bytes": 26240060,
+          "source_images": [
+            "XCOM DEMO.ISO"
+          ]
+        },
+        {
+          "name": "OTRDEMO",
+          "kind": "folder",
+          "files": 467,
+          "directories": 13,
+          "bytes": 22799529,
+          "source_images": [
+            "XCOM DEMO.ISO"
+          ]
+        },
+        {
+          "name": "AOL",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 21243278,
+          "source_images": [
+            "XCOM DEMO.ISO"
+          ]
+        },
+        {
+          "name": "PWDEMO",
+          "kind": "folder",
+          "files": 176,
+          "directories": 17,
+          "bytes": 20442680,
+          "source_images": [
+            "XCOM DEMO.ISO"
+          ]
+        },
+        {
+          "name": "CRUSH",
+          "kind": "folder",
+          "files": 163,
+          "directories": 1,
+          "bytes": 20181683,
+          "source_images": [
+            "XCOM DEMO.ISO"
+          ]
+        },
+        {
+          "name": "FA18DEMO",
+          "kind": "folder",
+          "files": 366,
+          "directories": 23,
+          "bytes": 18713887,
+          "source_images": [
+            "XCOM DEMO.ISO"
+          ]
+        },
+        {
+          "name": "M1M2",
+          "kind": "folder",
+          "files": 4,
+          "directories": 1,
+          "bytes": 15113969,
+          "source_images": [
+            "XCOM DEMO.ISO"
+          ]
+        },
+        {
+          "name": "TENPIN",
+          "kind": "folder",
+          "files": 12,
+          "directories": 1,
+          "bytes": 12509454,
+          "source_images": [
+            "XCOM DEMO.ISO"
+          ]
+        },
+        {
+          "name": "DCDEMO",
+          "kind": "folder",
+          "files": 16,
+          "directories": 1,
+          "bytes": 11380454,
+          "source_images": [
+            "XCOM DEMO.ISO"
+          ]
+        },
+        {
+          "name": "SR3DDEMO",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 4624530,
+          "source_images": [
+            "XCOM DEMO.ISO"
+          ]
+        },
+        {
+          "name": "QUAKE",
+          "kind": "folder",
+          "files": 8,
+          "directories": 1,
+          "bytes": 4172381,
+          "source_images": [
+            "XCOM DEMO.ISO"
+          ]
+        },
+        {
+          "name": "DOOM2",
+          "kind": "folder",
+          "files": 8,
+          "directories": 1,
+          "bytes": 3803782,
+          "source_images": [
+            "XCOM DEMO.ISO"
+          ]
+        },
+        {
+          "name": "YODADEMO",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 3282625,
+          "source_images": [
+            "XCOM DEMO.ISO"
+          ]
+        },
+        {
+          "name": "PALACE",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 3247264,
+          "source_images": [
+            "XCOM DEMO.ISO"
+          ]
+        },
+        {
+          "name": "ODDBALLZ",
+          "kind": "folder",
+          "files": 11,
+          "directories": 1,
+          "bytes": 2877568,
+          "source_images": [
+            "XCOM DEMO.ISO"
+          ]
+        },
+        {
+          "name": "DUKE3D",
+          "kind": "folder",
+          "files": 9,
+          "directories": 1,
+          "bytes": 1620998,
+          "source_images": [
+            "XCOM DEMO.ISO"
+          ]
+        },
+        {
+          "name": "START95.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 1480303,
+          "source_images": [
+            "XCOM DEMO.ISO"
+          ]
+        },
+        {
+          "name": "START.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 1479407,
+          "source_images": [
+            "XCOM DEMO.ISO"
+          ]
+        },
+        {
+          "name": "START31.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 1003683,
+          "source_images": [
+            "XCOM DEMO.ISO"
+          ]
+        },
+        {
+          "name": "MONKEY",
+          "kind": "folder",
+          "files": 3,
+          "directories": 1,
+          "bytes": 355192,
+          "source_images": [
+            "XCOM DEMO.ISO"
+          ]
+        },
+        {
+          "name": "WAR2",
+          "kind": "folder",
+          "files": 8,
+          "directories": 1,
+          "bytes": 283029,
+          "source_images": [
+            "XCOM DEMO.ISO"
+          ]
+        },
+        {
+          "name": "V12LIB.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 211076,
+          "source_images": [
+            "XCOM DEMO.ISO"
+          ]
+        },
+        {
+          "name": "V12BASE.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 146880,
+          "source_images": [
+            "XCOM DEMO.ISO"
+          ]
+        },
+        {
+          "name": "REDALERT",
+          "kind": "folder",
+          "files": 13,
+          "directories": 1,
+          "bytes": 137412,
+          "source_images": [
+            "XCOM DEMO.ISO"
+          ]
+        },
+        {
+          "name": "BOOTMARK.TXT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 15791,
+          "source_images": [
+            "XCOM DEMO.ISO"
+          ]
+        },
+        {
+          "name": "LEGALESE.TXT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 10584,
+          "source_images": [
+            "XCOM DEMO.ISO"
+          ]
+        },
+        {
+          "name": "MENU.BAT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 8153,
+          "source_images": [
+            "XCOM DEMO.ISO"
+          ]
+        },
+        {
+          "name": "AUTORUN.INF",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 48,
+          "source_images": [
+            "XCOM DEMO.ISO"
+          ]
+        }
+      ]
+    },
+    "listing_file": "disc-files/pcg-1997-07.json"
   },
   "archive_org_status": {
     "status": "exact-match",

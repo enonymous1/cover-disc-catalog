@@ -602,6 +602,29 @@ a {
   white-space: nowrap;
 }
 
+/* Grouped contents summary: bounded height, own thin scrollbar. */
+.top-level-list {
+  max-height: 22rem;
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+  padding-right: 0.5rem;
+}
+
+.listing-button {
+  cursor: pointer;
+  font: inherit;
+}
+
+.listing-button:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.listing-filter {
+  max-width: 24rem;
+  margin-bottom: 0.5rem;
+}
+
 /* Full provenance lives at the end of the scrolling content. */
 .provenance {
   max-width: 72rem;

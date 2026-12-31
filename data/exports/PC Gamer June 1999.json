@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.4.1",
+  "generator_version": "0.5.0",
   "disc": {
     "id": "pcg-1999-06",
     "title": "PC Gamer June 1999",
@@ -13,8 +13,8 @@
     "format": "bin-cue",
     "multi_image": false,
     "size_bytes": 750998377,
-    "volume_label": null,
-    "indexed": false,
+    "volume_label": "PCG4_12",
+    "indexed": true,
     "notes": null
   },
   "archive_file": "PC Gamer June 1999.7z",
@@ -29,23 +29,396 @@
       "filename": "PCG4_12.BIN",
       "size_bytes": 750998304,
       "crc32": "70F83F72",
-      "sha256": null,
-      "modified": "2024-03-11T01:42:02"
+      "sha256": "d9746d4c6e324c21058290ff420d877f26b4eabbf47f08f76d7c11b824a1bb55",
+      "modified": "2024-03-11T01:42:02",
+      "md5": "3802514af15e46886d4fc180cf41aff4",
+      "sha1": "30f623e19ab09250049044d25a6d3174d96355d7",
+      "accounting": {
+        "image_bytes": 750998304,
+        "file_bytes_on_disc": 651146336,
+        "padding_bytes": 99851968,
+        "sector_count": 319302,
+        "sector_size": 2352
+      }
     },
     {
       "filename": "PCG4_12.CUE",
       "size_bytes": 73,
       "crc32": "6A7D0ACC",
-      "sha256": null,
-      "modified": "2024-03-11T01:42:04"
+      "sha256": "c1ec6cab4f5500c304f896c46e3f976d8ceeb52a69eb113cca2777c264b139db",
+      "modified": "2024-03-11T01:42:04",
+      "md5": "85f005c7addf5d441bee5af7fa3b5d31",
+      "sha1": "42f3e84e456f039fb744c34551b35da8df407e85",
+      "accounting": null
     }
   ],
-  "track_layout": null,
+  "track_layout": [
+    {
+      "files": [
+        {
+          "filename": "PCG4_12.BIN",
+          "file_type": "BINARY",
+          "tracks": [
+            {
+              "number": 1,
+              "mode": "MODE2/2352",
+              "kind": "data",
+              "pregap_frames": null,
+              "index_frames": {
+                "01": 0
+              }
+            }
+          ]
+        }
+      ],
+      "track_count": 1,
+      "data_tracks": 1,
+      "audio_tracks": 0,
+      "cue_filename": "PCG4_12.CUE"
+    }
+  ],
   "contents": {
     "demos": [],
     "extras": [],
     "patches": [],
-    "files_indexed": null
+    "files_indexed": 1584,
+    "contents_summary": {
+      "granularity": "top-level",
+      "total_entries": 1584,
+      "total_files": 1509,
+      "total_directories": 75,
+      "file_bytes": 651146336,
+      "categories": [
+        {
+          "category": "executable",
+          "files": 75,
+          "bytes": 322772729
+        },
+        {
+          "category": "archive",
+          "files": 136,
+          "bytes": 131847125
+        },
+        {
+          "category": "other",
+          "files": 884,
+          "bytes": 81457191
+        },
+        {
+          "category": "audio",
+          "files": 59,
+          "bytes": 33544136
+        },
+        {
+          "category": "video",
+          "files": 5,
+          "bytes": 31953018
+        },
+        {
+          "category": "image",
+          "files": 278,
+          "bytes": 28837283
+        },
+        {
+          "category": "patch",
+          "files": 6,
+          "bytes": 12173936
+        },
+        {
+          "category": "docs",
+          "files": 50,
+          "bytes": 5486753
+        },
+        {
+          "category": "installer",
+          "files": 16,
+          "bytes": 3074165
+        }
+      ],
+      "top_level": [
+        {
+          "name": "KINGPIN",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 110023168,
+          "source_images": [
+            "PCG4_12.BIN"
+          ]
+        },
+        {
+          "name": "AVPDEMO",
+          "kind": "folder",
+          "files": 309,
+          "directories": 8,
+          "bytes": 78455518,
+          "source_images": [
+            "PCG4_12.BIN"
+          ]
+        },
+        {
+          "name": "ELINK",
+          "kind": "folder",
+          "files": 231,
+          "directories": 15,
+          "bytes": 69695366,
+          "source_images": [
+            "PCG4_12.BIN"
+          ]
+        },
+        {
+          "name": "WESTDEMO",
+          "kind": "folder",
+          "files": 405,
+          "directories": 3,
+          "bytes": 65546315,
+          "source_images": [
+            "PCG4_12.BIN"
+          ]
+        },
+        {
+          "name": "SZDEMO",
+          "kind": "folder",
+          "files": 322,
+          "directories": 10,
+          "bytes": 64721004,
+          "source_images": [
+            "PCG4_12.BIN"
+          ]
+        },
+        {
+          "name": "MW3DEMO",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 36738513,
+          "source_images": [
+            "PCG4_12.BIN"
+          ]
+        },
+        {
+          "name": "MSPRING",
+          "kind": "folder",
+          "files": 142,
+          "directories": 8,
+          "bytes": 36103627,
+          "source_images": [
+            "PCG4_12.BIN"
+          ]
+        },
+        {
+          "name": "S3DEMO",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 29703680,
+          "source_images": [
+            "PCG4_12.BIN"
+          ]
+        },
+        {
+          "name": "HHBBDEMO",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 28469256,
+          "source_images": [
+            "PCG4_12.BIN"
+          ]
+        },
+        {
+          "name": "ODYSSEY",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 21834470,
+          "source_images": [
+            "PCG4_12.BIN"
+          ]
+        },
+        {
+          "name": "SCGTDEMO",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 21277394,
+          "source_images": [
+            "PCG4_12.BIN"
+          ]
+        },
+        {
+          "name": "ADDONS",
+          "kind": "folder",
+          "files": 69,
+          "directories": 18,
+          "bytes": 20726251,
+          "source_images": [
+            "PCG4_12.BIN"
+          ]
+        },
+        {
+          "name": "RCTYCOON",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 19596288,
+          "source_images": [
+            "PCG4_12.BIN"
+          ]
+        },
+        {
+          "name": "WARZONE",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 15250864,
+          "source_images": [
+            "PCG4_12.BIN"
+          ]
+        },
+        {
+          "name": "PATCHES",
+          "kind": "folder",
+          "files": 5,
+          "directories": 1,
+          "bytes": 11876058,
+          "source_images": [
+            "PCG4_12.BIN"
+          ]
+        },
+        {
+          "name": "CMCOLOR",
+          "kind": "folder",
+          "files": 2,
+          "directories": 1,
+          "bytes": 7780817,
+          "source_images": [
+            "PCG4_12.BIN"
+          ]
+        },
+        {
+          "name": "DIRECTX",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 7006496,
+          "source_images": [
+            "PCG4_12.BIN"
+          ]
+        },
+        {
+          "name": "PCGAMER.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 3150611,
+          "source_images": [
+            "PCG4_12.BIN"
+          ]
+        },
+        {
+          "name": "DATABASE",
+          "kind": "folder",
+          "files": 5,
+          "directories": 1,
+          "bytes": 2149031,
+          "source_images": [
+            "PCG4_12.BIN"
+          ]
+        },
+        {
+          "name": "WINZIP",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 709120,
+          "source_images": [
+            "PCG4_12.BIN"
+          ]
+        },
+        {
+          "name": "SKY32V3C.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 258048,
+          "source_images": [
+            "PCG4_12.BIN"
+          ]
+        },
+        {
+          "name": "Whee.wav",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 44156,
+          "source_images": [
+            "PCG4_12.BIN"
+          ]
+        },
+        {
+          "name": "BUTTON2.WAV",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 13908,
+          "source_images": [
+            "PCG4_12.BIN"
+          ]
+        },
+        {
+          "name": "LICENSE.TXT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 7337,
+          "source_images": [
+            "PCG4_12.BIN"
+          ]
+        },
+        {
+          "name": "BUTTON.WAV",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 4604,
+          "source_images": [
+            "PCG4_12.BIN"
+          ]
+        },
+        {
+          "name": "PCG-READ.TXT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 3628,
+          "source_images": [
+            "PCG4_12.BIN"
+          ]
+        },
+        {
+          "name": "ICON.ICO",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 766,
+          "source_images": [
+            "PCG4_12.BIN"
+          ]
+        },
+        {
+          "name": "AUTORUN.INF",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 42,
+          "source_images": [
+            "PCG4_12.BIN"
+          ]
+        }
+      ]
+    },
+    "listing_file": "disc-files/pcg-1999-06.json"
   },
   "archive_org_status": {
     "status": "different-rip",

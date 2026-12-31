@@ -65,15 +65,19 @@ result.
 - **Hand metadata is never overwritten.** `data/discs.json` holds the
   human facts (issue, date, status, demos, extras, patches, archive
   link, notes) plus the exact image inventory transcribed from the
-  owner's archive listing and recompress manifest. The indexer matches
-  scans to hand records by SHA-256, then by image filename, then by
-  folder title, and fills blanks only. Re-running a scan preserves every
-  hand-typed field exactly. This is tested, not just intended.
+  owner's archive listing and recompress manifest, and the folded-in
+  scan record. The indexer matches scans to hand records by exact
+  image identity (CRC32 plus size), then SHA-256, then folder title
+  date, and only then by an image filename that is unique on both
+  sides; generic names such as `PC_GAMER.ISO` and `Image.iso` repeat
+  across discs and must never decide a match. It fills blanks only.
+  Re-running a scan preserves every hand-typed field exactly. This is
+  tested, not just intended.
 - **One data contract.** The indexer emits `public/catalog.json`
   (schema_version 4, deterministic sorted output, validated before it
   is written: bad dates and duplicate ids fail loud, duplicate hashes
   are flagged as warnings and kept as separate entries). The viewer
-  reads only that file.
+  reads that file plus one lazy per-disc listing JSON on request.
 - **Static React viewer** (Vite, TypeScript strict, plain CSS, no
   router or state library). Search across titles, demos, extras,
   patches, file paths, image filenames, and issue codes; filter by year, content type, and
@@ -96,13 +100,13 @@ result.
 
 ## Proof
 
-Numbers from the gate run that produced v0.4.1, not aspirations:
+Numbers from the gate run that produced v0.5.0, not aspirations:
 
-- Python: Ruff lint and format check clean, 61 pytest tests passing,
+- Python: Ruff lint and format check clean, 63 pytest tests passing,
   including synthetic ISO 9660 and raw BIN fixtures built in-test (no
   binary fixtures, no real disc images in the repo),
   merge-preservation, duplicate-hash, and schema validation tests.
-- Web: TypeScript strict typecheck clean, 32 Vitest tests passing
+- Web: TypeScript strict typecheck clean, 36 Vitest tests passing
   (search, filter, sort, stats, timeline, theme logic, external-link,
   app-shell, screenshot-manifest, and favicon guards), Vite production build
   with content-hashed JS and CSS assets. The app shell (frozen header
@@ -112,10 +116,13 @@ Numbers from the gate run that produced v0.4.1, not aspirations:
   across the five screenshot states, and the capture script fails if
   any request leaves localhost.
 - Collection catalog: 45 entries (40 owned, 5 missing), 32 demos
-  cataloged across two discs, 63 exact image files inventoried with
-  sizes and CRC32 values, 0 files indexed inside the images yet. The
-  zero is honest: no invented file listings until an indexer run over
-  the extracted images.
+  hand-cataloged across two discs, 63 exact image files inventoried,
+  and all 40 owned discs indexed by the 2026-12-31 scan: 85,519 file
+  entries listed inside the images, every image carrying CRC32, MD5,
+  SHA1, and SHA-256. The catalog JSON is 575 KB raw, about 46 KB
+  gzipped, because it carries grouped contents summaries; the full
+  listings are 40 lazy per-disc JSON files (22 MB raw total, loaded
+  only from a detail page on request).
 
 ## Collection data and provenance
 
@@ -150,16 +157,58 @@ dictionary and the recompress used `-mx=9` with a 128 MB dictionary.
 Ratios split by era: 1995 to 1997 discs mostly compress to 51 to 68%
 of source, while 1999 to 2001 discs mostly land at 86 to 97%, as
 demo installers and media arrived pre-compressed. The owner's 7-Zip
-is 22.01 (2022); updating it is suggested, not a blocker. The next
-data step is an indexer run over the extracted images, which fills
-in file listings without touching hand metadata.
+is 22.01 (2022); updating it is suggested, not a blocker.
 
-Demo, extra, and patch lists are cataloged for two discs only,
-November 1996 (issue 2.10) and April 2001 (issue 7.1), transcribed
-from the Internet Archive collection page,
+## Full scan (2026-12-31)
+
+The owner ran the one-command scan over the extracted images: 40
+discs indexed, 85,519 file entries listed, 0 per-disc errors, about
+2.5 minutes. Every image CRC32 and size cross-checked against the
+archive listing record. Volume labels are recorded for 34 of 40
+discs (the rest carry none the parser could read, recorded as null).
+Cue parsing confirms the extra tracks the cue sizes hinted at: May
+1996 has 1 data track plus 2 audio tracks, May 1998 has 1 data plus
+3 audio; every other BIN/CUE disc is a single data track.
+
+The first scan output reported 52 discs, and reconciling that
+against the known 45 folders found a real merge bug: nine discs
+carry generic image names (`PC_GAMER.ISO` four times, `Image.iso`
+five times), and filename matching attached the December 1995 scan
+to July 1995 and the August 1996 scan to June 1996, consumed both,
+and left seven real scans as duplicate entries. Every extra entry
+was accounted for by name, the underlying scan records were intact
+and CRC-identifiable, and the fold-in remapped them by exact image
+identity. Matching now leads with CRC32 plus size and never lets a
+shared filename decide, with a regression test reproducing the
+generic-name case. The folded catalog is 45 discs.
+
+Duplicate detection found 4,525 distinct file contents shared
+across discs, 35,157 occurrences in total, from 57,040 same-size
+candidates content-hashed under the 64 MiB cap (0 candidates over
+the cap, so the method covered every same-size candidate). The
+shared mass is installer and redistributable payload: DirectX
+driver trees repeated inside demo folders, the ELINK magazine
+interface, AOL and Acrobat installers. The most widespread single
+file is a DirectX display driver INI appearing 144 times across 21
+discs; the largest shared file is a 21 MB AOL `SETUP.EXE` on 6
+discs. The catalog ships this as a summary with examples; the full
+duplicate list stays in the scan output.
+
+Listing granularity is explicit, not truncated: the catalog carries
+per-disc contents summaries (category totals plus one row per
+top-level folder or root file, 1,597 rows across the collection),
+and each full per-file listing ships as a lazy
+`public/disc-files/<id>.json` loaded from the detail page on
+request, filterable in the browser with the render capped and
+labeled. Search covers top-level contents names collection-wide;
+deep path search lives in the loaded listing.
+
+Demo, extra, and patch lists remain hand-cataloged for two discs
+only, November 1996 (issue 2.10) and April 2001 (issue 7.1),
+transcribed from the Internet Archive collection page,
 https://archive.org/details/pc-gamer-demo-disc-collection
-For the other discs an empty contents list means not cataloged yet,
-and the UI says so instead of implying an empty disc.
+The scan does not invent demo names for the other discs; their
+contents are the grouped summary and full listing instead.
 
 ## Internet Archive comparison (2026-12-31)
 
@@ -216,9 +265,11 @@ To check an existing catalog against the schema:
 disc-catalog validate public\catalog.json
 ```
 
-Matching rules, in order: a hand record with a `sha256` matches the
-scan with that hash; otherwise any recorded image filename matches;
-otherwise the disc folder name matches the hand title. Hand discs with no scan stay in the catalog as not indexed yet.
+Matching rules, in order: exact image identity (CRC32 plus size on
+any image file), then SHA-256, then folder title date (`PC Gamer Oct
+1995` matches the 1995-10 hand record), then exact title, and only
+then an image filename that is unique on both sides. Generic names
+shared by several discs never decide a match. Hand discs with no scan stay in the catalog as not indexed yet.
 Scanned discs with no hand record are added with their volume label as
 the title, ready for hand metadata to be written for them.
 
@@ -230,7 +281,7 @@ Instead, metadata travels with the backup. One export from the catalog data gene
 
 - One JSON sidecar per disc archive in `data/exports/`, same basename as the per-disc `.7z`, carrying the full disc record so a single restored disc is self-describing without this website. Copy each sidecar next to its archive in private backup storage.
 - `manifest.csv` and `manifest.json`: the whole collection in one table.
-- `cover-discs.dat`: a clrmamepro-style DAT with per-image size and CRC32, plus MD5 and SHA1 once a scan has supplied them. Unknown hashes are omitted, never fabricated, so the current DAT carries CRC32 only until the scan run lands.
+- `cover-discs.dat`: a clrmamepro-style DAT with per-image size, CRC32, MD5, and SHA1 for all 63 image files, supplied by the 2026-12-31 scan. Unknown hashes are omitted, never fabricated.
 
 ```powershell
 disc-catalog export-sidecars --catalog public\catalog.json --out-dir data\exports
@@ -284,9 +335,11 @@ and `warnings`. Each disc:
 | `sha256`, `size_bytes`, `volume_label` | Exact size from the listing or a scan; hash and label from the indexer |
 | `indexed` | Whether an ISO scan backs this entry |
 | `duplicate_hash` | Present and true when another entry has the same hash |
-| `files` | Indexed file listing: `path`, `size_bytes`, `modified`, `category` (heuristic), `is_directory`, `source_image`, `sha256` where duplicate-checked |
+| `files_indexed` | File entries listed inside the images by the scan, or null |
+| `contents_summary` | Grouped contents at top-level granularity: totals, category rows, and one row per top-level folder or root file with counts and bytes |
+| `listing_file` | Lazy full listing path, `disc-files/<id>.json`, loaded on request; the catalog itself carries no raw file lists (`files` stays empty in the shipped catalog) |
 
-Top level also carries `duplicate_files` and `duplicate_method` from a scan (same-size candidates across discs content-hashed up to a 64 MiB per-file cap; candidates over the cap are counted as not hashed, so the result never claims completeness the method does not have) and `scan_errors` for folders that failed outright.
+Top level also carries `scan` (scan date, discs indexed, files listed, and the duplicate summary: shared contents, occurrences, method with the 64 MiB cap and hashed counts, most-widespread and largest examples; the full duplicate list stays in the scan output) and `scan_errors` for folders that failed outright.
 
 ## Tests and gates
 

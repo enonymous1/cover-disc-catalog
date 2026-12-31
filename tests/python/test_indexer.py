@@ -177,7 +177,22 @@ def test_cli_scan_build_validate(tmp_path: Path, capsys: pytest.CaptureFixture) 
     metadata = tmp_path / "discs.json"
     metadata.write_text(json.dumps({"discs": [_hand_disc()]}), encoding="utf-8")
     out = tmp_path / "catalog.json"
-    assert main(["scan", str(iso_dir), "--metadata", str(metadata), "--out", str(out)]) == 0
+    listings = tmp_path / "disc-files"
+    assert (
+        main(
+            [
+                "scan",
+                str(iso_dir),
+                "--metadata",
+                str(metadata),
+                "--out",
+                str(out),
+                "--listings-dir",
+                str(listings),
+            ]
+        )
+        == 0
+    )
     printed = capsys.readouterr().out
     assert "[1/1] pcg71.iso" in printed
     catalog = json.loads(out.read_text(encoding="utf-8"))
@@ -186,7 +201,10 @@ def test_cli_scan_build_validate(tmp_path: Path, capsys: pytest.CaptureFixture) 
     disc = catalog["discs"][0]
     assert disc["title"] == "Hand typed title"
     assert disc["indexed"] is True
-    assert any(item["path"] == "Demos/Game.exe" for item in disc["files"])
+    assert disc["files"] == [], "catalog carries the summary, not the raw listing"
+    assert disc["contents_summary"]["total_files"] > 0
+    listing = json.loads((listings / f"{disc['id']}.json").read_text(encoding="utf-8"))
+    assert any(item["path"] == "Demos/Game.exe" for item in listing["files"])
     assert main(["validate", str(out)]) == 0
     built_out = tmp_path / "built.json"
     assert main(["build", "--metadata", str(metadata), "--out", str(built_out)]) == 0

@@ -299,7 +299,19 @@ def test_scan_finds_disc_folders_under_wrapper(tmp_path: Path) -> None:
     ]
     assert loose == []
     out = tmp_path / "catalog.json"
-    assert main(["scan", str(tmp_path / "extracted"), "--out", str(out)]) == 0
+    assert (
+        main(
+            [
+                "scan",
+                str(tmp_path / "extracted"),
+                "--out",
+                str(out),
+                "--listings-dir",
+                str(tmp_path / "disc-files"),
+            ]
+        )
+        == 0
+    )
     catalog = json.loads(out.read_text(encoding="utf-8"))
     assert len(catalog["discs"]) == 2
     assert all(disc["indexed"] for disc in catalog["discs"])
@@ -317,3 +329,135 @@ def test_empty_scan_fails_loud_and_writes_nothing(tmp_path: Path, capsys) -> Non
     err = capsys.readouterr().err
     assert "no disc folders or disc images found" in err
     assert str(tmp_path / "extracted") in err
+
+
+def test_merge_generic_image_names_match_by_identity_not_filename() -> None:
+    """Regression: the 2026-12-31 scan produced 52 discs from 45 folders.
+
+    Generic image names (PC_GAMER.ISO, Image.iso) repeat across discs.
+    Matching by filename attached the December scan to July, consumed
+    it, and left the real July scan as a duplicate entry. Identity
+    (CRC32 plus size) and folder title date must decide instead.
+    """
+    hand = [
+        {
+            "id": f"pcg-1995-{month:02d}",
+            "title": title,
+            "date": f"1995-{month:02d}",
+            "status": "owned",
+            "image_files": [{"filename": "PC_GAMER.ISO", "size_bytes": size, "crc32": crc}],
+        }
+        for month, title, size, crc in [
+            (7, "PC Gamer July 1995", 300, "AAAA0001"),
+            (10, "PC Gamer October 1995", 200, "AAAA0002"),
+            (12, "PC Gamer December 1995", 100, "AAAA0003"),
+        ]
+    ]
+    # Scanned in alphabetical folder order, as the real scan was.
+    scanned = [
+        {
+            "id": slug,
+            "title": folder,
+            "source_filename": "PC_GAMER.ISO",
+            "volume_label": f"VOL_{month}",
+            "image_files": [
+                {
+                    "filename": "PC_GAMER.ISO",
+                    "size_bytes": size,
+                    "crc32": crc,
+                    "sha256": f"{month:064d}",
+                    "accounting": {"image_bytes": size},
+                }
+            ],
+            "indexed": True,
+            "files": [
+                {
+                    "path": f"DISC{month}/FILE.EXE",
+                    "size_bytes": 10,
+                    "category": "executable",
+                    "is_directory": False,
+                    "source_image": "PC_GAMER.ISO",
+                }
+            ],
+        }
+        for slug, folder, month, size, crc in [
+            ("pc-gamer-dec-1995", "PC Gamer Dec 1995", 12, 100, "AAAA0003"),
+            ("pc-gamer-july-1995", "PC Gamer July 1995", 7, 300, "AAAA0001"),
+            ("pc-gamer-oct-1995", "PC Gamer Oct 1995", 10, 200, "AAAA0002"),
+        ]
+    ]
+    merged = merge_discs(hand, scanned)
+    assert len(merged) == 3, "no duplicate entries from generic image names"
+    by_id = {disc["id"]: disc for disc in merged}
+    for month in (7, 10, 12):
+        disc = by_id[f"pcg-1995-{month:02d}"]
+        assert disc["volume_label"] == f"VOL_{month}"
+        assert disc["image_files"][0]["sha256"] == f"{month:064d}"
+        assert (
+            disc["image_files"][0]["accounting"]["image_bytes"]
+            == disc["image_files"][0]["size_bytes"]
+        )
+        assert disc["files"][0]["path"] == f"DISC{month}/FILE.EXE"
+
+
+def test_build_compacts_files_into_contents_summary() -> None:
+    hand = [
+        {
+            "id": "pcg-test",
+            "title": "PC Gamer Test",
+            "date": "2001-01",
+            "status": "owned",
+            "image_files": [{"filename": "PCG9_9.ISO", "size_bytes": 10, "crc32": "DA110687"}],
+        }
+    ]
+    scanned = [
+        {
+            "id": "pc-gamer-test",
+            "title": "PC Gamer Test",
+            "source_filename": "PCG9_9.ISO",
+            "image_files": [
+                {
+                    "filename": "PCG9_9.ISO",
+                    "size_bytes": 10,
+                    "crc32": "DA110687",
+                    "sha256": "b" * 64,
+                }
+            ],
+            "indexed": True,
+            "files": [
+                {
+                    "path": "DEMOS",
+                    "size_bytes": 2048,
+                    "category": "other",
+                    "is_directory": True,
+                    "source_image": "PCG9_9.ISO",
+                },
+                {
+                    "path": "DEMOS/GAME.EXE",
+                    "size_bytes": 100,
+                    "category": "executable",
+                    "is_directory": False,
+                    "source_image": "PCG9_9.ISO",
+                },
+                {
+                    "path": "README.TXT",
+                    "size_bytes": 5,
+                    "category": "docs",
+                    "is_directory": False,
+                    "source_image": "PCG9_9.ISO",
+                },
+            ],
+        }
+    ]
+    catalog, _ = build_catalog(hand, scanned, source="test")
+    disc = catalog["discs"][0]
+    assert disc["files"] == [], "raw listing does not ship in the catalog bundle"
+    assert disc["files_indexed"] == 3
+    assert disc["listing_file"] == "disc-files/pcg-test.json"
+    summary = disc["contents_summary"]
+    assert summary["granularity"] == "top-level"
+    assert summary["total_files"] == 2
+    assert summary["total_directories"] == 1
+    top = {entry["name"]: entry for entry in summary["top_level"]}
+    assert top["DEMOS"]["kind"] == "folder" and top["DEMOS"]["files"] == 1
+    assert top["README.TXT"]["kind"] == "file"

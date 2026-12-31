@@ -1,0 +1,5201 @@
+{
+ "disc_id": "pcg-1999-05",
+ "title": "PC Gamer May 1999",
+ "granularity": "full",
+ "total_entries": 577,
+ "files": [
+  {
+   "path": "ADDONS",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:03",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ADDONS/CARS",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:03",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ADDONS/CARS/CARS.TXT",
+   "size_bytes": 1068,
+   "modified": "1999-01-21T10:40:52",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "ebe27e09a6011374cb4b21ed92353f182eaf4c53414fa3d734037acbaebe26e7"
+  },
+  {
+   "path": "ADDONS/CARS/D&RCARS.zip",
+   "size_bytes": 1385422,
+   "modified": "1999-01-20T17:09:58",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ADDONS/CARS/firemonkey.zip",
+   "size_bytes": 958652,
+   "modified": "1999-01-20T17:10:04",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ADDONS/CARS/pcg.zip",
+   "size_bytes": 81820,
+   "modified": "1999-01-20T17:10:08",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ADDONS/CARS/pcgamervan.zip",
+   "size_bytes": 594426,
+   "modified": "1999-01-20T17:10:06",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ADDONS/CARS/Spcc.zip",
+   "size_bytes": 531082,
+   "modified": "1999-02-04T17:29:12",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ADDONS/CM Battlezone Flag",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:04",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ADDONS/CM Battlezone Flag/flag0037.zip",
+   "size_bytes": 3337,
+   "modified": "1999-02-03T10:59:56",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "a3f4af241c6daa6b476193036ff768905a59ad1915edd7fba775cdcf872978fa"
+  },
+  {
+   "path": "ADDONS/Descent Freespace",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:03",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ADDONS/Descent Freespace/a_full.exe",
+   "size_bytes": 21460261,
+   "modified": "1999-01-05T14:33:14",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ADDONS/Descent Freespace/VS.VSN",
+   "size_bytes": 138,
+   "modified": "1999-01-21T09:45:26",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "1e4e7d67aa557a7f2c6031fca7f43e64f59c8873c5adb1366fa10323bcba8430"
+  },
+  {
+   "path": "ADDONS/DUKE3D",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:04",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ADDONS/DUKE3D/Slider2.zip",
+   "size_bytes": 179934,
+   "modified": "1999-02-02T12:24:58",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ADDONS/DUKE3D/Slider3.zip",
+   "size_bytes": 60330,
+   "modified": "1999-02-17T13:40:06",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ADDONS/HALFLIFE",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:03",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ADDONS/HALFLIFE/drugb.zip",
+   "size_bytes": 4302775,
+   "modified": "1999-02-18T14:48:30",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ADDONS/HALFLIFE/HLMPC.zip",
+   "size_bytes": 1518178,
+   "modified": "1999-01-30T14:18:02",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ADDONS/STARCRFT",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:03",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ADDONS/STARCRFT/3CastlesTriRace by Sabs1.scx",
+   "size_bytes": 73207,
+   "modified": "1999-02-11T21:37:48",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ADDONS/STARCRFT/sdsesetup(1).exe",
+   "size_bytes": 2722040,
+   "modified": "1999-01-27T20:35:10",
+   "category": "installer",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ADDONS/TA",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:04",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ADDONS/TA/Craterface Jr.zip",
+   "size_bytes": 4132220,
+   "modified": "1999-01-29T11:13:38",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ADDONS/TA/dividedking.zip",
+   "size_bytes": 5977376,
+   "modified": "1999-01-29T11:13:20",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "AUTORUN.INF",
+   "size_bytes": 42,
+   "modified": "1998-05-18T11:38:52",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "a35cfa08baa1e1ceb98850af83d4dd20b6e638226c2ba850dca27b9a826f26d8"
+  },
+  {
+   "path": "BUTTON.WAV",
+   "size_bytes": 4604,
+   "modified": "1998-06-01T21:26:04",
+   "category": "audio",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "034d2d852e16838ea9c6b60d41f60cc2ab3902edc8669dd3dfd170abcf405484"
+  },
+  {
+   "path": "BUTTON2.WAV",
+   "size_bytes": 13908,
+   "modified": "1998-06-01T21:41:08",
+   "category": "audio",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "b979efa14141fa08648ae7c197cdb3422896ed5c85803bc840dee80f0384e91b"
+  },
+  {
+   "path": "CBCDDEMO",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:04",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "CBCDDEMO/CBCDDEMO.EXE",
+   "size_bytes": 14054160,
+   "modified": "1999-01-28T01:46:52",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "CC3DEMO",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:04",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "CC3DEMO/MSCC3.EXE",
+   "size_bytes": 26727496,
+   "modified": "1999-02-22T16:45:38",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "CM.EXE",
+   "size_bytes": 16980543,
+   "modified": "1999-03-01T16:25:18",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "CMCOLOR",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:04",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "CMCOLOR/ar32e301.exe",
+   "size_bytes": 4018104,
+   "modified": "1998-08-03T10:10:28",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "2f68e82de117a3d0d81baab111fc56213a61c230416a2c5d33143f1eea4c5ea3"
+  },
+  {
+   "path": "CMCOLOR/Tragedies.pdf",
+   "size_bytes": 3762713,
+   "modified": "1998-07-27T14:52:38",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "23d6447a8073d9e11c37fb8e3725392ab5f274ea27729295138b180386ecbbaa"
+  },
+  {
+   "path": "CMGAMES",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:04",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "CMGAMES/CommPerf.exe",
+   "size_bytes": 3354364,
+   "modified": "1998-11-18T21:07:32",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "bda161d0cd6484fe1e5a0fb6df15d42181645661e8e9a648eadb3573b8fb6142"
+  },
+  {
+   "path": "DARTDEMO",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:04",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "DARTDEMO/DARTDEMO.EXE",
+   "size_bytes": 10299550,
+   "modified": "1998-12-14T12:46:12",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "DATABASE",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:04",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "DATABASE/cd_demos.DBF",
+   "size_bytes": 169129,
+   "modified": "1999-03-01T15:03:10",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "DATABASE/company.DBF",
+   "size_bytes": 127179,
+   "modified": "1999-03-01T15:06:26",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "e566fa9a2d2fd2b7b103a36f9c3cecdc879e6a09819627ecce4701686af40a25"
+  },
+  {
+   "path": "DATABASE/patches.DBF",
+   "size_bytes": 295613,
+   "modified": "1999-03-01T15:03:28",
+   "category": "patch",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "DATABASE/PCG.EXE",
+   "size_bytes": 616960,
+   "modified": "1998-12-08T23:09:52",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "ff0c92f7f26bafb4a7ac1ecc01cdf1fa5a73814debdb9dbae124fcb7326a8832"
+  },
+  {
+   "path": "DATABASE/reviews.DBF",
+   "size_bytes": 923273,
+   "modified": "1999-03-01T15:02:34",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "DIRECTX",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:04",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "DIRECTX/dx61eng.exe",
+   "size_bytes": 7006496,
+   "modified": "1999-02-24T11:34:12",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "58551ee50d87e31166592155c866d43eb3632f71d1c756e55119207b9deb1870"
+  },
+  {
+   "path": "ELINK",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:04",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ELINK/ACCESS",
+   "size_bytes": 6144,
+   "modified": "1999-03-03T13:12:04",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ELINK/ACCESS/_ACCESS.EXE",
+   "size_bytes": 6144,
+   "modified": "1998-10-21T19:33:46",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "ef5b2148cc43cbff91a4e3e3fbc276794d58d5af91bac7416b86e5e54f1c17d1"
+  },
+  {
+   "path": "ELINK/ACCESS/_SETUP.EXE",
+   "size_bytes": 31232,
+   "modified": "1998-10-21T19:33:30",
+   "category": "installer",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "d4821f80eee72d472b2bab250c8ebebe858146d9843919f7b24d10a505b25922"
+  },
+  {
+   "path": "ELINK/ACCESS/ABOOK.NAB",
+   "size_bytes": 2504,
+   "modified": "1998-10-21T19:06:44",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "854320dcb6ff6d7ea7d85e014e99616d59a27c110a8d9556a829b3c7ed516052"
+  },
+  {
+   "path": "ELINK/ACCESS/ACCESS.CNT",
+   "size_bytes": 3163,
+   "modified": "1998-10-21T19:06:44",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "9ed32bbc6c667618a689465ebd19c415e43b961b7a300d885d5d9d1bf57ad3d3"
+  },
+  {
+   "path": "ELINK/ACCESS/ACCESS.EXE",
+   "size_bytes": 10752,
+   "modified": "1998-10-21T19:13:32",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "f1f70a1800cf139874d1fe5f9773d934b9aaeffa743fc511495dd46b575761da"
+  },
+  {
+   "path": "ELINK/ACCESS/ACCESS.HLP",
+   "size_bytes": 102836,
+   "modified": "1998-10-21T19:06:44",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "00cd87d17e3d570ed589e7ca6a7ab6157e02f5aaa032899fbcd9e7574a608fc7"
+  },
+  {
+   "path": "ELINK/ACCESS/ACCESS.REG",
+   "size_bytes": 672,
+   "modified": "1998-10-21T19:06:44",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "52fbc4ff2f3321f2080efd8c2135520a0af066ae6e14c674385ba68023e09b40"
+  },
+  {
+   "path": "ELINK/ACCESS/ACCOUNT.CFG",
+   "size_bytes": 454,
+   "modified": "1998-10-21T19:06:44",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "30fe0b60cf0875b36cd2293e385d3aebe16bfb345bd1728f9b18e0027ae02eb1"
+  },
+  {
+   "path": "ELINK/ACCESS/ACCOUNT.DLL",
+   "size_bytes": 382976,
+   "modified": "1998-10-21T19:17:40",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "6eb6ef913688cf1e6d64afd3528b2f6cafa2b1731cb7b2da6e30a6448e79aa56"
+  },
+  {
+   "path": "ELINK/ACCESS/AOLAB.DLL",
+   "size_bytes": 25088,
+   "modified": "1998-10-21T19:09:34",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "8994d8bb6fca9eb7e54a06e9f5307cfc19fb56a7977307afc7f424863e002849"
+  },
+  {
+   "path": "ELINK/ACCESS/AOLBM.DLL",
+   "size_bytes": 25600,
+   "modified": "1998-10-21T19:10:04",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "2bdee8e992d0ef1494c118a159870dc667414ee171c45a259832a84b06a2c547"
+  },
+  {
+   "path": "ELINK/ACCESS/ATL.DLL",
+   "size_bytes": 20992,
+   "modified": "1997-01-24T18:33:30",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "507613dbd6ae0f51d0e3c995181283906ad62d042debc630753c4932d003c1ef"
+  },
+  {
+   "path": "ELINK/ACCESS/AUDCODEC.CFG",
+   "size_bytes": 278,
+   "modified": "1998-10-21T19:06:46",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "ab325caf1c094b4aab89ca84f3f859e0de2c41a5f2300551f04c3f3f9f057b96"
+  },
+  {
+   "path": "ELINK/ACCESS/AUDCODEC.REG",
+   "size_bytes": 453,
+   "modified": "1998-10-21T19:06:46",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "575a7a1e9cfb67006f6eeb5eb152330b08894914effa8f85db4b8cedfc782134"
+  },
+  {
+   "path": "ELINK/ACCESS/BK1.URL",
+   "size_bytes": 51,
+   "modified": "1998-10-21T19:06:46",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "e97aa71dc0198e296b54ac5e8571b74592c01323a10cbf6591c8391a2e0b87d4"
+  },
+  {
+   "path": "ELINK/ACCESS/BK2.URL",
+   "size_bytes": 53,
+   "modified": "1998-10-21T19:06:46",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "95f74397893b09368141ce6cebb4dd050bbcd0231a235241c15b9cda7b661268"
+  },
+  {
+   "path": "ELINK/ACCESS/BK3.URL",
+   "size_bytes": 58,
+   "modified": "1998-12-14T17:12:58",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "d3b9caa283b25b7dcb8e68e870942a0b1f501e6cb1fc27a2f2cbd77fbfce6d1a"
+  },
+  {
+   "path": "ELINK/ACCESS/BK4.URL",
+   "size_bytes": 65,
+   "modified": "1998-12-14T17:12:34",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "e2fb3a3928306cfc0f36a717f364f17a40d8ab40a11f337e2d3d7b71aaef0afa"
+  },
+  {
+   "path": "ELINK/ACCESS/BK5.URL",
+   "size_bytes": 51,
+   "modified": "1998-12-14T17:06:50",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "6e2bf0d9ca0f003a709e8721010e1a3a11cd9ccf88313d429e1ae9a20a0dd45d"
+  },
+  {
+   "path": "ELINK/ACCESS/BK6.URL",
+   "size_bytes": 49,
+   "modified": "1998-12-14T17:14:38",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "81b7c053ae19035eed10366ef9ef3713dd6308e05b08aa6c8633eb45a7a285fa"
+  },
+  {
+   "path": "ELINK/ACCESS/BK7.URL",
+   "size_bytes": 96,
+   "modified": "1998-11-17T11:56:22",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "522d864889195a169b29c40941b04d80a3bdd86f865d1dda7c5fc134f068959d"
+  },
+  {
+   "path": "ELINK/ACCESS/BK8.URL",
+   "size_bytes": 69,
+   "modified": "1998-12-14T17:14:18",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "73e0c3886c953d39c6136267ea576be689ba415e6598048600286e6a2744b300"
+  },
+  {
+   "path": "ELINK/ACCESS/BK9.URL",
+   "size_bytes": 48,
+   "modified": "1999-02-11T15:10:20",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "6155a74adf5fbdcfc53d6bdd4fc8c1b3d3585a2ed7dd8ec2b4a4e7261cd52137"
+  },
+  {
+   "path": "ELINK/ACCESS/BLESSIE4.CFG",
+   "size_bytes": 1120,
+   "modified": "1998-12-16T11:41:58",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "ddc45acc604547c077949c282d39624fec8539bf9c14a798f00290d35b4ccd9a"
+  },
+  {
+   "path": "ELINK/ACCESS/BLESSIE4.REG",
+   "size_bytes": 2534,
+   "modified": "1998-10-21T19:06:46",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "ee3f01d8045c25ded218d2f4828331a5a26e318c24367a039c39bf266d00c4fc"
+  },
+  {
+   "path": "ELINK/ACCESS/BLESSNS4.CFG",
+   "size_bytes": 1728,
+   "modified": "1998-10-21T19:06:46",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "dee344f3654a3c0f605dd18dbed12de9d7a1780dc90fc85e0d26cad54beee949"
+  },
+  {
+   "path": "ELINK/ACCESS/BLESSNS4.REG",
+   "size_bytes": 312,
+   "modified": "1998-10-21T19:06:46",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "dd1b20a76bdf677af0d1d0a6a7a9fdf38acff65d681971383cfee70091cfb83c"
+  },
+  {
+   "path": "ELINK/ACCESS/BOOKMARK.HTM",
+   "size_bytes": 2249,
+   "modified": "1998-12-16T11:18:44",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "b988c7a385a37ab70d694dbe6cd623c640e461e4eb56943d8e483e884086dd58"
+  },
+  {
+   "path": "ELINK/ACCESS/CCARDS.TXT",
+   "size_bytes": 182,
+   "modified": "1998-10-21T19:06:46",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "63023d3e91408eea5fcf0cd52dcbc250d750f8be860351652314db332318bec9"
+  },
+  {
+   "path": "ELINK/ACCESS/CERT7.DB",
+   "size_bytes": 90112,
+   "modified": "1998-10-21T19:06:46",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "0797d50646846df663cd28c031f52c624f297ddb4d0ed53116d8d673a2ce77ad"
+  },
+  {
+   "path": "ELINK/ACCESS/CNDITION.DLL",
+   "size_bytes": 8704,
+   "modified": "1998-10-21T19:19:40",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "90c56d12f79ab3ad2e4c918543e3006e2438191d2947d2a659975d08d7989d39"
+  },
+  {
+   "path": "ELINK/ACCESS/COMM.DLL",
+   "size_bytes": 71168,
+   "modified": "1998-10-21T19:19:14",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "1e10caa17ed722e08f2ca471db36ff6b6c33ccd13114209769b54a85e9dc57d3"
+  },
+  {
+   "path": "ELINK/ACCESS/CONFIG.DLL",
+   "size_bytes": 26112,
+   "modified": "1998-10-21T19:20:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "fcd87673f0723193ced646804721990bd749e30540063d316ac6c86858fa4af3"
+  },
+  {
+   "path": "ELINK/ACCESS/CONFIGDL.ORG",
+   "size_bytes": 24064,
+   "modified": "1998-08-25T17:40:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "51cdd976e8f742039b58c9901ca0f7b97938fb28f0daa19545b2c72b096108ec"
+  },
+  {
+   "path": "ELINK/ACCESS/CONNMON.EXE",
+   "size_bytes": 18944,
+   "modified": "1998-10-21T19:20:42",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "318f7e4fa356b4a1f91011036bca6f430ba778ad9100bf7431d309cd122b2ab6"
+  },
+  {
+   "path": "ELINK/ACCESS/DEBUG.REG",
+   "size_bytes": 95,
+   "modified": "1998-09-23T10:44:40",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "19d007c3196fa408c22c7a58629c4dccc8b05c759a1f4ecd8b3e7468acbd5b64"
+  },
+  {
+   "path": "ELINK/ACCESS/DIALUI.DLL",
+   "size_bytes": 312832,
+   "modified": "1998-10-21T19:16:22",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "3f6ddde3a502976dd50992962c3aa6c98d04524036db5f68157b0d7d3e4f912f"
+  },
+  {
+   "path": "ELINK/ACCESS/ELNSOCK.DLL",
+   "size_bytes": 15872,
+   "modified": "1998-10-21T19:21:56",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "f4c4080847c30a2ff01d60f90f1ee474dd4133c305a90350760dc6946cac707e"
+  },
+  {
+   "path": "ELINK/ACCESS/FAT.DB",
+   "size_bytes": 16384,
+   "modified": "1998-10-21T19:06:54",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "f5084a6b22be2ec0d64a790b2eb53a3f1086e678b8d75d741380e6b785e6f943"
+  },
+  {
+   "path": "ELINK/ACCESS/FIELD_.DLL",
+   "size_bytes": 24576,
+   "modified": "1998-10-21T19:22:26",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "d60fe58e3f9adc3638f477438a9cb7cbed84c04c1e9d1dff0baadef264235819"
+  },
+  {
+   "path": "ELINK/ACCESS/GUI.DLL",
+   "size_bytes": 287744,
+   "modified": "1998-10-21T19:12:40",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "868ca65d64fda7e9807c4af543195e64fb75f2b095ed14d2acf225227bf70fa4"
+  },
+  {
+   "path": "ELINK/ACCESS/HOSTINFO.DAT",
+   "size_bytes": 214,
+   "modified": "1998-10-21T19:06:58",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "44d4934cc5824221fa4fbf793f325a6592857d472a74c9f9015c9cf0d21f2904"
+  },
+  {
+   "path": "ELINK/ACCESS/IAPPS.CFG",
+   "size_bytes": 23027,
+   "modified": "1999-02-11T15:08:48",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "c1428002c60b904d2eb5c6adebb72d625ef5856be074d104f2f881c4d74faa1a"
+  },
+  {
+   "path": "ELINK/ACCESS/IAPPS.DLL",
+   "size_bytes": 107520,
+   "modified": "1998-10-21T19:24:10",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "3b60e3db6f8ad427532a324528603946ee250ef55e85ab7baed19223a0ae6682"
+  },
+  {
+   "path": "ELINK/ACCESS/IAPPWAIT.EXE",
+   "size_bytes": 13312,
+   "modified": "1998-10-21T19:23:28",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "fa8807a8eaf3d460c0159000760398f44995e32325abf63167e569aa190a014b"
+  },
+  {
+   "path": "ELINK/ACCESS/IEAB.DLL",
+   "size_bytes": 22528,
+   "modified": "1998-10-21T19:24:54",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "ea32b13d355f24b79ddd226b08522530c322c0f6e4d688a2b280c51a7a6a6ba6"
+  },
+  {
+   "path": "ELINK/ACCESS/IEBM.DLL",
+   "size_bytes": 28672,
+   "modified": "1998-10-21T19:25:38",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "21e5e5108ed90293112fce783ae77415d8dc561c644d2588aa48c5a3fadda0c5"
+  },
+  {
+   "path": "ELINK/ACCESS/KEY3.DB",
+   "size_bytes": 16384,
+   "modified": "1998-10-21T19:06:58",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "f708ee4e365a5c7208381ad0c0494dbf53c841b667aa4deb761b0f15fa6aa3af"
+  },
+  {
+   "path": "ELINK/ACCESS/LAUNCH.AIM",
+   "size_bytes": 5,
+   "modified": "1998-10-21T19:07:00",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "1ce5233070e709d9efa92d399fa4e848d482f4486b04619554a07abb979cd429"
+  },
+  {
+   "path": "ELINK/ACCESS/LICENSE.TXT",
+   "size_bytes": 39202,
+   "modified": "1998-10-21T19:07:00",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "5431e7ed4ef76893b41b2f765851158996450d05ab20467a35c5f5ec2d43fac0"
+  },
+  {
+   "path": "ELINK/ACCESS/LOGOLG.BMP",
+   "size_bytes": 59702,
+   "modified": "1998-10-21T19:07:00",
+   "category": "image",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "7d4e8333c237b6fcc21abcc2a97ab332335bb3168af38c2b3bab57059de9af2c"
+  },
+  {
+   "path": "ELINK/ACCESS/LOGOSM.BMP",
+   "size_bytes": 24118,
+   "modified": "1998-10-21T19:07:00",
+   "category": "image",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "b50b443258f523d31c7e8df59bfa52633662639aac367a9aaf8161085554108e"
+  },
+  {
+   "path": "ELINK/ACCESS/MAIL.DLL",
+   "size_bytes": 26112,
+   "modified": "1998-10-21T19:34:24",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "4d124a8d67f617f42099ac4c2291c206ec6265a642b9051164f2e7eefb354411"
+  },
+  {
+   "path": "ELINK/ACCESS/MAIN.DLL",
+   "size_bytes": 80896,
+   "modified": "1998-10-21T19:13:14",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "f434fb86103766d22d8f92c4ffe9bf331b66117c19c55da9696ce02e8dc846fa"
+  },
+  {
+   "path": "ELINK/ACCESS/MEDIA.DLL",
+   "size_bytes": 32256,
+   "modified": "1998-10-21T19:26:30",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "0b1a2865b8e768ebdba1b93cc8434c125aa9da14a39a273dc948c82d5a6c0e27"
+  },
+  {
+   "path": "ELINK/ACCESS/MFC42.DLL",
+   "size_bytes": 940304,
+   "modified": "1997-06-09T15:46:46",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "590ee92bc1c9cf0d4a6b40e11c9272db243c59e709f940147c6085f07e297788"
+  },
+  {
+   "path": "ELINK/ACCESS/MIME.EXE",
+   "size_bytes": 5120,
+   "modified": "1998-10-21T19:34:46",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "f21aed54b7a36dc142e71548d18681900f8ddb2743a94a75a29a14236a22e69a"
+  },
+  {
+   "path": "ELINK/ACCESS/MSADP32.ACM",
+   "size_bytes": 17920,
+   "modified": "1998-10-21T19:07:00",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "c5e6c132b411289f36fa50a662f93508097ee074d72180aadf1d0e5ca42e8bad"
+  },
+  {
+   "path": "ELINK/ACCESS/MSVCRT.DLL",
+   "size_bytes": 280576,
+   "modified": "1997-05-09T15:03:10",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "df9f2aab7f7119f214c5d743d961fde4bf324f19011fbbb7e9cf666856fba0ba"
+  },
+  {
+   "path": "ELINK/ACCESS/NSAB3.DLL",
+   "size_bytes": 26112,
+   "modified": "1998-10-21T19:27:14",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "c3645a7448577be22a6b89924d9681e7ed5d62dda83fe8d623699197ce483b92"
+  },
+  {
+   "path": "ELINK/ACCESS/NSAB4.DLL",
+   "size_bytes": 34816,
+   "modified": "1998-10-21T19:28:00",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "495d94c0866a4d8f70ab850734c6d2e2da9f3bab7c071814f36e53a442149f56"
+  },
+  {
+   "path": "ELINK/ACCESS/NSBM.DLL",
+   "size_bytes": 59392,
+   "modified": "1998-10-21T19:28:44",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "ff459adf285e71a70836bb104869d08d42abb4387d1d84063df03780e2b4d385"
+  },
+  {
+   "path": "ELINK/ACCESS/PHONES.TXT",
+   "size_bytes": 35097,
+   "modified": "1998-10-21T19:07:02",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "7ef6fc22ba52b67636762fe42a6fda9670bf38f15d0930c645311a0f9634e18f"
+  },
+  {
+   "path": "ELINK/ACCESS/PREFS.JS",
+   "size_bytes": 1370,
+   "modified": "1998-10-21T19:07:02",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "72afc6a6a24b4992ef22553112f055af9ec8f9236c2b43c7ef3603280b2f4fd5"
+  },
+  {
+   "path": "ELINK/ACCESS/PRODUCTS.TXT",
+   "size_bytes": 2098,
+   "modified": "1998-10-21T19:07:02",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "6f5524cca0590bf451db19a2f47e348e4383021904ef5e38e186b282f337a975"
+  },
+  {
+   "path": "ELINK/ACCESS/RASAPI32.DLL",
+   "size_bytes": 184320,
+   "modified": "1998-09-23T10:44:40",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "ef17b5709b561780226d137df320db1114bd68160cd47d9b08b97052c2c2c767"
+  },
+  {
+   "path": "ELINK/ACCESS/REGSVR32.EXE",
+   "size_bytes": 37136,
+   "modified": "1997-11-17T23:00:00",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "2de629aa34cd062e4ad03d33fa866aaaef44890d11fe6320305d88fc8d22f9e7"
+  },
+  {
+   "path": "ELINK/ACCESS/RNAPH.DLL",
+   "size_bytes": 9728,
+   "modified": "1997-03-22T16:44:22",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "a72e6d59937affc14ceaf55bd5663968c4e78c1399d45c55283552e23a8a86be"
+  },
+  {
+   "path": "ELINK/ACCESS/SCRIPT.DLL",
+   "size_bytes": 142848,
+   "modified": "1998-10-21T19:23:06",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "c75e7190387807b3f7fb6a7d862d049307204d9669b86b5010518f905e43cbc1"
+  },
+  {
+   "path": "ELINK/ACCESS/SECMOD.DB",
+   "size_bytes": 16384,
+   "modified": "1998-10-21T19:07:04",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "d4dfb19bb9774bb7ecfa6494c14adc592b543f58fd6f9e3d93d5da72aed850de"
+  },
+  {
+   "path": "ELINK/ACCESS/SETUP.CFG",
+   "size_bytes": 8073,
+   "modified": "1999-02-11T15:19:52",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "92223da10800410a8306fab9f15e7f89d7ee87b789ac3fd118547dd9c394db08"
+  },
+  {
+   "path": "ELINK/ACCESS/SPLASH.BMP",
+   "size_bytes": 93244,
+   "modified": "1998-04-24T10:35:20",
+   "category": "image",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "36f3986cc576bf5f3ab490b2f8f5844bf2cff0d970e43d580cfe7bdf5ec382c3"
+  },
+  {
+   "path": "ELINK/ACCESS/TADISK.ICO",
+   "size_bytes": 1078,
+   "modified": "1998-10-21T19:07:06",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "97a3309252f87a2525f8543935abc2e32268bf7416c85d4c77611fbf1ceaacc9"
+  },
+  {
+   "path": "ELINK/ACCESS/TAUNINST.EXE",
+   "size_bytes": 32256,
+   "modified": "1998-10-21T19:32:56",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "e50950b5fc91dfebe2e1bfaa8f961434d50435b4e73e88c2f0bdbd2ace837b50"
+  },
+  {
+   "path": "ELINK/ACCESS/TEMPFILE.10",
+   "size_bytes": 7147,
+   "modified": "1998-10-21T19:07:06",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "1bbb1691d64b3f9c56770874949af8412628793fed2fdf49d747297fa2c5e950"
+  },
+  {
+   "path": "ELINK/ACCESS/TEMPFILE.11",
+   "size_bytes": 23595,
+   "modified": "1998-10-21T19:07:06",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "b72b1bbe5130e94c88cbad25f45b38cdcf0f09d2f215407b5e2ffb5bc7ba460c"
+  },
+  {
+   "path": "ELINK/ACCESS/TEMPFILE.12",
+   "size_bytes": 45949,
+   "modified": "1998-10-21T19:07:06",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "c3e35b15dff295a689c76e5ceba255472e9d2d2827ae64c3cbfdf6dcaf86948a"
+  },
+  {
+   "path": "ELINK/ACCESS/TEMPFILE.9",
+   "size_bytes": 10268,
+   "modified": "1998-10-21T19:07:06",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "557ce961a54bdca96a6f16156e09402621cf1c61d3f603de209223f07d72ea5c"
+  },
+  {
+   "path": "ELINK/ACCESS/TUTOR.CFG",
+   "size_bytes": 1440,
+   "modified": "1998-10-21T19:07:08",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "99a346295c8e0d651b4acdc53356413b8e4bc52fd29cb0e375d8aa9be9d681f2"
+  },
+  {
+   "path": "ELINK/ACCESS/TUTOR.DLL",
+   "size_bytes": 48640,
+   "modified": "1998-10-21T19:32:34",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "0536870c299ae62430c43e4035fd8aae2097608953d8b48db67164e6a11ec5ab"
+  },
+  {
+   "path": "ELINK/ACCESS/UTILS.DLL",
+   "size_bytes": 239616,
+   "modified": "1998-10-21T19:11:50",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "6ef2622a70a1896058d554a1ce8bd5dc1431c32efc4f225d71908668fc977d00"
+  },
+  {
+   "path": "ELINK/ACCESS/WELCOME.TXT",
+   "size_bytes": 607,
+   "modified": "1998-10-21T19:07:08",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "1d37fea8aebc70c747e4b7a3950584055ae678994fd6c0ecc9b5d08181d22ee7"
+  },
+  {
+   "path": "ELINK/ACROREAD",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:04",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ELINK/ACROREAD/_INST32I.EX_",
+   "size_bytes": 323612,
+   "modified": "1996-10-01T15:37:08",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "123e192f9ab63711eabc0f7fbac7dbe88e250ddd44beef11b72ccc77c0a90097"
+  },
+  {
+   "path": "ELINK/ACROREAD/_ISDEL.EXE",
+   "size_bytes": 8192,
+   "modified": "1996-03-20T08:36:04",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "b526045cdf964674851fe70b54c1b486a78647be1aecb66bccc61d0a56eba183"
+  },
+  {
+   "path": "ELINK/ACROREAD/_SETUP.DLL",
+   "size_bytes": 5984,
+   "modified": "1996-10-21T09:29:24",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "bd714290cb4303453a83620914a50b5f78a8af0ad562d6a799f6ee0bd7f06056"
+  },
+  {
+   "path": "ELINK/ACROREAD/_SETUP.LIB",
+   "size_bytes": 247179,
+   "modified": "1996-11-04T18:26:18",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "cd5d34442c6feaec0ddbbf0364387ac8f95196d001f7943c9087435a62cd35d4"
+  },
+  {
+   "path": "ELINK/ACROREAD/ACROREAD.CFG",
+   "size_bytes": 653,
+   "modified": "1998-08-03T09:55:42",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "657d65d67e8b7b419b49f421ff470db17c101bc2c746a1ed6275152adf23ce29"
+  },
+  {
+   "path": "ELINK/ACROREAD/ARCHIVE.Z",
+   "size_bytes": 3152851,
+   "modified": "1996-11-04T18:26:06",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "7c68261dbdc05be48882fd27f258279647d86dc515fd5a806a5f1c78e401942a"
+  },
+  {
+   "path": "ELINK/ACROREAD/EGUIDE21.PDF",
+   "size_bytes": 1071412,
+   "modified": "1998-07-30T19:31:48",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "f91cd25572c6de611ae51b78958823f98779d1a493271300c03d781bd5b9b338"
+  },
+  {
+   "path": "ELINK/ACROREAD/README.TXT",
+   "size_bytes": 39617,
+   "modified": "1996-10-31T11:46:40",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "74117dbfd46d241af40e8e08823d434f28d2e6987275107f89b593dde1321902"
+  },
+  {
+   "path": "ELINK/ACROREAD/SETUP.EXE",
+   "size_bytes": 44064,
+   "modified": "1996-06-06T07:53:50",
+   "category": "installer",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "fd3d2e7c5fd45f496a939c23e1c59e6a13d5cf5cba9a839e6bcda7eccb694148"
+  },
+  {
+   "path": "ELINK/ACROREAD/SETUP.INS",
+   "size_bytes": 283452,
+   "modified": "1996-11-04T18:26:48",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "ce0dffe57e23f4f48a50d55b50269cc56faa3bc8f925f730b628e256f3f69ed0"
+  },
+  {
+   "path": "ELINK/ACROREAD/SETUP.PKG",
+   "size_bytes": 1265,
+   "modified": "1996-11-04T18:26:18",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "956ecfbf0d31f71d258338401e8e6b50e460b088ae6e5bd31953839584137b30"
+  },
+  {
+   "path": "ELINK/ACROREAD/TABOOK.ICO",
+   "size_bytes": 1078,
+   "modified": "1998-07-30T19:32:10",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "b139b5c441f1a0dd50843634bc273a74828cb188c2a4ce07145ac5b1b196bdb5"
+  },
+  {
+   "path": "ELINK/CLARISHP",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:04",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ELINK/CLARISHP/_INST32I.EX_",
+   "size_bytes": 312364,
+   "modified": "1996-05-15T07:15:48",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "a0a9997a05ba6749402523f53cee2bef92f328444f0c7851be3211fa2803ec01"
+  },
+  {
+   "path": "ELINK/CLARISHP/_ISDEL.EXE",
+   "size_bytes": 8192,
+   "modified": "1995-09-07T19:22:40",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "b526045cdf964674851fe70b54c1b486a78647be1aecb66bccc61d0a56eba183"
+  },
+  {
+   "path": "ELINK/CLARISHP/_SETUP.1",
+   "size_bytes": 1898649,
+   "modified": "1997-02-26T13:50:38",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "392f394c1eef2662acb3802531928dca8b28514f846cf85a221fba100b0236d8"
+  },
+  {
+   "path": "ELINK/CLARISHP/_SETUP.DLL",
+   "size_bytes": 5984,
+   "modified": "1996-05-14T12:09:58",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "17f3f9d738e189c4ff76b589ba131d79e92d43a130966d3b9ddf8a499ce1868e"
+  },
+  {
+   "path": "ELINK/CLARISHP/_SETUP.LIB",
+   "size_bytes": 248086,
+   "modified": "1997-02-26T13:48:36",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "d9eb538768a32fa9428682bb0e726f63e1fee722275dc38bcef55ba1cf70123f"
+  },
+  {
+   "path": "ELINK/CLARISHP/AUTORUN.INF",
+   "size_bytes": 27,
+   "modified": "1997-02-26T13:48:36",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "25f9aa19be99d27a965512073313efa21be99f9bc28d0c95e93d9c4119b928cd"
+  },
+  {
+   "path": "ELINK/CLARISHP/CLARISHP.CFG",
+   "size_bytes": 152,
+   "modified": "1998-07-30T19:31:46",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "02be954e0d3257a33749d19e6a194732f318ba97a7c557622cde93136067a730"
+  },
+  {
+   "path": "ELINK/CLARISHP/DISK1.ID",
+   "size_bytes": 5,
+   "modified": "1997-02-26T13:50:38",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "4e9ec46c8fe505e5cda42195710cc97d0eaf7749885d76051270a3804bb4df68"
+  },
+  {
+   "path": "ELINK/CLARISHP/README.TXT",
+   "size_bytes": 4943,
+   "modified": "1997-02-04T07:23:00",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "724cf28a6c623a69388e59a897d8fddc90bf7c683e38bb87b4f4ab2758367302"
+  },
+  {
+   "path": "ELINK/CLARISHP/SETUP.EXE",
+   "size_bytes": 44064,
+   "modified": "1996-05-15T09:15:36",
+   "category": "installer",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "fd3d2e7c5fd45f496a939c23e1c59e6a13d5cf5cba9a839e6bcda7eccb694148"
+  },
+  {
+   "path": "ELINK/CLARISHP/SETUP.INI",
+   "size_bytes": 42,
+   "modified": "1997-02-26T13:48:36",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "4bdd13d0985c0e66ac6ac91599f04f255404c3fcb26a0767dfc65b6768b3a1a6"
+  },
+  {
+   "path": "ELINK/CLARISHP/SETUP.INS",
+   "size_bytes": 61351,
+   "modified": "1996-05-14T15:53:40",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "cbf04aa214fd8fdf3c5820a1b872a18626bfa753a4a8258c32172c028d9718d2"
+  },
+  {
+   "path": "ELINK/CLARISHP/SETUP.ISS",
+   "size_bytes": 560,
+   "modified": "1997-02-26T13:48:26",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "a069a3f5100f613d0729de9b8d4b8ab44b1843416d12100e71d9932e0715f4e2"
+  },
+  {
+   "path": "ELINK/CLARISHP/SETUP.PKG",
+   "size_bytes": 11553,
+   "modified": "1997-02-26T13:50:36",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "e23a75784e5bcc614fb385b806e836d8a731a77ca9caab0a0b09c0a76a1b8775"
+  },
+  {
+   "path": "ELINK/CONFIG",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:04",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ELINK/CONFIG/CONFIG.EXE",
+   "size_bytes": 6208,
+   "modified": "1998-08-19T08:31:30",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "2a93f58ea3290bbf09fbad8affd8bb7e93a89359dd18d314379219ac61954378"
+  },
+  {
+   "path": "ELINK/CONFIG/ELN.INF",
+   "size_bytes": 4224,
+   "modified": "1998-10-15T10:57:14",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "0ac41d95ac7034f752fee127215bb5f9e25b386b05b8b57be0a825cebd7b8087"
+  },
+  {
+   "path": "ELINK/CONFIG/ELN950.CAB",
+   "size_bytes": 1778387,
+   "modified": "1998-07-10T11:48:34",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "ed0396d88332768d7b96467e03ec4ffb94ee1cdce7b1f664565b180dda15727a"
+  },
+  {
+   "path": "ELINK/CONFIG/ELN950A.CAB",
+   "size_bytes": 1772469,
+   "modified": "1998-07-10T11:49:52",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "66393a34f63dac3d258cb698317bf40d5d4bcde5d666401a299825d85705647f"
+  },
+  {
+   "path": "ELINK/CONFIG/ELN950B.CAB",
+   "size_bytes": 1878791,
+   "modified": "1998-07-10T11:50:36",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "2b4474ea0c05c64ce2db3d6b99e17bed640046bc1f8b23161bed7d5b20dabcd4"
+  },
+  {
+   "path": "ELINK/CONFIG/ELN950C.CAB",
+   "size_bytes": 1877915,
+   "modified": "1998-07-10T11:52:10",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "e0a59989b1bc6a4dd92c090ab80c28c28c26871496053fedcbf125ed57228730"
+  },
+  {
+   "path": "ELINK/CONFIG/ELN98.CAB",
+   "size_bytes": 2363333,
+   "modified": "1998-10-15T10:49:38",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "4f6b38c2232ab5b4c6acd04353140128da60c9482a96e55913a6d776a5084808"
+  },
+  {
+   "path": "ELINK/CONVERT",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:04",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ELINK/CONVERT/CONVERT.CFG",
+   "size_bytes": 2640,
+   "modified": "1998-10-21T19:06:48",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "b30a79cb56d134a76d90b8f44fbf054ed1367cfdf8e5a96678e33cc86fee5117"
+  },
+  {
+   "path": "ELINK/CONVERT/CONVERT.EXE",
+   "size_bytes": 60928,
+   "modified": "1998-10-21T19:21:14",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "6f5f18f0b5beb5f0e68de1c14e34f6141bdd0ac1acb3f007a9dd7e882acb107b"
+  },
+  {
+   "path": "ELINK/CONVERT/CONVERT.REG",
+   "size_bytes": 322,
+   "modified": "1998-10-21T19:06:48",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "25c28d3fdc9a5b34e3f1b503ae2c9e8e7240476b8f29ab335e1a99505dc4d20f"
+  },
+  {
+   "path": "ELINK/CONVERT/NOTIFY.EXE",
+   "size_bytes": 47104,
+   "modified": "1998-10-21T19:29:34",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "6cbde8fa2d6e93a482a8a0851aa66e6d402c6ee5ac77ce871437757af43f35e7"
+  },
+  {
+   "path": "ELINK/DIALER",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:04",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ELINK/DIALER/AUTODIAL.DLL",
+   "size_bytes": 9216,
+   "modified": "1998-10-21T19:18:06",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "0267d85d219f0ae11c6349d012b310ea4fd6a27c9529a64fd99db2e4d8cfc1a2"
+  },
+  {
+   "path": "ELINK/DIALER/CONNMON.EXE",
+   "size_bytes": 30720,
+   "modified": "1998-07-17T10:08:50",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "1cd97b9eddd348ca727c8c59c027286da6de344e4e38d528c5527341929ce490"
+  },
+  {
+   "path": "ELINK/DIALER/DIALER.CFG",
+   "size_bytes": 1544,
+   "modified": "1998-10-21T19:06:48",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "4a5a421c7c86fde301fa926df504a167741e5f785da2c8569562ca9da7069a54"
+  },
+  {
+   "path": "ELINK/DIALER/DIALER.REG",
+   "size_bytes": 1765,
+   "modified": "1998-10-21T19:06:48",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "01f37feb45c38bfca824b1a67d87ff0f917ddbdc69a2b8495b336afd1c080883"
+  },
+  {
+   "path": "ELINK/DIALER/MEDIA",
+   "size_bytes": 52366,
+   "modified": "1998-10-21T19:55:32",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "4bb76b93ef23ee90e4418dd896a2ed8c56fd8d29408e201764526314ca8380f7"
+  },
+  {
+   "path": "ELINK/DIALER/TADIAL.CNT",
+   "size_bytes": 1047,
+   "modified": "1998-10-21T19:07:06",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "01f5b05b66e04b96c4375f3bb2c42a5348d90a64e202f663cda2fee076981fb0"
+  },
+  {
+   "path": "ELINK/DIALER/TADIAL.EXE",
+   "size_bytes": 7680,
+   "modified": "1998-10-21T19:21:34",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "d7aa5bacf1f62a1335726459abfbf1569d38ad78070c620f66f12f8c62156a88"
+  },
+  {
+   "path": "ELINK/DIALER/TADIAL.HLP",
+   "size_bytes": 104700,
+   "modified": "1998-10-21T19:07:06",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "204cb1e35d58f43d7755e9960f67b3e1aa768fd7feb61ca54f263076f5a593cd"
+  },
+  {
+   "path": "ELINK/MEDIA",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:04",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ELINK/MEDIA/CASVAAAE.WAV",
+   "size_bytes": 1392636,
+   "modified": "1999-01-14T15:13:08",
+   "category": "audio",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "34e2d040071af1968e30dfdac09e24fc80097b04d2de052979bf7ffd566a0d37"
+  },
+  {
+   "path": "ELINK/MEDIA/CONNECT1.WAV",
+   "size_bytes": 30706,
+   "modified": "1999-01-14T15:13:08",
+   "category": "audio",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "32ef0a81baf58eab480fb0b06af9a0a59cdac7ac0044d11f0e596e0c5487a3c7"
+  },
+  {
+   "path": "ELINK/MEDIA/DISCONN1.WAV",
+   "size_bytes": 14040,
+   "modified": "1999-01-14T15:13:08",
+   "category": "audio",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "0f62b7ecb04bf353e2db9d51b228663dda099b3c8fa21d379575ceb8716e64a5"
+  },
+  {
+   "path": "ELINK/MEDIA/ISSAAAAA.WAV",
+   "size_bytes": 256578,
+   "modified": "1999-01-14T15:13:08",
+   "category": "audio",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "4f41286f5a3255085cf26fb0c14e0fa76e9cf1f96102cc481364da9bbda52e56"
+  },
+  {
+   "path": "ELINK/MEDIA/ISSVAAAE.WAV",
+   "size_bytes": 818238,
+   "modified": "1999-01-14T15:13:08",
+   "category": "audio",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "814ba15e0b7f88222a03e5b7bec5aa952055568da5568ec99fc71cbfd3154338"
+  },
+  {
+   "path": "ELINK/MSIE4",
+   "size_bytes": 6144,
+   "modified": "1999-03-03T13:12:04",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ELINK/MSIE4/AMOV4IE.CAB",
+   "size_bytes": 518839,
+   "modified": "1998-05-17T14:21:58",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "c257cd426474e8b9219e214c9ae6748ca958e32766b32f0cac95b14a41f7d7eb"
+  },
+  {
+   "path": "ELINK/MSIE4/AXA.CAB",
+   "size_bytes": 814647,
+   "modified": "1998-05-17T14:22:00",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "e7d6635d88c5ba58390d0b5e9153e9a4215ab93474e1e0ea2d375f6a039ebee3"
+  },
+  {
+   "path": "ELINK/MSIE4/BRANDING.CAB",
+   "size_bytes": 93150,
+   "modified": "1998-05-22T11:40:10",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "b27358608f35559153f530c9acff679c2a0413d7d4a61f65ff9ce4fcf1df7501"
+  },
+  {
+   "path": "ELINK/MSIE4/BROWSRLS.EXE",
+   "size_bytes": 7680,
+   "modified": "1998-10-21T19:18:40",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "c17f7f5d61e13bc505cc2b5bca6e48d01fcc77a31b26c3d3e38e5710bf52d8ae"
+  },
+  {
+   "path": "ELINK/MSIE4/CHLEN_US.CAB",
+   "size_bytes": 10935,
+   "modified": "1998-05-22T11:39:28",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "436091729e2f7bd338e7114cb98e134f93d0c5501357140bd11202c80affaa86"
+  },
+  {
+   "path": "ELINK/MSIE4/DESKTOP.CAB",
+   "size_bytes": 153464,
+   "modified": "1998-05-22T11:39:54",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "5b5b83894d6a47a36c18f606c6e39c5891b65172b63b330de7d2320a58600872"
+  },
+  {
+   "path": "ELINK/MSIE4/DXDDEX.CAB",
+   "size_bytes": 33166,
+   "modified": "1998-05-17T14:22:06",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "2ff7fa3ffc4c3382c103e1a6cd77c31fe9767890b87fda917337c4adfc0e4a25"
+  },
+  {
+   "path": "ELINK/MSIE4/DXMINI.CAB",
+   "size_bytes": 339279,
+   "modified": "1998-05-17T14:22:06",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "ee065e260f56234f06f313942820af75121973c32c6e7245ec12606030959cfb"
+  },
+  {
+   "path": "ELINK/MSIE4/FILELIST.DAT",
+   "size_bytes": 22,
+   "modified": "1998-08-13T09:30:06",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "e1c85577fee77b7535af5918de16479d5b38f08d7aadbf1b3613d275c7797920"
+  },
+  {
+   "path": "ELINK/MSIE4/FONTCORE.CAB",
+   "size_bytes": 627056,
+   "modified": "1998-05-17T14:21:30",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "a6c9d6ce304e1e515ac2233809c9ce882744a3956b4746c75e9333f9caf4507a"
+  },
+  {
+   "path": "ELINK/MSIE4/FPESETUP.CAB",
+   "size_bytes": 1374487,
+   "modified": "1998-05-17T14:36:18",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "39d479086cdf3209a53a21caf0a138c66d900fe88bd9cde4e707fbc079072470"
+  },
+  {
+   "path": "ELINK/MSIE4/ICW95.CAB",
+   "size_bytes": 315605,
+   "modified": "1998-05-17T14:21:26",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "d84ea31793d5c78f3b50224406dc24ef71f1b0a6cdbdb94d68a5d9d95af58266"
+  },
+  {
+   "path": "ELINK/MSIE4/ICWNT.CAB",
+   "size_bytes": 200939,
+   "modified": "1998-05-17T14:37:02",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "468dc014e66c608b996be42b384b26fa268b8a008afe83d842d84b4f4168e910"
+  },
+  {
+   "path": "ELINK/MSIE4/IE40CIF.CAB",
+   "size_bytes": 13965,
+   "modified": "1998-05-22T11:40:36",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "f81572f423e9e57399e723a031eae6a503c6a1022f97ad04c74280b30b97d5d8"
+  },
+  {
+   "path": "ELINK/MSIE4/IE4_S1.CAB",
+   "size_bytes": 1420126,
+   "modified": "1998-05-17T14:20:46",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "a821d6d2e78ce9feb0366e3ab8caa0fddad70f7523863efbbf7390c7e84e5cdb"
+  },
+  {
+   "path": "ELINK/MSIE4/IE4_S2.CAB",
+   "size_bytes": 1458534,
+   "modified": "1998-05-17T14:20:52",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "97e8ae5355fd654e6d2a489c863a4c040ab31f8a47cc76cba15e1cfebc61d63f"
+  },
+  {
+   "path": "ELINK/MSIE4/IE4_S3.CAB",
+   "size_bytes": 1458534,
+   "modified": "1998-05-17T14:21:00",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "57e4fc24838842e63d4be6d311d7ea3411e33cad044ecdd8796c93b23c55f1a3"
+  },
+  {
+   "path": "ELINK/MSIE4/IE4_S4.CAB",
+   "size_bytes": 1458534,
+   "modified": "1998-05-17T14:21:06",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "b399ba9b79fa4d0ae372d6e2df4dd3d025e69f038e617ad9c3118ea60365ae92"
+  },
+  {
+   "path": "ELINK/MSIE4/IE4_S5.CAB",
+   "size_bytes": 1458534,
+   "modified": "1998-05-17T14:21:12",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "25e6943d8d8e4f055cb21f2e33c3307e912a1727543728d67edd2147b9902bb0"
+  },
+  {
+   "path": "ELINK/MSIE4/IE4_S6.CAB",
+   "size_bytes": 84849,
+   "modified": "1998-05-17T14:21:12",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "a87d3d4cafcccc9814c3aec45b08884cf6e1f8b9db18b38153d084e98d406daa"
+  },
+  {
+   "path": "ELINK/MSIE4/IE4DATA.CAB",
+   "size_bytes": 328424,
+   "modified": "1998-05-17T14:36:22",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "26f9e7766393d09d50ce1bd11656af5374c260668266bdba77538b29d88fcd99"
+  },
+  {
+   "path": "ELINK/MSIE4/IE4HOME.REG",
+   "size_bytes": 254,
+   "modified": "1998-05-20T12:30:06",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "d4d2c663fb3d5ec18ecf78d4cfd3439b6ac57b338f69b74c4a6fed69229965ec"
+  },
+  {
+   "path": "ELINK/MSIE4/IE4MFC40.CAB",
+   "size_bytes": 529148,
+   "modified": "1998-05-17T14:37:22",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "cc14f6992944c19502aff0b613da5fc6ec8f221f11a57a839a049d5386e1db92"
+  },
+  {
+   "path": "ELINK/MSIE4/IE4NT_S1.CAB",
+   "size_bytes": 1413976,
+   "modified": "1998-05-17T14:36:40",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "cd9a61902a0028b1ae71670b6eee5c983589860591e08f2be97228c86f4f90b4"
+  },
+  {
+   "path": "ELINK/MSIE4/IE4NT_S2.CAB",
+   "size_bytes": 1458536,
+   "modified": "1998-05-17T14:36:46",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "c3032cfe5c14e10858bdd0ed966b8830674cd6c6676d38e7187b8af4e41675e6"
+  },
+  {
+   "path": "ELINK/MSIE4/IE4NT_S3.CAB",
+   "size_bytes": 1458536,
+   "modified": "1998-05-17T14:36:52",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "a9233f1c8e57f2301d6d0acadfbb09dae2405f81dd696951ab37a327befee320"
+  },
+  {
+   "path": "ELINK/MSIE4/IE4NT_S4.CAB",
+   "size_bytes": 1458536,
+   "modified": "1998-05-17T14:37:00",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "6bd8b97f4026fd25e9bad4291c4da6c92baabe4e55b90657942665e7aca7aad4"
+  },
+  {
+   "path": "ELINK/MSIE4/IE4NT_S5.CAB",
+   "size_bytes": 413844,
+   "modified": "1998-05-17T14:37:02",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "d1b54404d006ac557f71fbecaf58c7e51494ffc2160d2f93f7644997a50be4d9"
+  },
+  {
+   "path": "ELINK/MSIE4/IE4SETUP.EXE",
+   "size_bytes": 436448,
+   "modified": "1998-05-22T11:40:34",
+   "category": "installer",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "49c88108b03b25698d5efeb155c68d322b21d5339e1a943066abd22c25f479d6"
+  },
+  {
+   "path": "ELINK/MSIE4/IE4SETUP.INI",
+   "size_bytes": 242,
+   "modified": "1998-05-22T11:40:36",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "85ea87f18055a4c2836b1c7da1c55349dda2dafdf71d20918624b0de30647419"
+  },
+  {
+   "path": "ELINK/MSIE4/IE4SHL95.CAB",
+   "size_bytes": 816962,
+   "modified": "1998-05-17T14:37:14",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "3b2f31a36d49cc2ef7dde0fe613c44894764b087b163876caeaf8702ed7ea414"
+  },
+  {
+   "path": "ELINK/MSIE4/IE4SHLNT.CAB",
+   "size_bytes": 962321,
+   "modified": "1998-05-17T14:37:20",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "bc3afbed2f9486c5cdb0938aa60ee01469b517f9d2fa20bc2cbd92660ba904a1"
+  },
+  {
+   "path": "ELINK/MSIE4/IE4SHORT.CFG",
+   "size_bytes": 938,
+   "modified": "1998-06-17T18:02:24",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "7530b92beb8b54181e70041f45d5c4effb5479eff0f315b573733d339a5fa319"
+  },
+  {
+   "path": "ELINK/MSIE4/IEACCNT.EXE",
+   "size_bytes": 6144,
+   "modified": "1998-05-08T09:56:40",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "8b045d0755b246e175808faf6921de81cfa75e872eb996012cba68b65b2e277b"
+  },
+  {
+   "path": "ELINK/MSIE4/IECD.INI",
+   "size_bytes": 72,
+   "modified": "1998-05-22T11:41:22",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "96c89c274787cad618a2acd392a3a10c39070f5c26e388c14c19f18a3f37edde"
+  },
+  {
+   "path": "ELINK/MSIE4/IEJAVA.CAB",
+   "size_bytes": 26125,
+   "modified": "1998-05-17T14:21:30",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "ff221c876d6d96ed89d8c469fe86eac0235986d0110ba07a2ce62b68af4700a1"
+  },
+  {
+   "path": "ELINK/MSIE4/INSTALL.INS",
+   "size_bytes": 2382,
+   "modified": "1998-05-22T11:39:28",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "fb867f56848e3d8b199ae3c0c9054941483673bb3ddccf3d155cf8566d275f97"
+  },
+  {
+   "path": "ELINK/MSIE4/IR50_32.CAB",
+   "size_bytes": 477395,
+   "modified": "1998-05-17T14:22:04",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "2b9f720a4704229844c3bc7f9f8f3e27e3b18a32d50b779812546d446725a15d"
+  },
+  {
+   "path": "ELINK/MSIE4/ISK3RO.EXE",
+   "size_bytes": 27600,
+   "modified": "1997-10-08T06:36:58",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "9122eb6df92eff856ffdd740a5b22d0889686b2f77d9cc2aa06e1cf308a0676a"
+  },
+  {
+   "path": "ELINK/MSIE4/ISK3RO2.EXE",
+   "size_bytes": 13824,
+   "modified": "1997-10-08T06:36:58",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "baf919b8d4e5f46929fcb032701a6fa05777f50b6db688b38cf6cc5de422e563"
+  },
+  {
+   "path": "ELINK/MSIE4/ISKRUN.EXE",
+   "size_bytes": 26560,
+   "modified": "1997-10-08T06:36:58",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "2f4290941e472b0846573bc3554406dffbe7f78a0a0caf8671b64135fedf8143"
+  },
+  {
+   "path": "ELINK/MSIE4/JAVI386.CAB",
+   "size_bytes": 3015948,
+   "modified": "1998-05-17T14:21:24",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "a87e0cb03971af16539746699807c770e78668652c8079c6d2c9e629265b21a1"
+  },
+  {
+   "path": "ELINK/MSIE4/MAILNEWS.CAB",
+   "size_bytes": 1587874,
+   "modified": "1998-05-17T14:21:44",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "5c6b9425eceec55f4c04e391dc6dc65cbd6b5dc9bb3c2c85c5dc32253269637a"
+  },
+  {
+   "path": "ELINK/MSIE4/MOREINFO.TXT",
+   "size_bytes": 221,
+   "modified": "1997-10-08T06:36:58",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "6880e6a378dd8d3a27ffc54ac6cf6b0c1f7c596562592849ca5ca3248aaf8e5e"
+  },
+  {
+   "path": "ELINK/MSIE4/MSCHAT2.CAB",
+   "size_bytes": 875227,
+   "modified": "1998-05-17T14:21:48",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "fadba32257d26c27abaeacc9bbf856c71752ee3511e715bd708e0b62dfe183a5"
+  },
+  {
+   "path": "ELINK/MSIE4/MSIE4.CFG",
+   "size_bytes": 2535,
+   "modified": "1999-02-11T15:04:18",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "e5fa4ce0d8e17ef473ee58f73c3062f92f6fbf03961cdf1e8d6f6709b38d9d55"
+  },
+  {
+   "path": "ELINK/MSIE4/MSIE4.REG",
+   "size_bytes": 2726,
+   "modified": "1998-10-27T10:08:50",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "fe55bde0c22764d34090f66a06b2e0fd9291290fde4ff7f77dd0aafa28bf9505"
+  },
+  {
+   "path": "ELINK/MSIE4/MSIE4_AD.CFG",
+   "size_bytes": 2525,
+   "modified": "1999-02-11T15:04:10",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "f1a9694ec80b7bcaa7c889145cc11347332855fc167ebab86a5ec42f0d5316cc"
+  },
+  {
+   "path": "ELINK/MSIE4/MSMUS_1.CAB",
+   "size_bytes": 176722,
+   "modified": "1998-05-17T14:33:12",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "7b11ea2b75239886cc1cd0841bbc4fe82d5f07323c82bee50376798b1bb58d71"
+  },
+  {
+   "path": "ELINK/MSIE4/MSVBVM50.CAB",
+   "size_bytes": 704015,
+   "modified": "1998-05-17T14:36:26",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "16616517890d1697c29e3eea11e306767307abb96aebea92fbbf56e8b2c4e5c6"
+  },
+  {
+   "path": "ELINK/MSIE4/MSWALLET.CAB",
+   "size_bytes": 314302,
+   "modified": "1998-05-17T14:36:28",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "e0a442a06d335d1becf3e16d7b65a23681c9a1dae4f91213220bf6070e8ba2ad"
+  },
+  {
+   "path": "ELINK/MSIE4/NM21.CAB",
+   "size_bytes": 1912809,
+   "modified": "1998-05-17T14:37:10",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "8d9d6cc1c76fb793b3d5e9727251e04cf01c072b0cd2423a0756575254feeeb1"
+  },
+  {
+   "path": "ELINK/MSIE4/NSIE4.CAB",
+   "size_bytes": 1545651,
+   "modified": "1998-05-17T14:21:54",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "c7db463756cd7a79a4f1b44f4a415aba795d02445526241af0a49c4186dfc62e"
+  },
+  {
+   "path": "ELINK/MSIE4/R32MSIE4.EXE",
+   "size_bytes": 1226680,
+   "modified": "1998-05-17T14:35:24",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "5be5a9dde002190de3dc492a8746ae1b097f6548fda480c5fb1b3d7065b3d66e"
+  },
+  {
+   "path": "ELINK/MSIE4/README.EXE",
+   "size_bytes": 26560,
+   "modified": "1997-10-08T06:36:58",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "d7b0b53f9aba59c533d7cafc3bb170c42facb18d640b9a4cc457d26a5f370fd7"
+  },
+  {
+   "path": "ELINK/MSIE4/SETUPNT.CAB",
+   "size_bytes": 465869,
+   "modified": "1998-05-17T14:36:34",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "f23d6986babe339d7525f326c1580c106643a9de678a7cb30eaa86cd62bfdb37"
+  },
+  {
+   "path": "ELINK/MSIE4/SETUPW95.CAB",
+   "size_bytes": 528007,
+   "modified": "1998-05-17T14:20:40",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "5c59fb336102843c62454bbf35a3db9098da377f892609adf8dc7d5ded89a293"
+  },
+  {
+   "path": "ELINK/MSIE4/VDOLIVE.CAB",
+   "size_bytes": 141175,
+   "modified": "1998-05-17T14:22:06",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "877a40205a365d6576d32a6e2b956d078287c46b8e83bf22588eefb52b16588f"
+  },
+  {
+   "path": "ELINK/MSIE4/WPIE4X86.CAB",
+   "size_bytes": 364605,
+   "modified": "1998-05-17T14:36:20",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "8b75b98dc8b7a6a8c211534d9b164af818968df2d606d26680bee86f0e137c41"
+  },
+  {
+   "path": "ELINK/QUIKTIME",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:04",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ELINK/QUIKTIME/NPQTW32.DLL",
+   "size_bytes": 224768,
+   "modified": "1997-02-21T11:12:20",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "c88959306e77e4ec53b8e4e8e8caaca26e2413df1fbeda20a42213c759560dcf"
+  },
+  {
+   "path": "ELINK/QUIKTIME/PROBS32.TXT",
+   "size_bytes": 1664,
+   "modified": "1996-12-11T10:07:50",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "40cbccc1d13b63253b8dbbaf295193e741cbdcbaef9c4678ce163d93d511601a"
+  },
+  {
+   "path": "ELINK/QUIKTIME/QT32INST.EXE",
+   "size_bytes": 2058752,
+   "modified": "1996-10-20T16:10:10",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "2f706a9bb86f3e4a2ca6c3f98d5eecf67680c85e142937b48de588e6e1b09486"
+  },
+  {
+   "path": "ELINK/QUIKTIME/QTVRW32.QTC",
+   "size_bytes": 225280,
+   "modified": "1996-07-29T14:00:00",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "31c2a5800ac10259f7000ad61599351593c10c58c46116d6dccae4384caa74e4"
+  },
+  {
+   "path": "ELINK/QUIKTIME/QUIKTIME.CFG",
+   "size_bytes": 252,
+   "modified": "1998-07-30T19:32:06",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "9a1b40bf51aeade56096a03392bbcd524ba74dc64b66022a0f8bfd334c7b3b9e"
+  },
+  {
+   "path": "ELINK/QUIKTIME/README32.TXT",
+   "size_bytes": 11087,
+   "modified": "1996-12-11T10:49:10",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "34fd4f0aa2413e23ef931cd912dca0dca53df2a70c4e0e14faca22b17bddd400"
+  },
+  {
+   "path": "ELINK/README.TXT",
+   "size_bytes": 2651,
+   "modified": "1998-08-25T17:56:28",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "ff23199521ff40016dc0dc0a89b345e7fa5cecd0532ff45deba79b2489f4a063"
+  },
+  {
+   "path": "ELINK/ROOM",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:04",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ELINK/ROOM/ELIRAPP.EXE",
+   "size_bytes": 392192,
+   "modified": "1998-05-28T09:15:06",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "b5aaa97e764c5ff2fb3d96a294406a090f417117009fb661e4b4dd4ba9686295"
+  },
+  {
+   "path": "ELINK/ROOM/NETOPIA.REG",
+   "size_bytes": 91,
+   "modified": "1998-05-28T10:28:32",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "d1d2271782bdc85b7c274544af1fbc4455f3ba88ba72d1ebd7025c5d855157d9"
+  },
+  {
+   "path": "ELINK/ROOM/OCLIENT.EXE",
+   "size_bytes": 3610927,
+   "modified": "1998-07-15T13:45:38",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "1511803afd67816211d1662233971024eeeee9eced223f842dc4718cd70aef21"
+  },
+  {
+   "path": "ELINK/ROOM/README.TXT",
+   "size_bytes": 4818,
+   "modified": "1998-08-17T10:38:52",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "3f13777854b78f89073c5321efb9a92e3ad3ebd9a473b1399e5cea6925aabfab"
+  },
+  {
+   "path": "ELINK/RPLAYER5",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:04",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ELINK/RPLAYER5/RPLAYER5.CFG",
+   "size_bytes": 438,
+   "modified": "1998-07-30T19:32:06",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "5668c71a2a413126d1ddccf70265278d8681cab73d80bcb568b43c6eb3b5e1dd"
+  },
+  {
+   "path": "ELINK/RPLAYER5/RPLAYER5.EXE",
+   "size_bytes": 1434443,
+   "modified": "1998-01-05T17:27:44",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "6723ef6414b6b33d939bca5e0b78161760d933bca8fad00cc7f7a1e04825062b"
+  },
+  {
+   "path": "ELINK/RPLAYER5/RPSPEED.EXE",
+   "size_bytes": 11776,
+   "modified": "1998-07-30T19:54:46",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "4ab7190ad568ebc9faa32afc96a5ecba690e9de35ed04b032e4794dcfd199a5d"
+  },
+  {
+   "path": "ELINK/SETUP.EXE",
+   "size_bytes": 50176,
+   "modified": "1998-08-25T17:50:26",
+   "category": "installer",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "9428d5353130b9ef6b9cbf2d1067b20cc253e20c6a2d26e607c42db99158f951"
+  },
+  {
+   "path": "ELINK/SHOCKIE",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:04",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ELINK/SHOCKIE/DIRAPI.DLL",
+   "size_bytes": 793088,
+   "modified": "1997-11-04T17:57:48",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "ef5a6a27caaf8a240b9fd814458fc10dbfff409e38a5d0aaefc18ec17c286c95"
+  },
+  {
+   "path": "ELINK/SHOCKIE/IDLE32.EXE",
+   "size_bytes": 12288,
+   "modified": "1997-11-04T17:14:36",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "e90af513ea806dd56407afda7109428faa56713b21bfc542a7f7be86a734a3e1"
+  },
+  {
+   "path": "ELINK/SHOCKIE/IML32.DLL",
+   "size_bytes": 482816,
+   "modified": "1997-11-04T17:57:16",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "2826733f836f1a5be63ddb25259ff77af414e1394d561d0eb38a1be518ba29d1"
+  },
+  {
+   "path": "ELINK/SHOCKIE/M5DRVR32.EXE",
+   "size_bytes": 330,
+   "modified": "1997-08-26T22:38:06",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "4024d86f973bc6dfc3741dcf8d0630686813b8cb505d26a89018cb673a017d06"
+  },
+  {
+   "path": "ELINK/SHOCKIE/M5IF32.DLL",
+   "size_bytes": 330,
+   "modified": "1997-08-26T22:38:06",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "4024d86f973bc6dfc3741dcf8d0630686813b8cb505d26a89018cb673a017d06"
+  },
+  {
+   "path": "ELINK/SHOCKIE/SHOCKIE.CFG",
+   "size_bytes": 1361,
+   "modified": "1998-07-30T19:32:06",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "15fa86fca0564bf55a3e21c4d8b3abbe8af4732ab85e3d51540b76bb20fd2a24"
+  },
+  {
+   "path": "ELINK/SHOCKIE/SHOCKIE.REG",
+   "size_bytes": 11973,
+   "modified": "1998-07-30T19:32:06",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "7da2d6d5a1d12b221470d4bebb7ea57512cd3ca40d00877acaf02c17a94d57ef"
+  },
+  {
+   "path": "ELINK/SHOCKIE/SWADCMPR.X32",
+   "size_bytes": 93184,
+   "modified": "1997-11-04T17:14:36",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "1bbf3ce534fcc7b24dff7189fac9465a381c0a11317871621ad58d5c9cce9671"
+  },
+  {
+   "path": "ELINK/SHOCKIE/SWASTRM.X32",
+   "size_bytes": 73728,
+   "modified": "1997-11-04T17:14:38",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "95d1a85e670755107fedd5b987e6fc58f5e2e6fd6709e1149ccea9758c4af7be"
+  },
+  {
+   "path": "ELINK/SHOCKIE/SWDIR.DLL",
+   "size_bytes": 70144,
+   "modified": "1997-11-04T23:11:14",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "1404c801573934e656a20dc8faf5ace117cfb97667e29b860a57c1b10f034af9"
+  },
+  {
+   "path": "ELINK/SHOCKIE/SWDIR.INF",
+   "size_bytes": 6278,
+   "modified": "1997-11-05T01:30:34",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "bfe0d26e6f90bf9a5e97f14c1b9b2c9d139dd010d76a523d32c3dc299fcdc2c0"
+  },
+  {
+   "path": "ELINK/SHOCKIE/SWFLASH.INF",
+   "size_bytes": 2655,
+   "modified": "1997-10-15T20:06:58",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "58b96012f3e6940ca73b8f5c4502ae1a4c1f7a29bcd791977ae78aa13839cdf1"
+  },
+  {
+   "path": "ELINK/SHOCKIE/SWFLASH.OCX",
+   "size_bytes": 168960,
+   "modified": "1997-10-16T11:47:10",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "39bc49efacf473a8038861c42a753967647c944220b79a6ef9adc7e6944eb584"
+  },
+  {
+   "path": "ELINK/SUPWIZ",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:04",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ELINK/SUPWIZ/COMPS.TXT",
+   "size_bytes": 400,
+   "modified": "1998-10-21T19:06:48",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "02959e3400864ff6b4d64c4cdd107abbe7a1aa0dc55e28ba8f154f2cb21861fe"
+  },
+  {
+   "path": "ELINK/SUPWIZ/TASUPWIZ.CFG",
+   "size_bytes": 903,
+   "modified": "1998-10-21T19:07:06",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "06e33200782e0305b56748c527ba7692194ada20b3e9d63df1f8b9b9e7cbe559"
+  },
+  {
+   "path": "ELINK/SUPWIZ/TASUPWIZ.CNT",
+   "size_bytes": 761,
+   "modified": "1998-10-21T19:07:06",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "a9add519a54f45bd2532517fec6bb907f542e16b4cd74f1604fbed573848f7a8"
+  },
+  {
+   "path": "ELINK/SUPWIZ/TASUPWIZ.EXE",
+   "size_bytes": 369152,
+   "modified": "1998-10-21T19:31:42",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "45f08ae2bbbaf7c078edd8a4e8b6ee673b1bc63eb003b63d51bd778a466e3c1d"
+  },
+  {
+   "path": "ELINK/SUPWIZ/TASUPWIZ.HLP",
+   "size_bytes": 32284,
+   "modified": "1998-10-21T19:07:06",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "41237fd0a0a2970c880cc190e5801f4cee653ad680cfc904a3be5a75a2ce61d8"
+  },
+  {
+   "path": "ELINK/SUPWIZ/TASUPWIZ.REG",
+   "size_bytes": 171,
+   "modified": "1998-10-21T19:07:06",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "e87492c73d0cc35d1fe897141dea5afb2233735a9281bf821ebfbbcbea1764b4"
+  },
+  {
+   "path": "ELINK/TOOLBAR",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:04",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ELINK/TOOLBAR/TOOLBAR.CFG",
+   "size_bytes": 1941,
+   "modified": "1998-10-21T19:07:08",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "5be1827877729667e8ed418b77d923afaa795c54e7479094ef56185234d3d5df"
+  },
+  {
+   "path": "ELINK/TOOLBAR/TOOLBAR.CNT",
+   "size_bytes": 593,
+   "modified": "1998-10-21T19:07:08",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "722ad60e4bf76759c9c184cdc3294d952482c974222d3bf27372721914d93583"
+  },
+  {
+   "path": "ELINK/TOOLBAR/TOOLBAR.EXE",
+   "size_bytes": 320512,
+   "modified": "1998-10-21T19:15:06",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "66b1aee9957a3bc4b05d80d52476412a9eeba5d1c9b2982bee932315996e528c"
+  },
+  {
+   "path": "ELINK/TOOLBAR/TOOLBAR.HLP",
+   "size_bytes": 32887,
+   "modified": "1998-10-21T19:07:08",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "6f555034c0b4fa57d8f13f9266f49542cf543e7bdb5126abdf62881f2c794ff2"
+  },
+  {
+   "path": "ELINK/TOOLBAR/TOOLBAR.REG",
+   "size_bytes": 169,
+   "modified": "1998-10-21T19:07:08",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "06b8284b08460f9f4cf0a74092567776667563ac5acfd59fdab66e4c2e500136"
+  },
+  {
+   "path": "ELINK/TOOLBAR/TOOLBAR.TOD",
+   "size_bytes": 8694,
+   "modified": "1998-10-21T19:07:08",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "83d145f1478e111584b2b82a8a8e544c1e8df0d12b228798c48193a6133a43ef"
+  },
+  {
+   "path": "GANGDEMO",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:04",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "GANGDEMO/gangsters.exe",
+   "size_bytes": 53866042,
+   "modified": "1998-12-21T13:38:28",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "HALFLIFE",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:04",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "HALFLIFE/hluplink.exe",
+   "size_bytes": 50872079,
+   "modified": "1999-02-11T15:27:00",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ICON.ICO",
+   "size_bytes": 766,
+   "modified": "1997-02-27T20:14:44",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "39ca42f74065ad7168af1aaee1407badac9f43426ce08fc65f01d9f4e9b978a9"
+  },
+  {
+   "path": "IMP2DEMO",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:04",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "IMP2DEMO/_INST32I.EX_",
+   "size_bytes": 290733,
+   "modified": "1998-01-22T21:54:50",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "4d271c34af5f1ac617f576934cbdab0749df58b4257dc2f2ef576144c179610f"
+  },
+  {
+   "path": "IMP2DEMO/_ISDEL.EXE",
+   "size_bytes": 8704,
+   "modified": "1998-01-27T14:07:44",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "7d6be716899ac639cd2155a4db015a6296a8c1f1b701226ce55abbf6b1b1bfb1"
+  },
+  {
+   "path": "IMP2DEMO/_SETUP.DLL",
+   "size_bytes": 11264,
+   "modified": "1998-01-23T14:40:20",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "17760418bb9fe5b0dc014c7cbe3e8a9d13fc7ae0baca6baf65e83e3681e1729d"
+  },
+  {
+   "path": "IMP2DEMO/_sys1.cab",
+   "size_bytes": 203874,
+   "modified": "1998-12-22T08:15:56",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "6820512557f40d32cd04b59969094f94a1ff6a48e619e1ab2f503cab3283258d"
+  },
+  {
+   "path": "IMP2DEMO/_user1.cab",
+   "size_bytes": 48188,
+   "modified": "1998-12-22T08:15:58",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "IMP2DEMO/DATA.TAG",
+   "size_bytes": 93,
+   "modified": "1998-12-22T08:15:58",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "fa448facccc8d6749e08869892cb3e0b673c7b33773ad5e0b870c4c793e1e907"
+  },
+  {
+   "path": "IMP2DEMO/data1.cab",
+   "size_bytes": 31074260,
+   "modified": "1998-12-22T08:17:16",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "IMP2DEMO/lang.dat",
+   "size_bytes": 4525,
+   "modified": "1997-10-20T10:20:28",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "aca8915ef96667d8253d0bccb11093861f8ccc199fed7509698b075e4a889df6"
+  },
+  {
+   "path": "IMP2DEMO/layout.bin",
+   "size_bytes": 334,
+   "modified": "1998-12-22T08:17:18",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "b0ff5c0b3b5e3919954682fcab11cfd46bb2ebde2e154b0993bded1d685457dc"
+  },
+  {
+   "path": "IMP2DEMO/os.dat",
+   "size_bytes": 417,
+   "modified": "1997-05-06T14:15:20",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "2f148cb3d32ab70a315b5a853761c2702b6deef6ffaff6aa76d513b945ce7ef7"
+  },
+  {
+   "path": "IMP2DEMO/SETUP.EXE",
+   "size_bytes": 60416,
+   "modified": "1998-01-22T22:08:28",
+   "category": "installer",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "377596e717dc9b3d5714ddb5b71e598f4085103e1d05f8dd7e01115073d86798"
+  },
+  {
+   "path": "IMP2DEMO/SETUP.INI",
+   "size_bytes": 76,
+   "modified": "1998-12-22T08:15:58",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "c0224df42bd8cbbcaac3687c60f40b9e4154cc6366efaa2f4532340055798203"
+  },
+  {
+   "path": "IMP2DEMO/Setup.Ins",
+   "size_bytes": 57545,
+   "modified": "1998-12-22T08:15:40",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "IMP2DEMO/setup.lid",
+   "size_bytes": 49,
+   "modified": "1998-12-22T08:17:18",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "708d29c649525882937031b3d73cc851b7b1bc30772eb4e0e2a71523908f2eb5"
+  },
+  {
+   "path": "LICENSE.TXT",
+   "size_bytes": 7337,
+   "modified": "1997-07-01T12:22:10",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "37cf3f02320371b9504459aa7dcfe22b0492833784ad5d5794631bc35ed71f95"
+  },
+  {
+   "path": "MSPRING",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:04",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "MSPRING/Autorun",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:05",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "MSPRING/AUTORUN.INF",
+   "size_bytes": 1401,
+   "modified": "1998-10-27T14:16:10",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "a42a8555f3f79bfc4ceb5cee823d24517ea895b5da23dbd21c08b8b654854960"
+  },
+  {
+   "path": "MSPRING/Autorun/AUTORUN.WAV",
+   "size_bytes": 19836,
+   "modified": "1998-10-27T14:16:10",
+   "category": "audio",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "e6abef8ae8bdad2532cfc4102ff72aa809a266aad70db84267a479d4fcd56a86"
+  },
+  {
+   "path": "MSPRING/Autorun/CDAUTO.EXE",
+   "size_bytes": 542720,
+   "modified": "1998-10-27T14:16:10",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "f460d1d53367169fd584579d959db3f0af919d67a96ed5133361b03fe82c910e"
+  },
+  {
+   "path": "MSPRING/CDROM.ID",
+   "size_bytes": 107,
+   "modified": "1998-10-27T14:16:10",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "1496da046cc20226897f8e0fee53a3b7c5c34312f233819c4d02812c1d16850f"
+  },
+  {
+   "path": "MSPRING/IE4",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:05",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "MSPRING/IE4/DEMOBIN",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:05",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "MSPRING/IE4/DEMOBIN/CLOSEIE.EXE",
+   "size_bytes": 24448,
+   "modified": "1998-10-27T14:16:14",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "8c8b411162000fa27190b6ff1fcfa0c1c7f8c9e7bd8c25397e84e9c981d1373f"
+  },
+  {
+   "path": "MSPRING/IE4/DEMOBIN/CLOSEIE.ISK",
+   "size_bytes": 55,
+   "modified": "1998-10-27T14:16:14",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "96436927b4f9bb48f55eef22d41f0e15e4c85ff660950b3f70c08602cabe1ff4"
+  },
+  {
+   "path": "MSPRING/IE4/DEMOBIN/ICW.ISK",
+   "size_bytes": 58,
+   "modified": "1998-10-27T14:16:14",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "8537e764e97d79f4dbe61284f4831ba2d4e07facfd1d5251ec571cb15fb35660"
+  },
+  {
+   "path": "MSPRING/IE4/DEMOBIN/ISP.ISK",
+   "size_bytes": 58,
+   "modified": "1998-10-27T14:16:14",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "6f292873ede6d1b0f74bec47f56d1572720cdd7475be9a9dc438beccd7c2332a"
+  },
+  {
+   "path": "MSPRING/IE4/DEMOBIN/RUNISP32.EXE",
+   "size_bytes": 27632,
+   "modified": "1998-10-27T14:16:14",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "1bebb12c72292e569ca67bfee42b8ede7b9dabfec37a6cd6c484c345b184b3d2"
+  },
+  {
+   "path": "MSPRING/IE4/DEMOBIN/START.HTM",
+   "size_bytes": 2378,
+   "modified": "1998-10-27T14:16:14",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "2a1c6162c5fa9cfdba868810c0d7c8edf8fd056cc54d397ecd36b6751e177d49"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES",
+   "size_bytes": 6144,
+   "modified": "1999-03-03T13:12:05",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/AMOV4IE.CAB",
+   "size_bytes": 518839,
+   "modified": "1998-10-27T14:16:14",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "c257cd426474e8b9219e214c9ae6748ca958e32766b32f0cac95b14a41f7d7eb"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/AXA.CAB",
+   "size_bytes": 814647,
+   "modified": "1998-10-27T14:16:16",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "e7d6635d88c5ba58390d0b5e9153e9a4215ab93474e1e0ea2d375f6a039ebee3"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/BRANDING.CAB",
+   "size_bytes": 1801042,
+   "modified": "1998-10-27T14:16:16",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "b8bf1e3ae74b5b81bfb1c69051ed377a6cc3116a18f9316a6889dcf7a22b95a7"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/CHLEN_US.CAB",
+   "size_bytes": 155473,
+   "modified": "1998-10-27T14:16:16",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "0fb451448d11e98509fa0a1376d5ac89d9815f2984b96c4f9b34953f02429aab"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/DXDDEX.CAB",
+   "size_bytes": 31254,
+   "modified": "1998-10-27T14:16:18",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "ca5fecd0a71dcdc68cf56e7976f93ef0dcf9d5a772ff6b5b7158cb49323d005b"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/DXMINI.CAB",
+   "size_bytes": 339279,
+   "modified": "1998-10-27T14:16:18",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "ee065e260f56234f06f313942820af75121973c32c6e7245ec12606030959cfb"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/FILELIST.DAT",
+   "size_bytes": 22,
+   "modified": "1998-10-27T14:16:18",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "e1c85577fee77b7535af5918de16479d5b38f08d7aadbf1b3613d275c7797920"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/FONTCORE.CAB",
+   "size_bytes": 627056,
+   "modified": "1998-10-27T14:16:18",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "a6c9d6ce304e1e515ac2233809c9ce882744a3956b4746c75e9333f9caf4507a"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/FONTSUP.CAB",
+   "size_bytes": 476972,
+   "modified": "1998-10-27T14:16:18",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "4ea25fb2e96c2357f84e8fcfe58969c9b3d834c1a00caf501802b550bb1c8e25"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/ICFG95.DLL",
+   "size_bytes": 19552,
+   "modified": "1998-10-27T14:16:18",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "f493558ccd68b612fcb9797ecbb47412c84ebfd06d59a030d212d531c5163aee"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/ICFGNT.DLL",
+   "size_bytes": 22816,
+   "modified": "1998-10-27T14:16:18",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "e078218ad8b398bc3538fe3079c3d95e6ea64f64c7f88fb312319fd23de2ec12"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/ICW95.CAB",
+   "size_bytes": 315605,
+   "modified": "1998-10-27T14:16:18",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "d84ea31793d5c78f3b50224406dc24ef71f1b0a6cdbdb94d68a5d9d95af58266"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/ICWDIAL.DLL",
+   "size_bytes": 63136,
+   "modified": "1998-10-27T14:16:18",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "a21edaf158244ec7e5351b342909848bbd68d42a7948615c4bccc16e5bdf70cc"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/ICWFIX.BAT",
+   "size_bytes": 542,
+   "modified": "1998-10-27T14:16:18",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "cc7a527cdf33766c4cbf4a19f490a0a5a1ab0104d9aa2e80a7a409964d150100"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/ICWNT.CAB",
+   "size_bytes": 200939,
+   "modified": "1998-10-27T14:16:18",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "468dc014e66c608b996be42b384b26fa268b8a008afe83d842d84b4f4168e910"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/ICWPHBK.DLL",
+   "size_bytes": 54336,
+   "modified": "1998-10-27T14:16:18",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "3a13249e1c5123126647f4d05ad03784102f228ba89cea1fe7f8311e7f8f7d3e"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/IE40CIF.CAB",
+   "size_bytes": 13986,
+   "modified": "1998-10-27T14:16:18",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "a1492c10da65dda6c74311598d5a26b7325cf421bb28e906328e6a71b0d7aa8b"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/IE4_S1.CAB",
+   "size_bytes": 1417702,
+   "modified": "1998-10-27T14:16:26",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "ffd66f06ba54091ebf81d4185fe1a64a0340a641604bae47bb229447f6fa3a9d"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/IE4_S2.CAB",
+   "size_bytes": 1456622,
+   "modified": "1998-10-27T14:16:28",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "ea45f958e02acb7725acb828786103ffd07a94ee7d96f1b0f80c5aa07254fe68"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/IE4_S3.CAB",
+   "size_bytes": 1456622,
+   "modified": "1998-10-27T14:16:28",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "c49f1c6b76e6439295c5024057ff7e6fe2f5a5070f5cabb1f4b83a62e6c89443"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/IE4_S4.CAB",
+   "size_bytes": 1456622,
+   "modified": "1998-10-27T14:16:30",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "6f86698ef7cf1bf596e2362d5c5b2db828a77a6740de247ee7926bbb602f7d6e"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/IE4_S5.CAB",
+   "size_bytes": 1456622,
+   "modified": "1998-10-27T14:16:30",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "40fd53225235f02b4c8c187fbedb3a44a880b0ef48f433c682904c9ca31b63bb"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/IE4_S6.CAB",
+   "size_bytes": 137160,
+   "modified": "1998-10-27T14:16:30",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "a8a356ad1c3871aa58ff590b2118adffd6566e37db119b51458420dc232b61ed"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/IE4DATA.CAB",
+   "size_bytes": 436311,
+   "modified": "1998-10-27T14:16:18",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "7083c74201d4018ecf976adfbd6d8eca46a6ee31ae3fa391bcc035ecde8880b0"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/IE4MFC40.CAB",
+   "size_bytes": 527236,
+   "modified": "1998-10-27T14:16:20",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "8159ff4270718e786043ef4e36a3c53e2f5db21fc62a9d1259f823e39651985b"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/IE4NT_S1.CAB",
+   "size_bytes": 1411552,
+   "modified": "1998-10-27T14:16:20",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "924adeed6342345ac7938af78dbb8dece9fab81ef76f83af3fc1657601814d8a"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/IE4NT_S2.CAB",
+   "size_bytes": 1456624,
+   "modified": "1998-10-27T14:16:20",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "81ce7f35eb3aa7f6e49911558634d055230789b181f5cc2c2cb4ceb08ae4bbd1"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/IE4NT_S3.CAB",
+   "size_bytes": 1456624,
+   "modified": "1998-10-27T14:16:20",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "90417ad6b0dd20cc063c6e3ac5627ef33d6c1675ebe319b9cd5a7e29c29c5279"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/IE4NT_S4.CAB",
+   "size_bytes": 1456624,
+   "modified": "1998-10-27T14:16:22",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "7e472840afe66eb01fb03670138d0b20d3087a1dadca8a94a0daa0e3ac3310b3"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/IE4NT_S5.CAB",
+   "size_bytes": 472571,
+   "modified": "1998-10-27T14:16:24",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "0222a8120b3dbe6d008190e80d86d03886ffebeb20fab55a11e22df9b6b7985a"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/IE4SETUP.EXE",
+   "size_bytes": 444640,
+   "modified": "1998-10-27T14:16:24",
+   "category": "installer",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "286cbd91e6cb8732fcb6694db58113ec8e90431d7c649fae3504c42e4decf8f7"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/IE4SETUP.INI",
+   "size_bytes": 240,
+   "modified": "1998-10-27T14:16:26",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "58c6d946e479d513648d3d3c3cfabb5f0db9a71428542371a004470ba24d0534"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/IE4SHL95.CAB",
+   "size_bytes": 821255,
+   "modified": "1998-10-27T14:16:26",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "5052dfe72fdfbf3244e57c184d23d0f2560f8abe804a68c82f3fef2318797da1"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/IE4SHLNT.CAB",
+   "size_bytes": 965726,
+   "modified": "1998-10-27T14:16:26",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "3963d78652a908c49001e4c6cb0cd751c8f483e9a5412e95d0c13c5aad52cf45"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/IEAKDIAL.EXE",
+   "size_bytes": 32256,
+   "modified": "1998-10-27T14:16:32",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "7ea662194a6f9beb6563c95c9e273f8b47436dfca3e6cdc17d0e4f6d01e9a05d"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/IECD.INI",
+   "size_bytes": 117,
+   "modified": "1998-10-27T14:16:32",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "1089e0ed9778b95238530357270da4706642d03f062ccbb09520d83272c08352"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/IEJAVA.CAB",
+   "size_bytes": 24217,
+   "modified": "1998-10-27T14:16:32",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "99f867366fa657b2fe7fc3574627241b32b4aa2c9021586ec854d9b9a0affb6b"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/INET16.DLL",
+   "size_bytes": 5856,
+   "modified": "1998-10-27T14:16:32",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "81a63660032df80a4c08bfff3295ec3dee46eecc9392da2fc130b695800c4fe9"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/INETCFG.DLL",
+   "size_bytes": 137328,
+   "modified": "1998-10-27T14:16:32",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "fba4788df58916e4bb6d28d364ed062aaf5ef97c747e888b91ddf7b371d82ff8"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/INSTALL.INS",
+   "size_bytes": 15575,
+   "modified": "1998-10-27T14:16:32",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "888d9fc9d04c44dfa883c4a66e3566ac03c3e37b5b9161ac44669a794b35a879"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/ISIGN32.DLL",
+   "size_bytes": 73488,
+   "modified": "1998-10-27T14:16:32",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "8159f8857b9129808df152a576670b8ece5657cf24011d50ea9d4c1da11f2018"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/ISK3RO.EXE",
+   "size_bytes": 27600,
+   "modified": "1998-10-27T14:16:32",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "9122eb6df92eff856ffdd740a5b22d0889686b2f77d9cc2aa06e1cf308a0676a"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/ISK3RO2.EXE",
+   "size_bytes": 13824,
+   "modified": "1998-10-27T14:16:32",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "baf919b8d4e5f46929fcb032701a6fa05777f50b6db688b38cf6cc5de422e563"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/ISKRUN.EXE",
+   "size_bytes": 26560,
+   "modified": "1998-10-27T14:16:32",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "2f4290941e472b0846573bc3554406dffbe7f78a0a0caf8671b64135fedf8143"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/JAVI386.CAB",
+   "size_bytes": 3033544,
+   "modified": "1998-10-27T14:16:32",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "c737c57e6ae3630b649cc8f40df1def590dbbfc6fc86b97ca88c1facc09fb852"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/MAILNEWS.CAB",
+   "size_bytes": 1610360,
+   "modified": "1998-10-27T14:16:34",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "b7cad08d9dd88349a4d796bb38db3160c04832968ee2cdc1533c23514084857c"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/MOREINFO.TXT",
+   "size_bytes": 221,
+   "modified": "1998-10-27T14:16:34",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "6880e6a378dd8d3a27ffc54ac6cf6b0c1f7c596562592849ca5ca3248aaf8e5e"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/MSMUS_1.CAB",
+   "size_bytes": 176722,
+   "modified": "1998-10-27T14:16:34",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "7b11ea2b75239886cc1cd0841bbc4fe82d5f07323c82bee50376798b1bb58d71"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/MSVCRT40.DLL",
+   "size_bytes": 326656,
+   "modified": "1998-10-27T14:16:36",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "ab55a2de2b6faf3daacd3e69473d385ceaead8033f7c79beb6bbf802f230f030"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/R32MSIE4.EXE",
+   "size_bytes": 1226680,
+   "modified": "1998-10-27T14:16:36",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "5be5a9dde002190de3dc492a8746ae1b097f6548fda480c5fb1b3d7065b3d66e"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/README.EXE",
+   "size_bytes": 26560,
+   "modified": "1998-10-27T14:16:36",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "d7b0b53f9aba59c533d7cafc3bb170c42facb18d640b9a4cc457d26a5f370fd7"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/RNAPH.DLL",
+   "size_bytes": 9728,
+   "modified": "1998-10-27T14:16:36",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "a72e6d59937affc14ceaf55bd5663968c4e78c1399d45c55283552e23a8a86be"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/SETUPNT.CAB",
+   "size_bytes": 463930,
+   "modified": "1998-10-27T14:16:36",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "81504e6d6096465a4e7401872a954a5f8b4f9b323a2fdebf378a2589c32fc5f1"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/SETUPW95.CAB",
+   "size_bytes": 526090,
+   "modified": "1998-10-27T14:16:38",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "c73c1e6ae8a08f71f263a51438de0043116fbdb8fd132c885ad579362f9fdaef"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/SIGNUP.ISP",
+   "size_bytes": 583,
+   "modified": "1998-10-27T14:16:38",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "4ac0ff52ca724e556e454182ecef18baeeabaa628606717b1781c4c32c75064f"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/SWDIR.CAB",
+   "size_bytes": 791543,
+   "modified": "1998-10-27T14:16:38",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "34e3d5b60679b64c8e35333605b4d0cc775c60e60397347fb793bad4bdcbef35"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/SWFLASH.CAB",
+   "size_bytes": 101911,
+   "modified": "1998-10-27T14:16:38",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "7e70437788e99ac8f443c930df307d2e51213d1eb04e5409e8530983702c8fe6"
+  },
+  {
+   "path": "MSPRING/IE4/PACKAGES/VDOLIVE.CAB",
+   "size_bytes": 141175,
+   "modified": "1998-10-27T14:16:38",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "877a40205a365d6576d32a6e2b956d078287c46b8e83bf22588eefb52b16588f"
+  },
+  {
+   "path": "MSPRING/INSTALL.EXE",
+   "size_bytes": 37376,
+   "modified": "1998-10-27T14:16:10",
+   "category": "installer",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "a4a369d1bdbbc49e8af71940d813c7bd8e3eb46a3103cec820c0d2e3b5bc335c"
+  },
+  {
+   "path": "MSPRING/MEDIA.ID",
+   "size_bytes": 110,
+   "modified": "1998-10-27T14:16:10",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "37fa147e4abf17b57ceb3dea3f5dfe045fb898af230ad226733b82ca295ae2c5"
+  },
+  {
+   "path": "MSPRING/OEM.ID",
+   "size_bytes": 48,
+   "modified": "1998-10-27T14:16:38",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "d92da812a1fc57b5114ebb851bcf1ff3b40b4cffef88443e413b23321e4ccbc3"
+  },
+  {
+   "path": "MSPRING/PLATFORM.ID",
+   "size_bytes": 144,
+   "modified": "1998-10-27T14:16:10",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "f081242b14cb9c6021658f8f82b6e7fbb49673147496e6cffdc08279d4d87a57"
+  },
+  {
+   "path": "MSPRING/Setup",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:04",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "MSPRING/SETUP.EXE",
+   "size_bytes": 37376,
+   "modified": "1998-10-27T14:16:10",
+   "category": "installer",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "a4a369d1bdbbc49e8af71940d813c7bd8e3eb46a3103cec820c0d2e3b5bc335c"
+  },
+  {
+   "path": "MSPRING/Setup/307.0",
+   "size_bytes": 161,
+   "modified": "1998-10-27T14:16:10",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "cc83efab3da665d3ae5b59047935907d12ffd76ca8c486dab3697c976f955bf6"
+  },
+  {
+   "path": "MSPRING/Setup/FILES",
+   "size_bytes": 6144,
+   "modified": "1999-03-03T13:12:05",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "MSPRING/Setup/FILES/_SETUP.EXE",
+   "size_bytes": 54272,
+   "modified": "1998-10-27T14:16:12",
+   "category": "installer",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "68bb7ce92dcc3720bb5bacffecb786c4f80a0f974e84ac83ff316e6cd9e4a731"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/_SETUP.ILB",
+   "size_bytes": 597504,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "48ea97816149d75d353c188f70ce2a1b1399a58e207b646f2790f3a45c2a0fc9"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/_SETUP.INI",
+   "size_bytes": 1957,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "1fb1817d25855e6879fad3ab9c7828f667eaa3651ef70a7990a032ba68ca7bc1"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/AK.LOC",
+   "size_bytes": 527,
+   "modified": "1998-10-27T14:16:10",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "96541298570ced820e1c8415c7ad406ac028039c06812ef1b71155ba4a515060"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/AL.LOC",
+   "size_bytes": 951,
+   "modified": "1998-10-27T14:16:10",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "6cd32e27bdb3c3d23f0bc50a8d4075a9b5a42c1d253a92a881e9c285de3a47a9"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/AR.LOC",
+   "size_bytes": 1357,
+   "modified": "1998-10-27T14:16:10",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "289146e8e44c3e9586fce95cbde362d4387d490626aed097032797ed6d51ff40"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/AZ.LOC",
+   "size_bytes": 805,
+   "modified": "1998-10-27T14:16:10",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "6168c5fc04f8814e86936be5a4e28a4d56b4f58e6437592f22269a86af215122"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/CA.LOC",
+   "size_bytes": 2267,
+   "modified": "1998-10-27T14:16:10",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "b0d21ad2117030830fd66883d52d44464a6156d93427a813af0a391b8fce76a0"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/CANCEL.INS",
+   "size_bytes": 419,
+   "modified": "1998-10-27T14:16:10",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "e2e28ca7584afcb6577efde5b920e5f62b3027536bcc68984c1c401c11c36e5f"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/CO.LOC",
+   "size_bytes": 917,
+   "modified": "1998-10-27T14:16:10",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "b3d66d237f2023ec5f3d7a71e189741c0c1ff22d7e569dd98729952150faa32f"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/CT.LOC",
+   "size_bytes": 437,
+   "modified": "1998-10-27T14:16:10",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "1366d13e6354c6120d01e1cd343b477b6a0560fcb1d99f6421dadfa82098e827"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/DC.LOC",
+   "size_bytes": 71,
+   "modified": "1998-10-27T14:16:10",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "979f4bde558478ac8d75e80f5b5f3e600d77be85e6b494791d413bb635dd6da5"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/DE.LOC",
+   "size_bytes": 157,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "8afb88f2df23f15c5992cf520fd36fd17174baa5bb934afbaf2789c92e3bb6bc"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/FL.LOC",
+   "size_bytes": 2083,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "a474f8db4c8ca759901a4d33e9f66f246831730ca98cfed5380986bd71f29e7d"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/GA.LOC",
+   "size_bytes": 1045,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "cbda082ef9559961a3e9a0acede831d77e41bdca1ff62bda1e97a2a335359029"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/HI.LOC",
+   "size_bytes": 103,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "b927cf77c45fe147dd663436daa211c9a7d4df7dcc245f91f2bcb0961e5b4398"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/IA.LOC",
+   "size_bytes": 1915,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "cbb93ff8325f1a05e85dabd37455c4cf58fc6ef4ebbd4fec4974578885a655cf"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/ID.LOC",
+   "size_bytes": 611,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "a7369a84aae33283c9d024e78c94323bb8ac900a5e43fd4d2b85d952fa97fc8d"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/IL.LOC",
+   "size_bytes": 1509,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "30f186b03794049aefc6014a81608f7a002ddbca69c79d5778be376dc3401f32"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/IN.LOC",
+   "size_bytes": 1067,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "99f67f56188ec4a6b2db181fc3e47de6bcb755973dc8df079b78a4085aba94b7"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/KS.LOC",
+   "size_bytes": 1225,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "2b914fc9827becb68caf0c2badefcc41ad9b40cc63280744e41b0215aa2b1edd"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/KY.LOC",
+   "size_bytes": 661,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "19ba1e8a320e91f65196ac1f18bb1abdcf5d3b25efca16870258d46cd4cc8249"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/LA.LOC",
+   "size_bytes": 827,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "61264f0d2f984a8241b557f68267533ea77845f4a2e3904a60d0e79be289ea9d"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/MA.LOC",
+   "size_bytes": 907,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "00edb677a718a43c4a68147d48795b6957d039f61a51a56e8c5a3fe4198961a7"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/MASTER.LOC",
+   "size_bytes": 1090,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "50116fa73dc5ecbddb04cecacc54c396fe34b57b320aeada6218105a6f1fc39e"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/MD.LOC",
+   "size_bytes": 625,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "0a89474d75d6e43126b99ae5d60fc222308c98ef32b55df649630336c31d8dc2"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/ME.LOC",
+   "size_bytes": 989,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "95f11dfb9bbf97adb0b1d9e3571649468b73e06242e08ed057f6143f7fee165d"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/MI.LOC",
+   "size_bytes": 1989,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "c04ab6cec48e24b7157e856c83f7d5749cc4161f36016349833afe46e77b83bb"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/MN.LOC",
+   "size_bytes": 2969,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "3c2f98bb122f247e32a038087469c6e9b975bc4e505ede19edb173a1d77f1735"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/MNDS.INS",
+   "size_bytes": 527,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "66cd2f36564c236d63709207d5f368633faf21a4d1a1023b5bb5d42461d6318d"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/MO.LOC",
+   "size_bytes": 1541,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "e935fcd323d8b3f57943fbc902ca798fcb47b113c5a0ac6a5f1b492fe15306cb"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/MS.LOC",
+   "size_bytes": 861,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "90dd4818b285df5a7022955a07e03fcaa458ec1598463f9337d60f3d1b344db9"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/MSHEAD.GIF",
+   "size_bytes": 1269,
+   "modified": "1998-10-27T14:16:12",
+   "category": "image",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "7f25ab254e969f9182e14523f5917bcc3a42ab3291d5f264ad18d0aac1403b99"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/MSPGDONE.HTM",
+   "size_bytes": 2094,
+   "modified": "1998-10-27T14:16:12",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "309087dc28dba26262638d55189490dfb60438b595eb63a6bcaa3b9811f34869"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/MSPGSIGN.HTM",
+   "size_bytes": 1916,
+   "modified": "1998-10-27T14:16:12",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "7aedba0acbb7cf9f54d2bdf352ed3ee1f861e0f40d51f0c6b28d4eeb88ac76b6"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/MSSHEXEC.BIN",
+   "size_bytes": 44032,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "178fde17a10e026d2497c01a7832b9a40c6687bca96ec28b62e69555d1dd99e3"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/MSUNSICO.BIN",
+   "size_bytes": 60416,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "9d58e44900b8861015716c4209cffce1742fe0ef859bd103aaae363383c51d5b"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/MT.LOC",
+   "size_bytes": 905,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "68d610b88ea7266d7ebc633d53a3034f871c629194d038e7f80f4b0ea6a11577"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/NC.LOC",
+   "size_bytes": 1349,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "387a572c8d531965f0c02e34c0adff8d30474d4adc0b47456010679c55867d47"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/ND.LOC",
+   "size_bytes": 847,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "6be345ea04be742a773294b2fdf6c0fb0b70140e85ea0ece14eabeaad201aa2b"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/NE.LOC",
+   "size_bytes": 1231,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "9712edbdb3732f986e4f84b4ad3a3717f109236e3178681d9d753b4c55431e7e"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/NH.LOC",
+   "size_bytes": 449,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "4f943df1bb4d053e10a38158f6ca47afa90c17720284e57984e6ef47aac72d6e"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/NJ.LOC",
+   "size_bytes": 707,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "bcd0bce185335c7f4a893834b2b083e8732c53841baa8712205e99959a142ec9"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/NM.LOC",
+   "size_bytes": 915,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "005f92fe88b540945784f2c4a5f711ccf0d342b92b3ddc66e9231f47900df102"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/NV.LOC",
+   "size_bytes": 357,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "453dec6150cf6e11ec3d5ff0438d16238427a9c3b9132dce3c0d10e1b2e4d7d3"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/NY.LOC",
+   "size_bytes": 1507,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "c1684be8b4fcd0353b42692db0c49450496fc8ae7c934722fee3da990ec5dc83"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/OH.LOC",
+   "size_bytes": 839,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "b02123414e27f1f01c7a1ab82c832f3deec0c3997ef0a162c4eec46cf47602b8"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/OK.LOC",
+   "size_bytes": 1167,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "3f5c0df1602eed68fe852ec2cbaeff2c5da0f7c7dbc4244c6beb2ca7284f9a91"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/OR.LOC",
+   "size_bytes": 845,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "ff8ab0b346919fb2ccf4e43225063b41b390bf1e1908e6aa3919e73357ee7671"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/PA.LOC",
+   "size_bytes": 1495,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "289df1dadbada9b4d4f9c7a3af4d4161a49edf5bcfca02126223487a7633e54c"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/RI.LOC",
+   "size_bytes": 269,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "4200d3857d5f3f6a6826f5dc94ba05cb4420599b1b1db365f38853624292c7ab"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/SC.LOC",
+   "size_bytes": 705,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "3250265e87f519df6c9ebda67e7ad56544b7fa7baab0642f5cf3f4808b870d15"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/SD.LOC",
+   "size_bytes": 1017,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "20d73abaa219044203fe0b5ccc349357cb50f67a7287f216072bb1ea4b5304f3"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/SERVICE.TXT",
+   "size_bytes": 5434,
+   "modified": "1998-10-27T14:16:12",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "a6f5009f5c99ce9cc8cea42fffc7487d2cfe82cc3a5cf614abbb2c26ad0838e6"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/SIGNUP.HTM",
+   "size_bytes": 67,
+   "modified": "1998-10-27T14:16:12",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "b5c48b0d2ebc3995f5e0d177a606358910f0b454fd0d747559e3507add47d716"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/SIGNUP.ISP",
+   "size_bytes": 583,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "4ac0ff52ca724e556e454182ecef18baeeabaa628606717b1781c4c32c75064f"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/TN.LOC",
+   "size_bytes": 845,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "340213096d7f97b79f0ead59cca9eaf560e37f7b24b045274b3b2d0faaa1d196"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/TX.LOC",
+   "size_bytes": 3681,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "57e700d36ade26f5cb7dc298113f97acdb0f6f43030955c13ca2cd0bbd54df72"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/UT.LOC",
+   "size_bytes": 633,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "95120a4f648922c0d1464faa1859d6143ad60a68a40b7a7d7b5ca2e227bd6757"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/VA.LOC",
+   "size_bytes": 1825,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "ac7734c14085922b7ec7b7c8333766481a5a3d0dfa4eb86d72131ae855e67a40"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/VT.LOC",
+   "size_bytes": 363,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "b478598e4b0741cd43d60bdb1b872d9cc6cf654c033264fb04f51d3a29d8bb5a"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/WA.LOC",
+   "size_bytes": 1351,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "c607d462f97433f63c8b7bedea41a3da507c80f2d90f7c1761082cbcf1afeb27"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/WI.LOC",
+   "size_bytes": 1499,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "f38e911c911ca746e1541b3d13e578c40027e0efc9d49ce3e6667157eeb16306"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/WV.LOC",
+   "size_bytes": 619,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "2467b9d1b6d04017873606b761b4aa66aae3d785680d5ea6879f848d8265ee02"
+  },
+  {
+   "path": "MSPRING/Setup/FILES/WY.LOC",
+   "size_bytes": 705,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "19ad99e3912a8e6415bd63cdd69a209c334b732301419dc231e936e33a963417"
+  },
+  {
+   "path": "MSPRING/Setup/INSTALL.ID",
+   "size_bytes": 275,
+   "modified": "1998-10-27T14:16:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "d4488ab1f223470378d7d760b004add356bf17824e09375b9e64c66955def48b"
+  },
+  {
+   "path": "MSPRING/Setup/MID",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:05",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "MSPRING/Setup/MID/MSAP3.EXE",
+   "size_bytes": 3445158,
+   "modified": "1998-10-27T14:16:12",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "76befec0f521d7e8f4962c4b885f91d30322ac75b7777a9eeaaffc2c6e859045"
+  },
+  {
+   "path": "MSPRING/Setup/SETUP.EXE",
+   "size_bytes": 59392,
+   "modified": "1998-10-27T14:16:14",
+   "category": "installer",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "b4ebeb0cdcef7ca1b949f55d5140cc155d9155647d8113b1f1b520cdbaa7805f"
+  },
+  {
+   "path": "MYTHDEMO",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:05",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "MYTHDEMO/_INST32I.EX_",
+   "size_bytes": 297989,
+   "modified": "1998-09-28T22:45:08",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "808c49409aa93932909b640ae85223e17ad617a57e734fc956c6c5bf79b7890f"
+  },
+  {
+   "path": "MYTHDEMO/_ISDel.exe",
+   "size_bytes": 27648,
+   "modified": "1998-09-28T22:36:10",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "6809453e3937309e8ab4d4089dfaf1ae7c7d2ef195dd0b7646303fb6abeb87da"
+  },
+  {
+   "path": "MYTHDEMO/_Setup.dll",
+   "size_bytes": 34816,
+   "modified": "1998-09-25T21:04:56",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "1ad637e80a25f6f885604589056814d16ccad55699be14920e2b99f2d74c1019"
+  },
+  {
+   "path": "MYTHDEMO/_sys1.cab",
+   "size_bytes": 181565,
+   "modified": "1998-12-26T18:38:30",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "781a0b2b3bc1890eb95f0c24d36041c1515d5ca204fafb06a638f39eb6247a6e"
+  },
+  {
+   "path": "MYTHDEMO/_sys1.hdr",
+   "size_bytes": 3905,
+   "modified": "1998-12-26T18:38:30",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "878ad123cc8ee6dd4e2af5d91b7bcbdd9affa83c725402f18e37e14561195b99"
+  },
+  {
+   "path": "MYTHDEMO/_user1.cab",
+   "size_bytes": 210715,
+   "modified": "1998-12-26T18:38:32",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "MYTHDEMO/_user1.hdr",
+   "size_bytes": 4900,
+   "modified": "1998-12-26T18:38:32",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "c327da1940fb4848170b432c3402691edda806360a393beb8bbc85ea3e95d29a"
+  },
+  {
+   "path": "MYTHDEMO/DATA.TAG",
+   "size_bytes": 120,
+   "modified": "1998-12-26T18:38:32",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "c02079cfb17e4cbd4cd49dd8c739af2c87be31994c2f910236813e2397f749eb"
+  },
+  {
+   "path": "MYTHDEMO/data1.cab",
+   "size_bytes": 86106713,
+   "modified": "1998-12-26T18:40:16",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "MYTHDEMO/data1.hdr",
+   "size_bytes": 5332,
+   "modified": "1998-12-26T18:40:16",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "MYTHDEMO/lang.dat",
+   "size_bytes": 4679,
+   "modified": "1998-09-14T18:42:08",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "04f46e56c0d16ed246779698631dd28e81ea0a9d30f8bd9025a7b9996a9e562d"
+  },
+  {
+   "path": "MYTHDEMO/layout.bin",
+   "size_bytes": 590,
+   "modified": "1998-12-26T18:40:20",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "2fd251a3d1c8a9f32e059921a70818439989823cf4ad85e9c2b8b67eb2512698"
+  },
+  {
+   "path": "MYTHDEMO/os.dat",
+   "size_bytes": 450,
+   "modified": "1998-07-23T22:11:06",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "be2292517342de82d50cefbacb185e36558fcdfbf686692e7df08a80331f9bee"
+  },
+  {
+   "path": "MYTHDEMO/Setup.exe",
+   "size_bytes": 71680,
+   "modified": "1998-09-28T22:34:32",
+   "category": "installer",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "a6d2f8b9173fd43f03aabff0b8cc3fadbd0b15224bcbe5f562a32158a297b502"
+  },
+  {
+   "path": "MYTHDEMO/SETUP.INI",
+   "size_bytes": 103,
+   "modified": "1998-12-26T18:38:32",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "07421f555c203e1a2fdb581701bcddf7d8eb6b2f9b5fd55631aa890e8b7c64c6"
+  },
+  {
+   "path": "MYTHDEMO/setup.ins",
+   "size_bytes": 58121,
+   "modified": "1998-12-26T18:20:14",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "MYTHDEMO/setup.lid",
+   "size_bytes": 49,
+   "modified": "1998-12-26T18:38:32",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "708d29c649525882937031b3d73cc851b7b1bc30772eb4e0e2a71523908f2eb5"
+  },
+  {
+   "path": "PATCHES",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:05",
+   "category": "patch",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "PATCHES/bg114315.zip",
+   "size_bytes": 4215874,
+   "modified": "1999-02-18T11:47:12",
+   "category": "patch",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "PATCHES/f2v102d.zip",
+   "size_bytes": 2902275,
+   "modified": "1999-02-18T11:46:48",
+   "category": "patch",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "PATCHES/f4104us.zip",
+   "size_bytes": 5498021,
+   "modified": "1999-02-18T11:48:40",
+   "category": "patch",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "PATCHES/mdnp207.zip",
+   "size_bytes": 4296412,
+   "modified": "1999-02-18T11:48:30",
+   "category": "patch",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "PATCHES/qfg5up11.zip",
+   "size_bytes": 628597,
+   "modified": "1999-02-18T11:46:50",
+   "category": "patch",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "PATCHES/thief133.zip",
+   "size_bytes": 10218209,
+   "modified": "1999-02-18T11:58:18",
+   "category": "patch",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "PATCHES/trib1012.zip",
+   "size_bytes": 538613,
+   "modified": "1999-02-18T11:51:48",
+   "category": "patch",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "PCG-READ.TXT",
+   "size_bytes": 3627,
+   "modified": "1999-03-02T12:25:40",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "d5dd3336e37d64d424ed6967343c5721920faf09dc04ed1a707371a017fdc539"
+  },
+  {
+   "path": "PCGAMER.EXE",
+   "size_bytes": 4862389,
+   "modified": "1999-03-02T10:10:22",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "QFG5DEMO",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:05",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "QFG5DEMO/_INST32I.EX_",
+   "size_bytes": 297989,
+   "modified": "1998-10-02T19:15:08",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "808c49409aa93932909b640ae85223e17ad617a57e734fc956c6c5bf79b7890f"
+  },
+  {
+   "path": "QFG5DEMO/_ISDEL.EXE",
+   "size_bytes": 8192,
+   "modified": "1998-10-02T18:05:06",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "4c7fe30ddf0c22b502b490a63e096fb90d08bb7cd57b63023aa1df38a17cabf9"
+  },
+  {
+   "path": "QFG5DEMO/_SETUP.DLL",
+   "size_bytes": 11264,
+   "modified": "1998-09-29T17:44:50",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "d38ffd1524345ec6c92d058469ddd0af6c73a880c0e3e4177ba5cf7072bbef24"
+  },
+  {
+   "path": "QFG5DEMO/_SYS1.CAB",
+   "size_bytes": 181565,
+   "modified": "1999-01-19T20:57:18",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "671470fbe040e9d46800d954b2575442003158765e1455b1d93cd6a083b34ce8"
+  },
+  {
+   "path": "QFG5DEMO/_SYS1.HDR",
+   "size_bytes": 3960,
+   "modified": "1999-01-19T20:57:18",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "251e02d3d1c24a3c5865a88510d332d61a6b91301dc53fed80fdb09f34a1971c"
+  },
+  {
+   "path": "QFG5DEMO/_USER1.CAB",
+   "size_bytes": 56584,
+   "modified": "1999-01-19T20:57:18",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "ecd371b15e394391bc74945180899c86ab70413f95f2f67dddd8e25ca337028e"
+  },
+  {
+   "path": "QFG5DEMO/_USER1.HDR",
+   "size_bytes": 4419,
+   "modified": "1999-01-19T20:57:18",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "2083c8a2564291462c24eaf9abe6c1c0bb4f9b102fce0eb0718440250f1d8968"
+  },
+  {
+   "path": "QFG5DEMO/DATA.TAG",
+   "size_bytes": 115,
+   "modified": "1999-01-19T20:57:18",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "bedad374029799f210363b5125c889957b6ff27a52df0652d827473b5d793cf1"
+  },
+  {
+   "path": "QFG5DEMO/DATA1.CAB",
+   "size_bytes": 46941441,
+   "modified": "1999-01-19T20:58:40",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "QFG5DEMO/DATA1.HDR",
+   "size_bytes": 4827,
+   "modified": "1999-01-19T20:58:40",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "QFG5DEMO/DSETUP.DLL",
+   "size_bytes": 127488,
+   "modified": "1998-07-29T18:00:06",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "2429466c03be5e5652f65e202b8ce3165e050c6cfefd6fc8e60103f4e5ce2c1f"
+  },
+  {
+   "path": "QFG5DEMO/DSETUP16.DLL",
+   "size_bytes": 63248,
+   "modified": "1998-07-29T18:00:06",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "6da4373697dea723fe488bb16e8de2e41febb6cf684ef1ea94a940d01d8f6b5c"
+  },
+  {
+   "path": "QFG5DEMO/DSETUP32.DLL",
+   "size_bytes": 51712,
+   "modified": "1998-07-29T18:00:06",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "5c7e6907dbf1a970b513e4c320e33281d54963494069b1df0655ea66f806187f"
+  },
+  {
+   "path": "QFG5DEMO/INSTALL.BMP",
+   "size_bytes": 153078,
+   "modified": "1998-11-30T17:48:22",
+   "category": "image",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "QFG5DEMO/LANG.DAT",
+   "size_bytes": 4679,
+   "modified": "1998-09-18T15:12:08",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "04f46e56c0d16ed246779698631dd28e81ea0a9d30f8bd9025a7b9996a9e562d"
+  },
+  {
+   "path": "QFG5DEMO/LAYOUT.BIN",
+   "size_bytes": 651,
+   "modified": "1999-01-19T20:58:42",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "89f39ea19b1812e1b2142b3082f82114a7b3cd9ccedf5d93cea5f59eaef226f5"
+  },
+  {
+   "path": "QFG5DEMO/LICENSE.TXT",
+   "size_bytes": 2116,
+   "modified": "1999-01-14T15:55:02",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "971a19e5d4f354937e2b69bb1bc0dcef1021c0965b7d8819f1cc1bee1ff8089a"
+  },
+  {
+   "path": "QFG5DEMO/OS.DAT",
+   "size_bytes": 450,
+   "modified": "1998-07-27T18:41:06",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "be2292517342de82d50cefbacb185e36558fcdfbf686692e7df08a80331f9bee"
+  },
+  {
+   "path": "QFG5DEMO/SETUP.BMP",
+   "size_bytes": 159080,
+   "modified": "1998-11-23T18:25:20",
+   "category": "image",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "aa8c221a5a8b92e90e46617a6f97d0bb1732b8b190539cd3ba89b559d903759c"
+  },
+  {
+   "path": "QFG5DEMO/SETUP.EXE",
+   "size_bytes": 60928,
+   "modified": "1998-10-02T18:04:38",
+   "category": "installer",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "5a5245f0e0e92b5a72c0b772d4a58feea29100ad632059db9254ddf7b01ed3f8"
+  },
+  {
+   "path": "QFG5DEMO/SETUP.INI",
+   "size_bytes": 98,
+   "modified": "1999-01-19T20:57:18",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "68df7a9f6ce93fffde03f7d2495e7fe1bac0724af0eba522c082637be8a35702"
+  },
+  {
+   "path": "QFG5DEMO/SETUP.INS",
+   "size_bytes": 72878,
+   "modified": "1999-01-19T14:49:56",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "QFG5DEMO/SETUP.LID",
+   "size_bytes": 49,
+   "modified": "1999-01-19T20:57:18",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "708d29c649525882937031b3d73cc851b7b1bc30772eb4e0e2a71523908f2eb5"
+  },
+  {
+   "path": "REDLINE",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:05",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "REDLINE/Redline.exe",
+   "size_bytes": 19292574,
+   "modified": "1999-01-29T12:05:08",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "REDLINE/RLSPDEMO.EXE",
+   "size_bytes": 48229213,
+   "modified": "1999-01-29T12:16:40",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ROLLCAGE",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:05",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ROLLCAGE/AUTORUN.INF",
+   "size_bytes": 43,
+   "modified": "1998-06-15T08:37:58",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "319ef1b399c9342c73a90e721e3ee09c820713f63b502d13004764eca207d17f"
+  },
+  {
+   "path": "ROLLCAGE/DISK1",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:05",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ROLLCAGE/DISK1/_INST32I.EX_",
+   "size_bytes": 290733,
+   "modified": "1998-01-22T21:54:50",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "4d271c34af5f1ac617f576934cbdab0749df58b4257dc2f2ef576144c179610f"
+  },
+  {
+   "path": "ROLLCAGE/DISK1/_ISDEL.EXE",
+   "size_bytes": 8704,
+   "modified": "1998-01-27T14:07:44",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "7d6be716899ac639cd2155a4db015a6296a8c1f1b701226ce55abbf6b1b1bfb1"
+  },
+  {
+   "path": "ROLLCAGE/DISK1/_SETUP.DLL",
+   "size_bytes": 11264,
+   "modified": "1998-01-23T14:40:20",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "17760418bb9fe5b0dc014c7cbe3e8a9d13fc7ae0baca6baf65e83e3681e1729d"
+  },
+  {
+   "path": "ROLLCAGE/DISK1/_SYS1.CAB",
+   "size_bytes": 841697,
+   "modified": "1999-01-27T01:56:18",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ROLLCAGE/DISK1/_USER1.CAB",
+   "size_bytes": 61913,
+   "modified": "1999-01-27T01:56:22",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ROLLCAGE/DISK1/BITMAPS",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:06",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ROLLCAGE/DISK1/BITMAPS/BGNDH.BMP",
+   "size_bytes": 2359352,
+   "modified": "1998-12-18T19:35:00",
+   "category": "image",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ROLLCAGE/DISK1/BITMAPS/BGNDH2.BMP",
+   "size_bytes": 3932216,
+   "modified": "1998-12-18T19:34:28",
+   "category": "image",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ROLLCAGE/DISK1/BITMAPS/BGNDL.BMP",
+   "size_bytes": 921656,
+   "modified": "1998-12-18T19:35:34",
+   "category": "image",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "49c05556c8d4cdb8eaf0446b098b09cbaee678ec62ad76785e16b20a6dd43626"
+  },
+  {
+   "path": "ROLLCAGE/DISK1/BITMAPS/BGNDM.BMP",
+   "size_bytes": 1440056,
+   "modified": "1998-12-18T19:35:16",
+   "category": "image",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ROLLCAGE/DISK1/DATA.TAG",
+   "size_bytes": 103,
+   "modified": "1999-01-27T01:56:22",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "0a5eb66c822e328a01b1691f4d561603b4009d9cee4ab572a81ba88195dfa12e"
+  },
+  {
+   "path": "ROLLCAGE/DISK1/DATA1.CAB",
+   "size_bytes": 7327,
+   "modified": "1999-01-27T01:57:04",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ROLLCAGE/DISK1/LANG.DAT",
+   "size_bytes": 4525,
+   "modified": "1997-10-20T10:20:28",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "aca8915ef96667d8253d0bccb11093861f8ccc199fed7509698b075e4a889df6"
+  },
+  {
+   "path": "ROLLCAGE/DISK1/LAYOUT.BIN",
+   "size_bytes": 334,
+   "modified": "1999-01-27T01:57:04",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "6829349d72831a00e8a65f60ba3bf2db50620cc1567970b675cbf6fa5f76680e"
+  },
+  {
+   "path": "ROLLCAGE/DISK1/OS.DAT",
+   "size_bytes": 417,
+   "modified": "1997-05-06T14:15:20",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "2f148cb3d32ab70a315b5a853761c2702b6deef6ffaff6aa76d513b945ce7ef7"
+  },
+  {
+   "path": "ROLLCAGE/DISK1/ROLLCAGE",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:06",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ROLLCAGE/DISK1/ROLLCAGE/DIRECT3D",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:06",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ROLLCAGE/DISK1/ROLLCAGE/DIRECT3D/QMIXER.DLL",
+   "size_bytes": 198144,
+   "modified": "1998-07-26T22:34:48",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ROLLCAGE/DISK1/ROLLCAGE/DIRECT3D/ROLLCAGE.EXE",
+   "size_bytes": 786516,
+   "modified": "1999-01-27T01:50:10",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ROLLCAGE/DISK1/ROLLCAGE/GLIDE",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:06",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ROLLCAGE/DISK1/ROLLCAGE/GLIDE/QMIXER.DLL",
+   "size_bytes": 198144,
+   "modified": "1998-07-26T22:34:48",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ROLLCAGE/DISK1/ROLLCAGE/GLIDE/ROLLCAGE.EXE",
+   "size_bytes": 724992,
+   "modified": "1999-01-27T01:51:48",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "62bedd280a357ac39313f1fc01de0b722f42e59cc1c18247a0f904f7fefcb3e6"
+  },
+  {
+   "path": "ROLLCAGE/DISK1/ROLLCAGE/IDXDATA",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:06",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ROLLCAGE/DISK1/ROLLCAGE/IDXDATA/ROLLCAGE.IDX",
+   "size_bytes": 3456,
+   "modified": "1999-01-27T01:35:36",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "4bc0fb6b604f07dbb1fc077152c9f3c88c6ce8c2ad7e01a2117d1098786daf28"
+  },
+  {
+   "path": "ROLLCAGE/DISK1/ROLLCAGE/IDXDATA/ROLLCAGE.IMG",
+   "size_bytes": 20600646,
+   "modified": "1999-01-27T01:35:36",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ROLLCAGE/DISK1/ROLLCAGE/README.TXT",
+   "size_bytes": 1049,
+   "modified": "1999-01-13T10:54:38",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "e9b6435575e89657675f4de91c96458a4c09fe85334a4e96fa667efb2d245bd3"
+  },
+  {
+   "path": "ROLLCAGE/DISK1/ROLLCAGE/ROLLCAGE.EXE",
+   "size_bytes": 40960,
+   "modified": "1998-12-23T16:12:44",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "852b94185fda34a8fbf103eac4bc03fd32989f0c6876c7d3d19e76927a333238"
+  },
+  {
+   "path": "ROLLCAGE/DISK1/SETUP.EXE",
+   "size_bytes": 60416,
+   "modified": "1998-01-22T22:08:28",
+   "category": "installer",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "377596e717dc9b3d5714ddb5b71e598f4085103e1d05f8dd7e01115073d86798"
+  },
+  {
+   "path": "ROLLCAGE/DISK1/SETUP.INI",
+   "size_bytes": 66,
+   "modified": "1999-01-27T01:56:22",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "b20584adac252690a4ae5068163722bce0f2e0fa9f596d665399f5b34bbec6a4"
+  },
+  {
+   "path": "ROLLCAGE/DISK1/SETUP.INS",
+   "size_bytes": 64427,
+   "modified": "1999-01-26T18:13:14",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ROLLCAGE/DISK1/SETUP.LID",
+   "size_bytes": 93,
+   "modified": "1999-01-27T01:57:06",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "6a4a006e603d226bed1cb92f1a85dd312675860e4ca5bd152c1705eff3893eb4"
+  },
+  {
+   "path": "ROLLCAGE/DISK1/SETUPDIR",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:05",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ROLLCAGE/DISK1/SETUPDIR/0007",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:06",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ROLLCAGE/DISK1/SETUPDIR/0007/_SETUP.DLL",
+   "size_bytes": 11264,
+   "modified": "1998-01-27T14:15:30",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "ebc3875f4aeac811e8eda33dab5395f403da560a55194f9b6d76b1b6913cf255"
+  },
+  {
+   "path": "ROLLCAGE/DISK1/SETUPDIR/0009",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:06",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ROLLCAGE/DISK1/SETUPDIR/0009/_SETUP.DLL",
+   "size_bytes": 11264,
+   "modified": "1998-01-23T14:40:20",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "17760418bb9fe5b0dc014c7cbe3e8a9d13fc7ae0baca6baf65e83e3681e1729d"
+  },
+  {
+   "path": "ROLLCAGE/DISK1/SETUPDIR/000A",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:06",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ROLLCAGE/DISK1/SETUPDIR/000A/_SETUP.DLL",
+   "size_bytes": 11776,
+   "modified": "1998-01-22T19:08:14",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "88bc2f29260fa5e452d981f7e693bd354b15b42e83eba7c9cc73de54e90cf9cb"
+  },
+  {
+   "path": "ROLLCAGE/DISK1/SETUPDIR/0010",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:05",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ROLLCAGE/DISK1/SETUPDIR/0010/_SETUP.DLL",
+   "size_bytes": 11776,
+   "modified": "1998-01-22T19:07:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "60584280ef0bb517ba12ec37e9d46a2c7d152c9fb8c4cd35df603d56e3ba9b64"
+  },
+  {
+   "path": "ROLLCAGE/DISK1/SETUPDIR/040C",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:05",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "ROLLCAGE/DISK1/SETUPDIR/040C/_SETUP.DLL",
+   "size_bytes": 11264,
+   "modified": "1998-01-22T19:06:18",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "f5ca8ba85d5c4b2a5b929e9209a1920e8f086b088223261c8b6c13ebf10cec25"
+  },
+  {
+   "path": "ROLLCAGE/DSETUP.DLL",
+   "size_bytes": 127488,
+   "modified": "1998-07-29T18:00:06",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "2429466c03be5e5652f65e202b8ce3165e050c6cfefd6fc8e60103f4e5ce2c1f"
+  },
+  {
+   "path": "ROLLCAGE/DSETUP16.DLL",
+   "size_bytes": 63248,
+   "modified": "1998-07-29T18:00:06",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "6da4373697dea723fe488bb16e8de2e41febb6cf684ef1ea94a940d01d8f6b5c"
+  },
+  {
+   "path": "ROLLCAGE/DSETUP32.DLL",
+   "size_bytes": 51712,
+   "modified": "1998-07-29T18:00:06",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "5c7e6907dbf1a970b513e4c320e33281d54963494069b1df0655ea66f806187f"
+  },
+  {
+   "path": "ROLLCAGE/README.TXT",
+   "size_bytes": 1049,
+   "modified": "1999-01-13T10:54:38",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "e9b6435575e89657675f4de91c96458a4c09fe85334a4e96fa667efb2d245bd3"
+  },
+  {
+   "path": "ROLLCAGE/SETUP.EXE",
+   "size_bytes": 45056,
+   "modified": "1999-01-04T11:06:14",
+   "category": "installer",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "fedfd5c7a140e5d7a75e0e9e5f6f728bd0e2d6c54062464dac4f2a92904661e1"
+  },
+  {
+   "path": "ROLLCAGE/SETUP.ICO",
+   "size_bytes": 2998,
+   "modified": "1998-11-06T17:17:40",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "f3161e818d7887b13159709c7ca54a3ccc6eb4090e0431f70f5fc55ded5fdd5e"
+  },
+  {
+   "path": "SANCTUM",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:06",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "SANCTUM/SanctumSoundSetup.EXE",
+   "size_bytes": 14430716,
+   "modified": "1999-01-25T13:47:54",
+   "category": "installer",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "SKY32V3C.DLL",
+   "size_bytes": 258048,
+   "modified": "1997-08-15T15:01:00",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "85527a0a17638cd60a0a3d72d5cacdee1c7c02d3c5b6e15a270296758c2c2ed4"
+  },
+  {
+   "path": "Whee.wav",
+   "size_bytes": 44156,
+   "modified": "1998-04-06T13:55:08",
+   "category": "audio",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "9622032c2e2d039bfd263d854d1c2f64538b077197bd7a2353f89a4a0a1e2150"
+  },
+  {
+   "path": "WINZIP",
+   "size_bytes": 2048,
+   "modified": "1999-03-03T13:12:06",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG4_11.BIN",
+   "sha256": null
+  },
+  {
+   "path": "WINZIP/winzip95.exe",
+   "size_bytes": 709120,
+   "modified": "1998-04-27T16:26:00",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG4_11.BIN",
+   "sha256": "b71afe00aeceeda309da66d80c69e83946c57dfdd4131b98cf97905aba954dbf"
+  }
+ ]
+}

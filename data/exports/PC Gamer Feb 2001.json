@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.4.1",
+  "generator_version": "0.5.0",
   "disc": {
     "id": "pcg-2001-02",
     "title": "PC Gamer February 2001",
@@ -13,8 +13,8 @@
     "format": "bin-cue",
     "multi_image": false,
     "size_bytes": 782524584,
-    "volume_label": null,
-    "indexed": false,
+    "volume_label": "PCG6_4",
+    "indexed": true,
     "notes": null
   },
   "archive_file": "PC Gamer Feb 2001.7z",
@@ -29,23 +29,286 @@
       "filename": "PCG6_4.BIN",
       "size_bytes": 782524512,
       "crc32": "2C3A6B84",
-      "sha256": null,
-      "modified": "2024-03-11T11:34:50"
+      "sha256": "3ba271c30646377957f88881d444a9d5e705e9a9d38469b2763748b20044dbbf",
+      "modified": "2024-03-11T11:34:50",
+      "md5": "3f1df52dc14996b4d71ce2af544f9469",
+      "sha1": "08924105375968cc2716a22779874e690cb408b2",
+      "accounting": {
+        "image_bytes": 782524512,
+        "file_bytes_on_disc": 680447642,
+        "padding_bytes": 102076870,
+        "sector_count": 332706,
+        "sector_size": 2352
+      }
     },
     {
       "filename": "PCG6_4.CUE",
       "size_bytes": 72,
       "crc32": "037CFA6F",
-      "sha256": null,
-      "modified": "2024-03-11T11:34:50"
+      "sha256": "613e9774e8b836aea89e2a4be41fd7f9d88034ab5cda2d00e50f20d5ad9f34f8",
+      "modified": "2024-03-11T11:34:50",
+      "md5": "afa7045800444f28104e80e4e037d69d",
+      "sha1": "e1b977e6e1bd706d118788ff97da696256db273b",
+      "accounting": null
     }
   ],
-  "track_layout": null,
+  "track_layout": [
+    {
+      "files": [
+        {
+          "filename": "PCG6_4.BIN",
+          "file_type": "BINARY",
+          "tracks": [
+            {
+              "number": 1,
+              "mode": "MODE2/2352",
+              "kind": "data",
+              "pregap_frames": null,
+              "index_frames": {
+                "01": 0
+              }
+            }
+          ]
+        }
+      ],
+      "track_count": 1,
+      "data_tracks": 1,
+      "audio_tracks": 0,
+      "cue_filename": "PCG6_4.CUE"
+    }
+  ],
   "contents": {
     "demos": [],
     "extras": [],
     "patches": [],
-    "files_indexed": null
+    "files_indexed": 380,
+    "contents_summary": {
+      "granularity": "top-level",
+      "total_entries": 380,
+      "total_files": 335,
+      "total_directories": 45,
+      "file_bytes": 680447642,
+      "categories": [
+        {
+          "category": "executable",
+          "files": 33,
+          "bytes": 300259522
+        },
+        {
+          "category": "other",
+          "files": 132,
+          "bytes": 174014621
+        },
+        {
+          "category": "video",
+          "files": 25,
+          "bytes": 76933392
+        },
+        {
+          "category": "archive",
+          "files": 55,
+          "bytes": 75901061
+        },
+        {
+          "category": "patch",
+          "files": 9,
+          "bytes": 41185523
+        },
+        {
+          "category": "audio",
+          "files": 6,
+          "bytes": 5766560
+        },
+        {
+          "category": "installer",
+          "files": 7,
+          "bytes": 3465600
+        },
+        {
+          "category": "image",
+          "files": 49,
+          "bytes": 2608093
+        },
+        {
+          "category": "docs",
+          "files": 19,
+          "bytes": 313270
+        }
+      ],
+      "top_level": [
+        {
+          "name": "Mech4",
+          "kind": "folder",
+          "files": 72,
+          "directories": 19,
+          "bytes": 277901079,
+          "source_images": [
+            "PCG6_4.BIN"
+          ]
+        },
+        {
+          "name": "NoEscape",
+          "kind": "folder",
+          "files": 2,
+          "directories": 1,
+          "bytes": 102674685,
+          "source_images": [
+            "PCG6_4.BIN"
+          ]
+        },
+        {
+          "name": "Rune",
+          "kind": "folder",
+          "files": 2,
+          "directories": 1,
+          "bytes": 90856212,
+          "source_images": [
+            "PCG6_4.BIN"
+          ]
+        },
+        {
+          "name": "Oni",
+          "kind": "folder",
+          "files": 2,
+          "directories": 1,
+          "bytes": 75459476,
+          "source_images": [
+            "PCG6_4.BIN"
+          ]
+        },
+        {
+          "name": "ELINK",
+          "kind": "folder",
+          "files": 184,
+          "directories": 9,
+          "bytes": 53960424,
+          "source_images": [
+            "PCG6_4.BIN"
+          ]
+        },
+        {
+          "name": "Patches",
+          "kind": "folder",
+          "files": 8,
+          "directories": 1,
+          "bytes": 40875867,
+          "source_images": [
+            "PCG6_4.BIN"
+          ]
+        },
+        {
+          "name": "FIFA2001",
+          "kind": "folder",
+          "files": 2,
+          "directories": 1,
+          "bytes": 20774933,
+          "source_images": [
+            "PCG6_4.BIN"
+          ]
+        },
+        {
+          "name": "Goodies",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 8453464,
+          "source_images": [
+            "PCG6_4.BIN"
+          ]
+        },
+        {
+          "name": "Databases",
+          "kind": "folder",
+          "files": 5,
+          "directories": 1,
+          "bytes": 2389991,
+          "source_images": [
+            "PCG6_4.BIN"
+          ]
+        },
+        {
+          "name": "ADDONS",
+          "kind": "folder",
+          "files": 2,
+          "directories": 2,
+          "bytes": 2288203,
+          "source_images": [
+            "PCG6_4.BIN"
+          ]
+        },
+        {
+          "name": "Engine",
+          "kind": "folder",
+          "files": 32,
+          "directories": 6,
+          "bytes": 2065898,
+          "source_images": [
+            "PCG6_4.BIN"
+          ]
+        },
+        {
+          "name": "Coconut",
+          "kind": "folder",
+          "files": 18,
+          "directories": 1,
+          "bytes": 1185360,
+          "source_images": [
+            "PCG6_4.BIN"
+          ]
+        },
+        {
+          "name": "WINZIP",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 943835,
+          "source_images": [
+            "PCG6_4.BIN"
+          ]
+        },
+        {
+          "name": "PCGamer.exe",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 607744,
+          "source_images": [
+            "PCG6_4.BIN"
+          ]
+        },
+        {
+          "name": "LICENSE.TXT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 7337,
+          "source_images": [
+            "PCG6_4.BIN"
+          ]
+        },
+        {
+          "name": "PCG-READ.TXT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 3107,
+          "source_images": [
+            "PCG6_4.BIN"
+          ]
+        },
+        {
+          "name": "AUTORUN.INF",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 27,
+          "source_images": [
+            "PCG6_4.BIN"
+          ]
+        }
+      ]
+    },
+    "listing_file": "disc-files/pcg-2001-02.json"
   },
   "archive_org_status": {
     "status": "exact-match",

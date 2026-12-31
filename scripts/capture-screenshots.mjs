@@ -116,7 +116,13 @@ const SHOT_PLAN = [
   { file: "desktop-dark.png", device: "Desktop Chrome", theme: "dark", route: "#/" },
   { file: "mobile-light.png", device: "Pixel 7", theme: "light", route: "#/" },
   { file: "mobile-dark.png", device: "Pixel 7", theme: "dark", route: "#/" },
-  { file: "detail-desktop-dark.png", device: "Desktop Chrome", theme: "dark", route: "#/disc/pcg-2001-04" },
+  {
+    file: "detail-desktop-dark.png",
+    device: "Desktop Chrome",
+    theme: "dark",
+    route: "#/disc/pcg-2001-04",
+    scrollTo: ".detail-section[aria-label='Contents']",
+  },
 ];
 
 async function main() {
@@ -176,6 +182,12 @@ async function main() {
     if (externalRequests.length > 0) {
       console.error(`  external requests: ${externalRequests.join(", ")}`);
       failures += 1;
+    }
+    if (shot.scrollTo) {
+      await page.evaluate((selector) => {
+        document.querySelector(selector)?.scrollIntoView({ block: "start" });
+      }, shot.scrollTo);
+      await page.waitForTimeout(150);
     }
     await page.screenshot({ path: join(SHOTS, shot.file), fullPage: false });
     manifest.shots.push({

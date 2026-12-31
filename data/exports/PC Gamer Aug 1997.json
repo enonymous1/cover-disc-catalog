@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.4.1",
+  "generator_version": "0.5.0",
   "disc": {
     "id": "pcg-1997-08",
     "title": "PC Gamer August 1997",
@@ -13,8 +13,8 @@
     "format": "iso",
     "multi_image": false,
     "size_bytes": 648634368,
-    "volume_label": null,
-    "indexed": false,
+    "volume_label": "SENT14D",
+    "indexed": true,
     "notes": null
   },
   "archive_file": "PC Gamer Aug 1997.7z",
@@ -29,8 +29,17 @@
       "filename": "SENT14D.ISO",
       "size_bytes": 648634368,
       "crc32": "3481CC33",
-      "sha256": null,
-      "modified": "2024-03-11T22:11:00"
+      "sha256": "5acffb021b75f01484dbd134fdc6132fe1918d994046e1f03287e3fa613b3df5",
+      "modified": "2024-03-11T22:11:00",
+      "md5": "084e0b71203644874e3463d68a347e8e",
+      "sha1": "328df77cc355594841c6b7b492c79afc0760c089",
+      "accounting": {
+        "image_bytes": 648634368,
+        "file_bytes_on_disc": 644856245,
+        "padding_bytes": 3778123,
+        "sector_count": 316716,
+        "sector_size": 2048
+      }
     }
   ],
   "track_layout": null,
@@ -38,7 +47,904 @@
     "demos": [],
     "extras": [],
     "patches": [],
-    "files_indexed": null
+    "files_indexed": 1544,
+    "contents_summary": {
+      "granularity": "top-level",
+      "total_entries": 1544,
+      "total_files": 1445,
+      "total_directories": 99,
+      "file_bytes": 644856245,
+      "categories": [
+        {
+          "category": "other",
+          "files": 1018,
+          "bytes": 378055764
+        },
+        {
+          "category": "executable",
+          "files": 99,
+          "bytes": 121302206
+        },
+        {
+          "category": "installer",
+          "files": 33,
+          "bytes": 38875733
+        },
+        {
+          "category": "image",
+          "files": 85,
+          "bytes": 25777050
+        },
+        {
+          "category": "video",
+          "files": 41,
+          "bytes": 24398350
+        },
+        {
+          "category": "patch",
+          "files": 24,
+          "bytes": 23476754
+        },
+        {
+          "category": "audio",
+          "files": 84,
+          "bytes": 20116210
+        },
+        {
+          "category": "docs",
+          "files": 53,
+          "bytes": 10984911
+        },
+        {
+          "category": "archive",
+          "files": 8,
+          "bytes": 1869267
+        }
+      ],
+      "top_level": [
+        {
+          "name": "VSRS",
+          "kind": "folder",
+          "files": 28,
+          "directories": 1,
+          "bytes": 132790328,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "MSPRING",
+          "kind": "folder",
+          "files": 85,
+          "directories": 9,
+          "bytes": 41676635,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "EARTHL",
+          "kind": "folder",
+          "files": 72,
+          "directories": 17,
+          "bytes": 40510619,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "NIR_DEMO",
+          "kind": "folder",
+          "files": 232,
+          "directories": 4,
+          "bytes": 36379568,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "MEDIA",
+          "kind": "folder",
+          "files": 35,
+          "directories": 4,
+          "bytes": 29701644,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "BGBRDEMO",
+          "kind": "folder",
+          "files": 160,
+          "directories": 4,
+          "bytes": 28244084,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "BATDEMO",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 26739228,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "FALLDEMO",
+          "kind": "folder",
+          "files": 16,
+          "directories": 1,
+          "bytes": 24750147,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "YDKJDEMO",
+          "kind": "folder",
+          "files": 2,
+          "directories": 1,
+          "bytes": 24546615,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "MEATDEMO",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 23327532,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "PATCHES",
+          "kind": "folder",
+          "files": 21,
+          "directories": 1,
+          "bytes": 22416183,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "AOL",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 21243278,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "MOTORACE",
+          "kind": "folder",
+          "files": 16,
+          "directories": 1,
+          "bytes": 21031020,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "NFSDEMO",
+          "kind": "folder",
+          "files": 16,
+          "directories": 1,
+          "bytes": 19618377,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "DIRECTX",
+          "kind": "folder",
+          "files": 386,
+          "directories": 22,
+          "bytes": 16270635,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "SWDEMO",
+          "kind": "folder",
+          "files": 16,
+          "directories": 1,
+          "bytes": 15834211,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "ESTDEMO",
+          "kind": "folder",
+          "files": 16,
+          "directories": 1,
+          "bytes": 14264368,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "SWDOS",
+          "kind": "folder",
+          "files": 13,
+          "directories": 1,
+          "bytes": 12898498,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "ZARDEMO",
+          "kind": "folder",
+          "files": 16,
+          "directories": 1,
+          "bytes": 8081374,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "BAM2DOS",
+          "kind": "folder",
+          "files": 49,
+          "directories": 7,
+          "bytes": 7943082,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "ZARDOS",
+          "kind": "folder",
+          "files": 27,
+          "directories": 2,
+          "bytes": 7672331,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "HOTWDEMO",
+          "kind": "folder",
+          "files": 16,
+          "directories": 1,
+          "bytes": 7577403,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "PANDFULL",
+          "kind": "folder",
+          "files": 22,
+          "directories": 1,
+          "bytes": 7328777,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "TAODEMO",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 6374170,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "PINBALL",
+          "kind": "folder",
+          "files": 18,
+          "directories": 2,
+          "bytes": 6288066,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "QUAKE",
+          "kind": "folder",
+          "files": 8,
+          "directories": 1,
+          "bytes": 5300476,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "MHDEMO",
+          "kind": "folder",
+          "files": 16,
+          "directories": 1,
+          "bytes": 5045063,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "BAM2DEMO",
+          "kind": "folder",
+          "files": 16,
+          "directories": 1,
+          "bytes": 4891365,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "PALACE",
+          "kind": "folder",
+          "files": 2,
+          "directories": 1,
+          "bytes": 3696904,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "PANDEMON",
+          "kind": "folder",
+          "files": 16,
+          "directories": 1,
+          "bytes": 2955709,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "INSTTXTR.VSR",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 2898116,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "EFFECTS.VSR",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 1913924,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "START95.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 1479419,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "DOSSENT.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 1372379,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "WINSENT.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 1341952,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "START31.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 1003049,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "INST.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 964703,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "AUTOMOG.VSR",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 937740,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "SETUP.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 881152,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "ARUNSPCH.VSR",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 745616,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "EFFECT.VSR",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 656496,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "INST.VSR",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 651404,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "DUKE3D",
+          "kind": "folder",
+          "files": 8,
+          "directories": 1,
+          "bytes": 479394,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "DOSDRV",
+          "kind": "folder",
+          "files": 37,
+          "directories": 1,
+          "bytes": 464525,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "DOOM2",
+          "kind": "folder",
+          "files": 8,
+          "directories": 1,
+          "bytes": 420865,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "PALETTES.VSR",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 329928,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "UVCONFIG.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 309382,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "MONKEY",
+          "kind": "folder",
+          "files": 3,
+          "directories": 1,
+          "bytes": 296993,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "DOS4GW.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 265396,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "SENTIENT.HLP",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 249757,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "SENT_REM.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 238080,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "V12LIB.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 211076,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "WAR2",
+          "kind": "folder",
+          "files": 6,
+          "directories": 1,
+          "bytes": 208877,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "REDIST",
+          "kind": "folder",
+          "files": 5,
+          "directories": 1,
+          "bytes": 206688,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "BUTTONS.VSR",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 184836,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "INSTPAL.VSR",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 165000,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "V12BASE.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 146880,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "INSTFNT.VSR",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 55564,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "DSETUPE.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 46080,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "DSETUPJ.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 46080,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "DSETUP6E.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 45104,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "DSETUP6J.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 44848,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "DSETUP.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 24576,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "REDALERT",
+          "kind": "folder",
+          "files": 7,
+          "directories": 1,
+          "bytes": 21093,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "README.TXT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 18876,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "BOOTMARK.TXT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 15791,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "LOG.BAK",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 15595,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "DSPDIB32.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 14848,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "HANG.DAT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 13904,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "HANGDEM.DAT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 13904,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "LEGALESE.TXT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 10584,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "FONTS.VSR",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 8904,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "SENTMOG.VSR",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 8852,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "SENTIENT.GID",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 8628,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "MENU.BAT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 8375,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "CURSORS.VSR",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 5472,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "DSPDIB16.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 3616,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "FILES.SCP",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 2164,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "SENTDEMO.REG",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 1001,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "INSTALL.BAT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 510,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "SENTALL.VSR",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 416,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "BLASTER.BAT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 55,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "AUTORUN.INF",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 48,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        },
+        {
+          "name": "MYSTIQUE.BAT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 40,
+          "source_images": [
+            "SENT14D.ISO"
+          ]
+        }
+      ]
+    },
+    "listing_file": "disc-files/pcg-1997-08.json"
   },
   "archive_org_status": {
     "status": "exact-match",

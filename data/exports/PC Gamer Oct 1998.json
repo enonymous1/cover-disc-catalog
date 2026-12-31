@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.4.1",
+  "generator_version": "0.5.0",
   "disc": {
     "id": "pcg-1998-10",
     "title": "PC Gamer October 1998",
@@ -13,8 +13,8 @@
     "format": "iso",
     "multi_image": true,
     "size_bytes": 1123946496,
-    "volume_label": null,
-    "indexed": false,
+    "volume_label": "PCGAMER4_4",
+    "indexed": true,
     "notes": "Archive folder is about 1.0 GB. Exact file makeup is not indexed yet."
   },
   "archive_file": "PC Gamer Oct 1998.7z",
@@ -29,15 +29,33 @@
       "filename": "PCGAMER4_4.ISO",
       "size_bytes": 653570048,
       "crc32": "6E411EE4",
-      "sha256": null,
-      "modified": "2024-03-11T00:45:20"
+      "sha256": "ab9d1f80a5116e32c628b8f6bc37851fddf04886152703473998eb56a46b592d",
+      "modified": "2024-03-11T00:45:20",
+      "md5": "ba9f0a9555ea75f8574b3cdf85b37fe6",
+      "sha1": "d4716f08161a12d3f08077b5b6fb22013f1bd3aa",
+      "accounting": {
+        "image_bytes": 653570048,
+        "file_bytes_on_disc": 650815509,
+        "padding_bytes": 2754539,
+        "sector_count": 319126,
+        "sector_size": 2048
+      }
     },
     {
       "filename": "PCGAMER4_4B.ISO",
       "size_bytes": 470376448,
       "crc32": "ED291567",
-      "sha256": null,
-      "modified": "2024-03-10T20:00:44"
+      "sha256": "26b06a1a2ce6f7f78b608712e3afbf5cdf12c3a1a4f011c0048d075f18f708dd",
+      "modified": "2024-03-10T20:00:44",
+      "md5": "f294d7373a993fb55e0b9ce94036ec59",
+      "sha1": "5f53a07068ae49732db955670b3f68c974ab6832",
+      "accounting": {
+        "image_bytes": 470376448,
+        "file_bytes_on_disc": 467580261,
+        "padding_bytes": 2796187,
+        "sector_count": 229676,
+        "sector_size": 2048
+      }
     }
   ],
   "track_layout": null,
@@ -45,7 +63,543 @@
     "demos": [],
     "extras": [],
     "patches": [],
-    "files_indexed": null
+    "files_indexed": 2400,
+    "contents_summary": {
+      "granularity": "top-level",
+      "total_entries": 2400,
+      "total_files": 2290,
+      "total_directories": 110,
+      "file_bytes": 1118395770,
+      "categories": [
+        {
+          "category": "executable",
+          "files": 111,
+          "bytes": 504290541
+        },
+        {
+          "category": "other",
+          "files": 1547,
+          "bytes": 269911798
+        },
+        {
+          "category": "archive",
+          "files": 41,
+          "bytes": 222987808
+        },
+        {
+          "category": "installer",
+          "files": 37,
+          "bytes": 34700311
+        },
+        {
+          "category": "audio",
+          "files": 241,
+          "bytes": 34425120
+        },
+        {
+          "category": "image",
+          "files": 243,
+          "bytes": 22544598
+        },
+        {
+          "category": "docs",
+          "files": 58,
+          "bytes": 16749220
+        },
+        {
+          "category": "patch",
+          "files": 10,
+          "bytes": 10933641
+        },
+        {
+          "category": "video",
+          "files": 2,
+          "bytes": 1852733
+        }
+      ],
+      "top_level": [
+        {
+          "name": "ELINK",
+          "kind": "folder",
+          "files": 278,
+          "directories": 25,
+          "bytes": 63068848,
+          "source_images": [
+            "PCGAMER4_4.ISO"
+          ]
+        },
+        {
+          "name": "JA2DEMO",
+          "kind": "folder",
+          "files": 15,
+          "directories": 1,
+          "bytes": 62924736,
+          "source_images": [
+            "PCGAMER4_4.ISO"
+          ]
+        },
+        {
+          "name": "PGDEMO",
+          "kind": "folder",
+          "files": 294,
+          "directories": 6,
+          "bytes": 61165697,
+          "source_images": [
+            "PCGAMER4_4B.ISO"
+          ]
+        },
+        {
+          "name": "TOAWDEMO",
+          "kind": "folder",
+          "files": 287,
+          "directories": 4,
+          "bytes": 53301938,
+          "source_images": [
+            "PCGAMER4_4.ISO"
+          ]
+        },
+        {
+          "name": "WPZDEMO",
+          "kind": "folder",
+          "files": 20,
+          "directories": 2,
+          "bytes": 52629977,
+          "source_images": [
+            "PCGAMER4_4.ISO"
+          ]
+        },
+        {
+          "name": "CS2DEMO",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 50570752,
+          "source_images": [
+            "PCGAMER4_4.ISO"
+          ]
+        },
+        {
+          "name": "GNMDEMO",
+          "kind": "folder",
+          "files": 513,
+          "directories": 7,
+          "bytes": 46220107,
+          "source_images": [
+            "PCGAMER4_4B.ISO"
+          ]
+        },
+        {
+          "name": "MINIGOLF",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 45634560,
+          "source_images": [
+            "PCGAMER4_4B.ISO"
+          ]
+        },
+        {
+          "name": "MHDEMO",
+          "kind": "folder",
+          "files": 2,
+          "directories": 1,
+          "bytes": 44825426,
+          "source_images": [
+            "PCGAMER4_4.ISO"
+          ]
+        },
+        {
+          "name": "MSPRING",
+          "kind": "folder",
+          "files": 85,
+          "directories": 9,
+          "bytes": 41676635,
+          "source_images": [
+            "PCGAMER4_4.ISO"
+          ]
+        },
+        {
+          "name": "MORPHEUS",
+          "kind": "folder",
+          "files": 87,
+          "directories": 8,
+          "bytes": 35103113,
+          "source_images": [
+            "PCGAMER4_4.ISO"
+          ]
+        },
+        {
+          "name": "ROMDEMO",
+          "kind": "folder",
+          "files": 2,
+          "directories": 1,
+          "bytes": 34400423,
+          "source_images": [
+            "PCGAMER4_4B.ISO"
+          ]
+        },
+        {
+          "name": "ACDEMO",
+          "kind": "folder",
+          "files": 7,
+          "directories": 1,
+          "bytes": 34287374,
+          "source_images": [
+            "PCGAMER4_4.ISO"
+          ]
+        },
+        {
+          "name": "SINDEMO",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 34116608,
+          "source_images": [
+            "PCGAMER4_4.ISO"
+          ]
+        },
+        {
+          "name": "SCDEMO",
+          "kind": "folder",
+          "files": 14,
+          "directories": 1,
+          "bytes": 34104914,
+          "source_images": [
+            "PCGAMER4_4B.ISO"
+          ]
+        },
+        {
+          "name": "CM.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 33833027,
+          "source_images": [
+            "PCGAMER4_4.ISO"
+          ]
+        },
+        {
+          "name": "DIRECTX",
+          "kind": "folder",
+          "files": 548,
+          "directories": 6,
+          "bytes": 31978876,
+          "source_images": [
+            "PCGAMER4_4.ISO",
+            "PCGAMER4_4B.ISO"
+          ]
+        },
+        {
+          "name": "BIGDEMO",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 30593024,
+          "source_images": [
+            "PCGAMER4_4B.ISO"
+          ]
+        },
+        {
+          "name": "101DEMO",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 28831731,
+          "source_images": [
+            "PCGAMER4_4B.ISO"
+          ]
+        },
+        {
+          "name": "BZDEMO",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 28328960,
+          "source_images": [
+            "PCGAMER4_4B.ISO"
+          ]
+        },
+        {
+          "name": "MAX2DEMO",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 27620914,
+          "source_images": [
+            "PCGAMER4_4B.ISO"
+          ]
+        },
+        {
+          "name": "WARGAMES",
+          "kind": "folder",
+          "files": 15,
+          "directories": 1,
+          "bytes": 25330417,
+          "source_images": [
+            "PCGAMER4_4B.ISO"
+          ]
+        },
+        {
+          "name": "IWAR",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 22198245,
+          "source_images": [
+            "PCGAMER4_4B.ISO"
+          ]
+        },
+        {
+          "name": "TRDEMO",
+          "kind": "folder",
+          "files": 11,
+          "directories": 1,
+          "bytes": 21840718,
+          "source_images": [
+            "PCGAMER4_4B.ISO"
+          ]
+        },
+        {
+          "name": "MONTZUMA",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 21251863,
+          "source_images": [
+            "PCGAMER4_4.ISO"
+          ]
+        },
+        {
+          "name": "ADDONS",
+          "kind": "folder",
+          "files": 16,
+          "directories": 10,
+          "bytes": 20727757,
+          "source_images": [
+            "PCGAMER4_4.ISO"
+          ]
+        },
+        {
+          "name": "PLNECRZY",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 18889216,
+          "source_images": [
+            "PCGAMER4_4.ISO"
+          ]
+        },
+        {
+          "name": "EMERGNCY",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 16814592,
+          "source_images": [
+            "PCGAMER4_4B.ISO"
+          ]
+        },
+        {
+          "name": "HOTDDEMO",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 16189214,
+          "source_images": [
+            "PCGAMER4_4B.ISO"
+          ]
+        },
+        {
+          "name": "GMDEMO",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 16025351,
+          "source_images": [
+            "PCGAMER4_4.ISO"
+          ]
+        },
+        {
+          "name": "EAW_DEMO",
+          "kind": "folder",
+          "files": 18,
+          "directories": 1,
+          "bytes": 15385955,
+          "source_images": [
+            "PCGAMER4_4.ISO"
+          ]
+        },
+        {
+          "name": "LCDEMO",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 10612224,
+          "source_images": [
+            "PCGAMER4_4B.ISO"
+          ]
+        },
+        {
+          "name": "PATCHES",
+          "kind": "folder",
+          "files": 8,
+          "directories": 1,
+          "bytes": 10119561,
+          "source_images": [
+            "PCGAMER4_4.ISO"
+          ]
+        },
+        {
+          "name": "CMCOLOR",
+          "kind": "folder",
+          "files": 2,
+          "directories": 1,
+          "bytes": 7780817,
+          "source_images": [
+            "PCGAMER4_4.ISO"
+          ]
+        },
+        {
+          "name": "AIRHOCKY",
+          "kind": "folder",
+          "files": 2,
+          "directories": 1,
+          "bytes": 6930551,
+          "source_images": [
+            "PCGAMER4_4.ISO"
+          ]
+        },
+        {
+          "name": "DATABASE",
+          "kind": "folder",
+          "files": 13,
+          "directories": 1,
+          "bytes": 5576192,
+          "source_images": [
+            "PCGAMER4_4.ISO"
+          ]
+        },
+        {
+          "name": "PCGAMER.EXE",
+          "kind": "file",
+          "files": 2,
+          "directories": 0,
+          "bytes": 4024208,
+          "source_images": [
+            "PCGAMER4_4.ISO",
+            "PCGAMER4_4B.ISO"
+          ]
+        },
+        {
+          "name": "CMGAMES",
+          "kind": "folder",
+          "files": 20,
+          "directories": 6,
+          "bytes": 2150747,
+          "source_images": [
+            "PCGAMER4_4.ISO"
+          ]
+        },
+        {
+          "name": "WINZIP",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 709120,
+          "source_images": [
+            "PCGAMER4_4.ISO"
+          ]
+        },
+        {
+          "name": "SKY32V3C.DLL",
+          "kind": "file",
+          "files": 2,
+          "directories": 0,
+          "bytes": 516096,
+          "source_images": [
+            "PCGAMER4_4.ISO",
+            "PCGAMER4_4B.ISO"
+          ]
+        },
+        {
+          "name": "WHEE.WAV",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 44156,
+          "source_images": [
+            "PCGAMER4_4.ISO"
+          ]
+        },
+        {
+          "name": "BUTTON2.WAV",
+          "kind": "file",
+          "files": 2,
+          "directories": 0,
+          "bytes": 27816,
+          "source_images": [
+            "PCGAMER4_4.ISO",
+            "PCGAMER4_4B.ISO"
+          ]
+        },
+        {
+          "name": "LICENSE.TXT",
+          "kind": "file",
+          "files": 2,
+          "directories": 0,
+          "bytes": 14674,
+          "source_images": [
+            "PCGAMER4_4.ISO",
+            "PCGAMER4_4B.ISO"
+          ]
+        },
+        {
+          "name": "BUTTON.WAV",
+          "kind": "file",
+          "files": 2,
+          "directories": 0,
+          "bytes": 9208,
+          "source_images": [
+            "PCGAMER4_4.ISO",
+            "PCGAMER4_4B.ISO"
+          ]
+        },
+        {
+          "name": "PCG-READ.TXT",
+          "kind": "file",
+          "files": 2,
+          "directories": 0,
+          "bytes": 7816,
+          "source_images": [
+            "PCGAMER4_4.ISO",
+            "PCGAMER4_4B.ISO"
+          ]
+        },
+        {
+          "name": "ICON.ICO",
+          "kind": "file",
+          "files": 2,
+          "directories": 0,
+          "bytes": 1532,
+          "source_images": [
+            "PCGAMER4_4.ISO",
+            "PCGAMER4_4B.ISO"
+          ]
+        },
+        {
+          "name": "AUTORUN.INF",
+          "kind": "file",
+          "files": 2,
+          "directories": 0,
+          "bytes": 84,
+          "source_images": [
+            "PCGAMER4_4.ISO",
+            "PCGAMER4_4B.ISO"
+          ]
+        }
+      ]
+    },
+    "listing_file": "disc-files/pcg-1998-10.json"
   },
   "archive_org_status": {
     "status": "mixed",

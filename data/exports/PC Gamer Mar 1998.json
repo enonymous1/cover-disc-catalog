@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.4.1",
+  "generator_version": "0.5.0",
   "disc": {
     "id": "pcg-1998-03",
     "title": "PC Gamer March 1998",
@@ -13,8 +13,8 @@
     "format": "iso",
     "multi_image": false,
     "size_bytes": 664983552,
-    "volume_label": null,
-    "indexed": false,
+    "volume_label": "PCGAMER3_12",
+    "indexed": true,
     "notes": null
   },
   "archive_file": "PC Gamer Mar 1998.7z",
@@ -29,8 +29,17 @@
       "filename": "PCGAMER3_12.ISO",
       "size_bytes": 664983552,
       "crc32": "BA8D58D2",
-      "sha256": null,
-      "modified": "2024-03-11T22:38:54"
+      "sha256": "be6576c3f0304a9faca316b281409b39cff2ecf0df03051007764c835782da8b",
+      "modified": "2024-03-11T22:38:54",
+      "md5": "802de6ce2ef4a6090ce76317381f7a47",
+      "sha1": "8fe00b126a4a28291765889c4ccdba97fa7fbf85",
+      "accounting": {
+        "image_bytes": 664983552,
+        "file_bytes_on_disc": 662605308,
+        "padding_bytes": 2378244,
+        "sector_count": 324699,
+        "sector_size": 2048
+      }
     }
   ],
   "track_layout": null,
@@ -38,7 +47,389 @@
     "demos": [],
     "extras": [],
     "patches": [],
-    "files_indexed": null
+    "files_indexed": 1447,
+    "contents_summary": {
+      "granularity": "top-level",
+      "total_entries": 1447,
+      "total_files": 1359,
+      "total_directories": 88,
+      "file_bytes": 662605308,
+      "categories": [
+        {
+          "category": "executable",
+          "files": 85,
+          "bytes": 294680048
+        },
+        {
+          "category": "other",
+          "files": 984,
+          "bytes": 234162745
+        },
+        {
+          "category": "archive",
+          "files": 18,
+          "bytes": 101913987
+        },
+        {
+          "category": "docs",
+          "files": 91,
+          "bytes": 12874561
+        },
+        {
+          "category": "patch",
+          "files": 12,
+          "bytes": 10264365
+        },
+        {
+          "category": "video",
+          "files": 2,
+          "bytes": 3661562
+        },
+        {
+          "category": "image",
+          "files": 153,
+          "bytes": 2784352
+        },
+        {
+          "category": "installer",
+          "files": 14,
+          "bytes": 2263688
+        }
+      ],
+      "top_level": [
+        {
+          "name": "tryb4uby",
+          "kind": "folder",
+          "files": 2,
+          "directories": 1,
+          "bytes": 103905317,
+          "source_images": [
+            "PCGAMER3_12.ISO"
+          ]
+        },
+        {
+          "name": "SANIDEMO",
+          "kind": "folder",
+          "files": 29,
+          "directories": 1,
+          "bytes": 89376537,
+          "source_images": [
+            "PCGAMER3_12.ISO"
+          ]
+        },
+        {
+          "name": "FALCON4",
+          "kind": "folder",
+          "files": 479,
+          "directories": 16,
+          "bytes": 75825132,
+          "source_images": [
+            "PCGAMER3_12.ISO"
+          ]
+        },
+        {
+          "name": "WCPDEMO",
+          "kind": "folder",
+          "files": 10,
+          "directories": 1,
+          "bytes": 64471683,
+          "source_images": [
+            "PCGAMER3_12.ISO"
+          ]
+        },
+        {
+          "name": "MSPRING",
+          "kind": "folder",
+          "files": 84,
+          "directories": 13,
+          "bytes": 39447899,
+          "source_images": [
+            "PCGAMER3_12.ISO"
+          ]
+        },
+        {
+          "name": "ODDWRLD",
+          "kind": "folder",
+          "files": 2,
+          "directories": 1,
+          "bytes": 32219907,
+          "source_images": [
+            "PCGAMER3_12.ISO"
+          ]
+        },
+        {
+          "name": "DL2DEMO",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 29827072,
+          "source_images": [
+            "PCGAMER3_12.ISO"
+          ]
+        },
+        {
+          "name": "EARTHL",
+          "kind": "folder",
+          "files": 191,
+          "directories": 10,
+          "bytes": 29276626,
+          "source_images": [
+            "PCGAMER3_12.ISO"
+          ]
+        },
+        {
+          "name": "Jn5demo",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 28865024,
+          "source_images": [
+            "PCGAMER3_12.ISO"
+          ]
+        },
+        {
+          "name": "MEDIA",
+          "kind": "folder",
+          "files": 103,
+          "directories": 5,
+          "bytes": 26005222,
+          "source_images": [
+            "PCGAMER3_12.ISO"
+          ]
+        },
+        {
+          "name": "EXTREME",
+          "kind": "folder",
+          "files": 2,
+          "directories": 1,
+          "bytes": 24295671,
+          "source_images": [
+            "PCGAMER3_12.ISO"
+          ]
+        },
+        {
+          "name": "WIREPLAY",
+          "kind": "folder",
+          "files": 58,
+          "directories": 11,
+          "bytes": 24261840,
+          "source_images": [
+            "PCGAMER3_12.ISO"
+          ]
+        },
+        {
+          "name": "GTA24",
+          "kind": "folder",
+          "files": 117,
+          "directories": 5,
+          "bytes": 17078619,
+          "source_images": [
+            "PCGAMER3_12.ISO"
+          ]
+        },
+        {
+          "name": "GTA3DFX",
+          "kind": "folder",
+          "files": 115,
+          "directories": 5,
+          "bytes": 17052612,
+          "source_images": [
+            "PCGAMER3_12.ISO"
+          ]
+        },
+        {
+          "name": "GTA8",
+          "kind": "folder",
+          "files": 108,
+          "directories": 5,
+          "bytes": 12270963,
+          "source_images": [
+            "PCGAMER3_12.ISO"
+          ]
+        },
+        {
+          "name": "SMGDEMO",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 10976160,
+          "source_images": [
+            "PCGAMER3_12.ISO"
+          ]
+        },
+        {
+          "name": "TUROK",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 10382356,
+          "source_images": [
+            "PCGAMER3_12.ISO"
+          ]
+        },
+        {
+          "name": "PATCHES",
+          "kind": "folder",
+          "files": 10,
+          "directories": 1,
+          "bytes": 9187363,
+          "source_images": [
+            "PCGAMER3_12.ISO"
+          ]
+        },
+        {
+          "name": "Quake",
+          "kind": "folder",
+          "files": 4,
+          "directories": 1,
+          "bytes": 7313876,
+          "source_images": [
+            "PCGAMER3_12.ISO"
+          ]
+        },
+        {
+          "name": "DIRECTX",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 3706504,
+          "source_images": [
+            "PCGAMER3_12.ISO"
+          ]
+        },
+        {
+          "name": "Start95.exe",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 1596827,
+          "source_images": [
+            "PCGAMER3_12.ISO"
+          ]
+        },
+        {
+          "name": "Start31.exe",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 1320235,
+          "source_images": [
+            "PCGAMER3_12.ISO"
+          ]
+        },
+        {
+          "name": "DOOM2",
+          "kind": "folder",
+          "files": 3,
+          "directories": 1,
+          "bytes": 1158615,
+          "source_images": [
+            "PCGAMER3_12.ISO"
+          ]
+        },
+        {
+          "name": "INCUXTRA",
+          "kind": "folder",
+          "files": 6,
+          "directories": 1,
+          "bytes": 1057809,
+          "source_images": [
+            "PCGAMER3_12.ISO"
+          ]
+        },
+        {
+          "name": "DUKE3D",
+          "kind": "folder",
+          "files": 7,
+          "directories": 1,
+          "bytes": 585315,
+          "source_images": [
+            "PCGAMER3_12.ISO"
+          ]
+        },
+        {
+          "name": "XTRAS",
+          "kind": "folder",
+          "files": 4,
+          "directories": 1,
+          "bytes": 435456,
+          "source_images": [
+            "PCGAMER3_12.ISO"
+          ]
+        },
+        {
+          "name": "War2",
+          "kind": "folder",
+          "files": 7,
+          "directories": 1,
+          "bytes": 286672,
+          "source_images": [
+            "PCGAMER3_12.ISO"
+          ]
+        },
+        {
+          "name": "V12LIB.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 211076,
+          "source_images": [
+            "PCGAMER3_12.ISO"
+          ]
+        },
+        {
+          "name": "V12BASE.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 146880,
+          "source_images": [
+            "PCGAMER3_12.ISO"
+          ]
+        },
+        {
+          "name": "REDALERT",
+          "kind": "folder",
+          "files": 6,
+          "directories": 1,
+          "bytes": 48657,
+          "source_images": [
+            "PCGAMER3_12.ISO"
+          ]
+        },
+        {
+          "name": "LICENSE.TXT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 7337,
+          "source_images": [
+            "PCGAMER3_12.ISO"
+          ]
+        },
+        {
+          "name": "PCG-READ.TXT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 3998,
+          "source_images": [
+            "PCGAMER3_12.ISO"
+          ]
+        },
+        {
+          "name": "AUTORUN.INF",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 48,
+          "source_images": [
+            "PCGAMER3_12.ISO"
+          ]
+        }
+      ]
+    },
+    "listing_file": "disc-files/pcg-1998-03.json"
   },
   "archive_org_status": {
     "status": "exact-match",

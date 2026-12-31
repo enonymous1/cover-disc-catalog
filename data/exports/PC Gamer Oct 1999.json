@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.4.1",
+  "generator_version": "0.5.0",
   "disc": {
     "id": "pcg-1999-10",
     "title": "PC Gamer October 1999",
@@ -13,8 +13,8 @@
     "format": "bin-cue",
     "multi_image": false,
     "size_bytes": 768078600,
-    "volume_label": null,
-    "indexed": false,
+    "volume_label": "PCG5_1",
+    "indexed": true,
     "notes": null
   },
   "archive_file": "PC Gamer Oct 1999.7z",
@@ -29,23 +29,331 @@
       "filename": "PCG5_1.BIN",
       "size_bytes": 768078528,
       "crc32": "7E179886",
-      "sha256": null,
-      "modified": "2024-03-11T11:40:40"
+      "sha256": "2bd085043dc2ed4c4c9c2324f4c5fe96e3f91dc6f1f91c8be9e2353b06fded2b",
+      "modified": "2024-03-11T11:40:40",
+      "md5": "547e12069f5274a267af603b47e444ff",
+      "sha1": "c79f4111e97e29d35fb4ea776dc543db27cea891",
+      "accounting": {
+        "image_bytes": 768078528,
+        "file_bytes_on_disc": 666388564,
+        "padding_bytes": 101689964,
+        "sector_count": 326564,
+        "sector_size": 2352
+      }
     },
     {
       "filename": "PCG5_1.CUE",
       "size_bytes": 72,
       "crc32": "A3203A89",
-      "sha256": null,
-      "modified": "2024-03-11T11:40:42"
+      "sha256": "c13a4356ab34c6ab3f7cb3adb38cbac7831409c2fa1c6a4b4b6f38302610ec28",
+      "modified": "2024-03-11T11:40:42",
+      "md5": "9c1b653d1b5855acc4b2b09734c9cd66",
+      "sha1": "3eb32c99db146be9a6292f774fe74a1112d5fcb0",
+      "accounting": null
     }
   ],
-  "track_layout": null,
+  "track_layout": [
+    {
+      "files": [
+        {
+          "filename": "PCG5_1.BIN",
+          "file_type": "BINARY",
+          "tracks": [
+            {
+              "number": 1,
+              "mode": "MODE2/2352",
+              "kind": "data",
+              "pregap_frames": null,
+              "index_frames": {
+                "01": 0
+              }
+            }
+          ]
+        }
+      ],
+      "track_count": 1,
+      "data_tracks": 1,
+      "audio_tracks": 0,
+      "cue_filename": "PCG5_1.CUE"
+    }
+  ],
   "contents": {
     "demos": [],
     "extras": [],
     "patches": [],
-    "files_indexed": null
+    "files_indexed": 1554,
+    "contents_summary": {
+      "granularity": "top-level",
+      "total_entries": 1554,
+      "total_files": 1491,
+      "total_directories": 63,
+      "file_bytes": 666388564,
+      "categories": [
+        {
+          "category": "executable",
+          "files": 559,
+          "bytes": 331437377
+        },
+        {
+          "category": "other",
+          "files": 570,
+          "bytes": 216013025
+        },
+        {
+          "category": "archive",
+          "files": 91,
+          "bytes": 85936038
+        },
+        {
+          "category": "image",
+          "files": 204,
+          "bytes": 20466621
+        },
+        {
+          "category": "patch",
+          "files": 8,
+          "bytes": 5850249
+        },
+        {
+          "category": "installer",
+          "files": 16,
+          "bytes": 3029101
+        },
+        {
+          "category": "audio",
+          "files": 6,
+          "bytes": 2532034
+        },
+        {
+          "category": "docs",
+          "files": 37,
+          "bytes": 1124119
+        }
+      ],
+      "top_level": [
+        {
+          "name": "GNOME",
+          "kind": "folder",
+          "files": 647,
+          "directories": 14,
+          "bytes": 166122271,
+          "source_images": [
+            "PCG5_1.BIN"
+          ]
+        },
+        {
+          "name": "SEPTERRA",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 91941618,
+          "source_images": [
+            "PCG5_1.BIN"
+          ]
+        },
+        {
+          "name": "SHOCK2",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 74776513,
+          "source_images": [
+            "PCG5_1.BIN"
+          ]
+        },
+        {
+          "name": "Mrdemo",
+          "kind": "folder",
+          "files": 46,
+          "directories": 10,
+          "bytes": 66689878,
+          "source_images": [
+            "PCG5_1.BIN"
+          ]
+        },
+        {
+          "name": "ELINK",
+          "kind": "folder",
+          "files": 186,
+          "directories": 9,
+          "bytes": 56125414,
+          "source_images": [
+            "PCG5_1.BIN"
+          ]
+        },
+        {
+          "name": "MSPRING",
+          "kind": "folder",
+          "files": 143,
+          "directories": 8,
+          "bytes": 37654987,
+          "source_images": [
+            "PCG5_1.BIN"
+          ]
+        },
+        {
+          "name": "TPMDEMO",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 35373252,
+          "source_images": [
+            "PCG5_1.BIN"
+          ]
+        },
+        {
+          "name": "PG3DEMO",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 31574265,
+          "source_images": [
+            "PCG5_1.BIN"
+          ]
+        },
+        {
+          "name": "WARTORN",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 26349568,
+          "source_images": [
+            "PCG5_1.BIN"
+          ]
+        },
+        {
+          "name": "DIRECTX",
+          "kind": "folder",
+          "files": 296,
+          "directories": 3,
+          "bytes": 19171664,
+          "source_images": [
+            "PCG5_1.BIN"
+          ]
+        },
+        {
+          "name": "DRIVER",
+          "kind": "folder",
+          "files": 15,
+          "directories": 1,
+          "bytes": 16342979,
+          "source_images": [
+            "PCG5_1.BIN"
+          ]
+        },
+        {
+          "name": "ADDONS",
+          "kind": "folder",
+          "files": 4,
+          "directories": 5,
+          "bytes": 16305292,
+          "source_images": [
+            "PCG5_1.BIN"
+          ]
+        },
+        {
+          "name": "Engine",
+          "kind": "folder",
+          "files": 110,
+          "directories": 4,
+          "bytes": 16230638,
+          "source_images": [
+            "PCG5_1.BIN"
+          ]
+        },
+        {
+          "name": "Patches",
+          "kind": "folder",
+          "files": 4,
+          "directories": 1,
+          "bytes": 4948008,
+          "source_images": [
+            "PCG5_1.BIN"
+          ]
+        },
+        {
+          "name": "Databases",
+          "kind": "folder",
+          "files": 14,
+          "directories": 1,
+          "bytes": 2206165,
+          "source_images": [
+            "PCG5_1.BIN"
+          ]
+        },
+        {
+          "name": "PCGAMER.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 2125312,
+          "source_images": [
+            "PCG5_1.BIN"
+          ]
+        },
+        {
+          "name": "Coconut",
+          "kind": "folder",
+          "files": 15,
+          "directories": 1,
+          "bytes": 1730013,
+          "source_images": [
+            "PCG5_1.BIN"
+          ]
+        },
+        {
+          "name": "WINZIP",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 709120,
+          "source_images": [
+            "PCG5_1.BIN"
+          ]
+        },
+        {
+          "name": "LICENSE.TXT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 7337,
+          "source_images": [
+            "PCG5_1.BIN"
+          ]
+        },
+        {
+          "name": "PCG-READ.TXT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 3459,
+          "source_images": [
+            "PCG5_1.BIN"
+          ]
+        },
+        {
+          "name": "PCGICON.ICO",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 766,
+          "source_images": [
+            "PCG5_1.BIN"
+          ]
+        },
+        {
+          "name": "AUTORUN.INF",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 45,
+          "source_images": [
+            "PCG5_1.BIN"
+          ]
+        }
+      ]
+    },
+    "listing_file": "disc-files/pcg-1999-10.json"
   },
   "archive_org_status": {
     "status": "exact-match",

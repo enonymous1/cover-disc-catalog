@@ -32,6 +32,65 @@ def _load_metadata(path: Path | None) -> list[dict[str, Any]]:
     return discs
 
 
+def _load_metadata_scan(path: Path | None) -> dict[str, Any] | None:
+    if path is None:
+        return None
+    data = json.loads(path.read_text(encoding="utf-8"))
+    scan = data.get("scan") if isinstance(data, dict) else None
+    return scan if isinstance(scan, dict) else None
+
+
+def _write_listings(catalog: dict[str, Any], scanned: list[dict[str, Any]], out_dir: Path) -> int:
+    """Write one lazy full-listing JSON per indexed disc, keyed by catalog id.
+
+    The catalog itself carries only the grouped contents summary; the
+    full per-file listing (path, size, date, category, source image,
+    content hash where duplicate detection computed one) loads on demand
+    in the viewer. Matching a scanned record to its catalog disc uses
+    the same exact image identity as the merge, never a generic name.
+    """
+    from .catalog import image_identities
+
+    out_dir.mkdir(parents=True, exist_ok=True)
+    by_identity: dict[tuple[str, int], dict[str, Any]] = {}
+    for record in scanned:
+        for identity in image_identities(record):
+            by_identity.setdefault(identity, record)
+    written = 0
+    for disc in catalog["discs"]:
+        if not disc.get("listing_file"):
+            continue
+        record = next((by_identity[i] for i in image_identities(disc) if i in by_identity), None)
+        if record is None:
+            continue
+        files = [
+            {
+                key: item.get(key)
+                for key in (
+                    "path",
+                    "size_bytes",
+                    "modified",
+                    "category",
+                    "is_directory",
+                    "source_image",
+                    "sha256",
+                )
+            }
+            for item in record.get("files", [])
+        ]
+        payload = {
+            "disc_id": disc["id"],
+            "title": disc.get("title"),
+            "granularity": "full",
+            "total_entries": len(files),
+            "files": files,
+        }
+        text = json.dumps(payload, indent=1, ensure_ascii=False) + "\n"
+        (out_dir / f"{disc['id']}.json").write_text(text, encoding="utf-8")
+        written += 1
+    return written
+
+
 def _write_catalog(catalog: dict[str, Any], out: Path) -> None:
     out.parent.mkdir(parents=True, exist_ok=True)
     text = json.dumps(catalog, indent=2, sort_keys=False, ensure_ascii=False) + "\n"
@@ -41,7 +100,7 @@ def _write_catalog(catalog: dict[str, Any], out: Path) -> None:
 def _report(catalog: dict[str, Any], warnings: list[str], out: Path) -> None:
     discs = catalog["discs"]
     indexed = sum(1 for disc in discs if disc.get("indexed"))
-    files = sum(len(disc.get("files", [])) for disc in discs)
+    files = sum(disc.get("files_indexed") or len(disc.get("files", [])) for disc in discs)
     print(f"catalog: {len(discs)} discs ({indexed} indexed), {files} files listed")
     for warning in warnings:
         print(f"warning: {warning}")
@@ -102,6 +161,9 @@ def cmd_scan(args: argparse.Namespace) -> int:
         duplicate_method=method,
         scan_errors=scan_errors,
     )
+    if args.listings_dir:
+        written = _write_listings(catalog, scanned, Path(args.listings_dir))
+        print(f"wrote {written} full file listing(s) to {args.listings_dir}")
     out = Path(args.out)
     _write_catalog(catalog, out)
     _report(catalog, warnings, out)
@@ -110,7 +172,9 @@ def cmd_scan(args: argparse.Namespace) -> int:
 
 def cmd_build(args: argparse.Namespace) -> int:
     hand = _load_metadata(Path(args.metadata))
-    catalog, warnings = build_catalog(hand, [], source=args.source)
+    catalog, warnings = build_catalog(
+        hand, [], source=args.source, scan=_load_metadata_scan(Path(args.metadata))
+    )
     out = Path(args.out)
     _write_catalog(catalog, out)
     _report(catalog, warnings, out)
@@ -148,6 +212,11 @@ def main(argv: list[str] | None = None) -> int:
     scan.add_argument("iso_dir", help="folder of disc folders, or loose .iso/.bin images")
     scan.add_argument("--metadata", help="hand-edited metadata JSON to merge (fills blanks only)")
     scan.add_argument("--out", default="public/catalog.json", help="catalog JSON to write")
+    scan.add_argument(
+        "--listings-dir",
+        default="public/disc-files",
+        help="folder for lazy per-disc full file listings (empty string to skip)",
+    )
     scan.set_defaults(func=cmd_scan)
 
     build = subparsers.add_parser("build", help="build a catalog from metadata only, no scan")

@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.4.1",
+  "generator_version": "0.5.0",
   "disc": {
     "id": "pcg-1996-10",
     "title": "PC Gamer October 1996",
@@ -14,7 +14,7 @@
     "multi_image": false,
     "size_bytes": 621848576,
     "volume_label": null,
-    "indexed": false,
+    "indexed": true,
     "notes": null
   },
   "archive_file": "PC Gamer Oct 1996.7z",
@@ -29,8 +29,17 @@
       "filename": "Image.iso",
       "size_bytes": 621848576,
       "crc32": "CDAE3543",
-      "sha256": null,
-      "modified": "2024-03-11T00:54:20"
+      "sha256": "5a4be76f463c4f209daaa111dcc641be1fdd5778dfc5574987c7d50bc3221fb0",
+      "modified": "2024-03-11T00:54:20",
+      "md5": "461e6bd588cb1d52fd5e28e9867216a5",
+      "sha1": "727b17b33677cc501c5a4936cc39b9f0688581b1",
+      "accounting": {
+        "image_bytes": 621848576,
+        "file_bytes_on_disc": 618790795,
+        "padding_bytes": 3057781,
+        "sector_count": 303637,
+        "sector_size": 2048
+      }
     }
   ],
   "track_layout": null,
@@ -38,7 +47,384 @@
     "demos": [],
     "extras": [],
     "patches": [],
-    "files_indexed": null
+    "files_indexed": 2172,
+    "contents_summary": {
+      "granularity": "top-level",
+      "total_entries": 2172,
+      "total_files": 2059,
+      "total_directories": 113,
+      "file_bytes": 618790795,
+      "categories": [
+        {
+          "category": "other",
+          "files": 1374,
+          "bytes": 369942454
+        },
+        {
+          "category": "video",
+          "files": 200,
+          "bytes": 95369780
+        },
+        {
+          "category": "image",
+          "files": 249,
+          "bytes": 68280380
+        },
+        {
+          "category": "executable",
+          "files": 52,
+          "bytes": 45812784
+        },
+        {
+          "category": "archive",
+          "files": 9,
+          "bytes": 19703897
+        },
+        {
+          "category": "audio",
+          "files": 91,
+          "bytes": 10728804
+        },
+        {
+          "category": "installer",
+          "files": 25,
+          "bytes": 5370667
+        },
+        {
+          "category": "patch",
+          "files": 7,
+          "bytes": 3051764
+        },
+        {
+          "category": "docs",
+          "files": 52,
+          "bytes": 530265
+        }
+      ],
+      "top_level": [
+        {
+          "name": "CADYHACK",
+          "kind": "folder",
+          "files": 408,
+          "directories": 14,
+          "bytes": 80675385,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MUPPETS",
+          "kind": "folder",
+          "files": 104,
+          "directories": 8,
+          "bytes": 64535228,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "TIMECO",
+          "kind": "folder",
+          "files": 368,
+          "directories": 30,
+          "bytes": 56106981,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "UGROUND",
+          "kind": "folder",
+          "files": 370,
+          "directories": 3,
+          "bytes": 53623006,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "ALBION",
+          "kind": "folder",
+          "files": 133,
+          "directories": 7,
+          "bytes": 47833217,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "ERAD",
+          "kind": "folder",
+          "files": 5,
+          "directories": 1,
+          "bytes": 46464378,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "HELLBEND",
+          "kind": "folder",
+          "files": 14,
+          "directories": 2,
+          "bytes": 43222518,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "DEADLOCK",
+          "kind": "folder",
+          "files": 83,
+          "directories": 14,
+          "bytes": 40183141,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "FFART",
+          "kind": "folder",
+          "files": 7,
+          "directories": 1,
+          "bytes": 38104163,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "CSTORM",
+          "kind": "folder",
+          "files": 6,
+          "directories": 2,
+          "bytes": 31044908,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "FIREFGHT",
+          "kind": "folder",
+          "files": 184,
+          "directories": 9,
+          "bytes": 23479846,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "SFTRIVIA",
+          "kind": "folder",
+          "files": 68,
+          "directories": 8,
+          "bytes": 21052112,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "PFD",
+          "kind": "folder",
+          "files": 76,
+          "directories": 1,
+          "bytes": 16270949,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "XENOPHAG",
+          "kind": "folder",
+          "files": 9,
+          "directories": 1,
+          "bytes": 12697615,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MPLAYER",
+          "kind": "folder",
+          "files": 12,
+          "directories": 1,
+          "bytes": 9496838,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "CRAPMINI",
+          "kind": "folder",
+          "files": 108,
+          "directories": 1,
+          "bytes": 9046662,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "CCOMBAT",
+          "kind": "folder",
+          "files": 2,
+          "directories": 1,
+          "bytes": 7232517,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "WELCOME.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 6467807,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "AOLINSTL",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 3353680,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "PATCHES",
+          "kind": "folder",
+          "files": 7,
+          "directories": 1,
+          "bytes": 3051764,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "VFW11E",
+          "kind": "folder",
+          "files": 54,
+          "directories": 1,
+          "bytes": 1426960,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "DOOM2",
+          "kind": "folder",
+          "files": 10,
+          "directories": 1,
+          "bytes": 1335169,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "HEXEN",
+          "kind": "folder",
+          "files": 8,
+          "directories": 1,
+          "bytes": 893904,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MONKEY",
+          "kind": "folder",
+          "files": 3,
+          "directories": 1,
+          "bytes": 477644,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "WAR2",
+          "kind": "folder",
+          "files": 5,
+          "directories": 1,
+          "bytes": 257423,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "DUKE3D",
+          "kind": "folder",
+          "files": 8,
+          "directories": 1,
+          "bytes": 237931,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "AUTORUN.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 186368,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "SETUP.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 24624,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MENU.BAT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 7126,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "SETUP.LST",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 881,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "AUTORUN.INF",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 50,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "DESCENT2",
+          "kind": "folder",
+          "files": 0,
+          "directories": 1,
+          "bytes": 0,
+          "source_images": [
+            "Image.iso"
+          ]
+        }
+      ]
+    },
+    "listing_file": "disc-files/pcg-1996-10.json"
   },
   "archive_org_status": {
     "status": "exact-match",

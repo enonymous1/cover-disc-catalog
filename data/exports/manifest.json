@@ -2,7 +2,7 @@
   "manifest_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.4.1",
+  "generator_version": "0.5.0",
   "disc_count": 45,
   "discs": [
     {
@@ -726,6 +726,83 @@
       "archive_org_status": "available"
     }
   ],
-  "duplicate_files": [],
-  "duplicate_method": null
+  "scan": {
+    "date": "2026-12-31",
+    "discs_indexed": 40,
+    "files_listed": 85519,
+    "duplicates": {
+      "shared_contents": 4525,
+      "occurrences": 35157,
+      "method": {
+        "rule": "same-size candidates across discs, content-hashed up to 67108864 bytes per file",
+        "cap_bytes": 67108864,
+        "files_hashed": 57040,
+        "candidates_skipped_over_cap": 0
+      },
+      "most_widespread": [
+        {
+          "path": "DEMOS/SETUP/DIRECTX/DRIVERS/AUDIO/BIN/MSADP32.ACM",
+          "size_bytes": 17920,
+          "occurrences": 30,
+          "discs": 27
+        },
+        {
+          "path": "BANZAI/INSTALL/_ISDEL.EXE",
+          "size_bytes": 8192,
+          "occurrences": 143,
+          "discs": 25
+        },
+        {
+          "path": "BANZAI/INSTALL/DIRECTX/DRIVERS/AUDIO/BIN/SYNTHGM.SBK",
+          "size_bytes": 34832,
+          "occurrences": 89,
+          "discs": 24
+        },
+        {
+          "path": "BANZAI/INSTALL/DIRECTX/DRIVERS/AUDIO/BIN/WFM0202A.CSP",
+          "size_bytes": 9004,
+          "occurrences": 89,
+          "discs": 24
+        },
+        {
+          "path": "BANZAI/INSTALL/DIRECTX/DRIVERS/AUDIO/BIN/WFM0203A.CSP",
+          "size_bytes": 9004,
+          "occurrences": 89,
+          "discs": 24
+        }
+      ],
+      "largest": [
+        {
+          "path": "AOL/SETUP.EXE",
+          "size_bytes": 21243278,
+          "occurrences": 6,
+          "discs": 6
+        },
+        {
+          "path": "Goodies/3dmark2000.exe",
+          "size_bytes": 19917312,
+          "occurrences": 2,
+          "discs": 2
+        },
+        {
+          "path": "ADDONS/TheyHunger/Hunger.exe",
+          "size_bytes": 16675581,
+          "occurrences": 2,
+          "discs": 2
+        },
+        {
+          "path": "AVPDEMO/FMVs/IntroSound.smk",
+          "size_bytes": 11660788,
+          "occurrences": 2,
+          "discs": 2
+        },
+        {
+          "path": "Software/Extras/dx80eng.exe",
+          "size_bytes": 11475632,
+          "occurrences": 2,
+          "discs": 2
+        }
+      ]
+    }
+  }
 }

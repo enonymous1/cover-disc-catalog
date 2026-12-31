@@ -8,7 +8,8 @@ archive links only; disc images are never hosted or committed.
 
 - Install Python: `python -m pip install -e ".[dev]"` (Python 3.12+)
 - Install web: `npm ci` (Node >= 20.19)
-- Index disc folders or images: `disc-catalog scan <disc-dir> --metadata data/discs.json --out public/catalog.json`
+- Index disc folders or images: `disc-catalog scan <disc-dir> --metadata data/discs.json --out public/catalog.json` (full listings go to `public/disc-files/`, catalog carries grouped summaries)
+- Scan matching leads with exact image identity (CRC32 plus size); a filename shared by several discs never decides a match (generic names caused the 52-from-45 mismerge)
 - Rebuild collection catalog: `disc-catalog build --metadata data/discs.json --out public/catalog.json`
 - Regenerate sidecars/manifest/DAT after catalog changes: `disc-catalog export-sidecars` (writes `data/exports/`, guard-tested byte-identical)
 - Windows scan of the extracted stash: `scripts/scan-pc-gamer.ps1` (ASCII-only, PowerShell 5.1)

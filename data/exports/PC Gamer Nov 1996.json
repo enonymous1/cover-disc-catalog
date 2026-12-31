@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.4.1",
+  "generator_version": "0.5.0",
   "disc": {
     "id": "pcg-1996-11",
     "title": "PC Gamer November 1996",
@@ -14,7 +14,7 @@
     "multi_image": false,
     "size_bytes": 667828224,
     "volume_label": null,
-    "indexed": false,
+    "indexed": true,
     "notes": null
   },
   "archive_file": "PC Gamer Nov 1996.7z",
@@ -29,8 +29,17 @@
       "filename": "Image.iso",
       "size_bytes": 667828224,
       "crc32": "27F2ABF6",
-      "sha256": null,
-      "modified": "2024-03-11T11:48:10"
+      "sha256": "eda3acc0fb655eb59f115d2137b2c4d00bd5febfa3c1b55ceca9c5580aeb6f67",
+      "modified": "2024-03-11T11:48:10",
+      "md5": "89ea35f95f6907ed49c1a2ee4de7cfdd",
+      "sha1": "a870b5dfe2636933b9b7270685ca87367482b5db",
+      "accounting": {
+        "image_bytes": 667828224,
+        "file_bytes_on_disc": 661450715,
+        "padding_bytes": 6377509,
+        "sector_count": 326088,
+        "sector_size": 2048
+      }
     }
   ],
   "track_layout": null,
@@ -64,7 +73,754 @@
     ],
     "extras": [],
     "patches": [],
-    "files_indexed": null
+    "files_indexed": 5351,
+    "contents_summary": {
+      "granularity": "top-level",
+      "total_entries": 5351,
+      "total_files": 5125,
+      "total_directories": 226,
+      "file_bytes": 661450715,
+      "categories": [
+        {
+          "category": "other",
+          "files": 3803,
+          "bytes": 378341104
+        },
+        {
+          "category": "audio",
+          "files": 412,
+          "bytes": 87242716
+        },
+        {
+          "category": "video",
+          "files": 115,
+          "bytes": 70313817
+        },
+        {
+          "category": "executable",
+          "files": 102,
+          "bytes": 62646379
+        },
+        {
+          "category": "image",
+          "files": 558,
+          "bytes": 43558478
+        },
+        {
+          "category": "patch",
+          "files": 17,
+          "bytes": 15849167
+        },
+        {
+          "category": "installer",
+          "files": 37,
+          "bytes": 2314595
+        },
+        {
+          "category": "archive",
+          "files": 9,
+          "bytes": 755713
+        },
+        {
+          "category": "docs",
+          "files": 72,
+          "bytes": 428746
+        }
+      ],
+      "top_level": [
+        {
+          "name": "HBDEMO",
+          "kind": "folder",
+          "files": 904,
+          "directories": 19,
+          "bytes": 59348803,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "DIABLO",
+          "kind": "folder",
+          "files": 7,
+          "directories": 2,
+          "bytes": 58963597,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MAXDEMO",
+          "kind": "folder",
+          "files": 123,
+          "directories": 1,
+          "bytes": 52932928,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "UGROUND",
+          "kind": "folder",
+          "files": 360,
+          "directories": 3,
+          "bytes": 50258549,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "BGS_DEMO",
+          "kind": "folder",
+          "files": 237,
+          "directories": 4,
+          "bytes": 49673076,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "WARWIND",
+          "kind": "folder",
+          "files": 358,
+          "directories": 24,
+          "bytes": 48831414,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "GNOME",
+          "kind": "folder",
+          "files": 377,
+          "directories": 25,
+          "bytes": 43895619,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "LORDSII",
+          "kind": "folder",
+          "files": 616,
+          "directories": 25,
+          "bytes": 41680118,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "CUTS",
+          "kind": "folder",
+          "files": 4,
+          "directories": 1,
+          "bytes": 38949946,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "HINDDEMO",
+          "kind": "folder",
+          "files": 855,
+          "directories": 34,
+          "bytes": 36131625,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "ACWDEMO",
+          "kind": "folder",
+          "files": 22,
+          "directories": 2,
+          "bytes": 27468768,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MARATHON",
+          "kind": "folder",
+          "files": 366,
+          "directories": 23,
+          "bytes": 26938865,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "DDROME",
+          "kind": "folder",
+          "files": 363,
+          "directories": 24,
+          "bytes": 24136878,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "PATCHES",
+          "kind": "folder",
+          "files": 17,
+          "directories": 1,
+          "bytes": 15849167,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "DIRECTX",
+          "kind": "folder",
+          "files": 343,
+          "directories": 22,
+          "bytes": 14575145,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MTMTRIAL",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 12229632,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "VFPCR",
+          "kind": "folder",
+          "files": 52,
+          "directories": 1,
+          "bytes": 11873226,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "GUBBLE",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 9507937,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "NECRO-DL",
+          "kind": "folder",
+          "files": 16,
+          "directories": 1,
+          "bytes": 8459800,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "AOLMOV.AVI",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 5795846,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "DECATHLN",
+          "kind": "folder",
+          "files": 2,
+          "directories": 1,
+          "bytes": 5274653,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "Z.PAC",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 4145556,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "AOL.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 3353680,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "SMARTGMS",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 1935423,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "WELCOME.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 1578997,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "KALI",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 1065163,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "Z",
+          "kind": "folder",
+          "files": 13,
+          "directories": 2,
+          "bytes": 1014555,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "VB40016.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 935632,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "FANTASY",
+          "kind": "folder",
+          "files": 6,
+          "directories": 1,
+          "bytes": 884110,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "GAMEGURU",
+          "kind": "folder",
+          "files": 3,
+          "directories": 1,
+          "bytes": 602043,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "OC25.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 536048,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "RACEMONK",
+          "kind": "folder",
+          "files": 3,
+          "directories": 1,
+          "bytes": 357498,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "DOOM2",
+          "kind": "folder",
+          "files": 10,
+          "directories": 1,
+          "bytes": 298468,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "WAR2",
+          "kind": "folder",
+          "files": 8,
+          "directories": 1,
+          "bytes": 288982,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "AUTORUN.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 186368,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "TYPELIB.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 177824,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "DUKE3D",
+          "kind": "folder",
+          "files": 8,
+          "directories": 1,
+          "bytes": 102822,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "HEXEN",
+          "kind": "folder",
+          "files": 9,
+          "directories": 1,
+          "bytes": 101266,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "VFPCINST.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 92160,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MSCOMSTF.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 87552,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "VFPCUS.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 70656,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "VFPCGE.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 69120,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "VFPCSP.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 69120,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MSINSSTF.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 68608,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "VFPCFR.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 68608,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "SSP.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 51712,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MSUILSTF.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 48640,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "DSETUPE.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 41984,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "DSETUPJ.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 41984,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "INSTALL.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 35414,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "DSETUP6E.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 34400,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "DSETUP6J.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 34288,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "DSETUP16.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 33536,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MSGGE.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 31232,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MSGFR.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 30720,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MSGSP.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 30720,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MSGUS.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 30720,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "ZSETUP.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 29104,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "SETUP.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 24624,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MSSHLSTF.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 23552,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "DSETUP.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 20992,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MSDETSTF.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 19968,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MENU.BAT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 9026,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "STKIT416.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 5120,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "VFPC.INF",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 2828,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "DIRECTX.INF",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 2308,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "SSP.INI",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 1061,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "SETUP.LST",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 881,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "AUTORUN.INF",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 50,
+          "source_images": [
+            "Image.iso"
+          ]
+        }
+      ]
+    },
+    "listing_file": "disc-files/pcg-1996-11.json"
   },
   "archive_org_status": {
     "status": "exact-match",

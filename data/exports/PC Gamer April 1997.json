@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.4.1",
+  "generator_version": "0.5.0",
   "disc": {
     "id": "pcg-1997-04",
     "title": "PC Gamer April 1997",
@@ -13,8 +13,8 @@
     "format": "iso",
     "multi_image": false,
     "size_bytes": 678735872,
-    "volume_label": null,
-    "indexed": false,
+    "volume_label": "APRIL",
+    "indexed": true,
     "notes": null
   },
   "archive_file": "PC Gamer April 1997.7z",
@@ -29,8 +29,17 @@
       "filename": "APRIL.ISO",
       "size_bytes": 678735872,
       "crc32": "0779C1B5",
-      "sha256": null,
-      "modified": "2024-03-12T13:44:10"
+      "sha256": "1e19d67854d5eda8028412cfa60c43c13e81475d09c703364b38d09d5735f904",
+      "modified": "2024-03-12T13:44:10",
+      "md5": "56933afa82d0d2dbb86c27d98e210cbf",
+      "sha1": "d9635b1618ce4405f708ceb444a2bed0087bf84e",
+      "accounting": {
+        "image_bytes": 678735872,
+        "file_bytes_on_disc": 639878546,
+        "padding_bytes": 38857326,
+        "sector_count": 331414,
+        "sector_size": 2048
+      }
     }
   ],
   "track_layout": null,
@@ -38,7 +47,394 @@
     "demos": [],
     "extras": [],
     "patches": [],
-    "files_indexed": null
+    "files_indexed": 4794,
+    "contents_summary": {
+      "granularity": "top-level",
+      "total_entries": 4794,
+      "total_files": 4544,
+      "total_directories": 250,
+      "file_bytes": 639878546,
+      "categories": [
+        {
+          "category": "other",
+          "files": 3461,
+          "bytes": 453507045
+        },
+        {
+          "category": "installer",
+          "files": 30,
+          "bytes": 45421953
+        },
+        {
+          "category": "executable",
+          "files": 100,
+          "bytes": 40659526
+        },
+        {
+          "category": "video",
+          "files": 42,
+          "bytes": 31709382
+        },
+        {
+          "category": "patch",
+          "files": 41,
+          "bytes": 31011513
+        },
+        {
+          "category": "image",
+          "files": 479,
+          "bytes": 18712862
+        },
+        {
+          "category": "audio",
+          "files": 173,
+          "bytes": 15069953
+        },
+        {
+          "category": "docs",
+          "files": 208,
+          "bytes": 2495573
+        },
+        {
+          "category": "archive",
+          "files": 10,
+          "bytes": 1290739
+        }
+      ],
+      "top_level": [
+        {
+          "name": "IVANDEMO",
+          "kind": "folder",
+          "files": 450,
+          "directories": 32,
+          "bytes": 73449627,
+          "source_images": [
+            "APRIL.ISO"
+          ]
+        },
+        {
+          "name": "DEMOS",
+          "kind": "folder",
+          "files": 580,
+          "directories": 23,
+          "bytes": 43143251,
+          "source_images": [
+            "APRIL.ISO"
+          ]
+        },
+        {
+          "name": "BANZAI",
+          "kind": "folder",
+          "files": 809,
+          "directories": 32,
+          "bytes": 37758130,
+          "source_images": [
+            "APRIL.ISO"
+          ]
+        },
+        {
+          "name": "SHIVERS2",
+          "kind": "folder",
+          "files": 146,
+          "directories": 4,
+          "bytes": 37525381,
+          "source_images": [
+            "APRIL.ISO"
+          ]
+        },
+        {
+          "name": "NCAA",
+          "kind": "folder",
+          "files": 405,
+          "directories": 25,
+          "bytes": 37237235,
+          "source_images": [
+            "APRIL.ISO"
+          ]
+        },
+        {
+          "name": "CHILL",
+          "kind": "folder",
+          "files": 290,
+          "directories": 10,
+          "bytes": 33861547,
+          "source_images": [
+            "APRIL.ISO"
+          ]
+        },
+        {
+          "name": "SPDEMO",
+          "kind": "folder",
+          "files": 393,
+          "directories": 30,
+          "bytes": 32965296,
+          "source_images": [
+            "APRIL.ISO"
+          ]
+        },
+        {
+          "name": "MPLAYER",
+          "kind": "folder",
+          "files": 34,
+          "directories": 5,
+          "bytes": 30913108,
+          "source_images": [
+            "APRIL.ISO"
+          ]
+        },
+        {
+          "name": "MEDIA",
+          "kind": "folder",
+          "files": 28,
+          "directories": 2,
+          "bytes": 28515488,
+          "source_images": [
+            "APRIL.ISO"
+          ]
+        },
+        {
+          "name": "PATCHES",
+          "kind": "folder",
+          "files": 36,
+          "directories": 1,
+          "bytes": 28408562,
+          "source_images": [
+            "APRIL.ISO"
+          ]
+        },
+        {
+          "name": "MERIDIAN",
+          "kind": "folder",
+          "files": 24,
+          "directories": 6,
+          "bytes": 26400681,
+          "source_images": [
+            "APRIL.ISO"
+          ]
+        },
+        {
+          "name": "LINKSLS",
+          "kind": "folder",
+          "files": 54,
+          "directories": 2,
+          "bytes": 24682121,
+          "source_images": [
+            "APRIL.ISO"
+          ]
+        },
+        {
+          "name": "STDEMO",
+          "kind": "folder",
+          "files": 275,
+          "directories": 10,
+          "bytes": 24285586,
+          "source_images": [
+            "APRIL.ISO"
+          ]
+        },
+        {
+          "name": "ENDEMO",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 22920837,
+          "source_images": [
+            "APRIL.ISO"
+          ]
+        },
+        {
+          "name": "AOS_DEMO",
+          "kind": "folder",
+          "files": 224,
+          "directories": 2,
+          "bytes": 22749495,
+          "source_images": [
+            "APRIL.ISO"
+          ]
+        },
+        {
+          "name": "AOL",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 21243278,
+          "source_images": [
+            "APRIL.ISO"
+          ]
+        },
+        {
+          "name": "BOADEMO",
+          "kind": "folder",
+          "files": 11,
+          "directories": 1,
+          "bytes": 20439767,
+          "source_images": [
+            "APRIL.ISO"
+          ]
+        },
+        {
+          "name": "AMBER",
+          "kind": "folder",
+          "files": 51,
+          "directories": 5,
+          "bytes": 20368380,
+          "source_images": [
+            "APRIL.ISO"
+          ]
+        },
+        {
+          "name": "TEN",
+          "kind": "folder",
+          "files": 11,
+          "directories": 1,
+          "bytes": 17271483,
+          "source_images": [
+            "APRIL.ISO"
+          ]
+        },
+        {
+          "name": "XSDEMO",
+          "kind": "folder",
+          "files": 332,
+          "directories": 23,
+          "bytes": 16460249,
+          "source_images": [
+            "APRIL.ISO"
+          ]
+        },
+        {
+          "name": "CAVEWARS",
+          "kind": "folder",
+          "files": 162,
+          "directories": 5,
+          "bytes": 15711842,
+          "source_images": [
+            "APRIL.ISO"
+          ]
+        },
+        {
+          "name": "FIFA97",
+          "kind": "folder",
+          "files": 179,
+          "directories": 23,
+          "bytes": 12550413,
+          "source_images": [
+            "APRIL.ISO"
+          ]
+        },
+        {
+          "name": "QUAKE",
+          "kind": "folder",
+          "files": 8,
+          "directories": 1,
+          "bytes": 3501938,
+          "source_images": [
+            "APRIL.ISO"
+          ]
+        },
+        {
+          "name": "PALACE",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 3300030,
+          "source_images": [
+            "APRIL.ISO"
+          ]
+        },
+        {
+          "name": "START95.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 1478463,
+          "source_images": [
+            "APRIL.ISO"
+          ]
+        },
+        {
+          "name": "START31.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 1002093,
+          "source_images": [
+            "APRIL.ISO"
+          ]
+        },
+        {
+          "name": "DUKE3D",
+          "kind": "folder",
+          "files": 8,
+          "directories": 1,
+          "bytes": 427724,
+          "source_images": [
+            "APRIL.ISO"
+          ]
+        },
+        {
+          "name": "DARKFORC",
+          "kind": "folder",
+          "files": 10,
+          "directories": 1,
+          "bytes": 365017,
+          "source_images": [
+            "APRIL.ISO"
+          ]
+        },
+        {
+          "name": "DOOM2",
+          "kind": "folder",
+          "files": 8,
+          "directories": 1,
+          "bytes": 294020,
+          "source_images": [
+            "APRIL.ISO"
+          ]
+        },
+        {
+          "name": "WAR2",
+          "kind": "folder",
+          "files": 8,
+          "directories": 1,
+          "bytes": 281346,
+          "source_images": [
+            "APRIL.ISO"
+          ]
+        },
+        {
+          "name": "V12LIB.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 211076,
+          "source_images": [
+            "APRIL.ISO"
+          ]
+        },
+        {
+          "name": "V12BASE.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 146880,
+          "source_images": [
+            "APRIL.ISO"
+          ]
+        },
+        {
+          "name": "MENU.BAT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 8202,
+          "source_images": [
+            "APRIL.ISO"
+          ]
+        }
+      ]
+    },
+    "listing_file": "disc-files/pcg-1997-04.json"
   },
   "archive_org_status": {
     "status": "exact-match",

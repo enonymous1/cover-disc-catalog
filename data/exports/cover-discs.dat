@@ -3,190 +3,190 @@
 	<header>
 		<name>PC Gamer Cover Discs (personal collection)</name>
 		<description>Cover Disc Catalog export, schema 4</description>
-		<version>0.4.1</version>
+		<version>0.5.0</version>
 		<author>Justin Lyons</author>
 	</header>
 	<game name="PC Gamer July 1995">
 		<year>1995</year>
-		<rom name="PC_GAMER.ISO" size="478828544" crc="da110687"/>
+		<rom name="PC_GAMER.ISO" size="478828544" crc="da110687" md5="1d9f6dc988b5970ebf848d8e9398220d" sha1="432ee56d8517a912288037f81bf6c34c0573e9b9"/>
 	</game>
 	<game name="PC Gamer October 1995">
 		<year>1995</year>
-		<rom name="PC_GAMER.ISO" size="452126720" crc="8383bf18"/>
+		<rom name="PC_GAMER.ISO" size="452126720" crc="8383bf18" md5="566934de57fa6e3095fa8a84c87ed925" sha1="4952a6ab9e3624c06ce1d5fc94dcd7504de6ac19"/>
 	</game>
 	<game name="PC Gamer November 1995">
 		<year>1995</year>
-		<rom name="PC_GAMER.ISO" size="284104704" crc="37619b67"/>
+		<rom name="PC_GAMER.ISO" size="284104704" crc="37619b67" md5="a5dd8e97f2e9b24041133a996164471e" sha1="73ba89136806ab5c6b2f40272785e7706039be75"/>
 	</game>
 	<game name="PC Gamer December 1995">
 		<year>1995</year>
-		<rom name="PC_GAMER.ISO" size="477865984" crc="c2f70d7a"/>
+		<rom name="PC_GAMER.ISO" size="477865984" crc="c2f70d7a" md5="99fc1c6fde7bfd346d55d22c0c099205" sha1="c7602ef9ce0be4f069adf77bae102c5615cf4862"/>
 	</game>
 	<game name="PC Gamer January 1996">
 		<year>1996</year>
-		<rom name="SP.ISO" size="641359872" crc="540ab031"/>
+		<rom name="SP.ISO" size="641359872" crc="540ab031" md5="6fee1267779af1c32fe187334ce696e2" sha1="162cfc4aa36b36d409363537d4d52baf1dbbeffc"/>
 	</game>
 	<game name="PC Gamer May 1996">
 		<year>1996</year>
-		<rom name="Image.bin" size="770235312" crc="7bed8de5"/>
-		<rom name="Image.cue" size="197" crc="1dd4db29"/>
+		<rom name="Image.bin" size="770235312" crc="7bed8de5" md5="0352b7fda19f709ee3440a2f5487c15b" sha1="f9371927ffa503bc81f2b86a0063d213e1a2878f"/>
+		<rom name="Image.cue" size="197" crc="1dd4db29" md5="5041a587b12499ef1398431b5a32a627" sha1="7bda40d452c93b968ee7d60c4e6042937a994ce2"/>
 	</game>
 	<game name="PC Gamer June 1996">
 		<year>1996</year>
-		<rom name="Image.iso" size="534200320" crc="1ed8c0b9"/>
+		<rom name="Image.iso" size="534200320" crc="1ed8c0b9" md5="b402c38b503f1176fd9ea52a3c6b913d" sha1="264ca4a412f1e6b7f50dc6b81e8218ff222cabc5"/>
 	</game>
 	<game name="PC Gamer August 1996">
 		<year>1996</year>
-		<rom name="Image.iso" size="546240512" crc="ae5d652f"/>
+		<rom name="Image.iso" size="546240512" crc="ae5d652f" md5="7d70d6a7453fab5bdff9b221877f2d2f" sha1="4ddb75a877dd597d60b95544cf3d68f58c21c5e5"/>
 	</game>
 	<game name="PC Gamer October 1996">
 		<year>1996</year>
-		<rom name="Image.iso" size="621848576" crc="cdae3543"/>
+		<rom name="Image.iso" size="621848576" crc="cdae3543" md5="461e6bd588cb1d52fd5e28e9867216a5" sha1="727b17b33677cc501c5a4936cc39b9f0688581b1"/>
 	</game>
 	<game name="PC Gamer November 1996">
 		<year>1996</year>
-		<rom name="Image.iso" size="667828224" crc="27f2abf6"/>
+		<rom name="Image.iso" size="667828224" crc="27f2abf6" md5="89ea35f95f6907ed49c1a2ee4de7cfdd" sha1="a870b5dfe2636933b9b7270685ca87367482b5db"/>
 	</game>
 	<game name="PC Gamer December 1996">
 		<year>1996</year>
-		<rom name="Image.iso" size="669040640" crc="efec6a9e"/>
+		<rom name="Image.iso" size="669040640" crc="efec6a9e" md5="5d27d7f388799557df1f2808f695d927" sha1="1662ff53ec78f52f3e26d04b4c70cbf99a7fc1bf"/>
 	</game>
 	<game name="PC Gamer February 1997">
 		<year>1997</year>
-		<rom name="PSDEMO.ISO" size="636827648" crc="dde4534a"/>
+		<rom name="PSDEMO.ISO" size="636827648" crc="dde4534a" md5="025ab34ff6a713a9f39de2f5c8e89c18" sha1="ea40accec39c962090b5ca14f53243d4a3d50a30"/>
 	</game>
 	<game name="PC Gamer April 1997">
 		<year>1997</year>
-		<rom name="APRIL.ISO" size="678735872" crc="0779c1b5"/>
+		<rom name="APRIL.ISO" size="678735872" crc="0779c1b5" md5="56933afa82d0d2dbb86c27d98e210cbf" sha1="d9635b1618ce4405f708ceb444a2bed0087bf84e"/>
 	</game>
 	<game name="PC Gamer June 1997">
 		<year>1997</year>
-		<rom name="DEMO2FLAV1.ISO" size="582574080" crc="0a2c26ea"/>
+		<rom name="DEMO2FLAV1.ISO" size="582574080" crc="0a2c26ea" md5="8f0136b0e200b115ac91965c71fa1a32" sha1="d4a9fc4a7ba65e962a0a48e88c3dbf9949a0207b"/>
 	</game>
 	<game name="PC Gamer July 1997">
 		<year>1997</year>
-		<rom name="XCOM DEMO.ISO" size="626614272" crc="0d1a1122"/>
+		<rom name="XCOM DEMO.ISO" size="626614272" crc="0d1a1122" md5="8e9c62efff499fdf7f6017f1298f0e96" sha1="09a0d3e3bf9f1c15dc8ef85f228874180d97a04e"/>
 	</game>
 	<game name="PC Gamer August 1997">
 		<year>1997</year>
-		<rom name="SENT14D.ISO" size="648634368" crc="3481cc33"/>
+		<rom name="SENT14D.ISO" size="648634368" crc="3481cc33" md5="084e0b71203644874e3463d68a347e8e" sha1="328df77cc355594841c6b7b492c79afc0760c089"/>
 	</game>
 	<game name="PC Gamer September 1997">
 		<year>1997</year>
-		<rom name="PCGAMER.ISO" size="557408256" crc="0fd704da"/>
+		<rom name="PCGAMER.ISO" size="557408256" crc="0fd704da" md5="0887722b6fb148357fc300a3912927bf" sha1="4d695d511933e0aceca23bde5b29201c20f4e212"/>
 	</game>
 	<game name="PC Gamer November 1997">
 		<year>1997</year>
-		<rom name="PCGAMER3_8.BIN" size="770886816" crc="c6a90a56"/>
-		<rom name="PCGAMER3_8.CUE" size="76" crc="a0f59fed"/>
+		<rom name="PCGAMER3_8.BIN" size="770886816" crc="c6a90a56" md5="a3bc22be5a733b5e26d7664f446b2b41" sha1="e6d5d63db1a2a888a4f3fe31e84ce61d664d32b3"/>
+		<rom name="PCGAMER3_8.CUE" size="76" crc="a0f59fed" md5="911426fd1e9396603d83f9f2ed1c38ac" sha1="146c7f62c67f8061ae8a89171a95bc5329dd5c6b"/>
 	</game>
 	<game name="PC Gamer December 1997">
 		<year>1997</year>
-		<rom name="PCG3_9_1.BIN" size="744946608" crc="af90f85e"/>
-		<rom name="PCG3_9_1.CUE" size="74" crc="21d65530"/>
-		<rom name="RBSII1.BIN" size="769626144" crc="40607229"/>
-		<rom name="RBSII1.CUE" size="72" crc="867adab1"/>
+		<rom name="PCG3_9_1.BIN" size="744946608" crc="af90f85e" md5="4f273e7da070d2d7b6db1f898b5eca00" sha1="3dd4affd905b3ec963c803d66f91afe0f61150b5"/>
+		<rom name="PCG3_9_1.CUE" size="74" crc="21d65530" md5="204a8241f8e8f8ef911463faddc69201" sha1="890e8d25569a00544119b3afde9ab35761b9e1dd"/>
+		<rom name="RBSII1.BIN" size="769626144" crc="40607229" md5="8b3a4e6cab8df407b334edfee17536a4" sha1="dc9e8e4c6b0effd0d085c90e4a330b2f4bde695f"/>
+		<rom name="RBSII1.CUE" size="72" crc="867adab1" md5="172550a5973b930d4c179136df22158a" sha1="0b6c9529ae43e8574401284d6dbb7140afabd806"/>
 	</game>
 	<game name="PC Gamer March 1998">
 		<year>1998</year>
-		<rom name="PCGAMER3_12.ISO" size="664983552" crc="ba8d58d2"/>
+		<rom name="PCGAMER3_12.ISO" size="664983552" crc="ba8d58d2" md5="802de6ce2ef4a6090ce76317381f7a47" sha1="8fe00b126a4a28291765889c4ccdba97fa7fbf85"/>
 	</game>
 	<game name="PC Gamer May 1998">
 		<year>1998</year>
-		<rom name="PCGAMER3_14.BIN" size="783138384" crc="f3313bf4"/>
-		<rom name="PCGAMER3_14.CUE" size="267" crc="87237e47"/>
+		<rom name="PCGAMER3_14.BIN" size="783138384" crc="f3313bf4" md5="b90b2012efcad06bf399d4c20039454d" sha1="fca8ca4b60322017e7f678b6befdcb66ad603377"/>
+		<rom name="PCGAMER3_14.CUE" size="267" crc="87237e47" md5="feae252a39f994d77547c20a7cb22076" sha1="476359f2e47f8df1588733e86c5fac9756aae475"/>
 	</game>
 	<game name="PC Gamer June 1998">
 		<year>1998</year>
-		<rom name="PCGAMER3_15.ISO" size="654618624" crc="232b13b7"/>
+		<rom name="PCGAMER3_15.ISO" size="654618624" crc="232b13b7" md5="4bfada45238b6aff9a9c97c3a9e20c81" sha1="b6c58705d0319c18a6b63470c9397d0f13f32e89"/>
 	</game>
 	<game name="PC Gamer July 1998">
 		<year>1998</year>
-		<rom name="PCGAMER4_1A.ISO" size="629760000" crc="4c7d852c"/>
+		<rom name="PCGAMER4_1A.ISO" size="629760000" crc="4c7d852c" md5="d2ae513e861ae559413b1b8150cfe351" sha1="006428a0436fadc1502fc0e819f3649d1a0b6ae9"/>
 	</game>
 	<game name="PC Gamer October 1998">
 		<year>1998</year>
-		<rom name="PCGAMER4_4.ISO" size="653570048" crc="6e411ee4"/>
-		<rom name="PCGAMER4_4B.ISO" size="470376448" crc="ed291567"/>
+		<rom name="PCGAMER4_4.ISO" size="653570048" crc="6e411ee4" md5="ba9f0a9555ea75f8574b3cdf85b37fe6" sha1="d4716f08161a12d3f08077b5b6fb22013f1bd3aa"/>
+		<rom name="PCGAMER4_4B.ISO" size="470376448" crc="ed291567" md5="f294d7373a993fb55e0b9ce94036ec59" sha1="5f53a07068ae49732db955670b3f68c974ab6832"/>
 	</game>
 	<game name="PC Gamer November 1998">
 		<year>1998</year>
-		<rom name="PCGAMER4_5.BIN" size="686141904" crc="4cbc0abd"/>
-		<rom name="PCGAMER4_5.CUE" size="76" crc="c19d9740"/>
+		<rom name="PCGAMER4_5.BIN" size="686141904" crc="4cbc0abd" md5="11e8a1855b59903720f57d417cbb9564" sha1="fa7462aceb68dd9c7673369fc37ef18374d9cd2c"/>
+		<rom name="PCGAMER4_5.CUE" size="76" crc="c19d9740" md5="74c2b5aa7abfbcfe3447ac0627892fcb" sha1="68473a4bb312be00234543db05bae2dc62806deb"/>
 	</game>
 	<game name="PC Gamer January 1999">
 		<year>1999</year>
-		<rom name="PCG4_7.BIN" size="782352816" crc="2a832939"/>
-		<rom name="PCG4_7.CUE" size="72" crc="244df896"/>
+		<rom name="PCG4_7.BIN" size="782352816" crc="2a832939" md5="424df596f24b89cbab927a3af410184e" sha1="ad8f1981316a6d6e34f782de96f27ff426a8de18"/>
+		<rom name="PCG4_7.CUE" size="72" crc="244df896" md5="58ce472afde1d00c68941b2b7959ccdd" sha1="4f66d7b22d3b1dfd0e06f2e5decf2ca77d653451"/>
 	</game>
 	<game name="PC Gamer February 1999">
 		<year>1999</year>
-		<rom name="PCG4_8.BIN" size="782990208" crc="e0d2456c"/>
-		<rom name="PCG4_8.CUE" size="72" crc="d6d67810"/>
+		<rom name="PCG4_8.BIN" size="782990208" crc="e0d2456c" md5="0d468f2e40d017ed1fa85a5b5198a146" sha1="acf19fea5b87137fbf82c85bdca2b43d0b98c716"/>
+		<rom name="PCG4_8.CUE" size="72" crc="d6d67810" md5="f37cc34a5fb459f72e78239617f56829" sha1="7e022ddf8c036635c42f81e99a0e87065abbc812"/>
 	</game>
 	<game name="PC Gamer May 1999">
 		<year>1999</year>
-		<rom name="PCG4_11.BIN" size="758458848" crc="c1f40c24"/>
-		<rom name="PCG4_11.CUE" size="73" crc="ec2add8d"/>
+		<rom name="PCG4_11.BIN" size="758458848" crc="c1f40c24" md5="80db9585d1cacdb422ffeb388362be92" sha1="0f883ce890c02a15f799c82553a44fc051919cc0"/>
+		<rom name="PCG4_11.CUE" size="73" crc="ec2add8d" md5="7524dd3def77dde3e1d9a249ab8be386" sha1="8b1d273d68c308508c7ff41baf8c00762c17039b"/>
 	</game>
 	<game name="PC Gamer June 1999">
 		<year>1999</year>
-		<rom name="PCG4_12.BIN" size="750998304" crc="70f83f72"/>
-		<rom name="PCG4_12.CUE" size="73" crc="6a7d0acc"/>
+		<rom name="PCG4_12.BIN" size="750998304" crc="70f83f72" md5="3802514af15e46886d4fc180cf41aff4" sha1="30f623e19ab09250049044d25a6d3174d96355d7"/>
+		<rom name="PCG4_12.CUE" size="73" crc="6a7d0acc" md5="85f005c7addf5d441bee5af7fa3b5d31" sha1="42f3e84e456f039fb744c34551b35da8df407e85"/>
 	</game>
 	<game name="PC Gamer July 1999">
 		<year>1999</year>
-		<rom name="PCG4_13.BIN" size="763880208" crc="ff935cb1"/>
-		<rom name="PCG4_13.CUE" size="73" crc="17b047f3"/>
+		<rom name="PCG4_13.BIN" size="763880208" crc="ff935cb1" md5="b1a29427217200ae6d896ce1494c684a" sha1="53a9d5f89e5be94e29eedbe7256dca8847752427"/>
+		<rom name="PCG4_13.CUE" size="73" crc="17b047f3" md5="9b530b4205d688dd286610677f1abb2a" sha1="af94dc9227d953c2dcb69f912b7b6fa0c32eeff9"/>
 	</game>
 	<game name="PC Gamer October 1999">
 		<year>1999</year>
-		<rom name="PCG5_1.BIN" size="768078528" crc="7e179886"/>
-		<rom name="PCG5_1.CUE" size="72" crc="a3203a89"/>
+		<rom name="PCG5_1.BIN" size="768078528" crc="7e179886" md5="547e12069f5274a267af603b47e444ff" sha1="c79f4111e97e29d35fb4ea776dc543db27cea891"/>
+		<rom name="PCG5_1.CUE" size="72" crc="a3203a89" md5="9c1b653d1b5855acc4b2b09734c9cd66" sha1="3eb32c99db146be9a6292f774fe74a1112d5fcb0"/>
 	</game>
 	<game name="PC Gamer November 1999">
 		<year>1999</year>
-		<rom name="PCG5_2.BIN" size="748498128" crc="91727704"/>
-		<rom name="PCG5_2.CUE" size="72" crc="2577edc8"/>
+		<rom name="PCG5_2.BIN" size="748498128" crc="91727704" md5="ffc62265d42ca242f891000ed9accbdc" sha1="c18acdd31964ea7f7d12c8289496ed071c58af47"/>
+		<rom name="PCG5_2.CUE" size="72" crc="2577edc8" md5="70a576495989beeb63dff42c60c1a302" sha1="5e8502bb887d7652e908b0b0eb17e7e3d2a0a81c"/>
 	</game>
 	<game name="PC Gamer December 1999">
 		<year>1999</year>
-		<rom name="PCG5_3.BIN" size="712049184" crc="21d89057"/>
-		<rom name="PCG5_3.CUE" size="72" crc="58baa0f7"/>
+		<rom name="PCG5_3.BIN" size="712049184" crc="21d89057" md5="0c7b7a9c5268ac79b9d094711a4561e8" sha1="9352c8bf6c17328a8a5df63a8e3ef02da9107276"/>
+		<rom name="PCG5_3.CUE" size="72" crc="58baa0f7" md5="2d5939de7ad20527c7cdb192ed71a0a3" sha1="909ac23bb68900c3933ce9a3823245a8295637d9"/>
 	</game>
 	<game name="PC Gamer March 2000">
 		<year>2000</year>
-		<rom name="PCG5_6.BIN" size="662930016" crc="519f6dc1"/>
-		<rom name="PCG5_6.CUE" size="72" crc="0933df75"/>
+		<rom name="PCG5_6.BIN" size="662930016" crc="519f6dc1" md5="2c6391b138e8e42b5146dad3a45eb5e4" sha1="e81aec9cf936763f5e72c2cacffddc22127a9c2e"/>
+		<rom name="PCG5_6.CUE" size="72" crc="0933df75" md5="3204792bea0127c494e0d45d56e6ccfc" sha1="f6fa11eff522049d6e30a051049f591992a4781d"/>
 	</game>
 	<game name="PC Gamer April 2000">
 		<year>2000</year>
-		<rom name="PCG5_7.BIN" size="742808640" crc="8efcbc44"/>
-		<rom name="PCG5_7.CUE" size="72" crc="74fe924a"/>
+		<rom name="PCG5_7.BIN" size="742808640" crc="8efcbc44" md5="6c1dc2278d91145297e874d20c6e6bea" sha1="d5c99759b97fe2201341dc3042db3d2275549f83"/>
+		<rom name="PCG5_7.CUE" size="72" crc="74fe924a" md5="42503c171ef829fffa4e13a50abf173f" sha1="29808784ccd3ac9839c21da180b99a8890f153a8"/>
 	</game>
 	<game name="PC Gamer August 2000">
 		<year>2000</year>
-		<rom name="PCG5_11.BIN" size="774297216" crc="d4c37bbd"/>
-		<rom name="PCG5_11.CUE" size="73" crc="631ff018"/>
+		<rom name="PCG5_11.BIN" size="774297216" crc="d4c37bbd" md5="1365dd7c6e6c90434dbfa8ba3fe8fd7a" sha1="ab5c551e9abf5b06ffe1979a7a7648c109855394"/>
+		<rom name="PCG5_11.CUE" size="73" crc="631ff018" md5="1055cf798758e2a2a687b9083e50ef30" sha1="d1846a1ae43d17ccf2a814e75c15af1a873a2322"/>
 	</game>
 	<game name="PC Gamer September 2000">
 		<year>2000</year>
-		<rom name="PCG5_12.BIN" size="784074480" crc="10e26ca9"/>
-		<rom name="PCG5_12.CUE" size="73" crc="e5482759"/>
+		<rom name="PCG5_12.BIN" size="784074480" crc="10e26ca9" md5="c26b15063c0be5cac9e226c2fecd0aa2" sha1="ab6fbc0e198adec0598eebddc14dabc15fe3f7e5"/>
+		<rom name="PCG5_12.CUE" size="73" crc="e5482759" md5="98dbf4f6bbfaf83e944fa3c702bd07d1" sha1="d6b838259fcc4ed69ba64960469cbbb75fc0ce10"/>
 	</game>
 	<game name="PC Gamer February 2001">
 		<year>2001</year>
-		<rom name="PCG6_4.BIN" size="782524512" crc="2c3a6b84"/>
-		<rom name="PCG6_4.CUE" size="72" crc="037cfa6f"/>
+		<rom name="PCG6_4.BIN" size="782524512" crc="2c3a6b84" md5="3f1df52dc14996b4d71ce2af544f9469" sha1="08924105375968cc2716a22779874e690cb408b2"/>
+		<rom name="PCG6_4.CUE" size="72" crc="037cfa6f" md5="afa7045800444f28104e80e4e037d69d" sha1="e1b977e6e1bd706d118788ff97da696256db273b"/>
 	</game>
 	<game name="PC Gamer March 2001">
 		<year>2001</year>
-		<rom name="pcg6_5.bin" size="776068272" crc="4a646a85"/>
-		<rom name="pcg6_5.cue" size="72" crc="dca9ce59"/>
+		<rom name="pcg6_5.bin" size="776068272" crc="4a646a85" md5="874ed627fb5889162dadba000ef8006e" sha1="2a314ae136c1ea28fdaa728e98c29d4f318d822c"/>
+		<rom name="pcg6_5.cue" size="72" crc="dca9ce59" md5="bb5eb2b7893d9159ebcc78a0f09bb7f0" sha1="488bb83f041a3f2604259d07bdb40f3f4af23e43"/>
 	</game>
 	<game name="PC Gamer April 2001">
 		<year>2001</year>
-		<rom name="PCG7_1.BIN" size="780487680" crc="dcec3d26"/>
-		<rom name="PCG7_1.CUE" size="72" crc="0246ef31"/>
+		<rom name="PCG7_1.BIN" size="780487680" crc="dcec3d26" md5="3448f2f054804ad1b634d52bdb28f5c0" sha1="6e820db7a07067c9182d8fa60147ee6d555ce480"/>
+		<rom name="PCG7_1.CUE" size="72" crc="0246ef31" md5="d1beaaefa574bef2ad4d6dffbe83b19e" sha1="3fadc8180c90ff24b8c4d4b299c2740cebc8e78f"/>
 	</game>
 </datafile>

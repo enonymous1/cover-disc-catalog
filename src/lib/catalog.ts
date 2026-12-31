@@ -90,6 +90,36 @@ export interface DiscArchive {
   test_result: "pass" | "fail" | null;
 }
 
+export interface ContentsCategory {
+  category: string;
+  files: number;
+  bytes: number;
+}
+
+export interface ContentsTopLevel {
+  name: string;
+  kind: "folder" | "file";
+  files: number;
+  directories: number;
+  bytes: number;
+  source_images: string[];
+}
+
+/**
+ * Grouped contents summary shipped in the catalog. Granularity is
+ * top-level entries plus category totals; the full per-file listing is
+ * a lazy per-disc JSON file (listing_file), never silently truncated.
+ */
+export interface ContentsSummary {
+  granularity: string;
+  total_entries: number;
+  total_files: number;
+  total_directories: number;
+  file_bytes: number;
+  categories: ContentsCategory[];
+  top_level: ContentsTopLevel[];
+}
+
 export interface Disc {
   id: string;
   issue: string | null;
@@ -117,7 +147,30 @@ export interface Disc {
   scan_errors?: string[];
   indexed: boolean;
   duplicate_hash?: boolean;
+  files_indexed?: number | null;
+  contents_summary?: ContentsSummary | null;
+  listing_file?: string | null;
   files: CatalogFile[];
+}
+
+export interface DuplicateExample {
+  path: string;
+  size_bytes: number;
+  occurrences: number;
+  discs: number;
+}
+
+export interface ScanInfo {
+  date: string | null;
+  discs_indexed: number;
+  files_listed: number;
+  duplicates: {
+    shared_contents: number;
+    occurrences: number;
+    method: { rule: string; cap_bytes: number; files_hashed: number; candidates_skipped_over_cap: number } | null;
+    most_widespread: DuplicateExample[];
+    largest: DuplicateExample[];
+  } | null;
 }
 
 export interface Catalog {
@@ -125,8 +178,7 @@ export interface Catalog {
   source: string;
   discs: Disc[];
   warnings?: string[];
-  duplicate_files?: unknown[];
-  duplicate_method?: unknown;
+  scan?: ScanInfo | null;
   scan_errors?: string[];
 }
 
@@ -208,6 +260,10 @@ function searchableText(disc: Disc, contentType: ContentType): string {
   if (contentType === "all" || contentType === "patches") parts.push(...disc.patches);
   if (contentType === "all" || contentType === "files") {
     parts.push(...disc.files.map((file) => file.path));
+    // The shipped catalog carries top-level contents names; the full
+    // per-file paths live in the lazy listing on the detail page.
+    parts.push(...(disc.contents_summary?.top_level.map((entry) => entry.name) ?? []));
+    parts.push(...(disc.contents_summary?.categories.map((entry) => entry.category) ?? []));
   }
   return parts.join("\n").toLowerCase();
 }
@@ -221,7 +277,7 @@ function hasContentType(disc: Disc, contentType: ContentType): boolean {
     case "patches":
       return disc.patches.length > 0;
     case "files":
-      return disc.files.length > 0;
+      return disc.indexed;
     default:
       return true;
   }
@@ -302,7 +358,10 @@ export function catalogStats(discs: Disc[]): CatalogStats {
     demos: discs.reduce((sum, disc) => sum + disc.demos.length, 0),
     extras: discs.reduce((sum, disc) => sum + disc.extras.length, 0),
     patches: discs.reduce((sum, disc) => sum + disc.patches.length, 0),
-    filesIndexed: discs.reduce((sum, disc) => sum + disc.files.length, 0),
+    filesIndexed: discs.reduce(
+      (sum, disc) => sum + (disc.files_indexed ?? disc.files.length),
+      0,
+    ),
     indexedDiscs: discs.filter((disc) => disc.indexed).length,
     totalSizeBytes: knownSizes.length
       ? knownSizes.reduce((sum, size) => sum + size, 0)

@@ -1,0 +1,2393 @@
+{
+ "disc_id": "pcg-2001-04",
+ "title": "PC Gamer April 2001",
+ "granularity": "full",
+ "total_entries": 265,
+ "files": [
+  {
+   "path": "autorun.inf",
+   "size_bytes": 45,
+   "modified": "2001-01-30T15:51:48",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "7adc6dd2de894d29d03c7df1c455f747bc5e15695429a77682fed3e8440b815e"
+  },
+  {
+   "path": "Data",
+   "size_bytes": 2048,
+   "modified": "2001-02-01T19:09:23",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Data/ads.swf",
+   "size_bytes": 137452,
+   "modified": "2001-02-01T11:42:30",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Data/Audio.swf",
+   "size_bytes": 1774749,
+   "modified": "2001-02-01T18:08:34",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Data/blank.swf",
+   "size_bytes": 38,
+   "modified": "2000-12-01T16:32:52",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "7f9616e2d488f69a98a9c58f8147ad8d2dfea94bd3a45a8662f965d58a15bc6b"
+  },
+  {
+   "path": "Data/bombthrowin.swf",
+   "size_bytes": 6181628,
+   "modified": "2001-02-01T18:11:36",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Data/databasedata.txt",
+   "size_bytes": 660938,
+   "modified": "2001-01-31T15:21:10",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Data/demodata.txt",
+   "size_bytes": 3864,
+   "modified": "2001-01-31T19:37:54",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "7fff57f9582e6b4190c27935eef63ba1a6b1fa12b3f4b1731c7ca1e6246e43bb"
+  },
+  {
+   "path": "Data/extrasdata.txt",
+   "size_bytes": 2956,
+   "modified": "2001-02-01T16:27:10",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Data/Fallout Tactics.swf",
+   "size_bytes": 303370,
+   "modified": "2001-01-31T19:51:14",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Data/filesdata.txt",
+   "size_bytes": 2458,
+   "modified": "2001-02-01T19:07:32",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "22823b4b2163dcccb9d832d5f2aabee0105472df565d0870bd0d898fac70b102"
+  },
+  {
+   "path": "Data/Filesvideo.swf",
+   "size_bytes": 210618,
+   "modified": "2001-02-01T18:12:42",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Data/Gunman Chronicles.swf",
+   "size_bytes": 306387,
+   "modified": "2001-01-31T19:51:50",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Data/Items.swf",
+   "size_bytes": 135591,
+   "modified": "2001-02-01T14:43:20",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Data/Links 2001.swf",
+   "size_bytes": 297904,
+   "modified": "2001-01-31T19:52:56",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Data/No One Lives Forever.swf",
+   "size_bytes": 319703,
+   "modified": "2001-02-01T16:49:44",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Data/pcgvideo.swf",
+   "size_bytes": 82328,
+   "modified": "2001-02-01T18:13:54",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Data/Project IGI.swf",
+   "size_bytes": 238042,
+   "modified": "2001-01-31T19:52:20",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Data/Sheep.swf",
+   "size_bytes": 294610,
+   "modified": "2001-01-31T19:55:24",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Data/The Moon Project.swf",
+   "size_bytes": 303967,
+   "modified": "2001-01-31T19:53:32",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "JSTART.exe",
+   "size_bytes": 24576,
+   "modified": "2000-08-31T00:09:28",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "c0631b13c44c01a3ee64482dc214822a8e8d921cc8c28690f4cb68d8514bb2ac"
+  },
+  {
+   "path": "PCG-READ.TXT",
+   "size_bytes": 3148,
+   "modified": "2001-01-30T15:42:14",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "067941f21b4e89e55be19186b0ed4ad449b8cdac837ae4be38fc6fe2b2b6c631"
+  },
+  {
+   "path": "PCGamer.exe",
+   "size_bytes": 609706,
+   "modified": "2001-02-01T16:34:48",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "PCGCD.exe",
+   "size_bytes": 622533,
+   "modified": "2001-02-01T14:42:16",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software",
+   "size_bytes": 2048,
+   "modified": "2001-02-01T19:09:23",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Demos",
+   "size_bytes": 2048,
+   "modified": "2001-02-01T19:09:23",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Demos/FalloutTactics",
+   "size_bytes": 2048,
+   "modified": "2001-02-01T19:09:23",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Demos/FalloutTactics/FalloutTacticsDemo.exe",
+   "size_bytes": 120626176,
+   "modified": "2000-12-20T17:34:40",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Demos/FalloutTactics/Readme.txt",
+   "size_bytes": 19607,
+   "modified": "2001-01-30T17:53:34",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "3a4c8ac4a84fc0d0eb04cb36c66557da3ee57c7a8ac4203426b051ebf485c55b"
+  },
+  {
+   "path": "Software/Demos/Gunman",
+   "size_bytes": 2048,
+   "modified": "2001-02-01T19:09:23",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Demos/Gunman/gunmandemo.exe",
+   "size_bytes": 61750325,
+   "modified": "2001-01-26T15:02:02",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Demos/Gunman/readme.txt",
+   "size_bytes": 1527,
+   "modified": "2000-12-19T09:41:14",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Demos/Links2001",
+   "size_bytes": 2048,
+   "modified": "2001-02-01T19:09:23",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Demos/Links2001/Links2001TrialVersion.exe",
+   "size_bytes": 52766192,
+   "modified": "2001-01-17T09:23:18",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Demos/Links2001/README.TXT",
+   "size_bytes": 10084,
+   "modified": "2001-01-31T12:13:34",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "34e60f3d5739af2642d267fc7d0524d4c0507c6dd8f6588e1a1df68b9c24417e"
+  },
+  {
+   "path": "Software/Demos/MoonProject",
+   "size_bytes": 2048,
+   "modified": "2001-02-01T19:09:23",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Demos/MoonProject/ReadMe.doc",
+   "size_bytes": 36352,
+   "modified": "2000-12-08T09:46:22",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "6e880b19c9d03e2189d553417cb41ca9a0e7a630de7835f68586f4d6e0d3c3b2"
+  },
+  {
+   "path": "Software/Demos/MoonProject/TheMoonProjectDemo.EXE",
+   "size_bytes": 88283184,
+   "modified": "2000-12-20T10:30:18",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Demos/NOLF",
+   "size_bytes": 2048,
+   "modified": "2001-02-01T19:09:23",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Demos/NOLF/nolfsampler.exe",
+   "size_bytes": 121424384,
+   "modified": "2001-01-29T15:44:00",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Demos/NOLF/readme.txt",
+   "size_bytes": 13198,
+   "modified": "2001-01-29T11:11:34",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "3ee8b4d406619dc679ba2a5564563eabdc5455e43c4e1c16e786ee74816b1504"
+  },
+  {
+   "path": "Software/Demos/ProjectIGI",
+   "size_bytes": 2048,
+   "modified": "2001-02-01T19:09:23",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Demos/ProjectIGI/igi_demo.exe",
+   "size_bytes": 48624128,
+   "modified": "2001-01-26T18:37:58",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Demos/ProjectIGI/readme.txt",
+   "size_bytes": 20736,
+   "modified": "2000-11-20T14:53:44",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Demos/Sheep",
+   "size_bytes": 4096,
+   "modified": "2001-02-01T19:09:23",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Demos/Sheep/_inst32i.ex_",
+   "size_bytes": 296674,
+   "modified": "1999-02-23T11:45:46",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "b2ff4e8402a5160c491b1ac7eba0073fbbe2220dce107441461b250544eff35a"
+  },
+  {
+   "path": "Software/Demos/Sheep/_ISDel.exe",
+   "size_bytes": 27648,
+   "modified": "1998-10-27T13:06:48",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "b5dc0feb738a91ce3cfa982647fe2779787335c6c2c598d5b49818565d7c3e84"
+  },
+  {
+   "path": "Software/Demos/Sheep/_Setup.dll",
+   "size_bytes": 34816,
+   "modified": "1998-09-29T17:34:56",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "1ad637e80a25f6f885604589056814d16ccad55699be14920e2b99f2d74c1019"
+  },
+  {
+   "path": "Software/Demos/Sheep/_sys1.cab",
+   "size_bytes": 175466,
+   "modified": "2000-11-02T17:38:54",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "769033f1ed353eddb21bec1f3c481fea50b1aa0111749a3895025bfa8a36fd47"
+  },
+  {
+   "path": "Software/Demos/Sheep/_sys1.hdr",
+   "size_bytes": 4044,
+   "modified": "2000-11-02T17:38:54",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "faefb66cde585426e63c4a113d33e57cb61fdd932877a07d20bce0135b562caf"
+  },
+  {
+   "path": "Software/Demos/Sheep/_user1.cab",
+   "size_bytes": 106793,
+   "modified": "2000-11-02T17:38:54",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Demos/Sheep/_user1.hdr",
+   "size_bytes": 4667,
+   "modified": "2000-11-02T17:38:54",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Demos/Sheep/AUTORUN.inf",
+   "size_bytes": 127,
+   "modified": "2000-10-17T15:48:28",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "23a2bde897304eeb0293c2d4f3b602b74bc2d232eacd4c0bc50901dd31393cde"
+  },
+  {
+   "path": "Software/Demos/Sheep/cfgmgr32.dll",
+   "size_bytes": 41984,
+   "modified": "1998-07-29T17:00:06",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "572387372791a7bc8d336fbbb6af6a9651a627124599f862ac2bd235145b7b80"
+  },
+  {
+   "path": "Software/Demos/Sheep/DATA.TAG",
+   "size_bytes": 87,
+   "modified": "2000-11-02T17:38:54",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "4e4c032ac049dd63fb0ad5c55c3dca5a19cbc5b71583dfcf20fe1d2439e92778"
+  },
+  {
+   "path": "Software/Demos/Sheep/data1.cab",
+   "size_bytes": 46038558,
+   "modified": "2000-11-02T17:39:30",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Demos/Sheep/data1.hdr",
+   "size_bytes": 10090,
+   "modified": "2000-11-02T17:38:56",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Demos/Sheep/directx.cab",
+   "size_bytes": 7053745,
+   "modified": "1999-09-08T22:02:28",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "2868c6395f41d3b4135a83794ca5d3884b33c42506b6d346430c9b7b9e85e5b4"
+  },
+  {
+   "path": "Software/Demos/Sheep/directx.inf",
+   "size_bytes": 7558,
+   "modified": "1999-09-03T03:21:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "592ae8f150e0d73c728437a92ac206a07ae1cc55ff6660e613ad35a09703f9d2"
+  },
+  {
+   "path": "Software/Demos/Sheep/dsetup.dll",
+   "size_bytes": 40208,
+   "modified": "1999-09-08T15:51:18",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "58224deca14927e84d876f1a353d9996303fa61be6990da2470d5635ad692f18"
+  },
+  {
+   "path": "Software/Demos/Sheep/dsetup32.dll",
+   "size_bytes": 195856,
+   "modified": "1999-09-08T15:56:34",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "5296b3b1f97224978ae926c3e5b744908858f9aaedf057fe2e01915f5915698f"
+  },
+  {
+   "path": "Software/Demos/Sheep/dxsetup.exe",
+   "size_bytes": 322320,
+   "modified": "1999-09-08T15:56:36",
+   "category": "installer",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "82e3de93c68249b4f1ef54bcefe09da165437dde075726677913f8a33320d527"
+  },
+  {
+   "path": "Software/Demos/Sheep/InstallCheck.exe",
+   "size_bytes": 1773568,
+   "modified": "2000-11-01T15:23:46",
+   "category": "installer",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Demos/Sheep/lang.dat",
+   "size_bytes": 23541,
+   "modified": "1999-01-12T11:34:42",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "b67a09f3fe25b08025810bbb20b8fae05672d0a723f2dbed84f04224a89e6344"
+  },
+  {
+   "path": "Software/Demos/Sheep/layout.bin",
+   "size_bytes": 609,
+   "modified": "2000-11-02T17:39:30",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "e2aa68a986d63f7b1d2679fe2a6a4e917dfc88e8ed1bcbd42715ce60f039abd3"
+  },
+  {
+   "path": "Software/Demos/Sheep/os.dat",
+   "size_bytes": 450,
+   "modified": "1998-07-27T17:41:06",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "be2292517342de82d50cefbacb185e36558fcdfbf686692e7df08a80331f9bee"
+  },
+  {
+   "path": "Software/Demos/Sheep/ReadMe.txt",
+   "size_bytes": 618,
+   "modified": "2001-01-30T17:47:38",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "c4aafd1d8c5ca08740e6254bc55ec7f9f71a80924dec9a930215abc397caf03f"
+  },
+  {
+   "path": "Software/Demos/Sheep/setup.bmp",
+   "size_bytes": 308278,
+   "modified": "2000-07-03T14:53:16",
+   "category": "image",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "edacc5d114f0ee08407f69812a73a5a2f2dda700b9fd77c99dbd27c3c88c4658"
+  },
+  {
+   "path": "Software/Demos/Sheep/Setup.exe",
+   "size_bytes": 73728,
+   "modified": "1999-01-12T12:42:20",
+   "category": "installer",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "5656e87da0641c9dcfcd0ee8949ce72b3fa6a7d0e8b1fd985a16f6bd6c34ce52"
+  },
+  {
+   "path": "Software/Demos/Sheep/SETUP.INI",
+   "size_bytes": 109,
+   "modified": "2000-11-02T17:38:54",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "e3433f5bb6ee056d8e6f8bd66ab28907a3bbfd0b87b435d206750f2b1b613b31"
+  },
+  {
+   "path": "Software/Demos/Sheep/setup.ins",
+   "size_bytes": 70296,
+   "modified": "2000-09-25T14:00:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Demos/Sheep/setup.lid",
+   "size_bytes": 49,
+   "modified": "2000-11-02T17:38:54",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "708d29c649525882937031b3d73cc851b7b1bc30772eb4e0e2a71523908f2eb5"
+  },
+  {
+   "path": "Software/Demos/Sheep/setupapi.dll",
+   "size_bytes": 341264,
+   "modified": "1998-07-29T17:00:06",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "51f2682279e28386aa9c0eb8ba4f8ac3000c9ff75cf7e2456e8cdd9f0c544159"
+  },
+  {
+   "path": "Software/Demos/Sheep/sheep.ico",
+   "size_bytes": 4710,
+   "modified": "1999-08-25T14:56:10",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "59fc0493cc01208f39ed12aea7df113945ab89967adc6d2ca1b38f5d81495fae"
+  },
+  {
+   "path": "Software/ELINK",
+   "size_bytes": 2048,
+   "modified": "2001-02-01T19:09:23",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/ELINK/ACCESS",
+   "size_bytes": 8192,
+   "modified": "2001-02-01T19:09:23",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/ELINK/ACCESS/_ACCESS.EXE",
+   "size_bytes": 6144,
+   "modified": "1999-02-05T12:53:10",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "43feee7745e8bd15dd8aba045fe6eecc2a93034c83a3569bfa2a9ad3bfc214d9"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/_SETUP.EXE",
+   "size_bytes": 36864,
+   "modified": "1999-02-26T18:44:44",
+   "category": "installer",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "dadb4f39449fe43090aa8d96f8deb6a873fdf93184e70ff90ff3c3926395c49b"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/ABOOK.NAB",
+   "size_bytes": 2504,
+   "modified": "1998-10-21T18:36:44",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "854320dcb6ff6d7ea7d85e014e99616d59a27c110a8d9556a829b3c7ed516052"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/ACCESS.CNT",
+   "size_bytes": 4535,
+   "modified": "1999-02-15T10:53:02",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "6bd784a09903c1257cca58014703e4378863f148342894007674f215b19d4cb7"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/ACCESS.EXE",
+   "size_bytes": 11264,
+   "modified": "1999-02-26T18:44:52",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "a1fa0b4359a4b3d7e16ad5498a155a8450fb5b9216cd6168403748745ac102a8"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/ACCESS.HLP",
+   "size_bytes": 271542,
+   "modified": "1999-02-15T10:53:04",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "f554d116f639d19217ebb17e8cb979208a38c2e5495d55ccefbeea1227a0402e"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/ACCESS.REG",
+   "size_bytes": 653,
+   "modified": "1999-02-01T12:27:46",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "487fd759217db46669ab05d6cf1d39fa5bae484e02f43c7f61c5862820be0979"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/ACCOUNT.CFG",
+   "size_bytes": 454,
+   "modified": "1998-10-21T18:36:44",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "30fe0b60cf0875b36cd2293e385d3aebe16bfb345bd1728f9b18e0027ae02eb1"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/ACCOUNT.DLL",
+   "size_bytes": 384512,
+   "modified": "1999-03-04T13:52:26",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "1023cecaa0dc29aff4457a853bcbafdb3f69486efc3cc8b11e86d2290e0f232f"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/AOLAB.DLL",
+   "size_bytes": 25088,
+   "modified": "1999-02-05T12:59:56",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "1c6a2137af5ebf7420059c97d9680b505dafb204b017ffb18d382fc820d43e04"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/AOLBM.DLL",
+   "size_bytes": 25600,
+   "modified": "1999-02-05T13:00:02",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "dbd680a2ee918ef83ce0d16e6bec14adb10fba107c5cda1d523c9b9218d665e3"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/ATL.DLL",
+   "size_bytes": 20992,
+   "modified": "1997-01-24T18:03:30",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "507613dbd6ae0f51d0e3c995181283906ad62d042debc630753c4932d003c1ef"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/AUDCODEC.CFG",
+   "size_bytes": 278,
+   "modified": "1999-02-17T11:21:52",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "6db2c5739bfa543b2a17fb3fa9b3f1d498536e39805d87674d8874adf04b7b4a"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/AUDCODEC.REG",
+   "size_bytes": 453,
+   "modified": "1998-10-21T18:36:46",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "575a7a1e9cfb67006f6eeb5eb152330b08894914effa8f85db4b8cedfc782134"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/BK1.URL",
+   "size_bytes": 51,
+   "modified": "1998-10-21T18:36:46",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "e97aa71dc0198e296b54ac5e8571b74592c01323a10cbf6591c8391a2e0b87d4"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/BK2.URL",
+   "size_bytes": 53,
+   "modified": "1998-10-21T18:36:46",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "95f74397893b09368141ce6cebb4dd050bbcd0231a235241c15b9cda7b661268"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/BK3.URL",
+   "size_bytes": 58,
+   "modified": "1998-12-29T10:52:38",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "d3b9caa283b25b7dcb8e68e870942a0b1f501e6cb1fc27a2f2cbd77fbfce6d1a"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/BK4.URL",
+   "size_bytes": 65,
+   "modified": "1998-12-29T10:52:38",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "e2fb3a3928306cfc0f36a717f364f17a40d8ab40a11f337e2d3d7b71aaef0afa"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/BK5.URL",
+   "size_bytes": 51,
+   "modified": "1998-12-29T10:52:38",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "6e2bf0d9ca0f003a709e8721010e1a3a11cd9ccf88313d429e1ae9a20a0dd45d"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/BK6.URL",
+   "size_bytes": 49,
+   "modified": "1998-12-29T10:52:38",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "81b7c053ae19035eed10366ef9ef3713dd6308e05b08aa6c8633eb45a7a285fa"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/BK7.URL",
+   "size_bytes": 96,
+   "modified": "1998-12-29T10:52:38",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "522d864889195a169b29c40941b04d80a3bdd86f865d1dda7c5fc134f068959d"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/BK8.URL",
+   "size_bytes": 69,
+   "modified": "1998-12-29T10:52:38",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "73e0c3886c953d39c6136267ea576be689ba415e6598048600286e6a2744b300"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/BLESSIE4.CFG",
+   "size_bytes": 1146,
+   "modified": "1999-03-01T17:29:40",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "dc0684a81d392a2ae6aa21d82c37e3b235fc1c7846a2a023b8321d35c9a90e30"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/BLESSIE4.REG",
+   "size_bytes": 2660,
+   "modified": "1999-02-17T11:21:52",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "61ec2eb9cdf37f8ea2f1e051be2a699d9d3d65b2a0d59bc873901b627b669bf7"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/BLESSNS4.CFG",
+   "size_bytes": 1728,
+   "modified": "1999-02-17T11:21:54",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "1210eb3fda7799ec8babf7ae9d2c3719202c734326b2c2e4cfaa1603cdbdc8a5"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/BLESSNS4.REG",
+   "size_bytes": 312,
+   "modified": "1998-10-21T18:36:46",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "dd1b20a76bdf677af0d1d0a6a7a9fdf38acff65d681971383cfee70091cfb83c"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/BOOKMARK.HTM",
+   "size_bytes": 2249,
+   "modified": "1998-12-29T10:52:38",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "b988c7a385a37ab70d694dbe6cd623c640e461e4eb56943d8e483e884086dd58"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/BROWSRLS.EXE",
+   "size_bytes": 7680,
+   "modified": "1999-02-26T18:45:54",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "941a4e114d55e44cbe4fe2168849c8b922b37bf8aafb5eb1a1b8ca6249f68279"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/CCARDS.TXT",
+   "size_bytes": 182,
+   "modified": "1998-10-21T18:36:46",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "63023d3e91408eea5fcf0cd52dcbc250d750f8be860351652314db332318bec9"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/CERT7.DB",
+   "size_bytes": 90112,
+   "modified": "1998-10-21T18:36:46",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "0797d50646846df663cd28c031f52c624f297ddb4d0ed53116d8d673a2ce77ad"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/CNDITION.DLL",
+   "size_bytes": 8704,
+   "modified": "1999-02-01T12:35:48",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "2d3f2e2c8603bcef04a7e1dd14ec3bc37f7983d5ce9d33d7c4f254b3d9d5969c"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/COMM.DLL",
+   "size_bytes": 71168,
+   "modified": "1999-02-26T18:45:58",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "9e5694f040ab16dc9d5ba31b53ec68acbba0ad9b4d6df37f4f53fc4aafb820b0"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/CONFIG.DLL",
+   "size_bytes": 27648,
+   "modified": "1999-02-26T18:46:00",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "e5d837c93da9eb74ddc8714429c49036bcaeaca83757848927eb22cc7b4edbc6"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/CONFIG.INF",
+   "size_bytes": 162,
+   "modified": "1999-01-26T11:27:26",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "a52365c3f5d410b8e9544302358546dc0e4923347ef35a91aa99a48985aa1f13"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/CONFIGDL.ORG",
+   "size_bytes": 24064,
+   "modified": "1998-08-25T17:10:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "51cdd976e8f742039b58c9901ca0f7b97938fb28f0daa19545b2c72b096108ec"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/CONNMON.EXE",
+   "size_bytes": 18944,
+   "modified": "1999-02-05T13:01:10",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "59bd9de727d186a11d532a8ff71133e607506d955c312c3fec6cf345d1e768d8"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/DEBUG.REG",
+   "size_bytes": 95,
+   "modified": "1998-10-21T18:36:48",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "19d007c3196fa408c22c7a58629c4dccc8b05c759a1f4ecd8b3e7468acbd5b64"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/DIALUI.DLL",
+   "size_bytes": 332288,
+   "modified": "1999-02-26T18:45:42",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "302f8000c19a4a8ca65815b3845c8a8bd684695fa12dfdbeca3303b792bf3d71"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/ELNK.ICO",
+   "size_bytes": 2238,
+   "modified": "1998-12-16T11:58:06",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "286986f407410d94910546ad21cd183802702d3d28b7c166f29002b5531be155"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/ELNSOCK.DLL",
+   "size_bytes": 15872,
+   "modified": "1999-02-26T18:46:08",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "e0c28c56fcf5de46445318def7880fe57af38bebc3ebf9ddff89b4b7aede751a"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/FAT.DB",
+   "size_bytes": 16384,
+   "modified": "1998-10-21T18:36:54",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "f5084a6b22be2ec0d64a790b2eb53a3f1086e678b8d75d741380e6b785e6f943"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/FIELD_.DLL",
+   "size_bytes": 24576,
+   "modified": "1999-02-01T12:38:00",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "4f3f3d2d092bda71408120b0a891ed2d63bc6588b6d5be1969c92b9f1733d03b"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/GUI.DLL",
+   "size_bytes": 289280,
+   "modified": "1999-02-26T18:44:38",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "3375813bd29234e6046734268c3fd8a0d7a9c3bae3e66d9c631f4734b833211b"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/HOSTINFO.DAT",
+   "size_bytes": 214,
+   "modified": "1998-10-21T18:36:58",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "44d4934cc5824221fa4fbf793f325a6592857d472a74c9f9015c9cf0d21f2904"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/IAPPS.CFG",
+   "size_bytes": 27544,
+   "modified": "1999-10-18T13:32:42",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "26c261a1ac4c421dc23c048822862ac6e76e8a7204f476628f21190c58000148"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/IAPPS.DLL",
+   "size_bytes": 107520,
+   "modified": "1999-02-26T18:46:12",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "b85727fbd6bf25910248e56c1c04335689c319215b53225fdb690117723d0db0"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/IAPPWAIT.EXE",
+   "size_bytes": 13312,
+   "modified": "1999-02-26T18:46:14",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "791a625038cd0f1bdabc40e5175db45153dd9503fa9594087877ce0b1d4f00b5"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/IEAB.DLL",
+   "size_bytes": 22528,
+   "modified": "1999-02-01T12:38:40",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "bf2773ca6f077c191d19f218831d1eb2546981496a35aba3c9f267f49a1f31dc"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/IEBM.DLL",
+   "size_bytes": 28672,
+   "modified": "1999-02-05T13:02:38",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "04d5960478f4d9623d16766841033166a57b5dfd2b74ad3fa5b95fbfdfa0bc1d"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/KEY3.DB",
+   "size_bytes": 16384,
+   "modified": "1998-10-21T18:36:58",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "f708ee4e365a5c7208381ad0c0494dbf53c841b667aa4deb761b0f15fa6aa3af"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/LAUNCH.AIM",
+   "size_bytes": 5,
+   "modified": "1998-10-21T18:37:00",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "1ce5233070e709d9efa92d399fa4e848d482f4486b04619554a07abb979cd429"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/LICENSE.TXT",
+   "size_bytes": 39202,
+   "modified": "1998-10-21T18:37:00",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "5431e7ed4ef76893b41b2f765851158996450d05ab20467a35c5f5ec2d43fac0"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/LOGOLG.BMP",
+   "size_bytes": 59704,
+   "modified": "1999-01-26T11:27:34",
+   "category": "image",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "6995164a123b12fd93a5feddc6bb31d75681a1cf6935c66be5a39b36dd64f15d"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/LOGOSM.BMP",
+   "size_bytes": 24120,
+   "modified": "1999-01-26T11:27:34",
+   "category": "image",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "33a11bfc8344d7ddf569c3beeb9c4444937c92bae2970b71cbce152e1e6b0cf2"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/MAIL.DLL",
+   "size_bytes": 26624,
+   "modified": "1999-02-26T18:46:18",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "d688080dba77a20bf3c3e14131b3b71c29c42b23ab5e103846327e693961edcb"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/MAIN.DLL",
+   "size_bytes": 80896,
+   "modified": "1999-02-26T18:44:50",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "4275fc9ec4c8937aaa6dade6b31a075f3780fddb56e8cec8edd244a6e30cbebb"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/MEDIA.DLL",
+   "size_bytes": 32256,
+   "modified": "1999-02-26T18:46:24",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "001b6580c2dfd7db46342a57c265ce3e471515c375a35665ace77d28cb94cf21"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/MFC40.DLL",
+   "size_bytes": 924432,
+   "modified": "1996-10-15T09:10:38",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "0c93f90d576fa6e157d3800411101a121bb067eb4fd0ce2df8e122e1ba948710"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/MFC42.DLL",
+   "size_bytes": 940304,
+   "modified": "1997-06-09T15:16:46",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "590ee92bc1c9cf0d4a6b40e11c9272db243c59e709f940147c6085f07e297788"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/MIME.EXE",
+   "size_bytes": 5120,
+   "modified": "1999-02-01T12:39:50",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "b7f3096ab5d3a073be50edd3cf7af1944b8adfa576843c18273e508cc47663a1"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/MSADP32.ACM",
+   "size_bytes": 17920,
+   "modified": "1998-10-21T18:37:00",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "c5e6c132b411289f36fa50a662f93508097ee074d72180aadf1d0e5ca42e8bad"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/MSVCRT.DLL",
+   "size_bytes": 280576,
+   "modified": "1997-05-09T14:33:10",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "df9f2aab7f7119f214c5d743d961fde4bf324f19011fbbb7e9cf666856fba0ba"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/MSVCRT40.DLL",
+   "size_bytes": 326656,
+   "modified": "1996-10-15T09:10:38",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "ab55a2de2b6faf3daacd3e69473d385ceaead8033f7c79beb6bbf802f230f030"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/NSAB3.DLL",
+   "size_bytes": 26112,
+   "modified": "1999-02-01T12:40:28",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "eb86a009c941d193766aa57734b4a12c78b3184b725cf88c5318a75eb5113284"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/NSAB4.DLL",
+   "size_bytes": 34816,
+   "modified": "1999-02-01T12:40:32",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "139238c5bdab007863845ce11fbcf49637672073d2f5ec1206687c787cfbe0d7"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/NSBM.DLL",
+   "size_bytes": 59904,
+   "modified": "1999-02-05T12:20:46",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "469471be258931fae699260148da652347c33a52ca1cf5143939f619a8780d3d"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/PHONES.TXT",
+   "size_bytes": 35097,
+   "modified": "1998-10-21T18:37:02",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "7ef6fc22ba52b67636762fe42a6fda9670bf38f15d0930c645311a0f9634e18f"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/PREFS.JS",
+   "size_bytes": 1370,
+   "modified": "1998-10-21T18:37:02",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "72afc6a6a24b4992ef22553112f055af9ec8f9236c2b43c7ef3603280b2f4fd5"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/PRODUCTS.TXT",
+   "size_bytes": 2098,
+   "modified": "1998-10-21T18:37:02",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "6f5524cca0590bf451db19a2f47e348e4383021904ef5e38e186b282f337a975"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/RASAPI32.DLL",
+   "size_bytes": 184320,
+   "modified": "1997-07-11T02:28:02",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "ef17b5709b561780226d137df320db1114bd68160cd47d9b08b97052c2c2c767"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/REGSVR32.EXE",
+   "size_bytes": 37136,
+   "modified": "1997-11-17T22:30:00",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "2de629aa34cd062e4ad03d33fa866aaaef44890d11fe6320305d88fc8d22f9e7"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/RNAPH.DLL",
+   "size_bytes": 9728,
+   "modified": "1997-03-22T16:14:22",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "a72e6d59937affc14ceaf55bd5663968c4e78c1399d45c55283552e23a8a86be"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/SCRIPT.DLL",
+   "size_bytes": 144896,
+   "modified": "1999-02-26T18:44:42",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "285ed4d7f7f8ed31d4310afe996082bf58fa72ee80f93e2bba537ceb8cb52b29"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/SECMOD.DB",
+   "size_bytes": 16384,
+   "modified": "1998-10-21T18:37:04",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "d4dfb19bb9774bb7ecfa6494c14adc592b543f58fd6f9e3d93d5da72aed850de"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/SETUP.CFG",
+   "size_bytes": 8692,
+   "modified": "2000-12-13T11:11:14",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "2cc9a0987c1181b75a4393bc756da5cbe2f34bdf621073a5691fb05f2c3266c0"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/SPLASH.BMP",
+   "size_bytes": 88126,
+   "modified": "1999-02-01T12:28:08",
+   "category": "image",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "1128a096dae524dd3122093417d6dd6a1c75a631501c8ad1f971efa46538b704"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/TADISK.ICO",
+   "size_bytes": 1078,
+   "modified": "1998-10-21T18:37:06",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "97a3309252f87a2525f8543935abc2e32268bf7416c85d4c77611fbf1ceaacc9"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/TAUNINST.EXE",
+   "size_bytes": 31744,
+   "modified": "1999-02-05T13:05:34",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "386f06b43893523a9236e3ec8285e638bd77855b11fd7da0b4956846b56b24d2"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/TEMPFILE.10",
+   "size_bytes": 7147,
+   "modified": "1998-10-21T18:37:06",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "1bbb1691d64b3f9c56770874949af8412628793fed2fdf49d747297fa2c5e950"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/TEMPFILE.11",
+   "size_bytes": 23595,
+   "modified": "1998-10-21T18:37:06",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "b72b1bbe5130e94c88cbad25f45b38cdcf0f09d2f215407b5e2ffb5bc7ba460c"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/TEMPFILE.12",
+   "size_bytes": 45949,
+   "modified": "1998-10-21T18:37:06",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "c3e35b15dff295a689c76e5ceba255472e9d2d2827ae64c3cbfdf6dcaf86948a"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/TEMPFILE.9",
+   "size_bytes": 10268,
+   "modified": "1998-10-21T18:37:06",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "557ce961a54bdca96a6f16156e09402621cf1c61d3f603de209223f07d72ea5c"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/TUTOR.CFG",
+   "size_bytes": 1440,
+   "modified": "1998-10-21T18:37:08",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "99a346295c8e0d651b4acdc53356413b8e4bc52fd29cb0e375d8aa9be9d681f2"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/TUTOR.DLL",
+   "size_bytes": 48640,
+   "modified": "1999-02-26T18:46:40",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "a89ebd0588d4cb1e8df5eec2f3ea68c24fff6d2f57c81246c15271f869483bcb"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/UTILS.DLL",
+   "size_bytes": 245760,
+   "modified": "1999-02-26T18:44:22",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "4f57362f8cb9adb1ecb5d21d6131aa375504d1f028282a3b3bbf767114ec0a0d"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/WELCOME.TXT",
+   "size_bytes": 607,
+   "modified": "1998-10-21T18:37:08",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "1d37fea8aebc70c747e4b7a3950584055ae678994fd6c0ecc9b5d08181d22ee7"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/WIN95.CNT",
+   "size_bytes": 76,
+   "modified": "1999-03-05T10:55:08",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "44b574d80130cf9f2a65da0276291e941929fe0eba98e114c756501041b4f7e2"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/WIN95.GID",
+   "size_bytes": 8628,
+   "modified": "1999-03-05T09:50:36",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "e8276813876b7373cf1a509deed9f40eb4d1a6050f76a85ee92592704e2efbad"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/WIN95.HLP",
+   "size_bytes": 310467,
+   "modified": "1999-03-05T10:55:10",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "80e28703fdf3493d3e78901ca13460cbf84abb9ca47f37ca65b374c97dd0bfef"
+  },
+  {
+   "path": "Software/ELINK/ACCESS/WININET.DLL",
+   "size_bytes": 299280,
+   "modified": "1997-03-22T16:14:22",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "8bc6c527f822405446a999aa753f18a3e297cd91a219d7475e9c98b538b6400b"
+  },
+  {
+   "path": "Software/ELINK/BROWSRLS",
+   "size_bytes": 2048,
+   "modified": "2001-02-01T19:09:23",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/ELINK/BROWSRLS/BROWSRLS.CFG",
+   "size_bytes": 456,
+   "modified": "1999-02-19T19:00:22",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "4ad952b1f030b242c615ccfa737631b64245a9a532c821d83ea7da6765e0ad3d"
+  },
+  {
+   "path": "Software/ELINK/BROWSRLS/BROWSRLS.EXE",
+   "size_bytes": 7680,
+   "modified": "1999-02-26T18:45:54",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "941a4e114d55e44cbe4fe2168849c8b922b37bf8aafb5eb1a1b8ca6249f68279"
+  },
+  {
+   "path": "Software/ELINK/BROWSRLS/BROWSRLS.REG",
+   "size_bytes": 152,
+   "modified": "1998-11-24T19:44:14",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "6b2cdc1bd597dc2a1b7e9040b621da8449fc03061a254e347f86e8b847a04070"
+  },
+  {
+   "path": "Software/ELINK/CONFIG",
+   "size_bytes": 2048,
+   "modified": "2001-02-01T19:09:23",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/ELINK/CONFIG/CONFIG.EXE",
+   "size_bytes": 6208,
+   "modified": "1998-08-19T08:01:30",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "2a93f58ea3290bbf09fbad8affd8bb7e93a89359dd18d314379219ac61954378"
+  },
+  {
+   "path": "Software/ELINK/CONFIG/ELN.INF",
+   "size_bytes": 4223,
+   "modified": "1999-02-25T15:18:34",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "8fcb5aa59d47187843fa3b61d476de642b764381cddb38899fecf9eaa15d3948"
+  },
+  {
+   "path": "Software/ELINK/CONFIG/ELN950.CAB",
+   "size_bytes": 1778387,
+   "modified": "1998-07-10T11:18:34",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "ed0396d88332768d7b96467e03ec4ffb94ee1cdce7b1f664565b180dda15727a"
+  },
+  {
+   "path": "Software/ELINK/CONFIG/ELN950A.CAB",
+   "size_bytes": 1772469,
+   "modified": "1998-07-10T11:19:52",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "66393a34f63dac3d258cb698317bf40d5d4bcde5d666401a299825d85705647f"
+  },
+  {
+   "path": "Software/ELINK/CONFIG/ELN950B.CAB",
+   "size_bytes": 1878791,
+   "modified": "1998-07-10T11:20:36",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "2b4474ea0c05c64ce2db3d6b99e17bed640046bc1f8b23161bed7d5b20dabcd4"
+  },
+  {
+   "path": "Software/ELINK/CONFIG/ELN950C.CAB",
+   "size_bytes": 1877915,
+   "modified": "1998-07-10T11:22:10",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "e0a59989b1bc6a4dd92c090ab80c28c28c26871496053fedcbf125ed57228730"
+  },
+  {
+   "path": "Software/ELINK/CONFIG/ELN98.CAB",
+   "size_bytes": 2363333,
+   "modified": "1998-10-15T10:19:38",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "4f6b38c2232ab5b4c6acd04353140128da60c9482a96e55913a6d776a5084808"
+  },
+  {
+   "path": "Software/ELINK/CONVERT",
+   "size_bytes": 2048,
+   "modified": "2001-02-01T19:09:23",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/ELINK/CONVERT/CONVERT.CFG",
+   "size_bytes": 2761,
+   "modified": "1999-02-25T10:59:20",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "069ae027893cf0c4b551f394f2127757fb49d19a61007f0c265a5baa71dc85c5"
+  },
+  {
+   "path": "Software/ELINK/CONVERT/CONVERT.CNT",
+   "size_bytes": 395,
+   "modified": "1999-02-15T10:53:08",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "9efa23ff13457bf78bc73d4b6d46492395a9c2740297663518570c1e27b59173"
+  },
+  {
+   "path": "Software/ELINK/CONVERT/CONVERT.EXE",
+   "size_bytes": 61440,
+   "modified": "1999-02-26T18:46:04",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "0344ca56e95e9d88ef9a6d98127f416329e670a5768abdf9b37dfd1734ad6d9b"
+  },
+  {
+   "path": "Software/ELINK/CONVERT/CONVERT.HLP",
+   "size_bytes": 30128,
+   "modified": "1999-02-15T10:53:08",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "b75e8e93c96c49576fa4ebf3ce5f837dd672ebc988e362c012e6780d26029ccf"
+  },
+  {
+   "path": "Software/ELINK/CONVERT/CONVERT.REG",
+   "size_bytes": 284,
+   "modified": "1998-11-24T19:44:16",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "21f448ede324b8008966a18d5a5a9eee0c70d165af1adf554d72384ecba7fa4d"
+  },
+  {
+   "path": "Software/ELINK/CONVERT/NOTIFY.EXE",
+   "size_bytes": 47104,
+   "modified": "1999-02-26T17:03:16",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "4f9f179ccdb85595180b22cd03eebebd3dcd1b74edce4a698c3f374ca1f3276f"
+  },
+  {
+   "path": "Software/ELINK/DIALER",
+   "size_bytes": 2048,
+   "modified": "2001-02-01T19:09:23",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/ELINK/DIALER/AUTODIAL.DLL",
+   "size_bytes": 9216,
+   "modified": "1999-02-05T13:00:10",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "4aaad7b1ba27dad55ca46fe3726a461b3add719c01b1b16fc3593d4c8645306b"
+  },
+  {
+   "path": "Software/ELINK/DIALER/CONNMON.EXE",
+   "size_bytes": 30720,
+   "modified": "1998-07-17T09:38:50",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "1cd97b9eddd348ca727c8c59c027286da6de344e4e38d528c5527341929ce490"
+  },
+  {
+   "path": "Software/ELINK/DIALER/DIALER.CFG",
+   "size_bytes": 1441,
+   "modified": "1999-03-05T10:54:48",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "37d2482d1490a96d9ee89e864141e3ec5708b8e28affb26d6c51e5fe330c917a"
+  },
+  {
+   "path": "Software/ELINK/DIALER/DIALER.REG",
+   "size_bytes": 1778,
+   "modified": "1998-11-24T19:44:16",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "47765c5a97d87739976fa399eaeb28b7aaffaec34cef54e0f0508783f0c357e4"
+  },
+  {
+   "path": "Software/ELINK/DIALER/MEDIA",
+   "size_bytes": 52366,
+   "modified": "1998-10-21T19:25:32",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "4bb76b93ef23ee90e4418dd896a2ed8c56fd8d29408e201764526314ca8380f7"
+  },
+  {
+   "path": "Software/ELINK/DIALER/TADIAL.CNT",
+   "size_bytes": 4837,
+   "modified": "1999-02-15T10:53:26",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "a5d44c8ae31060597ae7830a63341e5dc72df857a8faf44612c0fcf51ea79b18"
+  },
+  {
+   "path": "Software/ELINK/DIALER/TADIAL.EXE",
+   "size_bytes": 8704,
+   "modified": "1999-02-26T18:46:06",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "1741b84b82f46e2a93984d6945288a8af6902e34f09704fe057c727e43bd91e5"
+  },
+  {
+   "path": "Software/ELINK/DIALER/TADIAL.GID",
+   "size_bytes": 10838,
+   "modified": "1998-11-16T10:20:16",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "cbf4bf0505f0e51f3bcb10e3d0a3549f50b80d8f25333a6f81d36f11ecd686a1"
+  },
+  {
+   "path": "Software/ELINK/DIALER/TADIAL.HLP",
+   "size_bytes": 117078,
+   "modified": "1999-02-15T10:53:26",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "c733e252cd1aaffcd88d9341956f06b6206aac0289998fd3724a418777a6da04"
+  },
+  {
+   "path": "Software/ELINK/MEDIA",
+   "size_bytes": 2048,
+   "modified": "2001-02-01T19:09:23",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/ELINK/MEDIA/CASVAAAE.WAV",
+   "size_bytes": 1392636,
+   "modified": "1998-03-12T16:11:32",
+   "category": "audio",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "34e2d040071af1968e30dfdac09e24fc80097b04d2de052979bf7ffd566a0d37"
+  },
+  {
+   "path": "Software/ELINK/MEDIA/CONNECT1.WAV",
+   "size_bytes": 30706,
+   "modified": "1998-09-23T10:14:34",
+   "category": "audio",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "32ef0a81baf58eab480fb0b06af9a0a59cdac7ac0044d11f0e596e0c5487a3c7"
+  },
+  {
+   "path": "Software/ELINK/MEDIA/DISCONN1.WAV",
+   "size_bytes": 14040,
+   "modified": "1998-09-23T10:14:34",
+   "category": "audio",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "0f62b7ecb04bf353e2db9d51b228663dda099b3c8fa21d379575ceb8716e64a5"
+  },
+  {
+   "path": "Software/ELINK/MEDIA/ISSAAAAA.WAV",
+   "size_bytes": 256578,
+   "modified": "1997-11-03T15:53:40",
+   "category": "audio",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "4f41286f5a3255085cf26fb0c14e0fa76e9cf1f96102cc481364da9bbda52e56"
+  },
+  {
+   "path": "Software/ELINK/MEDIA/ISSVAAAE.WAV",
+   "size_bytes": 818238,
+   "modified": "1998-03-12T16:11:20",
+   "category": "audio",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "814ba15e0b7f88222a03e5b7bec5aa952055568da5568ec99fc71cbfd3154338"
+  },
+  {
+   "path": "Software/ELINK/README.TXT",
+   "size_bytes": 2558,
+   "modified": "1999-02-25T19:22:26",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "ffeffd9c08635f5a3e4439230689b519fe543b46296c012dc5f138526b6c6d51"
+  },
+  {
+   "path": "Software/ELINK/SETUP.EXE",
+   "size_bytes": 50176,
+   "modified": "1998-08-25T17:20:26",
+   "category": "installer",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "9428d5353130b9ef6b9cbf2d1067b20cc253e20c6a2d26e607c42db99158f951"
+  },
+  {
+   "path": "Software/ELINK/Shortcut to ELINK.lnk",
+   "size_bytes": 381,
+   "modified": "2001-01-26T15:10:38",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "a1a2274077009385eeb6645da3e9e62dc47961007c16ecfac9115b6d13f7b701"
+  },
+  {
+   "path": "Software/ELINK/SUPWIZ",
+   "size_bytes": 2048,
+   "modified": "2001-02-01T19:09:23",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/ELINK/SUPWIZ/COMPS.TXT",
+   "size_bytes": 400,
+   "modified": "1998-10-21T18:36:48",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "02959e3400864ff6b4d64c4cdd107abbe7a1aa0dc55e28ba8f154f2cb21861fe"
+  },
+  {
+   "path": "Software/ELINK/SUPWIZ/TASUPWIZ.CFG",
+   "size_bytes": 895,
+   "modified": "1999-02-17T11:22:14",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "f8b8de55070e12d4726929b0235e77245541b7073b768b88967ad7f6ae8127f3"
+  },
+  {
+   "path": "Software/ELINK/SUPWIZ/TASUPWIZ.CNT",
+   "size_bytes": 1225,
+   "modified": "1999-02-15T10:53:26",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "da34d6e023484d948d8949a1eeda437ec0ca57720552c89d089fbbaf9be869ea"
+  },
+  {
+   "path": "Software/ELINK/SUPWIZ/TASUPWIZ.EXE",
+   "size_bytes": 369664,
+   "modified": "1999-02-26T18:46:38",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "aa0577843e800d1b4de744c88dea5c5a2f4fdf75f6e0f77a88ff0fcfc5f32b42"
+  },
+  {
+   "path": "Software/ELINK/SUPWIZ/TASUPWIZ.HLP",
+   "size_bytes": 60962,
+   "modified": "1999-02-15T10:53:26",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "b59fece16d85957e5df4577e4ed6f40fc19d77ffe6df5693e6affda6e3df4f58"
+  },
+  {
+   "path": "Software/ELINK/SUPWIZ/TASUPWIZ.REG",
+   "size_bytes": 152,
+   "modified": "1998-11-24T19:44:28",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "c55b5ff202fdfd7be12c88fc5de3b8557b0e0a347759369f0db1910073f4dc71"
+  },
+  {
+   "path": "Software/ELINK/TOOLBAR",
+   "size_bytes": 2048,
+   "modified": "2001-02-01T19:09:23",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/ELINK/TOOLBAR/TOOLBAR.CFG",
+   "size_bytes": 2017,
+   "modified": "1999-02-17T11:22:16",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "717137d6476a0b7f1435fe6b18f804032b77e3c18157657aa9b3a75a730f5244"
+  },
+  {
+   "path": "Software/ELINK/TOOLBAR/TOOLBAR.CNT",
+   "size_bytes": 1564,
+   "modified": "1999-02-15T10:53:28",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "e8d198bf8db177a480db4db423f3e96f7d267469a95623549fa14220120caacb"
+  },
+  {
+   "path": "Software/ELINK/TOOLBAR/TOOLBAR.EXE",
+   "size_bytes": 320512,
+   "modified": "1999-03-02T11:19:24",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "d0093246e27261512cb9801c80cf569ee97d916389754be4f492c27e973c65ae"
+  },
+  {
+   "path": "Software/ELINK/TOOLBAR/TOOLBAR.HLP",
+   "size_bytes": 120047,
+   "modified": "1999-02-15T10:53:28",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "b34901920adc25e7398cf902552c1c567731c0ace7ed56a414e9ed2a199cefe8"
+  },
+  {
+   "path": "Software/ELINK/TOOLBAR/TOOLBAR.REG",
+   "size_bytes": 150,
+   "modified": "1998-11-24T19:44:30",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "42ee9709a038c7d951c8659d252444f53539b54c9a8bafb6ff7d9b3a5b42072f"
+  },
+  {
+   "path": "Software/ELINK/TOOLBAR/TOOLBAR.TOD",
+   "size_bytes": 8627,
+   "modified": "1999-01-12T16:29:10",
+   "category": "other",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "a3ebc1446483ba8d324dac9c7eb53d8d91b4d6732b47772a72f2d351b16ae1ec"
+  },
+  {
+   "path": "Software/Extras",
+   "size_bytes": 2048,
+   "modified": "2001-02-01T19:09:23",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Extras/Coconut",
+   "size_bytes": 2048,
+   "modified": "2001-02-01T19:09:23",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Extras/Coconut/CMFanArt.html",
+   "size_bytes": 3407,
+   "modified": "2001-01-30T17:38:14",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Extras/Coconut/Coco-Life2.jpg",
+   "size_bytes": 51405,
+   "modified": "2001-01-26T11:58:24",
+   "category": "image",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Extras/Coconut/coconutdolls.jpg",
+   "size_bytes": 62053,
+   "modified": "2001-01-29T10:11:54",
+   "category": "image",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Extras/Coconut/CoconutMonkeysAngels.jpg",
+   "size_bytes": 76274,
+   "modified": "2001-01-08T11:05:40",
+   "category": "image",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Extras/Coconut/CoconutOnline.gif",
+   "size_bytes": 104243,
+   "modified": "2001-01-23T10:44:20",
+   "category": "image",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "705709482a4f2d1f51ba87de833433332b30e98b013ca6b4447e808b992a6a7d"
+  },
+  {
+   "path": "Software/Extras/Coconut/criscros.gif",
+   "size_bytes": 1077,
+   "modified": "1999-10-01T13:44:24",
+   "category": "image",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "db23058fe82c623369b1dcf0fb909d63c8a6afcab40561e712cf535de2de5694"
+  },
+  {
+   "path": "Software/Extras/Coconut/DeusExMonkeyna.jpg",
+   "size_bytes": 290159,
+   "modified": "2001-01-09T10:12:40",
+   "category": "image",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Extras/Coconut/extrememonkey.jpg",
+   "size_bytes": 45969,
+   "modified": "2001-01-23T18:16:16",
+   "category": "image",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Extras/Coconut/FifaMonkey.jpg",
+   "size_bytes": 78193,
+   "modified": "2001-01-23T18:16:16",
+   "category": "image",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Extras/Coconut/Fungus_Gatherer.exe",
+   "size_bytes": 325120,
+   "modified": "1999-08-03T14:36:10",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "f1838130e47d1f27c7786ae09fc329421fe85a6137e801bcba84c8251599cb14"
+  },
+  {
+   "path": "Software/Extras/Coconut/mnkymadness.jpg",
+   "size_bytes": 44565,
+   "modified": "2001-01-30T17:30:42",
+   "category": "image",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Extras/Coconut/MonkeyOps.jpg",
+   "size_bytes": 196396,
+   "modified": "2001-01-22T10:53:34",
+   "category": "image",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Extras/Coconut/monkeywarrior4.jpg",
+   "size_bytes": 41065,
+   "modified": "2001-01-22T10:53:32",
+   "category": "image",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Extras/Coconut/pgc-monkey.gif",
+   "size_bytes": 58664,
+   "modified": "2001-01-16T12:05:14",
+   "category": "image",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "2ac85ea03e7368cae0941bfba192665f517765083e6bf229428d082e6e5fb067"
+  },
+  {
+   "path": "Software/Extras/Coconut/unreal-monkey.jpg",
+   "size_bytes": 70604,
+   "modified": "2001-01-23T18:16:16",
+   "category": "image",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Extras/dominionimages.exe",
+   "size_bytes": 1660416,
+   "modified": "2001-01-30T17:58:12",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Extras/dx80eng.exe",
+   "size_bytes": 11475632,
+   "modified": "2001-01-04T10:42:20",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "9c33ab3343e5974efc774cdd9f2bc397f66979e6194749cb7708f9ec57472915"
+  },
+  {
+   "path": "Software/Extras/GAMESPY",
+   "size_bytes": 2048,
+   "modified": "2001-02-01T19:09:23",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Extras/GAMESPY/GameSpyInstaller219.EXE",
+   "size_bytes": 1507456,
+   "modified": "2000-01-27T11:31:46",
+   "category": "installer",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "0c0a997976b66324ed191ee31865bf53ef077ab86d50f65885cf6d1376beac32"
+  },
+  {
+   "path": "Software/Extras/WeirdGames",
+   "size_bytes": 2048,
+   "modified": "2001-02-01T19:09:23",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Extras/WeirdGames/endfun.zip",
+   "size_bytes": 1537627,
+   "modified": "2001-01-24T16:35:34",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Extras/WeirdGames/gal_de11.exe",
+   "size_bytes": 8519203,
+   "modified": "2001-01-24T17:08:54",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Extras/WeirdGames/mojodemo.zip",
+   "size_bytes": 3714609,
+   "modified": "2001-01-24T16:37:30",
+   "category": "archive",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Extras/WINZIP",
+   "size_bytes": 2048,
+   "modified": "2001-02-01T19:09:23",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Extras/WINZIP/winzip70.exe",
+   "size_bytes": 943835,
+   "modified": "1999-08-25T17:35:46",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "805a0dc8f4cf4f33597a7c797fee00ec79e53ada9b94d4db1a630a88b81e9962"
+  },
+  {
+   "path": "Software/Files",
+   "size_bytes": 2048,
+   "modified": "2001-02-01T19:09:23",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Files/HWCPatchV101_USA.EXE",
+   "size_bytes": 2810754,
+   "modified": "2001-01-30T16:50:50",
+   "category": "patch",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Files/KufEng107a.EXE",
+   "size_bytes": 10636420,
+   "modified": "2001-01-30T17:01:08",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Files/nhl2001_patch1_03.exe",
+   "size_bytes": 3509477,
+   "modified": "2001-01-30T16:50:06",
+   "category": "patch",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Files/Quake3",
+   "size_bytes": 2048,
+   "modified": "2001-02-01T19:09:23",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Files/Quake3/padshop.exe",
+   "size_bytes": 15214560,
+   "modified": "2001-01-30T13:13:18",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Files/Quake3/PadShop.txt",
+   "size_bytes": 5272,
+   "modified": "2001-01-30T13:11:24",
+   "category": "docs",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "897500ae097e1049cb5672485ecb2c56a46a4d22c1fa8fb8bd410845451c580e"
+  },
+  {
+   "path": "Software/Files/Quake3/padshop_music.exe",
+   "size_bytes": 11792647,
+   "modified": "2001-01-30T13:07:12",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Files/swat3_17up_us.exe",
+   "size_bytes": 3817342,
+   "modified": "2001-01-30T16:49:36",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Files/TM158Update.exe",
+   "size_bytes": 4249189,
+   "modified": "2001-01-30T16:58:22",
+   "category": "patch",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Files/tw2001_patch11.exe",
+   "size_bytes": 2593792,
+   "modified": "2001-01-30T16:56:32",
+   "category": "patch",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Nexon",
+   "size_bytes": 2048,
+   "modified": "2001-02-01T19:09:23",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Nexon/mov",
+   "size_bytes": 2048,
+   "modified": "2001-02-01T19:09:23",
+   "category": "other",
+   "is_directory": true,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Nexon/mov/da.mov",
+   "size_bytes": 1312210,
+   "modified": "2001-01-29T17:26:42",
+   "category": "video",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Nexon/mov/es.mov",
+   "size_bytes": 1514502,
+   "modified": "2001-01-29T17:26:42",
+   "category": "video",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Nexon/mov/qq.mov",
+   "size_bytes": 1346438,
+   "modified": "2001-01-29T17:26:42",
+   "category": "video",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Nexon/mov/sg.mov",
+   "size_bytes": 2204922,
+   "modified": "2001-01-29T17:26:44",
+   "category": "video",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Nexon/mov/tk.mov",
+   "size_bytes": 1499278,
+   "modified": "2001-01-29T17:26:44",
+   "category": "video",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/Nexon/NEXON.exe",
+   "size_bytes": 2557017,
+   "modified": "2001-01-29T17:26:40",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": null
+  },
+  {
+   "path": "Software/sysdetect.exe",
+   "size_bytes": 36864,
+   "modified": "2001-01-17T10:44:28",
+   "category": "executable",
+   "is_directory": false,
+   "source_image": "PCG7_1.BIN",
+   "sha256": "2d995332f9964354ee3e79baea5868b953efcfcad2f23fa9baef213cd715e948"
+  }
+ ]
+}

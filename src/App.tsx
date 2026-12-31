@@ -9,7 +9,6 @@ import {
   formatGiB,
   formatLabel,
   formatDate,
-  groupFiles,
   hasCatalogedContents,
   parseRoute,
   queryCatalog,
@@ -17,6 +16,7 @@ import {
   timelineGroups,
   trackLayoutSummary,
   type Catalog,
+  type CatalogFile,
   type ContentType,
   type Disc,
   type SortMode,
@@ -30,7 +30,7 @@ import {
   type ThemeMode,
 } from "./lib/theme";
 
-const CATALOG_URL = `${import.meta.env.BASE_URL}catalog.json?v=0.4.1`;
+const CATALOG_URL = `${import.meta.env.BASE_URL}catalog.json?v=0.5.0`;
 
 function ThemeIcon({ mode }: { mode: ThemeMode }) {
   if (mode === "light") {
@@ -159,10 +159,12 @@ function DiscCard({ disc }: { disc: Disc }) {
             ? "Empty archive folder: missing or wanted placeholder"
             : hasCatalogedContents(disc)
               ? `${disc.demos.length} demos · ${disc.extras.length} extras · ${disc.patches.length} patches · ${formatLabel(disc)} · ${discSizeLabel(disc)}`
-              : `Contents not cataloged yet · ${formatLabel(disc)} · ${discSizeLabel(disc)}`}
+              : disc.indexed
+                ? `Contents indexed · ${formatLabel(disc)} · ${discSizeLabel(disc)}`
+                : `Contents not cataloged yet · ${formatLabel(disc)} · ${discSizeLabel(disc)}`}
           {!missing &&
             (disc.indexed
-              ? ` · ${disc.files.length} files indexed`
+              ? ` · ${(disc.files_indexed ?? disc.files.length).toLocaleString()} entries indexed`
               : disc.image_files.length > 0
                 ? ` · ${disc.image_files.length} image file${disc.image_files.length === 1 ? "" : "s"}`
                 : " · not indexed yet")}
@@ -198,8 +200,98 @@ function ContentSection({ title, items }: { title: string; items: string[] }) {
   );
 }
 
+interface ListingPayload {
+  disc_id: string;
+  total_entries: number;
+  files: CatalogFile[];
+}
+
+const LISTING_RENDER_CAP = 500;
+
+function LazyListing({ disc }: { disc: Disc }) {
+  const [listing, setListing] = useState<ListingPayload | null>(null);
+  const [error, setError] = useState<string | null>(null);
+  const [loading, setLoading] = useState(false);
+  const [filter, setFilter] = useState("");
+
+  const load = () => {
+    if (!disc.listing_file || loading) return;
+    setLoading(true);
+    fetch(`${import.meta.env.BASE_URL}${disc.listing_file}?v=0.5.0`)
+      .then((response) => {
+        if (!response.ok) throw new Error(`listing returned ${response.status}`);
+        return response.json() as Promise<ListingPayload>;
+      })
+      .then((data) => setListing(data))
+      .catch((err: unknown) =>
+        setError(err instanceof Error ? err.message : "Could not load the listing."),
+      )
+      .finally(() => setLoading(false));
+  };
+
+  if (!listing) {
+    return (
+      <>
+        <p className="hint">
+          The full listing for this disc (
+          {(disc.files_indexed ?? 0).toLocaleString()} entries) is a separate data file so
+          the catalog itself stays small. It loads only when asked.
+        </p>
+        <button type="button" className="archive-link listing-button" onClick={load} disabled={loading}>
+          {loading ? "Loading listing..." : "Load full file listing"}
+        </button>
+        {error && (
+          <p className="warning-note" role="alert">
+            The listing could not be loaded ({error}).
+          </p>
+        )}
+      </>
+    );
+  }
+
+  const terms = filter.toLowerCase().split(/\s+/).filter(Boolean);
+  const matches = listing.files.filter(
+    (file) =>
+      terms.length === 0 || terms.every((term) => file.path.toLowerCase().includes(term)),
+  );
+  const shown = matches.slice(0, LISTING_RENDER_CAP);
+  return (
+    <>
+      <div className="control listing-filter">
+        <label htmlFor="listing-filter">Filter listing</label>
+        <input
+          id="listing-filter"
+          type="search"
+          value={filter}
+          placeholder="setup, directx, .avi"
+          onChange={(event) => setFilter(event.target.value)}
+        />
+      </div>
+      <p className="result-count" role="status">
+        {matches.length.toLocaleString()} of {listing.total_entries.toLocaleString()} entries
+        {matches.length > shown.length
+          ? `, showing the first ${shown.length} (filter to narrow)`
+          : ""}
+      </p>
+      <ul className="file-list">
+        {shown.map((file) => (
+          <li key={`${file.source_image ?? ""}:${file.path}`}>
+            <span className="mono">
+              {file.path}
+              {file.is_directory ? "/" : ""}
+            </span>
+            <span className="file-meta">
+              {file.is_directory ? "folder" : `${file.category} · ${formatBytes(file.size_bytes)}`}
+              {file.modified ? ` · ${file.modified.slice(0, 10)}` : ""}
+            </span>
+          </li>
+        ))}
+      </ul>
+    </>
+  );
+}
+
 function DiscDetail({ disc }: { disc: Disc }) {
-  const groups = useMemo(() => groupFiles(disc.files), [disc.files]);
   return (
     <main className="page">
       <p>
@@ -259,7 +351,11 @@ function DiscDetail({ disc }: { disc: Disc }) {
           </div>
           <div>
             <dt>Files indexed</dt>
-            <dd>{disc.indexed ? disc.files.length : "Not indexed yet"}</dd>
+            <dd>
+              {disc.indexed
+                ? (disc.files_indexed ?? disc.files.length).toLocaleString()
+                : "Not indexed yet"}
+            </dd>
           </div>
           <div>
             <dt>Track layout</dt>
@@ -403,51 +499,70 @@ function DiscDetail({ disc }: { disc: Disc }) {
         </section>
       )}
 
-      {!hasCatalogedContents(disc) && (
-        <section className="detail-section" aria-label="Contents">
-          <h3>Contents</h3>
+      <ContentSection title="Demos" items={disc.demos} />
+      <ContentSection title="Extras" items={disc.extras} />
+      <ContentSection title="Patches" items={disc.patches} />
+
+      <section className="detail-section" aria-label="Contents">
+        <h3>
+          Contents{" "}
+          {disc.contents_summary && (
+            <span className="section-count">
+              ({disc.contents_summary.total_files.toLocaleString()} files in{" "}
+              {disc.contents_summary.top_level.length} top-level entries)
+            </span>
+          )}
+        </h3>
+        {disc.contents_summary ? (
+          <>
+            <p className="hint">
+              Grouped summary from the 2026-12-31 indexer scan: category totals and one row
+              per top-level folder or root file. Categories are a heuristic guess from file
+              names and extensions. The full per-file listing loads below on request.
+            </p>
+            <ul className="chip-list" aria-label="File categories">
+              {disc.contents_summary.categories.map((entry) => (
+                <li key={entry.category} className="chip">
+                  {entry.category}: {entry.files.toLocaleString()} · {formatBytes(entry.bytes)}
+                </li>
+              ))}
+            </ul>
+            <ul className="file-list top-level-list">
+              {disc.contents_summary.top_level.map((entry) => (
+                <li key={`${entry.name}-${entry.source_images.join(",")}`}>
+                  <span className="mono">
+                    {entry.name}
+                    {entry.kind === "folder" ? "/" : ""}
+                  </span>
+                  <span className="file-meta">
+                    {entry.files.toLocaleString()} file{entry.files === 1 ? "" : "s"} ·{" "}
+                    {formatBytes(entry.bytes)}
+                    {disc.multi_image && entry.source_images.length > 0
+                      ? ` · ${entry.source_images.join(", ")}`
+                      : ""}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </>
+        ) : (
           <p className="empty-state">
             {disc.status === "missing"
               ? "No copy of this disc in the archive yet, so there is nothing to catalog. The empty folder is kept as a placeholder."
               : "Contents are not cataloged yet for this disc. An indexer run over the extracted disc image will fill this in. An empty list here means unknown, not an empty disc."}
           </p>
-        </section>
-      )}
-      <ContentSection title="Demos" items={disc.demos} />
-      <ContentSection title="Extras" items={disc.extras} />
-      <ContentSection title="Patches" items={disc.patches} />
+        )}
+      </section>
 
       <section className="detail-section" aria-label="File listing">
-        <h3>File listing</h3>
-        {groups.length === 0 ? (
+        <h3>Full file listing</h3>
+        {disc.listing_file ? (
+          <LazyListing disc={disc} />
+        ) : (
           <p className="empty-state">
             No file listing yet. Run the indexer over the ISO copy of this disc and the full
-            directory tree will appear here, grouped by folder.
+            directory tree will appear here.
           </p>
-        ) : (
-          <>
-            <p className="hint">
-              Categories are a heuristic guess from file names and extensions, not a
-              guarantee of what a file is.
-            </p>
-            {groups.map((group) => (
-              <details key={group.directory} className="file-group">
-                <summary>
-                  {group.directory} <span className="section-count">({group.files.length})</span>
-                </summary>
-                <ul className="file-list">
-                  {group.files.map((file) => (
-                    <li key={file.path}>
-                      <span className="mono">{file.path}</span>
-                      <span className="file-meta">
-                        {file.category} · {formatBytes(file.size_bytes)}
-                      </span>
-                    </li>
-                  ))}
-                </ul>
-              </details>
-            ))}
-          </>
         )}
       </section>
     </main>
@@ -547,8 +662,8 @@ export default function App() {
               <h1>What was on that demo disc?</h1>
               <p className="hero-copy">
                 A searchable catalog of a personal PC Gamer cover-disc stash: which discs are
-                owned, which are still missing, and what was on each one as contents get
-                cataloged. Downloads live on the Internet Archive; this site hosts metadata
+                owned, which are still missing, and what was on each one, down to the file
+                listing. Downloads live on the Internet Archive; this site hosts metadata
                 and links only.
               </p>
               <dl className="stats-row" aria-label="Catalog statistics">
@@ -561,8 +676,8 @@ export default function App() {
                   <dd>{stats.missing}</dd>
                 </div>
                 <div>
-                  <dt>Demos cataloged</dt>
-                  <dd>{stats.demos}</dd>
+                  <dt>Files listed</dt>
+                  <dd>{stats.filesIndexed.toLocaleString()}</dd>
                 </div>
                 <div>
                   <dt>Exact total size</dt>
@@ -722,7 +837,7 @@ export default function App() {
         <section className="provenance" aria-label="About this catalog">
           <p>
             {catalog?.source === "collection"
-              ? "Catalog from the owner archive listing and per-disc recompress manifest dated 2026-12-30: 40 discs owned (20 ISO, 20 BIN/CUE), 5 empty folders treated as missing placeholders, exact image sizes, CRC32 values, and archive hashes. Internet Archive status checked 2026-12-31 by size and CRC32: 29 of 42 images are exact matches there, 13 are the same disc in a different rip, none are missing there, and all 5 missing discs are available there. Contents are cataloged for two discs so far; the rest are pending an indexer run over the extracted images."
+              ? `Catalog from the owner archive listing and per-disc recompress manifest dated 2026-12-30, Internet Archive status checked 2026-12-31 by size and CRC32 (29 of 42 images exact there, 13 the same disc in a different rip, all 5 missing discs available there), and a full indexer scan of the extracted images dated 2026-12-31: 40 discs indexed, ${(catalog?.scan?.files_listed ?? stats.filesIndexed).toLocaleString()} file entries listed, ${(catalog?.scan?.duplicates?.shared_contents ?? 0).toLocaleString()} file contents shared across discs. The catalog carries grouped contents summaries; each full listing loads on request from its detail page.`
               : "Catalog generated by the disc-catalog indexer from disc image files."}{" "}
             No disc images are hosted here. Game and magazine names belong to their owners;
             this is a personal index with links to the{" "}

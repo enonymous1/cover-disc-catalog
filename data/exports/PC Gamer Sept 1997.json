@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.4.1",
+  "generator_version": "0.5.0",
   "disc": {
     "id": "pcg-1997-09",
     "title": "PC Gamer September 1997",
@@ -13,8 +13,8 @@
     "format": "iso",
     "multi_image": false,
     "size_bytes": 557408256,
-    "volume_label": null,
-    "indexed": false,
+    "volume_label": "PCGAMER",
+    "indexed": true,
     "notes": null
   },
   "archive_file": "PC Gamer Sept 1997.7z",
@@ -29,8 +29,17 @@
       "filename": "PCGAMER.ISO",
       "size_bytes": 557408256,
       "crc32": "0FD704DA",
-      "sha256": null,
-      "modified": "2024-03-10T19:54:22"
+      "sha256": "2675ca9e0edf6850f8e479d857c230ace9e288463c9c6dcd3accdb74b7f6ee63",
+      "modified": "2024-03-10T19:54:22",
+      "md5": "0887722b6fb148357fc300a3912927bf",
+      "sha1": "4d695d511933e0aceca23bde5b29201c20f4e212",
+      "accounting": {
+        "image_bytes": 557408256,
+        "file_bytes_on_disc": 553644746,
+        "padding_bytes": 3763510,
+        "sector_count": 272172,
+        "sector_size": 2048
+      }
     }
   ],
   "track_layout": null,
@@ -38,7 +47,394 @@
     "demos": [],
     "extras": [],
     "patches": [],
-    "files_indexed": null
+    "files_indexed": 2198,
+    "contents_summary": {
+      "granularity": "top-level",
+      "total_entries": 2198,
+      "total_files": 2043,
+      "total_directories": 155,
+      "file_bytes": 553644746,
+      "categories": [
+        {
+          "category": "other",
+          "files": 1763,
+          "bytes": 434126751
+        },
+        {
+          "category": "executable",
+          "files": 69,
+          "bytes": 25958478
+        },
+        {
+          "category": "patch",
+          "files": 15,
+          "bytes": 25777277
+        },
+        {
+          "category": "video",
+          "files": 4,
+          "bytes": 24427000
+        },
+        {
+          "category": "installer",
+          "files": 27,
+          "bytes": 18087628
+        },
+        {
+          "category": "docs",
+          "files": 54,
+          "bytes": 10951726
+        },
+        {
+          "category": "audio",
+          "files": 61,
+          "bytes": 7184650
+        },
+        {
+          "category": "image",
+          "files": 40,
+          "bytes": 6377817
+        },
+        {
+          "category": "archive",
+          "files": 10,
+          "bytes": 753419
+        }
+      ],
+      "top_level": [
+        {
+          "name": "DOGDAY",
+          "kind": "folder",
+          "files": 571,
+          "directories": 42,
+          "bytes": 69012846,
+          "source_images": [
+            "PCGAMER.ISO"
+          ]
+        },
+        {
+          "name": "STRUCTOR",
+          "kind": "folder",
+          "files": 25,
+          "directories": 8,
+          "bytes": 63205061,
+          "source_images": [
+            "PCGAMER.ISO"
+          ]
+        },
+        {
+          "name": "DEMOS",
+          "kind": "folder",
+          "files": 15,
+          "directories": 2,
+          "bytes": 45111841,
+          "source_images": [
+            "PCGAMER.ISO"
+          ]
+        },
+        {
+          "name": "MSPRING",
+          "kind": "folder",
+          "files": 85,
+          "directories": 9,
+          "bytes": 41676635,
+          "source_images": [
+            "PCGAMER.ISO"
+          ]
+        },
+        {
+          "name": "PGDEMO",
+          "kind": "folder",
+          "files": 11,
+          "directories": 1,
+          "bytes": 40926106,
+          "source_images": [
+            "PCGAMER.ISO"
+          ]
+        },
+        {
+          "name": "WIPEOUT",
+          "kind": "folder",
+          "files": 408,
+          "directories": 24,
+          "bytes": 34615411,
+          "source_images": [
+            "PCGAMER.ISO"
+          ]
+        },
+        {
+          "name": "MEDIA",
+          "kind": "folder",
+          "files": 35,
+          "directories": 4,
+          "bytes": 29767561,
+          "source_images": [
+            "PCGAMER.ISO"
+          ]
+        },
+        {
+          "name": "BOMBDEMO",
+          "kind": "folder",
+          "files": 173,
+          "directories": 5,
+          "bytes": 25468862,
+          "source_images": [
+            "PCGAMER.ISO"
+          ]
+        },
+        {
+          "name": "IMPDEMO",
+          "kind": "folder",
+          "files": 18,
+          "directories": 1,
+          "bytes": 24841466,
+          "source_images": [
+            "PCGAMER.ISO"
+          ]
+        },
+        {
+          "name": "PATCHES",
+          "kind": "folder",
+          "files": 12,
+          "directories": 1,
+          "bytes": 24724747,
+          "source_images": [
+            "PCGAMER.ISO"
+          ]
+        },
+        {
+          "name": "AOL",
+          "kind": "folder",
+          "files": 4,
+          "directories": 3,
+          "bytes": 22418975,
+          "source_images": [
+            "PCGAMER.ISO"
+          ]
+        },
+        {
+          "name": "ATOMDEMO",
+          "kind": "folder",
+          "files": 16,
+          "directories": 1,
+          "bytes": 21745268,
+          "source_images": [
+            "PCGAMER.ISO"
+          ]
+        },
+        {
+          "name": "TERADEMO",
+          "kind": "folder",
+          "files": 85,
+          "directories": 10,
+          "bytes": 21083188,
+          "source_images": [
+            "PCGAMER.ISO"
+          ]
+        },
+        {
+          "name": "PACDEMO",
+          "kind": "folder",
+          "files": 12,
+          "directories": 1,
+          "bytes": 19530464,
+          "source_images": [
+            "PCGAMER.ISO"
+          ]
+        },
+        {
+          "name": "TWINDEMO",
+          "kind": "folder",
+          "files": 88,
+          "directories": 11,
+          "bytes": 18909176,
+          "source_images": [
+            "PCGAMER.ISO"
+          ]
+        },
+        {
+          "name": "DIRECTX",
+          "kind": "folder",
+          "files": 386,
+          "directories": 22,
+          "bytes": 16279777,
+          "source_images": [
+            "PCGAMER.ISO"
+          ]
+        },
+        {
+          "name": "SPACEBAR",
+          "kind": "folder",
+          "files": 16,
+          "directories": 1,
+          "bytes": 11444459,
+          "source_images": [
+            "PCGAMER.ISO"
+          ]
+        },
+        {
+          "name": "SLAMTILT",
+          "kind": "folder",
+          "files": 7,
+          "directories": 2,
+          "bytes": 6814068,
+          "source_images": [
+            "PCGAMER.ISO"
+          ]
+        },
+        {
+          "name": "TP98DEMO",
+          "kind": "folder",
+          "files": 16,
+          "directories": 1,
+          "bytes": 6005263,
+          "source_images": [
+            "PCGAMER.ISO"
+          ]
+        },
+        {
+          "name": "PALACE",
+          "kind": "folder",
+          "files": 2,
+          "directories": 1,
+          "bytes": 3696904,
+          "source_images": [
+            "PCGAMER.ISO"
+          ]
+        },
+        {
+          "name": "START95.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 1479419,
+          "source_images": [
+            "PCGAMER.ISO"
+          ]
+        },
+        {
+          "name": "QUAKE",
+          "kind": "folder",
+          "files": 10,
+          "directories": 1,
+          "bytes": 1442148,
+          "source_images": [
+            "PCGAMER.ISO"
+          ]
+        },
+        {
+          "name": "DUKE3D",
+          "kind": "folder",
+          "files": 15,
+          "directories": 1,
+          "bytes": 1225948,
+          "source_images": [
+            "PCGAMER.ISO"
+          ]
+        },
+        {
+          "name": "START31.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 1003049,
+          "source_images": [
+            "PCGAMER.ISO"
+          ]
+        },
+        {
+          "name": "DOOM2",
+          "kind": "folder",
+          "files": 9,
+          "directories": 1,
+          "bytes": 542432,
+          "source_images": [
+            "PCGAMER.ISO"
+          ]
+        },
+        {
+          "name": "WAR2",
+          "kind": "folder",
+          "files": 8,
+          "directories": 1,
+          "bytes": 235822,
+          "source_images": [
+            "PCGAMER.ISO"
+          ]
+        },
+        {
+          "name": "V12LIB.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 211076,
+          "source_images": [
+            "PCGAMER.ISO"
+          ]
+        },
+        {
+          "name": "V12BASE.DLL",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 146880,
+          "source_images": [
+            "PCGAMER.ISO"
+          ]
+        },
+        {
+          "name": "REDALERT",
+          "kind": "folder",
+          "files": 8,
+          "directories": 1,
+          "bytes": 50200,
+          "source_images": [
+            "PCGAMER.ISO"
+          ]
+        },
+        {
+          "name": "BOOTMARK.TXT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 15791,
+          "source_images": [
+            "PCGAMER.ISO"
+          ]
+        },
+        {
+          "name": "LICENSE.TXT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 7337,
+          "source_images": [
+            "PCGAMER.ISO"
+          ]
+        },
+        {
+          "name": "MENU.BAT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 6518,
+          "source_images": [
+            "PCGAMER.ISO"
+          ]
+        },
+        {
+          "name": "AUTORUN.INF",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 48,
+          "source_images": [
+            "PCGAMER.ISO"
+          ]
+        }
+      ]
+    },
+    "listing_file": "disc-files/pcg-1997-09.json"
   },
   "archive_org_status": {
     "status": "exact-match",

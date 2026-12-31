@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.4.1",
+  "generator_version": "0.5.0",
   "disc": {
     "id": "pcg-1996-08",
     "title": "PC Gamer August 1996",
@@ -14,7 +14,7 @@
     "multi_image": false,
     "size_bytes": 546240512,
     "volume_label": null,
-    "indexed": false,
+    "indexed": true,
     "notes": null
   },
   "archive_file": "PC Gamer August 1996.7z",
@@ -29,8 +29,17 @@
       "filename": "Image.iso",
       "size_bytes": 546240512,
       "crc32": "AE5D652F",
-      "sha256": null,
-      "modified": "2024-03-12T15:51:44"
+      "sha256": "ba4b2536574c4d92290e47b4d0588457b23e0db975a9a57917f603470abe8ac9",
+      "modified": "2024-03-12T15:51:44",
+      "md5": "7d70d6a7453fab5bdff9b221877f2d2f",
+      "sha1": "4ddb75a877dd597d60b95544cf3d68f58c21c5e5",
+      "accounting": {
+        "image_bytes": 546240512,
+        "file_bytes_on_disc": 543709169,
+        "padding_bytes": 2531343,
+        "sector_count": 266719,
+        "sector_size": 2048
+      }
     }
   ],
   "track_layout": null,
@@ -38,7 +47,324 @@
     "demos": [],
     "extras": [],
     "patches": [],
-    "files_indexed": null
+    "files_indexed": 1725,
+    "contents_summary": {
+      "granularity": "top-level",
+      "total_entries": 1725,
+      "total_files": 1638,
+      "total_directories": 87,
+      "file_bytes": 543709169,
+      "categories": [
+        {
+          "category": "other",
+          "files": 932,
+          "bytes": 370253475
+        },
+        {
+          "category": "executable",
+          "files": 88,
+          "bytes": 85612498
+        },
+        {
+          "category": "image",
+          "files": 410,
+          "bytes": 30679323
+        },
+        {
+          "category": "video",
+          "files": 20,
+          "bytes": 22535338
+        },
+        {
+          "category": "patch",
+          "files": 27,
+          "bytes": 13941362
+        },
+        {
+          "category": "audio",
+          "files": 80,
+          "bytes": 10213092
+        },
+        {
+          "category": "installer",
+          "files": 22,
+          "bytes": 6573605
+        },
+        {
+          "category": "archive",
+          "files": 14,
+          "bytes": 3736804
+        },
+        {
+          "category": "docs",
+          "files": 45,
+          "bytes": 163672
+        }
+      ],
+      "top_level": [
+        {
+          "name": "TLAPSE",
+          "kind": "folder",
+          "files": 140,
+          "directories": 9,
+          "bytes": 142434464,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "TOPGUN",
+          "kind": "folder",
+          "files": 83,
+          "directories": 24,
+          "bytes": 140907076,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MEGARACE",
+          "kind": "folder",
+          "files": 559,
+          "directories": 20,
+          "bytes": 92518178,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "UGROUND",
+          "kind": "folder",
+          "files": 367,
+          "directories": 3,
+          "bytes": 50072891,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "CMTSDEMO",
+          "kind": "folder",
+          "files": 176,
+          "directories": 11,
+          "bytes": 39536172,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "AORDEMO",
+          "kind": "folder",
+          "files": 7,
+          "directories": 1,
+          "bytes": 17954026,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "FBPRO96",
+          "kind": "folder",
+          "files": 158,
+          "directories": 6,
+          "bytes": 17812993,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "PATCHES",
+          "kind": "folder",
+          "files": 26,
+          "directories": 1,
+          "bytes": 13940466,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MONTY",
+          "kind": "folder",
+          "files": 20,
+          "directories": 2,
+          "bytes": 8468264,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "AOLMOV.AVI",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 5795846,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "SQUEST",
+          "kind": "folder",
+          "files": 13,
+          "directories": 1,
+          "bytes": 3221591,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "AOL",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 1919868,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "AOLINSTL",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 1919868,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "DOOM2",
+          "kind": "folder",
+          "files": 10,
+          "directories": 1,
+          "bytes": 1481801,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "INDIANA",
+          "kind": "folder",
+          "files": 38,
+          "directories": 1,
+          "bytes": 1409569,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "AOL.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 1259309,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "H2O",
+          "kind": "folder",
+          "files": 3,
+          "directories": 1,
+          "bytes": 984595,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "TWINBLOK",
+          "kind": "folder",
+          "files": 3,
+          "directories": 1,
+          "bytes": 663443,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "DESCENT2",
+          "kind": "folder",
+          "files": 9,
+          "directories": 1,
+          "bytes": 421442,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "WAR2",
+          "kind": "folder",
+          "files": 10,
+          "directories": 1,
+          "bytes": 416299,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "HEXEN",
+          "kind": "folder",
+          "files": 7,
+          "directories": 1,
+          "bytes": 354718,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "AUTORUN.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 186368,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "SETUP.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 24624,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MENU.BAT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 4367,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "SETUP.LST",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 881,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "AUTORUN.INF",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 50,
+          "source_images": [
+            "Image.iso"
+          ]
+        }
+      ]
+    },
+    "listing_file": "disc-files/pcg-1996-08.json"
   },
   "archive_org_status": {
     "status": "exact-match",

@@ -2,7 +2,7 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.4.1",
+  "generator_version": "0.5.0",
   "disc": {
     "id": "pcg-1996-12",
     "title": "PC Gamer December 1996",
@@ -14,7 +14,7 @@
     "multi_image": false,
     "size_bytes": 669040640,
     "volume_label": null,
-    "indexed": false,
+    "indexed": true,
     "notes": null
   },
   "archive_file": "PC Gamer Dec 1996.7z",
@@ -29,8 +29,17 @@
       "filename": "Image.iso",
       "size_bytes": 669040640,
       "crc32": "EFEC6A9E",
-      "sha256": null,
-      "modified": "2024-03-11T00:39:10"
+      "sha256": "75ca12eb5e3615139952ccf043117fc186e96ee06ba4d5bb6e846434d8967acf",
+      "modified": "2024-03-11T00:39:10",
+      "md5": "5d27d7f388799557df1f2808f695d927",
+      "sha1": "1662ff53ec78f52f3e26d04b4c70cbf99a7fc1bf",
+      "accounting": {
+        "image_bytes": 669040640,
+        "file_bytes_on_disc": 663180813,
+        "padding_bytes": 5859827,
+        "sector_count": 326680,
+        "sector_size": 2048
+      }
     }
   ],
   "track_layout": null,
@@ -38,7 +47,364 @@
     "demos": [],
     "extras": [],
     "patches": [],
-    "files_indexed": null
+    "files_indexed": 4707,
+    "contents_summary": {
+      "granularity": "top-level",
+      "total_entries": 4707,
+      "total_files": 4470,
+      "total_directories": 237,
+      "file_bytes": 663180813,
+      "categories": [
+        {
+          "category": "other",
+          "files": 3122,
+          "bytes": 441834536
+        },
+        {
+          "category": "video",
+          "files": 121,
+          "bytes": 66059842
+        },
+        {
+          "category": "audio",
+          "files": 195,
+          "bytes": 49567915
+        },
+        {
+          "category": "image",
+          "files": 862,
+          "bytes": 37323863
+        },
+        {
+          "category": "executable",
+          "files": 66,
+          "bytes": 30729894
+        },
+        {
+          "category": "installer",
+          "files": 32,
+          "bytes": 23645057
+        },
+        {
+          "category": "patch",
+          "files": 12,
+          "bytes": 12597078
+        },
+        {
+          "category": "archive",
+          "files": 6,
+          "bytes": 1134309
+        },
+        {
+          "category": "docs",
+          "files": 54,
+          "bytes": 288319
+        }
+      ],
+      "top_level": [
+        {
+          "name": "SC3DEMO",
+          "kind": "folder",
+          "files": 249,
+          "directories": 2,
+          "bytes": 158264900,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "BGW_DEMO",
+          "kind": "folder",
+          "files": 273,
+          "directories": 4,
+          "bytes": 51865654,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "UGROUND",
+          "kind": "folder",
+          "files": 361,
+          "directories": 3,
+          "bytes": 51681792,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "GENE",
+          "kind": "folder",
+          "files": 249,
+          "directories": 23,
+          "bytes": 49351951,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "WW",
+          "kind": "folder",
+          "files": 665,
+          "directories": 17,
+          "bytes": 37152122,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "FCPRESS",
+          "kind": "folder",
+          "files": 372,
+          "directories": 24,
+          "bytes": 36590077,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "HUNTED",
+          "kind": "folder",
+          "files": 29,
+          "directories": 4,
+          "bytes": 35708462,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "SIXDEMO",
+          "kind": "folder",
+          "files": 97,
+          "directories": 11,
+          "bytes": 32828626,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "QBC97",
+          "kind": "folder",
+          "files": 503,
+          "directories": 55,
+          "bytes": 31128296,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "BASS",
+          "kind": "folder",
+          "files": 481,
+          "directories": 29,
+          "bytes": 28838394,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MPATH",
+          "kind": "folder",
+          "files": 674,
+          "directories": 19,
+          "bytes": 22354610,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "AOLINSTL",
+          "kind": "folder",
+          "files": 1,
+          "directories": 1,
+          "bytes": 21243278,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "TEN",
+          "kind": "folder",
+          "files": 10,
+          "directories": 1,
+          "bytes": 20122744,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "N2DEMO",
+          "kind": "folder",
+          "files": 82,
+          "directories": 12,
+          "bytes": 18730391,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "SGDEMO",
+          "kind": "folder",
+          "files": 14,
+          "directories": 1,
+          "bytes": 14960345,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "REDIST",
+          "kind": "folder",
+          "files": 348,
+          "directories": 23,
+          "bytes": 14748793,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MADDEMO",
+          "kind": "folder",
+          "files": 3,
+          "directories": 1,
+          "bytes": 13244861,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "PATCHES",
+          "kind": "folder",
+          "files": 11,
+          "directories": 1,
+          "bytes": 12484438,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "WELCOME.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 5449019,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "QUAKE",
+          "kind": "folder",
+          "files": 9,
+          "directories": 1,
+          "bytes": 2381159,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "DARKFORC",
+          "kind": "folder",
+          "files": 11,
+          "directories": 1,
+          "bytes": 1896658,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "DOOM2",
+          "kind": "folder",
+          "files": 8,
+          "directories": 1,
+          "bytes": 860475,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MONKROID",
+          "kind": "folder",
+          "files": 3,
+          "directories": 1,
+          "bytes": 471752,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "DUKE3D",
+          "kind": "folder",
+          "files": 6,
+          "directories": 1,
+          "bytes": 355938,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "WAR2",
+          "kind": "folder",
+          "files": 5,
+          "directories": 1,
+          "bytes": 247249,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "AUTORUN.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 186368,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "SETUP.EXE",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 24624,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "MENU.BAT",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 6906,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "SETUP.LST",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 881,
+          "source_images": [
+            "Image.iso"
+          ]
+        },
+        {
+          "name": "AUTORUN.INF",
+          "kind": "file",
+          "files": 1,
+          "directories": 0,
+          "bytes": 50,
+          "source_images": [
+            "Image.iso"
+          ]
+        }
+      ]
+    },
+    "listing_file": "disc-files/pcg-1996-12.json"
   },
   "archive_org_status": {
     "status": "exact-match",
