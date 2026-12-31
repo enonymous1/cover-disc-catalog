@@ -6,8 +6,7 @@ has been indexed. Downloads live on the Internet Archive. This project
 hosts metadata and links only, never disc images.
 
 **Live demo:** https://enonymous1.github.io/cover-disc-catalog/
-(live once the repo is pushed and GitHub Pages is enabled with the
-GitHub Actions source)
+(GitHub Pages, deployed by GitHub Actions)
 
 **Stack, in job-post words:** Python 3.12 data pipeline and CLI,
 ISO 9660 and raw BIN parsing, schema validation, TypeScript, React 19, Vite,
@@ -97,15 +96,15 @@ result.
 
 ## Proof
 
-Numbers from the gate run that produced v0.3.0, not aspirations:
+Numbers from the gate run that produced v0.3.1, not aspirations:
 
 - Python: Ruff lint and format check clean, 40 pytest tests passing,
   including synthetic ISO 9660 and raw BIN fixtures built in-test (no
   binary fixtures, no real disc images in the repo),
   merge-preservation, duplicate-hash, and schema validation tests.
-- Web: TypeScript strict typecheck clean, 22 Vitest tests passing
+- Web: TypeScript strict typecheck clean, 27 Vitest tests passing
   (search, filter, sort, stats, timeline, theme logic, external-link,
-  app-shell, and screenshot-manifest guards), Vite production build
+  app-shell, screenshot-manifest, and favicon guards), Vite production build
   with content-hashed JS and CSS assets. The app shell (frozen header
   and slim footer, main content scrolls) was verified by browser
   measurement on desktop and Pixel 7 viewports, not screenshots alone.

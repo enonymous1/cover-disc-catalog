@@ -104,7 +104,7 @@ a {
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  padding: 0.75rem clamp(1rem, 4vw, 2.5rem);
+  padding: 0.55rem clamp(1rem, 4vw, 2.5rem);
   border-bottom: 3px double var(--line);
   background: var(--paper-raised);
   position: relative;
@@ -178,7 +178,7 @@ a {
 .page {
   max-width: 72rem;
   margin: 0 auto;
-  padding: clamp(1rem, 4vw, 2.5rem);
+  padding: clamp(0.9rem, 2.5vw, 1.5rem) clamp(1rem, 4vw, 2.5rem) clamp(1rem, 4vw, 2.5rem);
 }
 
 .hero-kicker {
@@ -187,29 +187,30 @@ a {
   font-size: 0.8rem;
   font-weight: 700;
   color: var(--accent);
-  margin: 0 0 0.4rem;
+  margin: 0 0 0.25rem;
 }
 
 .hero h1 {
   font-family: Georgia, "Times New Roman", serif;
-  font-size: clamp(2rem, 5vw, 3rem);
+  font-size: clamp(1.7rem, 4vw, 2.4rem);
   line-height: 1.08;
-  margin: 0 0 0.75rem;
+  margin: 0 0 0.45rem;
 }
 
 .hero-copy {
   max-width: 44rem;
   color: var(--ink-soft);
-  font-size: 1.05rem;
-  margin: 0 0 1.1rem;
+  font-size: 1rem;
+  line-height: 1.45;
+  margin: 0 0 0.8rem;
 }
 
 .stats-row {
   display: flex;
   flex-wrap: wrap;
-  gap: clamp(1.25rem, 4vw, 3rem);
-  margin: 0 0 1.1rem;
-  padding: 0.8rem 1.25rem;
+  gap: clamp(1rem, 4vw, 3rem);
+  margin: 0 0 0.8rem;
+  padding: 0.55rem 1.1rem;
   background: var(--paper-raised);
   border: 1px solid var(--line);
   border-top: 4px solid var(--accent);
@@ -228,7 +229,7 @@ a {
 .stats-row dd {
   margin: 0;
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 1.7rem;
+  font-size: 1.4rem;
   font-weight: 700;
 }
 
@@ -237,8 +238,7 @@ a {
   overflow-x: auto;
   align-items: flex-end;
   gap: clamp(0.75rem, 3vw, 2rem);
-  height: 4.7rem;
-  margin-bottom: 1.1rem;
+  margin-bottom: 0.45rem;
   padding: 0 0.25rem;
   border-bottom: 2px solid var(--line);
 }
@@ -248,8 +248,7 @@ a {
   flex-direction: column;
   align-items: center;
   justify-content: flex-end;
-  gap: 0.2rem;
-  height: 100%;
+  gap: 0.15rem;
   min-width: 3.25rem;
   border: 0;
   background: transparent;
@@ -259,20 +258,87 @@ a {
   padding: 0;
 }
 
-.timeline-fill {
-  display: block;
+/* Stacked bar: solid owned segment, hollow hatched missing segment on
+   top. Segment heights come from timelineBarHeights, strictly
+   proportional to disc counts; flex none keeps them from shrinking. */
+.timeline-stack {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
   width: 2.25rem;
-  min-height: 0.75rem;
-  background: color-mix(in srgb, var(--accent) 32%, var(--paper));
+}
+
+.timeline-owned,
+.timeline-missing {
+  display: block;
+  flex: none;
+  width: 100%;
   border: 1px solid var(--line);
+  border-bottom: 0;
+}
+
+.timeline-owned {
+  background: color-mix(in srgb, var(--accent) 45%, var(--paper));
+}
+
+.timeline-missing {
+  background: repeating-linear-gradient(
+    45deg,
+    transparent 0,
+    transparent 3px,
+    color-mix(in srgb, var(--accent) 55%, transparent) 3px,
+    color-mix(in srgb, var(--accent) 55%, transparent) 5px
+  );
+  border-style: dashed;
   border-bottom: 0;
   border-radius: 0.3rem 0.3rem 0 0;
 }
 
-.timeline-bar:hover .timeline-fill,
-.timeline-bar.is-active .timeline-fill {
+.timeline-stack > :first-child {
+  border-radius: 0.3rem 0.3rem 0 0;
+}
+
+.timeline-bar:hover .timeline-owned,
+.timeline-bar.is-active .timeline-owned {
   background: var(--accent);
   border-color: var(--accent);
+}
+
+.timeline-bar:hover .timeline-missing,
+.timeline-bar.is-active .timeline-missing {
+  border-color: var(--accent);
+}
+
+.timeline-legend {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.82rem;
+  margin-right: 0.75rem;
+}
+
+.legend-swatch {
+  display: inline-block;
+  width: 0.85rem;
+  height: 0.85rem;
+  border: 1px solid var(--line);
+  border-radius: 0.2rem;
+}
+
+.legend-owned {
+  background: color-mix(in srgb, var(--accent) 45%, var(--paper));
+}
+
+.legend-missing {
+  background: repeating-linear-gradient(
+    45deg,
+    transparent 0,
+    transparent 3px,
+    color-mix(in srgb, var(--accent) 55%, transparent) 3px,
+    color-mix(in srgb, var(--accent) 55%, transparent) 5px
+  );
+  border-style: dashed;
+  margin-left: 0.5rem;
 }
 
 .timeline-year {
@@ -286,14 +352,15 @@ a {
 
 .controls {
   display: grid;
-  grid-template-columns: minmax(16rem, 1fr) repeat(4, minmax(9rem, auto));
+  grid-template-columns: minmax(17rem, 1fr) repeat(4, minmax(9rem, auto));
   gap: 1rem;
   align-items: end;
-  margin-bottom: 0.75rem;
+  margin-bottom: 0.5rem;
 }
 
 .control label {
   display: block;
+  white-space: nowrap;
   font-size: 0.8rem;
   font-weight: 700;
   text-transform: uppercase;
@@ -305,7 +372,7 @@ a {
 .control input,
 .control select {
   width: 100%;
-  padding: 0.65rem 0.75rem;
+  padding: 0.55rem 0.75rem;
   font: inherit;
   color: var(--ink);
   background: var(--paper-raised);
@@ -315,7 +382,7 @@ a {
 
 .result-count {
   color: var(--ink-soft);
-  margin: 0.5rem 0 1rem;
+  margin: 0.35rem 0 0.7rem;
 }
 
 .disc-grid {
@@ -593,20 +660,55 @@ a {
   .timeline-bar {
     min-width: 2.4rem;
   }
-  .timeline-fill {
+  .timeline-stack {
     width: 1.6rem;
   }
   .timeline-count {
     font-size: 0.7rem;
   }
+  /* Two filter columns on phones too: stacked full-width selects
+     pushed the first disc card far below the fold. */
   .controls {
-    grid-template-columns: 1fr;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.7rem;
+  }
+  .hero-kicker {
+    font-size: 0.7rem;
+  }
+  .hero h1 {
+    font-size: 1.55rem;
+  }
+  .hero-copy {
+    font-size: 0.92rem;
+    line-height: 1.4;
+    margin-bottom: 0.65rem;
   }
   .stats-row {
-    gap: 1rem;
+    gap: 0.45rem 0.9rem;
+    padding: 0.45rem 0.8rem;
+    margin-bottom: 0.65rem;
+  }
+  .stats-row dt {
+    font-size: 0.65rem;
   }
   .stats-row dd {
-    font-size: 1.35rem;
+    font-size: 1.1rem;
+  }
+  /* Year labels carry the timeline on phones; counts stay in the
+     button accessible name and the legend row. */
+  .timeline-count {
+    display: none;
+  }
+  .timeline-outliers {
+    margin-bottom: 0.6rem;
+    font-size: 0.85rem;
+  }
+  .control input,
+  .control select {
+    padding: 0.45rem 0.6rem;
+  }
+  .result-count {
+    margin: 0.25rem 0 0.55rem;
   }
   /* Compact footer: counts and link only, still one tight line.
      The rights note remains in the provenance text in the scroller. */
@@ -656,7 +758,7 @@ a {
   align-items: center;
   gap: 0.5rem;
   color: var(--ink-soft);
-  margin: 0 0 1.1rem;
+  margin: 0 0 0.8rem;
 }
 
 .outlier-chip {

@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.3.1 (2026-12-31)
+
+- Timeline bars now encode the data: height strictly proportional to
+  disc count per year, with missing discs as a hollow hatched segment
+  stacked on the solid owned segment, a legend, and year buttons whose
+  accessible names state owned and missing counts. The old bars all
+  rendered at one height because flex shrink collapsed them.
+- Filter row aligned: the search label is one line ("Search", with the
+  full descriptive accessible name on the input) and the placeholder
+  fits untruncated at desktop width.
+- Compact hero: tighter type and spacing, two-column filters on
+  phones, so search and the first disc card start inside the first
+  viewport on desktop and Pixel 7 (measured, not eyeballed).
+- Favicon: disc mark in the site palette as SVG plus 32px PNG and
+  180px apple-touch-icon fallbacks, versioned cache-bust queries.
+
 ## 0.3.0 (2026-12-30)
 
 - Exact collection data from the owner archive listing export and

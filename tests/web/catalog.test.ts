@@ -11,6 +11,7 @@ import {
   groupFiles,
   parseRoute,
   queryCatalog,
+  timelineBarHeights,
   timelineGroups,
   type Disc,
 } from "../../src/lib/catalog";
@@ -149,8 +150,8 @@ describe("catalogStats", () => {
     expect(stats.indexedDiscs).toBe(1);
     expect(stats.totalSizeBytes).toBe(700_000_000);
     expect(stats.years).toEqual([
-      { year: "1996", count: 1 },
-      { year: "2001", count: 2 },
+      { year: "1996", count: 1, owned: 1, missing: 0 },
+      { year: "2001", count: 2, owned: 1, missing: 1 },
     ]);
   });
 
@@ -182,6 +183,8 @@ describe("catalogStats", () => {
     const years = [1995, 1996, 1997, 1998, 1999, 2000, 2001, 2005].map((year) => ({
       year: String(year),
       count: 1,
+      owned: 1,
+      missing: 0,
     }));
     const groups = timelineGroups(years);
     expect(groups.main.map((entry) => entry.year)).toEqual([
@@ -193,7 +196,7 @@ describe("catalogStats", () => {
       "2000",
       "2001",
     ]);
-    expect(groups.outliers).toEqual([{ year: "2005", count: 1 }]);
+    expect(groups.outliers).toEqual([{ year: "2005", count: 1, owned: 1, missing: 0 }]);
     expect(timelineGroups([])).toEqual({ main: [], outliers: [] });
   });
 });
@@ -308,5 +311,63 @@ describe("exact image data (schema v3)", () => {
     expect(stats.archiveTotalBytes).toBe(757_000_000);
     expect(stats.isoDiscs).toBe(1);
     expect(stats.binCueDiscs).toBe(1);
+  });
+});
+
+describe("timeline bars and polish guards (v0.3.1)", () => {
+  it("bar heights are strictly proportional to counts, missing stacked on owned", () => {
+    const nine = timelineBarHeights({ year: "1999", count: 9, owned: 8, missing: 1 });
+    const four = timelineBarHeights({ year: "1995", count: 4, owned: 4, missing: 0 });
+    expect(nine.totalRem / four.totalRem).toBeCloseTo(9 / 4);
+    expect(nine.ownedRem + nine.missingRem).toBeCloseTo(nine.totalRem);
+    expect(nine.missingRem).toBeGreaterThan(0);
+    expect(four.missingRem).toBe(0);
+    expect(nine.ownedRem / nine.missingRem).toBeCloseTo(8);
+  });
+
+  it("year stats split owned and missing from the shipped catalog shape", () => {
+    const stats = catalogStats([
+      disc({ id: "a", date: "1998-03" }),
+      disc({ id: "b", date: "1998-05" }),
+      disc({ id: "c", date: "1998-01", status: "missing" }),
+    ]);
+    expect(stats.years).toEqual([{ year: "1998", count: 3, owned: 2, missing: 1 }]);
+  });
+
+  it("timeline renders owned and missing segments with a legend and full aria labels", () => {
+    const app = readFileSync(join(ROOT, "src", "App.tsx"), "utf8");
+    const css = readFileSync(join(ROOT, "src", "styles.css"), "utf8");
+    expect(app).toContain('className="timeline-owned"');
+    expect(app).toContain('className="timeline-missing"');
+    expect(app).toContain("timeline-legend");
+    expect(app).toContain("owned, ${entry.missing} missing, filter by this year");
+    // Segments must not flex-shrink back to a uniform height.
+    expect(css).toMatch(/\.timeline-owned,[^}]*flex: none;/s);
+    expect(css).toContain("repeating-linear-gradient");
+  });
+
+  it("search label is one line with a descriptive accessible name and short placeholder", () => {
+    const app = readFileSync(join(ROOT, "src", "App.tsx"), "utf8");
+    const css = readFileSync(join(ROOT, "src", "styles.css"), "utf8");
+    expect(app).toContain('<label htmlFor="search">Search</label>');
+    expect(app).toContain(
+      'aria-label="Search discs, demos, extras, patches, and file paths"',
+    );
+    expect(app).toContain('placeholder="Fallout, DirectX, Coconut Monkey"');
+    expect(css).toMatch(/\.control label \{[^}]*white-space: nowrap;/s);
+  });
+
+  it("favicon links are present, versioned, and the files exist", () => {
+    const html = readFileSync(join(ROOT, "index.html"), "utf8");
+    for (const file of ["favicon.svg", "favicon-32.png", "apple-touch-icon.png"]) {
+      expect(html, file).toContain(`${file}?v=0.3.1`);
+      expect(existsSync(join(ROOT, "public", file)), file).toBe(true);
+    }
+    expect(html).toContain('rel="apple-touch-icon"');
+    const svg = readFileSync(join(ROOT, "public", "favicon.svg"), "utf8");
+    expect(svg).toContain("<svg");
+    // No external references (the xmlns namespace URI is not a fetch).
+    expect(svg).not.toContain("href=");
+    expect(svg).not.toContain("<image");
   });
 });

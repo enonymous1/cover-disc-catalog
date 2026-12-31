@@ -11,6 +11,7 @@ import {
   hasCatalogedContents,
   parseRoute,
   queryCatalog,
+  timelineBarHeights,
   timelineGroups,
   type Catalog,
   type ContentType,
@@ -26,7 +27,7 @@ import {
   type ThemeMode,
 } from "./lib/theme";
 
-const CATALOG_URL = `${import.meta.env.BASE_URL}catalog.json?v=0.3.0`;
+const CATALOG_URL = `${import.meta.env.BASE_URL}catalog.json?v=0.3.1`;
 
 function ThemeIcon({ mode }: { mode: ThemeMode }) {
   if (mode === "light") {
@@ -394,7 +395,6 @@ export default function App() {
     [discs, search, year, contentType, status, sort],
   );
   const timeline = useMemo(() => timelineGroups(stats.years), [stats.years]);
-  const maxYearCount = Math.max(1, ...timeline.main.map((entry) => entry.count));
 
   const detailDisc =
     route.view === "disc" ? discs.find((disc) => disc.id === route.id) : undefined;
@@ -469,30 +469,45 @@ export default function App() {
               </dl>
               {timeline.main.length > 0 && (
                 <div className="timeline" aria-label="Discs by year">
-                  {timeline.main.map((entry) => (
-                    <button
-                      key={entry.year}
-                      type="button"
-                      className={year === entry.year ? "timeline-bar is-active" : "timeline-bar"}
-                      aria-pressed={year === entry.year}
-                      aria-label={`${entry.year} ${entry.count} disc${entry.count === 1 ? "" : "s"}, filter by this year`}
-                      onClick={() => setYear(year === entry.year ? "all" : entry.year)}
-                    >
-                      <span
-                        className="timeline-fill"
-                        style={{ height: `${0.7 + (entry.count / maxYearCount) * 2.1}rem` }}
-                      />
-                      <span className="timeline-year">{entry.year}</span>{" "}
-                      <span className="timeline-count">
-                        {entry.count} disc{entry.count === 1 ? "" : "s"}
-                      </span>
-                    </button>
-                  ))}
+                  {timeline.main.map((entry) => {
+                    const heights = timelineBarHeights(entry);
+                    return (
+                      <button
+                        key={entry.year}
+                        type="button"
+                        className={year === entry.year ? "timeline-bar is-active" : "timeline-bar"}
+                        aria-pressed={year === entry.year}
+                        aria-label={`${entry.year} ${entry.count} disc${entry.count === 1 ? "" : "s"}: ${entry.owned} owned, ${entry.missing} missing, filter by this year`}
+                        onClick={() => setYear(year === entry.year ? "all" : entry.year)}
+                      >
+                        <span className="timeline-stack" aria-hidden="true">
+                          {entry.missing > 0 && (
+                            <span
+                              className="timeline-missing"
+                              style={{ height: `${heights.missingRem}rem` }}
+                            />
+                          )}
+                          <span
+                            className="timeline-owned"
+                            style={{ height: `${heights.ownedRem}rem` }}
+                          />
+                        </span>
+                        <span className="timeline-year">{entry.year}</span>{" "}
+                        <span className="timeline-count">
+                          {entry.count} disc{entry.count === 1 ? "" : "s"}
+                        </span>
+                      </button>
+                    );
+                  })}
                 </div>
               )}
-              {timeline.outliers.length > 0 && (
+              {timeline.main.length > 0 && (
                 <p className="timeline-outliers">
-                  Later placeholder:{" "}
+                  <span className="timeline-legend" aria-hidden="true">
+                    <span className="legend-swatch legend-owned" /> owned
+                    <span className="legend-swatch legend-missing" /> missing
+                  </span>
+                  {timeline.outliers.length > 0 && <span>Later placeholder:</span>}
                   {timeline.outliers.map((entry) => (
                     <button
                       key={entry.year}
@@ -510,12 +525,13 @@ export default function App() {
 
             <section className="controls" aria-label="Search and filter">
               <div className="control control-search">
-                <label htmlFor="search">Search discs, demos, extras, patches, file paths</label>
+                <label htmlFor="search">Search</label>
                 <input
                   id="search"
                   type="search"
                   value={search}
-                  placeholder="Try: Fallout, DirectX, Coconut Monkey"
+                  aria-label="Search discs, demos, extras, patches, and file paths"
+                  placeholder="Fallout, DirectX, Coconut Monkey"
                   onChange={(event) => setSearch(event.target.value)}
                 />
               </div>
@@ -551,7 +567,7 @@ export default function App() {
                   value={status}
                   onChange={(event) => setStatus(event.target.value as StatusFilter)}
                 >
-                  <option value="all">Owned and missing</option>
+                  <option value="all">Owned + missing</option>
                   <option value="owned">Owned</option>
                   <option value="missing">Missing</option>
                 </select>

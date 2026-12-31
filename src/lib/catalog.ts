@@ -195,17 +195,28 @@ export interface CatalogStats {
   archiveTotalBytes: number | null;
   isoDiscs: number;
   binCueDiscs: number;
-  years: { year: string; count: number }[];
+  years: YearCount[];
+}
+
+export interface YearCount {
+  year: string;
+  count: number;
+  owned: number;
+  missing: number;
 }
 
 export function catalogStats(discs: Disc[]): CatalogStats {
   const knownSizes = discs
     .map((disc) => disc.size_bytes)
     .filter((size): size is number => size !== null);
-  const yearCounts = new Map<string, number>();
+  const yearCounts = new Map<string, YearCount>();
   for (const disc of discs) {
     const year = discYear(disc);
-    if (year) yearCounts.set(year, (yearCounts.get(year) ?? 0) + 1);
+    if (!year) continue;
+    const entry = yearCounts.get(year) ?? { year, count: 0, owned: 0, missing: 0 };
+    entry.count += 1;
+    entry[disc.status] += 1;
+    yearCounts.set(year, entry);
   }
   const approxSizes = discs
     .filter((disc) => disc.status === "owned")
@@ -231,15 +242,35 @@ export function catalogStats(discs: Disc[]): CatalogStats {
       : null,
     isoDiscs: discs.filter((disc) => disc.format === "iso").length,
     binCueDiscs: discs.filter((disc) => disc.format === "bin-cue").length,
-    years: [...yearCounts.entries()]
-      .map(([year, count]) => ({ year, count }))
-      .sort((a, b) => a.year.localeCompare(b.year)),
+    years: [...yearCounts.values()].sort((a, b) => a.year.localeCompare(b.year)),
   };
 }
 
 export interface TimelineGroups {
-  main: { year: string; count: number }[];
-  outliers: { year: string; count: number }[];
+  main: YearCount[];
+  outliers: YearCount[];
+}
+
+/** Rem of timeline bar height per disc, so heights encode counts exactly. */
+export const TIMELINE_UNIT_REM = 0.24;
+
+export interface TimelineBarHeights {
+  ownedRem: number;
+  missingRem: number;
+  totalRem: number;
+}
+
+/**
+ * Stacked bar segment heights for one year: owned discs form the solid
+ * segment, missing discs the hollow segment on top, and the total is
+ * strictly proportional to the disc count.
+ */
+export function timelineBarHeights(entry: YearCount): TimelineBarHeights {
+  return {
+    ownedRem: entry.owned * TIMELINE_UNIT_REM,
+    missingRem: entry.missing * TIMELINE_UNIT_REM,
+    totalRem: entry.count * TIMELINE_UNIT_REM,
+  };
 }
 
 /**
@@ -247,13 +278,13 @@ export interface TimelineGroups {
  * lone placeholder years after the collection ends (for example a 2005
  * empty folder after a 1995 to 2001 run) does not stretch the timeline.
  */
-export function timelineGroups(years: { year: string; count: number }[]): TimelineGroups {
+export function timelineGroups(years: YearCount[]): TimelineGroups {
   if (years.length === 0) return { main: [], outliers: [] };
   const sorted = [...years].sort((a, b) => a.year.localeCompare(b.year));
-  const main = [sorted[0] as { year: string; count: number }];
-  const outliers: { year: string; count: number }[] = [];
+  const main = [sorted[0] as YearCount];
+  const outliers: YearCount[] = [];
   for (const entry of sorted.slice(1)) {
-    const previous = main[main.length - 1] as { year: string; count: number };
+    const previous = main[main.length - 1] as YearCount;
     if (outliers.length === 0 && Number(entry.year) - Number(previous.year) <= 2) {
       main.push(entry);
     } else {
