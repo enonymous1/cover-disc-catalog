@@ -2,12 +2,13 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.5.0",
+  "generator_version": "0.5.1",
   "disc": {
     "id": "pcg-2000-09",
     "title": "PC Gamer September 2000",
     "issue": null,
     "issue_code": "PCG5_12",
+    "issue_code_source": "filename",
     "date": "2000-09",
     "status": "owned",
     "format": "bin-cue",
@@ -96,8 +97,8 @@
         },
         {
           "category": "archive",
-          "files": 68,
-          "bytes": 140540064
+          "files": 69,
+          "bytes": 140840242
         },
         {
           "category": "video",
@@ -110,19 +111,24 @@
           "bytes": 72069643
         },
         {
-          "category": "other",
-          "files": 118,
-          "bytes": 13755585
-        },
-        {
           "category": "installer",
           "files": 7,
           "bytes": 8980244
         },
         {
+          "category": "other",
+          "files": 34,
+          "bytes": 7323828
+        },
+        {
+          "category": "library",
+          "files": 33,
+          "bytes": 5088048
+        },
+        {
           "category": "image",
-          "files": 25,
-          "bytes": 2873637
+          "files": 28,
+          "bytes": 2877719
         },
         {
           "category": "audio",
@@ -131,8 +137,18 @@
         },
         {
           "category": "docs",
-          "files": 19,
-          "bytes": 184028
+          "files": 33,
+          "bytes": 1094744
+        },
+        {
+          "category": "game-data",
+          "files": 6,
+          "bytes": 65111
+        },
+        {
+          "category": "config",
+          "files": 27,
+          "bytes": 63622
         }
       ],
       "top_level": [
@@ -144,7 +160,20 @@
           "bytes": 167045143,
           "source_images": [
             "PCG5_12.BIN"
-          ]
+          ],
+          "categories": [
+            "executable",
+            "installer",
+            "archive",
+            "docs"
+          ],
+          "description": {
+            "title": "Game add-ons, levels and mods",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": "Child folders QUAKE2, TA, WAR2, DUKE3D, STARCRFT with mod and level files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "TheFallen",
@@ -154,7 +183,25 @@
           "bytes": 94144803,
           "source_images": [
             "PCG5_12.BIN"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "image",
+            "game-data",
+            "installer",
+            "library",
+            "docs",
+            "executable",
+            "other",
+            "config"
+          ],
+          "description": {
+            "title": "Star Trek: Deep Space Nine: The Fallen demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "Plainly named TheFallen folder on Sep 2000 disc; series prefix inferred"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MDK2",
@@ -164,7 +211,18 @@
           "bytes": 86462474,
           "source_images": [
             "PCG5_12.BIN"
-          ]
+          ],
+          "categories": [
+            "executable",
+            "docs"
+          ],
+          "description": {
+            "title": "MDK2 demo",
+            "kind": "demo",
+            "confidence": "confirmed",
+            "basis": "MDK2Demo.exe inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "Armada",
@@ -174,7 +232,18 @@
           "bytes": 76747225,
           "source_images": [
             "PCG5_12.BIN"
-          ]
+          ],
+          "categories": [
+            "executable",
+            "docs"
+          ],
+          "description": {
+            "title": "Star Trek: Armada demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "armada_demo.exe inside; series prefix inferred from 2000 release"
+          },
+          "on_disc_text": null
         },
         {
           "name": "Movies",
@@ -184,7 +253,18 @@
           "bytes": 75573805,
           "source_images": [
             "PCG5_12.BIN"
-          ]
+          ],
+          "categories": [
+            "video",
+            "executable"
+          ],
+          "description": {
+            "title": "Movie clips",
+            "kind": "video",
+            "confidence": "likely",
+            "basis": "Movie files in a plainly named Movies folder"
+          },
+          "on_disc_text": null
         },
         {
           "name": "Patches",
@@ -194,7 +274,17 @@
           "bytes": 71759987,
           "source_images": [
             "PCG5_12.BIN"
-          ]
+          ],
+          "categories": [
+            "patch"
+          ],
+          "description": {
+            "title": "Game patches",
+            "kind": "patch",
+            "confidence": "confirmed",
+            "basis": "Patch executables and zips in a plainly named folder"
+          },
+          "on_disc_text": null
         },
         {
           "name": "ELINK",
@@ -204,7 +294,26 @@
           "bytes": 53960424,
           "source_images": [
             "PCG5_12.BIN"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "library",
+            "audio",
+            "executable",
+            "docs",
+            "installer",
+            "other",
+            "image",
+            "config",
+            "game-data"
+          ],
+          "description": {
+            "title": "EarthLink internet access software",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": "Children NSCOMM, MSIE4, DIALER; NETSCAPE.EXE and ACCESS.EXE inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "Goodies",
@@ -214,7 +323,17 @@
           "bytes": 17070804,
           "source_images": [
             "PCG5_12.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Bonus software and extras",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": "Worminator full version, tuxracer zip, 3dmark2000.exe, Coconut Monkey skins"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MindRover",
@@ -224,7 +343,13 @@
           "bytes": 12507966,
           "source_images": [
             "PCG5_12.BIN"
-          ]
+          ],
+          "categories": [
+            "executable",
+            "docs"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "Engine",
@@ -234,7 +359,22 @@
           "bytes": 10099329,
           "source_images": [
             "PCG5_12.BIN"
-          ]
+          ],
+          "categories": [
+            "other",
+            "executable",
+            "archive",
+            "image",
+            "game-data",
+            "docs"
+          ],
+          "description": {
+            "title": "Disc interface engine and browser setup",
+            "kind": "interface",
+            "confidence": "confirmed",
+            "basis": "loading.html, images, explorer folder, ie5setup.exe and IE4SETUP.EXE"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DIRECTX",
@@ -244,7 +384,17 @@
           "bytes": 6340040,
           "source_images": [
             "PCG5_12.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Microsoft DirectX redistributable",
+            "kind": "redistributable",
+            "confidence": "confirmed",
+            "basis": "DXSETUP.EXE plus DirectDraw and Direct3D DLLs and drivers"
+          },
+          "on_disc_text": null
         },
         {
           "name": "pcgamer.exe",
@@ -254,7 +404,17 @@
           "bytes": 2373632,
           "source_images": [
             "PCG5_12.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "PC Gamer disc interface",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Root interface executable beside MEDIA and CM.EXE"
+          },
+          "on_disc_text": null
         },
         {
           "name": "pcgamer2.exe",
@@ -264,7 +424,17 @@
           "bytes": 2335232,
           "source_images": [
             "PCG5_12.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "PC Gamer disc interface",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Root PC Gamer interface executable"
+          },
+          "on_disc_text": null
         },
         {
           "name": "Databases",
@@ -274,7 +444,19 @@
           "bytes": 2287357,
           "source_images": [
             "PCG5_12.BIN"
-          ]
+          ],
+          "categories": [
+            "other",
+            "executable",
+            "patch"
+          ],
+          "description": {
+            "title": "PC Gamer reviews, demos and patches databases",
+            "kind": "docs",
+            "confidence": "confirmed",
+            "basis": "cd_demos.DBF, patches.DBF, reviews.DBF, company.DBF and databases.exe"
+          },
+          "on_disc_text": null
         },
         {
           "name": "Coconut",
@@ -284,7 +466,20 @@
           "bytes": 2032658,
           "source_images": [
             "PCG5_12.BIN"
-          ]
+          ],
+          "categories": [
+            "image",
+            "executable",
+            "docs",
+            "other"
+          ],
+          "description": {
+            "title": "Coconut Monkey fan art and extras",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": "CMFanArt.html, Fungus_Gatherer.exe and many fan art images"
+          },
+          "on_disc_text": null
         },
         {
           "name": "WINZIP",
@@ -294,7 +489,17 @@
           "bytes": 943835,
           "source_images": [
             "PCG5_12.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "WinZip archive utility",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": "winzip95.exe inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "startdisc.exe",
@@ -304,7 +509,17 @@
           "bytes": 214016,
           "source_images": [
             "PCG5_12.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Disc launcher",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Plainly named start-disc executable at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "LICENSE.TXT",
@@ -314,7 +529,17 @@
           "bytes": 7337,
           "source_images": [
             "PCG5_12.BIN"
-          ]
+          ],
+          "categories": [
+            "docs"
+          ],
+          "description": {
+            "title": "License text",
+            "kind": "docs",
+            "confidence": "confirmed",
+            "basis": "Plainly named license file at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PCG-READ.TXT",
@@ -324,7 +549,17 @@
           "bytes": 3471,
           "source_images": [
             "PCG5_12.BIN"
-          ]
+          ],
+          "categories": [
+            "docs"
+          ],
+          "description": {
+            "title": "PC Gamer disc readme",
+            "kind": "docs",
+            "confidence": "confirmed",
+            "basis": "Plainly named PCG readme file at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PCGICON.ICO",
@@ -334,7 +569,17 @@
           "bytes": 766,
           "source_images": [
             "PCG5_12.BIN"
-          ]
+          ],
+          "categories": [
+            "image"
+          ],
+          "description": {
+            "title": "PC Gamer disc icon",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": "Plainly named PCG icon file at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "AUTORUN.INF",
@@ -344,7 +589,17 @@
           "bytes": 47,
           "source_images": [
             "PCG5_12.BIN"
-          ]
+          ],
+          "categories": [
+            "config"
+          ],
+          "description": {
+            "title": "Disc autorun configuration",
+            "kind": "interface",
+            "confidence": "confirmed",
+            "basis": "Plainly named autorun file at disc root"
+          },
+          "on_disc_text": null
         }
       ]
     },

@@ -2,12 +2,13 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.5.0",
+  "generator_version": "0.5.1",
   "disc": {
     "id": "pcg-1997-07",
     "title": "PC Gamer July 1997",
     "issue": null,
-    "issue_code": null,
+    "issue_code": "Disc 3.4",
+    "issue_code_source": "archive-org",
     "date": "1997-07",
     "status": "owned",
     "format": "iso",
@@ -57,8 +58,23 @@
       "categories": [
         {
           "category": "other",
-          "files": 2304,
-          "bytes": 466255679
+          "files": 570,
+          "bytes": 188016689
+        },
+        {
+          "category": "archive",
+          "files": 26,
+          "bytes": 88716744
+        },
+        {
+          "category": "game-data",
+          "files": 523,
+          "bytes": 87590942
+        },
+        {
+          "category": "video",
+          "files": 21,
+          "bytes": 83721456
         },
         {
           "category": "executable",
@@ -66,9 +82,9 @@
           "bytes": 47904868
         },
         {
-          "category": "video",
-          "files": 6,
-          "bytes": 29495304
+          "category": "library",
+          "files": 1039,
+          "bytes": 47811063
         },
         {
           "category": "patch",
@@ -82,23 +98,23 @@
         },
         {
           "category": "image",
-          "files": 118,
-          "bytes": 14815633
+          "files": 135,
+          "bytes": 14839767
         },
         {
           "category": "audio",
-          "files": 140,
-          "bytes": 9454454
+          "files": 141,
+          "bytes": 9455046
         },
         {
-          "category": "archive",
-          "files": 14,
-          "bytes": 3497782
+          "category": "config",
+          "files": 122,
+          "bytes": 3268599
         },
         {
           "category": "docs",
-          "files": 47,
-          "bytes": 649509
+          "files": 52,
+          "bytes": 748055
         }
       ],
       "top_level": [
@@ -110,7 +126,24 @@
           "bytes": 107270349,
           "source_images": [
             "XCOM DEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "video",
+            "library",
+            "executable",
+            "config",
+            "game-data",
+            "docs",
+            "installer"
+          ],
+          "description": {
+            "title": "The Curse of Monkey Island demo",
+            "kind": "demo",
+            "confidence": "confirmed",
+            "basis": "COMI.EXE, CURSE.EXE, MONKEYTG.TXT and DEMOVID1.SAN inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "KAINDEMO",
@@ -120,7 +153,21 @@
           "bytes": 67333364,
           "source_images": [
             "XCOM DEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "game-data",
+            "executable",
+            "docs",
+            "config"
+          ],
+          "description": {
+            "title": "Legacy of Kain demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "KAINDEMO.EXE and KAIN data; exact subtitle not proved"
+          },
+          "on_disc_text": null
         },
         {
           "name": "TIMEDEMO",
@@ -130,7 +177,25 @@
           "bytes": 65127181,
           "source_images": [
             "XCOM DEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "library",
+            "video",
+            "executable",
+            "image",
+            "config",
+            "game-data",
+            "installer",
+            "docs"
+          ],
+          "description": {
+            "title": "TIME demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "X-COMD~1",
@@ -140,7 +205,24 @@
           "bytes": 57880088,
           "source_images": [
             "XCOM DEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "image",
+            "executable",
+            "other",
+            "library",
+            "installer",
+            "docs",
+            "config"
+          ],
+          "description": {
+            "title": "X-COM: Apocalypse demo",
+            "kind": "demo",
+            "confidence": "confirmed",
+            "basis": "Child folder XCOM3 and XCOMAPOC.EXE inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "CARMDEMO",
@@ -150,7 +232,24 @@
           "bytes": 36070623,
           "source_images": [
             "XCOM DEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "executable",
+            "installer",
+            "game-data",
+            "other",
+            "library",
+            "image",
+            "config"
+          ],
+          "description": {
+            "title": "CARM demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "OUTPOST2",
@@ -160,7 +259,23 @@
           "bytes": 35604253,
           "source_images": [
             "XCOM DEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "archive",
+            "game-data",
+            "installer",
+            "executable",
+            "library",
+            "config"
+          ],
+          "description": {
+            "title": "Outpost 2 demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "InstallShield setup in a plainly named folder"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MEDIA",
@@ -170,7 +285,21 @@
           "bytes": 28911400,
           "source_images": [
             "XCOM DEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "video",
+            "other",
+            "patch",
+            "docs",
+            "image"
+          ],
+          "description": {
+            "title": "Disc interface media",
+            "kind": "interface",
+            "confidence": "confirmed",
+            "basis": "Director files MAIN.DXR, DEMOS.DXR, REVIEWS.DXR, INTRO.DXR plus databases"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PATCHES",
@@ -180,7 +309,17 @@
           "bytes": 26360684,
           "source_images": [
             "XCOM DEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "patch"
+          ],
+          "description": {
+            "title": "Game patches",
+            "kind": "patch",
+            "confidence": "confirmed",
+            "basis": "Patch executables and zips in a plainly named folder"
+          },
+          "on_disc_text": null
         },
         {
           "name": "FRAGDEMO",
@@ -190,7 +329,24 @@
           "bytes": 26240060,
           "source_images": [
             "XCOM DEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "executable",
+            "installer",
+            "game-data",
+            "library",
+            "image",
+            "other",
+            "config"
+          ],
+          "description": {
+            "title": "FRAG demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "OTRDEMO",
@@ -200,7 +356,24 @@
           "bytes": 22799529,
           "source_images": [
             "XCOM DEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "audio",
+            "executable",
+            "library",
+            "config",
+            "docs",
+            "game-data",
+            "installer"
+          ],
+          "description": {
+            "title": "OTR demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "AOL",
@@ -210,7 +383,17 @@
           "bytes": 21243278,
           "source_images": [
             "XCOM DEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "installer"
+          ],
+          "description": {
+            "title": "America Online access software",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": "SETUP.EXE and FULLDIAG.EXE; IA Oct 1995 list names America Online"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PWDEMO",
@@ -220,7 +403,23 @@
           "bytes": 20442680,
           "source_images": [
             "XCOM DEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "image",
+            "audio",
+            "other",
+            "executable",
+            "installer",
+            "docs"
+          ],
+          "description": {
+            "title": "PW demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "CRUSH",
@@ -230,7 +429,20 @@
           "bytes": 20181683,
           "source_images": [
             "XCOM DEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "other",
+            "video",
+            "executable",
+            "installer",
+            "archive",
+            "docs",
+            "config",
+            "audio"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "FA18DEMO",
@@ -240,7 +452,23 @@
           "bytes": 18713887,
           "source_images": [
             "XCOM DEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "library",
+            "game-data",
+            "config",
+            "other",
+            "executable",
+            "installer",
+            "docs"
+          ],
+          "description": {
+            "title": "FA18 demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "M1M2",
@@ -250,7 +478,13 @@
           "bytes": 15113969,
           "source_images": [
             "XCOM DEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "executable",
+            "docs"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "TENPIN",
@@ -260,7 +494,18 @@
           "bytes": 12509454,
           "source_images": [
             "XCOM DEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "executable",
+            "installer",
+            "game-data",
+            "library",
+            "other",
+            "docs"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DCDEMO",
@@ -270,7 +515,24 @@
           "bytes": 11380454,
           "source_images": [
             "XCOM DEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "executable",
+            "installer",
+            "game-data",
+            "library",
+            "other",
+            "image",
+            "config"
+          ],
+          "description": {
+            "title": "DC demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "SR3DDEMO",
@@ -280,7 +542,17 @@
           "bytes": 4624530,
           "source_images": [
             "XCOM DEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "SR3D demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "QUAKE",
@@ -290,7 +562,20 @@
           "bytes": 4172381,
           "source_images": [
             "XCOM DEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "archive",
+            "docs",
+            "executable"
+          ],
+          "description": {
+            "title": "Quake add-on levels",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".BSP, .MAP and .ZIP level files with readmes; no Quake executable"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DOOM2",
@@ -300,7 +585,20 @@
           "bytes": 3803782,
           "source_images": [
             "XCOM DEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "archive",
+            "docs",
+            "executable"
+          ],
+          "description": {
+            "title": "Doom II add-on levels",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".WAD and .ZIP level files with level text files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "YODADEMO",
@@ -310,7 +608,17 @@
           "bytes": 3282625,
           "source_images": [
             "XCOM DEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "YODA demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PALACE",
@@ -320,7 +628,17 @@
           "bytes": 3247264,
           "source_images": [
             "XCOM DEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "The Palace online chat software",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "PAL-201.EXE, 32Pal_30.EXE and 16PAL_21.EXE installers inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "ODDBALLZ",
@@ -330,7 +648,18 @@
           "bytes": 2877568,
           "source_images": [
             "XCOM DEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "installer",
+            "archive",
+            "game-data",
+            "docs",
+            "library",
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DUKE3D",
@@ -340,7 +669,21 @@
           "bytes": 1620998,
           "source_images": [
             "XCOM DEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "archive",
+            "game-data",
+            "docs",
+            "executable"
+          ],
+          "description": {
+            "title": "Duke Nukem 3D shareware and add-on maps (disc dependent)",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "1996 has DUKE3D.EXE and DUKE3D.GRP; later discs hold .MAP add-on levels"
+          },
+          "on_disc_text": null
         },
         {
           "name": "START95.EXE",
@@ -350,7 +693,17 @@
           "bytes": 1480303,
           "source_images": [
             "XCOM DEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Disc interface launcher for Windows 95",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Root launcher beside MEDIA on Windows 95 era discs"
+          },
+          "on_disc_text": null
         },
         {
           "name": "START.EXE",
@@ -360,7 +713,12 @@
           "bytes": 1479407,
           "source_images": [
             "XCOM DEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "START31.EXE",
@@ -370,7 +728,17 @@
           "bytes": 1003683,
           "source_images": [
             "XCOM DEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Disc interface launcher for Windows 3.1",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Root launcher beside MEDIA on Windows 3.1 era discs"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MONKEY",
@@ -380,7 +748,18 @@
           "bytes": 355192,
           "source_images": [
             "XCOM DEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "installer"
+          ],
+          "description": {
+            "title": "Coconut Monkey extras",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "Monkey folder beside disc interface files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "WAR2",
@@ -390,7 +769,20 @@
           "bytes": 283029,
           "source_images": [
             "XCOM DEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "archive",
+            "docs",
+            "executable"
+          ],
+          "description": {
+            "title": "Warcraft II add-on scenarios",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".PUD scenario files and text files inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "V12LIB.DLL",
@@ -400,7 +792,17 @@
           "bytes": 211076,
           "source_images": [
             "XCOM DEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "Interface support library",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "Root DLL beside disc interface files; specific vendor unproved"
+          },
+          "on_disc_text": null
         },
         {
           "name": "V12BASE.DLL",
@@ -410,7 +812,17 @@
           "bytes": 146880,
           "source_images": [
             "XCOM DEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "Interface support library",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "Root DLL beside disc interface files; specific vendor unproved"
+          },
+          "on_disc_text": null
         },
         {
           "name": "REDALERT",
@@ -420,7 +832,20 @@
           "bytes": 137412,
           "source_images": [
             "XCOM DEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "docs",
+            "archive",
+            "other",
+            "executable"
+          ],
+          "description": {
+            "title": "Command & Conquer: Red Alert add-on maps",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": ".MPR map files, zips and FAQ text inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "BOOTMARK.TXT",
@@ -430,7 +855,17 @@
           "bytes": 15791,
           "source_images": [
             "XCOM DEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "docs"
+          ],
+          "description": {
+            "title": "Disc boot marker note",
+            "kind": "docs",
+            "confidence": "likely",
+            "basis": "Plainly named boot marker text file; exact purpose unproved"
+          },
+          "on_disc_text": null
         },
         {
           "name": "LEGALESE.TXT",
@@ -440,7 +875,17 @@
           "bytes": 10584,
           "source_images": [
             "XCOM DEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "docs"
+          ],
+          "description": {
+            "title": "Legal notices",
+            "kind": "docs",
+            "confidence": "confirmed",
+            "basis": "Plainly named legal text file at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MENU.BAT",
@@ -450,7 +895,17 @@
           "bytes": 8153,
           "source_images": [
             "XCOM DEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Disc menu launcher",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Plainly named menu batch file at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "AUTORUN.INF",
@@ -460,7 +915,17 @@
           "bytes": 48,
           "source_images": [
             "XCOM DEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "config"
+          ],
+          "description": {
+            "title": "Disc autorun configuration",
+            "kind": "interface",
+            "confidence": "confirmed",
+            "basis": "Plainly named autorun file at disc root"
+          },
+          "on_disc_text": null
         }
       ]
     },

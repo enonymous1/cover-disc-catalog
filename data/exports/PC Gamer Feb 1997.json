@@ -2,12 +2,13 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.5.0",
+  "generator_version": "0.5.1",
   "disc": {
     "id": "pcg-1997-02",
     "title": "PC Gamer February 1997",
     "issue": null,
-    "issue_code": null,
+    "issue_code": "Disc 2.13",
+    "issue_code_source": "archive-org",
     "date": "1997-02",
     "status": "owned",
     "format": "iso",
@@ -57,13 +58,33 @@
       "categories": [
         {
           "category": "other",
-          "files": 2302,
-          "bytes": 370551474
+          "files": 924,
+          "bytes": 147789036
         },
         {
           "category": "video",
           "files": 38,
           "bytes": 99028663
+        },
+        {
+          "category": "audio",
+          "files": 241,
+          "bytes": 87578044
+        },
+        {
+          "category": "archive",
+          "files": 157,
+          "bytes": 76807818
+        },
+        {
+          "category": "game-data",
+          "files": 226,
+          "bytes": 55358230
+        },
+        {
+          "category": "library",
+          "files": 847,
+          "bytes": 43112413
         },
         {
           "category": "executable",
@@ -72,13 +93,8 @@
         },
         {
           "category": "image",
-          "files": 336,
-          "bytes": 34613319
-        },
-        {
-          "category": "audio",
-          "files": 228,
-          "bytes": 29519051
+          "files": 355,
+          "bytes": 35434709
         },
         {
           "category": "installer",
@@ -91,14 +107,14 @@
           "bytes": 18605337
         },
         {
-          "category": "archive",
-          "files": 13,
-          "bytes": 14236969
+          "category": "config",
+          "files": 114,
+          "bytes": 2619624
         },
         {
           "category": "docs",
-          "files": 75,
-          "bytes": 2199627
+          "files": 90,
+          "bytes": 2420566
         }
       ],
       "top_level": [
@@ -110,7 +126,25 @@
           "bytes": 88502010,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "audio",
+            "other",
+            "executable",
+            "game-data",
+            "library",
+            "docs",
+            "image",
+            "installer",
+            "config"
+          ],
+          "description": {
+            "title": "Leisure Suit Larry 7 demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "Sierra SCI resources and LARPOPUP files in an LSL7 folder"
+          },
+          "on_disc_text": null
         },
         {
           "name": "UGROUND",
@@ -120,7 +154,22 @@
           "bytes": 64156110,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "video",
+            "image",
+            "audio",
+            "archive",
+            "other",
+            "config"
+          ],
+          "description": {
+            "title": "PC Gamer Underground disc interface",
+            "kind": "interface",
+            "confidence": "confirmed",
+            "basis": "LAUNCHER.EXE with IMAGE and DEMOS menu assets; sleeve calls it Underground"
+          },
+          "on_disc_text": null
         },
         {
           "name": "FORK",
@@ -130,7 +179,19 @@
           "bytes": 59764643,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "video",
+            "archive",
+            "game-data",
+            "executable",
+            "installer",
+            "library",
+            "docs",
+            "other"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SKYNET",
@@ -140,7 +201,27 @@
           "bytes": 50354572,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "archive",
+            "executable",
+            "library",
+            "installer",
+            "game-data",
+            "audio",
+            "docs",
+            "config",
+            "patch",
+            "image"
+          ],
+          "description": {
+            "title": "Terminator: Skynet demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "SKYNET.EXE and SKYDEMO.ZIP inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PSDEMO",
@@ -150,7 +231,23 @@
           "bytes": 37827981,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "video",
+            "audio",
+            "executable",
+            "installer",
+            "other",
+            "config"
+          ],
+          "description": {
+            "title": "PowerSlave demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "PS.EXE and PWRSLAVE.LID inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DAT",
@@ -160,7 +257,19 @@
           "bytes": 35148730,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "image",
+            "executable"
+          ],
+          "description": {
+            "title": "Game data files (disc dependent)",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "Small .DAT files in 1995; JOCKEY.TOD and BACK.BMP in 1997"
+          },
+          "on_disc_text": null
         },
         {
           "name": "JF3DEMO",
@@ -170,7 +279,23 @@
           "bytes": 30425048,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "game-data",
+            "executable",
+            "docs",
+            "video",
+            "library",
+            "installer"
+          ],
+          "description": {
+            "title": "JF3 demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MERCS",
@@ -180,7 +305,16 @@
           "bytes": 28292675,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "library",
+            "game-data",
+            "executable",
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DIRECTX",
@@ -190,7 +324,23 @@
           "bytes": 24913044,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "library",
+            "config",
+            "other",
+            "executable",
+            "game-data",
+            "docs",
+            "installer"
+          ],
+          "description": {
+            "title": "Microsoft DirectX redistributable",
+            "kind": "redistributable",
+            "confidence": "confirmed",
+            "basis": "DXSETUP.EXE plus DirectDraw and Direct3D DLLs and drivers"
+          },
+          "on_disc_text": null
         },
         {
           "name": "LEGENDS",
@@ -200,7 +350,18 @@
           "bytes": 23387479,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "game-data",
+            "installer",
+            "library",
+            "executable",
+            "config",
+            "other"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MPLAYER",
@@ -210,7 +371,25 @@
           "bytes": 22141455,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "executable",
+            "patch",
+            "game-data",
+            "installer",
+            "other",
+            "docs",
+            "library",
+            "config"
+          ],
+          "description": {
+            "title": "Mplayer online play software",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": "Plainly named folder; IA Nov 1996 list names Mplayer"
+          },
+          "on_disc_text": null
         },
         {
           "name": "AOLINSTL",
@@ -220,7 +399,17 @@
           "bytes": 21243278,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "installer"
+          ],
+          "description": {
+            "title": "America Online installer",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "Only SETUP.EXE inside; name plainly encodes AOL install"
+          },
+          "on_disc_text": null
         },
         {
           "name": "BGA_DEMO",
@@ -230,7 +419,27 @@
           "bytes": 19407424,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "image",
+            "video",
+            "library",
+            "archive",
+            "audio",
+            "executable",
+            "game-data",
+            "docs",
+            "installer",
+            "other",
+            "config"
+          ],
+          "description": {
+            "title": "BGA demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PATCHES",
@@ -240,7 +449,17 @@
           "bytes": 17034129,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "patch"
+          ],
+          "description": {
+            "title": "Game patches",
+            "kind": "patch",
+            "confidence": "confirmed",
+            "basis": "Patch executables and zips in a plainly named folder"
+          },
+          "on_disc_text": null
         },
         {
           "name": "BUILDER",
@@ -250,7 +469,20 @@
           "bytes": 16843523,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "library",
+            "other",
+            "image",
+            "executable",
+            "audio",
+            "installer",
+            "config",
+            "patch"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DXSETUP",
@@ -260,7 +492,18 @@
           "bytes": 14748793,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "library",
+            "config",
+            "other",
+            "game-data",
+            "executable",
+            "installer",
+            "docs"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "CD_NODX",
@@ -270,7 +513,18 @@
           "bytes": 8912476,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "executable",
+            "image",
+            "library",
+            "game-data",
+            "installer",
+            "other"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MVDEMO",
@@ -280,7 +534,17 @@
           "bytes": 8500009,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "MV demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "SOCCER",
@@ -290,7 +554,12 @@
           "bytes": 7913312,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "EXTPLAY",
@@ -300,7 +569,15 @@
           "bytes": 7586452,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "archive",
+            "executable",
+            "docs"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "RAMPAGE",
@@ -310,7 +587,16 @@
           "bytes": 6686764,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "installer",
+            "image",
+            "docs",
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DEMO",
@@ -320,7 +606,18 @@
           "bytes": 6675980,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "executable",
+            "game-data",
+            "image",
+            "docs",
+            "installer",
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "WELCOME.EXE",
@@ -330,7 +627,17 @@
           "bytes": 5449019,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Disc welcome program",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Plainly named welcome executable at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "TOMBRAID",
@@ -340,7 +647,24 @@
           "bytes": 4826189,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "executable",
+            "library",
+            "image",
+            "installer",
+            "docs",
+            "config",
+            "game-data"
+          ],
+          "description": {
+            "title": "Tomb Raider demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "LEVEL2.PHD and TITLE.PHD game data inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "HARPOON",
@@ -350,7 +674,19 @@
           "bytes": 4501020,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "executable",
+            "installer",
+            "game-data",
+            "library",
+            "other",
+            "image",
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "BUG_DEMO",
@@ -360,7 +696,20 @@
           "bytes": 4444726,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "other",
+            "executable",
+            "config"
+          ],
+          "description": {
+            "title": "BUG demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "QUAKE",
@@ -370,7 +719,20 @@
           "bytes": 2591072,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "archive",
+            "docs",
+            "executable"
+          ],
+          "description": {
+            "title": "Quake add-on levels",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".BSP, .MAP and .ZIP level files with readmes; no Quake executable"
+          },
+          "on_disc_text": null
         },
         {
           "name": "_SETUP.LIB",
@@ -380,7 +742,12 @@
           "bytes": 2002226,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DOOM2",
@@ -390,7 +757,21 @@
           "bytes": 1987253,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "archive",
+            "other",
+            "docs",
+            "executable"
+          ],
+          "description": {
+            "title": "Doom II add-on levels",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".WAD and .ZIP level files with level text files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "SP256",
@@ -400,7 +781,12 @@
           "bytes": 1291840,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "image"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DARKFORC",
@@ -410,7 +796,22 @@
           "bytes": 1132794,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "archive",
+            "other",
+            "docs",
+            "executable",
+            "config"
+          ],
+          "description": {
+            "title": "Star Wars: Dark Forces add-on levels",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": ".GOB level files with batch launchers inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "SP16",
@@ -420,7 +821,12 @@
           "bytes": 545478,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "image"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SMK",
@@ -430,7 +836,13 @@
           "bytes": 490755,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "video",
+            "game-data"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "_INST32I.EX_",
@@ -440,7 +852,12 @@
           "bytes": 296021,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "WAR2",
@@ -450,7 +867,20 @@
           "bytes": 290356,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "archive",
+            "docs",
+            "executable"
+          ],
+          "description": {
+            "title": "Warcraft II add-on scenarios",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".PUD scenario files and text files inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "UNINST.EXE",
@@ -460,7 +890,12 @@
           "bytes": 261632,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "REGISTER.EXE",
@@ -470,7 +905,12 @@
           "bytes": 251904,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "AUTORUN.EXE",
@@ -480,7 +920,17 @@
           "bytes": 186368,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "installer"
+          ],
+          "description": {
+            "title": "Disc autorun launcher",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Plainly named autorun executable at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DUKE3D",
@@ -490,7 +940,20 @@
           "bytes": 150289,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "archive",
+            "docs",
+            "executable"
+          ],
+          "description": {
+            "title": "Duke Nukem 3D shareware and add-on maps (disc dependent)",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "1996 has DUKE3D.EXE and DUKE3D.GRP; later discs hold .MAP add-on levels"
+          },
+          "on_disc_text": null
         },
         {
           "name": "EREG.BMP",
@@ -500,7 +963,12 @@
           "bytes": 114998,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "image"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "_ISRES.DLL",
@@ -510,7 +978,12 @@
           "bytes": 88576,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SETUP.INS",
@@ -520,7 +993,12 @@
           "bytes": 81590,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "VIDDLL.DLL",
@@ -530,7 +1008,12 @@
           "bytes": 78336,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "EXIT.WAV",
@@ -540,7 +1023,12 @@
           "bytes": 77868,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "audio"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DSET.EXE",
@@ -550,7 +1038,12 @@
           "bytes": 76288,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DENIED.WAV",
@@ -560,7 +1053,12 @@
           "bytes": 75820,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "audio"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "INSTALL.WAV",
@@ -570,7 +1068,12 @@
           "bytes": 71724,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "audio"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "UNINST.WAV",
@@ -580,7 +1083,12 @@
           "bytes": 65580,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "audio"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "BUTTON.WAV",
@@ -590,7 +1098,17 @@
           "bytes": 59436,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "audio"
+          ],
+          "description": {
+            "title": "Interface button sound",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "Plainly named button sound at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "SETUP.BMP",
@@ -600,7 +1118,12 @@
           "bytes": 57078,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "image"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SPLASH.EXE",
@@ -610,7 +1133,12 @@
           "bytes": 52736,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "LAUNCH",
@@ -620,7 +1148,17 @@
           "bytes": 48491,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data"
+          ],
+          "description": {
+            "title": "Disc launcher files",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Plainly named launch folder"
+          },
+          "on_disc_text": null
         },
         {
           "name": "M2SETUP.EXE",
@@ -630,7 +1168,12 @@
           "bytes": 47104,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "installer"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DSETUPE.DLL",
@@ -640,7 +1183,17 @@
           "bytes": 46080,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "DirectX setup library",
+            "kind": "redistributable",
+            "confidence": "likely",
+            "basis": "DSETUP DLL shipped with DirectX setup files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DSETUPJ.DLL",
@@ -650,7 +1203,17 @@
           "bytes": 46080,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "DirectX setup library",
+            "kind": "redistributable",
+            "confidence": "likely",
+            "basis": "DSETUP DLL shipped with DirectX setup files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DSETUP6E.DLL",
@@ -660,7 +1223,17 @@
           "bytes": 45104,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "DirectX setup library",
+            "kind": "redistributable",
+            "confidence": "likely",
+            "basis": "DSETUP DLL shipped with DirectX setup files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MORE.WAV",
@@ -670,7 +1243,12 @@
           "bytes": 45100,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "audio"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DSETUP6J.DLL",
@@ -680,7 +1258,17 @@
           "bytes": 44848,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "DirectX setup library",
+            "kind": "redistributable",
+            "confidence": "likely",
+            "basis": "DSETUP DLL shipped with DirectX setup files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "GIDDIWIN",
@@ -690,7 +1278,12 @@
           "bytes": 42941,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "other"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "INSTALL.EXE",
@@ -700,7 +1293,17 @@
           "bytes": 39424,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "installer"
+          ],
+          "description": {
+            "title": "Disc installer",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Root install executable; exact role varies by disc"
+          },
+          "on_disc_text": null
         },
         {
           "name": "SPLASH.WAV",
@@ -710,7 +1313,12 @@
           "bytes": 28268,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "audio"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SETUP.EXE",
@@ -720,7 +1328,17 @@
           "bytes": 24624,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "installer"
+          ],
+          "description": {
+            "title": "Disc setup program",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Root setup executable; exact role varies by disc"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DSETUP.DLL",
@@ -730,7 +1348,17 @@
           "bytes": 24576,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "DirectX setup library",
+            "kind": "redistributable",
+            "confidence": "likely",
+            "basis": "DSETUP DLL shipped with DirectX setup files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MIDIDLL.DLL",
@@ -740,7 +1368,12 @@
           "bytes": 20480,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "ADSET.DLL",
@@ -750,7 +1383,12 @@
           "bytes": 19968,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "CFGS",
@@ -760,7 +1398,12 @@
           "bytes": 11348,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "other"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "HELP.TXT",
@@ -770,7 +1413,12 @@
           "bytes": 10262,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "docs"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "_SETUP.DLL",
@@ -780,7 +1428,12 @@
           "bytes": 9728,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MENU.BAT",
@@ -790,7 +1443,17 @@
           "bytes": 8930,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Disc menu launcher",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Plainly named menu batch file at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "_ISDEL.EXE",
@@ -800,7 +1463,12 @@
           "bytes": 7680,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SETUP.PKG",
@@ -810,7 +1478,12 @@
           "bytes": 1021,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "other"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SETUP.LST",
@@ -820,7 +1493,17 @@
           "bytes": 881,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "other"
+          ],
+          "description": {
+            "title": "Setup file list",
+            "kind": "docs",
+            "confidence": "likely",
+            "basis": "Plainly named setup list at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PRODUCT.INI",
@@ -830,7 +1513,12 @@
           "bytes": 210,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "AUTORUN.INF",
@@ -840,7 +1528,17 @@
           "bytes": 50,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "config"
+          ],
+          "description": {
+            "title": "Disc autorun configuration",
+            "kind": "interface",
+            "confidence": "confirmed",
+            "basis": "Plainly named autorun file at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "WAIL32.DLL",
@@ -850,7 +1548,12 @@
           "bytes": 7,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MEK",
@@ -860,7 +1563,10 @@
           "bytes": 0,
           "source_images": [
             "PSDEMO.ISO"
-          ]
+          ],
+          "categories": [],
+          "description": null,
+          "on_disc_text": null
         }
       ]
     },

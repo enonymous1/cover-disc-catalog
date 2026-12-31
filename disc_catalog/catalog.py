@@ -18,7 +18,8 @@ from typing import Any
 
 from .classify import classify
 from .cue import CueError, parse_cue
-from .iso9660 import IsoError, hash_iso_file, parse_iso
+from .descriptions import DescriptionError, apply_descriptions, validate_description
+from .iso9660 import IsoError, hash_iso_file, parse_iso, read_iso_file
 
 SCHEMA_VERSION = 4
 # Duplicate detection hashes file contents only for same-size candidates
@@ -171,6 +172,8 @@ def validate_disc(disc: dict[str, Any], where: str) -> None:
         raise CatalogError(f"{where}: format must be 'iso', 'bin-cue', or null")
     if disc.get("issue_code") is not None and not isinstance(disc["issue_code"], str):
         raise CatalogError(f"{where}: issue_code must be a string or null")
+    if disc.get("issue_code_source") not in (None, "filename", "archive-org"):
+        raise CatalogError(f"{where}: issue_code_source must be filename, archive-org, or null")
     if disc.get("multi_image") is not None and not isinstance(disc["multi_image"], bool):
         raise CatalogError(f"{where}: multi_image must be a boolean")
     image_files = disc.get("image_files", [])
@@ -258,9 +261,52 @@ def validate_disc(disc: dict[str, Any], where: str) -> None:
         for key in ("categories", "top_level"):
             if not isinstance(summary.get(key), list):
                 raise CatalogError(f"{where}: contents_summary {key} must be a list")
+        if summary["total_entries"] != summary["total_files"] + summary["total_directories"]:
+            raise CatalogError(
+                f"{where}: contents_summary total_entries must equal files plus directories"
+            )
+        category_files = 0
+        category_bytes = 0
+        for entry in summary.get("categories", []):
+            if not isinstance(entry, dict) or not isinstance(entry.get("category"), str):
+                raise CatalogError(f"{where}: contents_summary categories need a category")
+            for key in ("files", "bytes"):
+                value = entry.get(key)
+                if not isinstance(value, int) or isinstance(value, bool) or value < 0:
+                    raise CatalogError(f"{where}: category {key} must be a non-negative int")
+            category_files += entry["files"]
+            category_bytes += entry["bytes"]
+        if category_files != summary["total_files"] or category_bytes != summary["file_bytes"]:
+            raise CatalogError(f"{where}: contents_summary categories must sum to the totals")
+        top_files = top_directories = top_bytes = 0
         for entry in summary.get("top_level", []):
             if not isinstance(entry, dict) or not isinstance(entry.get("name"), str):
                 raise CatalogError(f"{where}: contents_summary top_level entries need a name")
+            for key in ("files", "directories", "bytes"):
+                value = entry.get(key)
+                if not isinstance(value, int) or isinstance(value, bool) or value < 0:
+                    raise CatalogError(f"{where}: top_level {key} must be a non-negative int")
+            top_files += entry["files"]
+            top_directories += entry["directories"]
+            top_bytes += entry["bytes"]
+            if entry.get("description") is not None:
+                try:
+                    validate_description(
+                        entry["description"], f"{where}: top_level {entry['name']}"
+                    )
+                except DescriptionError as exc:
+                    raise CatalogError(str(exc)) from exc
+            if entry.get("on_disc_text") is not None and not isinstance(entry["on_disc_text"], str):
+                raise CatalogError(f"{where}: top_level on_disc_text must be a string or null")
+            for cat in entry.get("categories", []):
+                if not isinstance(cat, str):
+                    raise CatalogError(f"{where}: top_level categories must be names")
+        if (top_files, top_directories, top_bytes) != (
+            summary["total_files"],
+            summary["total_directories"],
+            summary["file_bytes"],
+        ):
+            raise CatalogError(f"{where}: contents_summary top_level rows must sum to the totals")
     listing_file = disc.get("listing_file")
     if listing_file is not None and not (
         isinstance(listing_file, str) and re.match(r"^disc-files/[a-z0-9-]+\.json$", listing_file)
@@ -344,6 +390,7 @@ def normalize_disc(raw: dict[str, Any]) -> dict[str, Any]:
     disc["size_bytes"] = raw.get("size_bytes")
     disc["format"] = raw.get("format")
     disc["issue_code"] = raw.get("issue_code")
+    disc["issue_code_source"] = raw.get("issue_code_source")
     image_files = raw.get("image_files")
     disc["image_files"] = []
     if isinstance(image_files, list):
@@ -468,9 +515,81 @@ def _files_from_image(image: Any, source_image: str) -> list[dict[str, Any]]:
             "source_image": source_image,
             "extent": item.extent,
             "sha256": None,
+            "description_text": None,
         }
         for item in image.files
     ]
+
+
+# On-disc description text: readme and menu files a future scan can
+# quote verbatim. Bounded size, bounded output, first meaningful lines
+# only. This is primary-source text from the disc itself, labeled as
+# such in the UI, and it never overwrites a hand description.
+_TEXT_CANDIDATE_NAMES = {"file_id.diz", "readme.txt", "readme", "read.me", "menu.txt"}
+_TEXT_CANDIDATE_SUFFIXES = (".diz", ".nfo")
+_TEXT_MAX_BYTES = 256 * 1024
+_TEXT_MAX_CHARS = 240
+
+
+def _is_text_candidate(path: str) -> bool:
+    name = path.rsplit("/", 1)[-1].lower()
+    if name in _TEXT_CANDIDATE_NAMES or name.startswith("readme"):
+        return True
+    return name.endswith(_TEXT_CANDIDATE_SUFFIXES)
+
+
+def extract_description_text(raw: bytes) -> str | None:
+    """First meaningful lines of an on-disc readme, or None.
+
+    Decodes UTF-8 with a CP437 fallback for DOS-era text, drops blank
+    and ruler-only lines, strips simple HTML tags, and caps length.
+    """
+    if raw:
+        printable = sum(1 for byte in raw if byte in (9, 10, 13) or 32 <= byte < 127 or byte >= 128)
+        if printable / len(raw) < 0.9:
+            return None
+    try:
+        text = raw.decode("utf-8")
+    except UnicodeDecodeError:
+        text = raw.decode("cp437", errors="replace")
+    text = re.sub(r"<[^>]+>", " ", text)
+    lines = []
+    for line in text.splitlines():
+        cleaned = " ".join(line.split()).strip(" \t|")
+        if len(cleaned) < 4:
+            continue
+        if set(cleaned) <= set("-=*_#~. "):
+            continue
+        lines.append(cleaned)
+        if sum(len(item) for item in lines) >= _TEXT_MAX_CHARS:
+            break
+    if not lines:
+        return None
+    joined = " ".join(lines)
+    return joined[:_TEXT_MAX_CHARS].rstrip() or None
+
+
+def _attach_on_disc_text(
+    files: list[dict[str, Any]], image_path: Path, log: Callable[[str], None]
+) -> None:
+    """Quote readme text from inside one image into its file records."""
+    for item in files:
+        if item["is_directory"] or item["size_bytes"] == 0:
+            continue
+        if item["size_bytes"] > _TEXT_MAX_BYTES or not _is_text_candidate(item["path"]):
+            continue
+        # Top-level folder readmes and root readmes only; deep installer
+        # readmes describe components, not the folder a visitor sees.
+        if item["path"].count("/") > 1:
+            continue
+        try:
+            raw = read_iso_file(image_path, item["extent"], item["size_bytes"])
+        except (IsoError, OSError) as exc:
+            log(f"    {item['path']}: description text not read ({exc})")
+            continue
+        text = extract_description_text(raw)
+        if text:
+            item["description_text"] = text
 
 
 def scan_iso(path: Path, log: Callable[[str], None]) -> dict[str, Any]:
@@ -480,6 +599,7 @@ def scan_iso(path: Path, log: Callable[[str], None]) -> dict[str, Any]:
     volume_label = None
     if image is not None:
         files = _files_from_image(image, path.name)
+        _attach_on_disc_text(files, path, log)
         volume_label = image.volume_label or None
         record["accounting"] = _accounting(
             record["size_bytes"], files, image.raw_sector_size, image.sector_count
@@ -530,6 +650,7 @@ def scan_disc_folder(folder: Path, log: Callable[[str], None]) -> dict[str, Any]
             scan_errors.append(f"{image_path.name}: directory tree not parsed")
         if image is not None:
             disc_files = _files_from_image(image, image_path.name)
+            _attach_on_disc_text(disc_files, image_path, log)
             record["accounting"] = _accounting(
                 record["size_bytes"], disc_files, image.raw_sector_size, image.sector_count
             )
@@ -676,7 +797,9 @@ def find_duplicate_files(
     return duplicates, method
 
 
-def summarize_contents(files: list[dict[str, Any]]) -> dict[str, Any]:
+def summarize_contents(
+    files: list[dict[str, Any]], descriptions: list[dict[str, Any]] | None = None
+) -> dict[str, Any]:
     """Grouped contents summary shipped in the catalog in place of raw files.
 
     Granularity is explicit: category totals plus one row per top-level
@@ -700,6 +823,8 @@ def summarize_contents(files: list[dict[str, Any]]) -> dict[str, Any]:
                 "directories": 0,
                 "bytes": 0,
                 "source_images": set(),
+                "categories": {},
+                "on_disc_text": None,
             },
         )
         if item.get("source_image"):
@@ -712,10 +837,16 @@ def summarize_contents(files: list[dict[str, Any]]) -> dict[str, Any]:
         file_bytes += item["size_bytes"]
         group["files"] += 1
         group["bytes"] += item["size_bytes"]
-        category = categories.setdefault(item.get("category") or "other", {"files": 0, "bytes": 0})
+        category_name = item.get("category") or "other"
+        category = categories.setdefault(category_name, {"files": 0, "bytes": 0})
         category["files"] += 1
         category["bytes"] += item["size_bytes"]
-    return {
+        group_category = group["categories"].setdefault(category_name, {"files": 0, "bytes": 0})
+        group_category["files"] += 1
+        group_category["bytes"] += item["size_bytes"]
+        if group["on_disc_text"] is None and item.get("description_text"):
+            group["on_disc_text"] = item["description_text"]
+    summary = {
         "granularity": "top-level",
         "total_entries": len(files),
         "total_files": total_files,
@@ -733,22 +864,72 @@ def summarize_contents(files: list[dict[str, Any]]) -> dict[str, Any]:
                 "directories": group["directories"],
                 "bytes": group["bytes"],
                 "source_images": sorted(group["source_images"]),
+                # Category names only, largest first: enough for the
+                # chip filter without bloating the catalog bundle.
+                "categories": [
+                    name
+                    for name, values in sorted(
+                        group["categories"].items(), key=lambda kv: (-kv[1]["bytes"], kv[0])
+                    )
+                ],
+                "description": None,
+                "on_disc_text": group["on_disc_text"],
             }
             for group in sorted(top_level.values(), key=lambda g: (-g["bytes"], g["name"].lower()))
         ],
     }
+    return apply_descriptions(summary, descriptions or [])
 
 
-def compact_disc_files(disc: dict[str, Any]) -> dict[str, Any]:
+def derive_issue_code(disc: dict[str, Any]) -> dict[str, Any]:
+    """Fill issue_code from the matched archive.org item when needed.
+
+    Filename-derived codes keep their source. When the image filename
+    carries no code (PC_GAMER.ISO and friends), the matched item's
+    filename usually does (1995-07_Disc_8.iso), and the derived value
+    is labeled archive-org so its provenance stays visible.
+    """
+    if disc.get("issue_code"):
+        disc["issue_code_source"] = disc.get("issue_code_source") or "filename"
+        return disc
+    status = disc.get("archive_org_status") or {}
+    candidates = [status.get("their_filename")]
+    candidates += [image.get("their_filename") for image in status.get("images", [])]
+    for candidate in candidates:
+        if not candidate:
+            continue
+        issue_match = re.search(r"Issue[_ ]([0-9]+)", candidate)
+        disc_match = re.search(r"Disc[_ ]([0-9]+(?:\.[0-9]+)?)", candidate)
+        if issue_match:
+            disc["issue_code"] = f"Issue {issue_match.group(1)}"
+        elif disc_match:
+            disc["issue_code"] = f"Disc {disc_match.group(1)}"
+        else:
+            continue
+        disc["issue_code_source"] = "archive-org"
+        return disc
+    disc["issue_code_source"] = None
+    return disc
+
+
+def compact_disc_files(
+    disc: dict[str, Any], descriptions: list[dict[str, Any]] | None = None
+) -> dict[str, Any]:
     """Replace a disc's raw file list with its contents summary in place."""
     files = disc.get("files") or []
     if files:
-        disc["contents_summary"] = summarize_contents(files)
+        disc["contents_summary"] = summarize_contents(files, descriptions)
         disc["files_indexed"] = len(files)
         disc["listing_file"] = f"disc-files/{disc['id']}.json"
         disc["files"] = []
     elif disc.get("indexed") and disc.get("files_indexed") is None:
         disc["files_indexed"] = 0
+    if disc.get("contents_summary") and descriptions is not None:
+        # The hand mapping is authoritative on rebuild: reapply it in
+        # full so mapping edits and removals take effect, while scan
+        # data (on-disc text) stays untouched in its own field.
+        apply_descriptions(disc["contents_summary"], descriptions, authoritative=True)
+    derive_issue_code(disc)
     return disc
 
 
@@ -987,8 +1168,11 @@ def build_catalog(
     duplicate_method: dict[str, Any] | None = None,
     scan_errors: list[str] | None = None,
     scan: dict[str, Any] | None = None,
+    descriptions: list[dict[str, Any]] | None = None,
 ) -> tuple[dict[str, Any], list[str]]:
-    discs = [compact_disc_files(disc) for disc in merge_discs(hand_discs, scanned_discs)]
+    discs = [
+        compact_disc_files(disc, descriptions) for disc in merge_discs(hand_discs, scanned_discs)
+    ]
     if scan is None and (duplicate_files or duplicate_method):
         scan = {
             "date": None,

@@ -27,6 +27,11 @@ running it.
 Always:
 - Hand metadata in `data/discs.json` is never overwritten by a scan.
   The indexer fills blanks only; the merge test guards this.
+- Content descriptions live in `data/content-descriptions.json`
+  (hand-maintained, confidence labeled, basis cited). The mapping is
+  authoritative on rebuild; scan-extracted on-disc readme text fills
+  its own field and never overwrites a hand description. Unidentified
+  folders get no entry, never an invented title.
 - `public/catalog.json` is generated. Regenerate it with the indexer
   or the build command; do not hand-edit it.
 - Catalog data stays honest: approximate sizes are labeled approximate

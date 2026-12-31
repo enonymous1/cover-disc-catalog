@@ -1,5 +1,54 @@
 # Changelog
 
+## 0.5.1 (2026-12-31)
+
+- Content descriptions: hand-maintained mapping in
+  `data/content-descriptions.json` (269 entries) identifies cryptic
+  top-level folders with a display title, kind, confidence
+  (confirmed, likely, unknown), and basis citing the evidence from
+  scan listing paths, archive.org disc lists, or plainly encoded
+  titles. Coverage: 868 of 1,597 rows confirmed or likely (54.3% of
+  rows, 74.5% of contents bytes; confirmed 472 rows and 47.4% of
+  bytes, likely 396 and 27.0%), 148 honest unknown demo folders by
+  name pattern, 581 rows unidentified with on-disc name only.
+  Likely and unknown stay labeled in the UI; search matches display
+  titles collection-wide. The mapping is authoritative on rebuild,
+  and sidecars and manifest carry the descriptions; the DAT changes
+  only in its version header.
+- Indexer: a future scan extracts on-disc description text (README,
+  FILE_ID.DIZ, and kin at the top level or one folder deep, bounded
+  size and length) into listing `description_text` and summary
+  `on_disc_text`, synthetic-fixture tested. Current catalog text is
+  null there until the owner rescans; hand descriptions win and are
+  never overwritten by scan data.
+- Detail polish: count labels reconcile (entries indexed means
+  files plus folders, July 1995 2,569 = 2,471 + 98, guard-tested
+  for every disc); the Internet Archive match is stated once with
+  the checked date in the fact row, button and per-image lines
+  kept; category chips are real filter buttons with pressed state;
+  classification widened (game-data, library, config, InstallShield
+  payloads) cutting other from 68.8% of files (37.3% of bytes) to
+  19.9% (12.7%); top-level rows flow with the page behind a show-all
+  toggle, no nested scroll box; the full listing filter appears
+  only after the listing loads; issue codes derive from the matched
+  archive.org item where the filename lacks one, labeled as such
+  (July 1995 Disc 8; 21 discs derived, 22 filename-derived);
+  chronological prev/next navigation beside All discs, missing
+  placeholders included; fact grid tidied with a SHA-256 copy
+  button and copied feedback.
+- Grid/list toggle: compact sortable table view (date, title, size,
+  format, archive ratio, entries indexed, archive.org status) of
+  the same filtered discs as the card grid, sortable columns with
+  aria-sort, unknown values last in both directions, missing discs
+  honest in both views, preference remembered in localStorage.
+  Phones drop columns into a title-cell subline so the table never
+  horizontal-scrolls, measured on Pixel 7. The full file listing is
+  a sortable table too (name, size, modified, category), folders
+  labeled, render cap kept.
+- Screenshot set grows to seven states (list desktop and mobile
+  added, detail now July 1995 contents), manifest records layout
+  measurements, axe zero and zero external requests in all states.
+
 ## 0.5.0 (2026-12-31)
 
 - Full indexer scan folded in: all 40 owned discs indexed, 85,519

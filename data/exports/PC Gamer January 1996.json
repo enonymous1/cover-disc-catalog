@@ -2,12 +2,13 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.5.0",
+  "generator_version": "0.5.1",
   "disc": {
     "id": "pcg-1996-01",
     "title": "PC Gamer January 1996",
     "issue": null,
-    "issue_code": null,
+    "issue_code": "Disc 14",
+    "issue_code_source": "archive-org",
     "date": "1996-01",
     "status": "owned",
     "format": "iso",
@@ -56,9 +57,9 @@
       "file_bytes": 637353981,
       "categories": [
         {
-          "category": "other",
-          "files": 1581,
-          "bytes": 397881343
+          "category": "audio",
+          "files": 261,
+          "bytes": 160440866
         },
         {
           "category": "video",
@@ -66,9 +67,24 @@
           "bytes": 114971232
         },
         {
+          "category": "other",
+          "files": 830,
+          "bytes": 107740250
+        },
+        {
+          "category": "game-data",
+          "files": 504,
+          "bytes": 94988780
+        },
+        {
           "category": "image",
-          "files": 898,
-          "bytes": 46614283
+          "files": 933,
+          "bytes": 51116507
+        },
+        {
+          "category": "archive",
+          "files": 125,
+          "bytes": 49597729
         },
         {
           "category": "executable",
@@ -76,14 +92,14 @@
           "bytes": 36550165
         },
         {
-          "category": "audio",
-          "files": 250,
-          "bytes": 17598165
+          "category": "library",
+          "files": 69,
+          "bytes": 9449094
         },
         {
-          "category": "archive",
-          "files": 28,
-          "bytes": 16338771
+          "category": "docs",
+          "files": 82,
+          "bytes": 5477629
         },
         {
           "category": "installer",
@@ -96,9 +112,9 @@
           "bytes": 3437653
         },
         {
-          "category": "docs",
-          "files": 67,
-          "bytes": 411453
+          "category": "config",
+          "files": 20,
+          "bytes": 33160
         }
       ],
       "top_level": [
@@ -110,7 +126,25 @@
           "bytes": 136499326,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "audio",
+            "other",
+            "executable",
+            "game-data",
+            "library",
+            "installer",
+            "config",
+            "image",
+            "docs"
+          ],
+          "description": {
+            "title": "Hoyle Classic Games demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "HOYLE5.ICO plus Sierra SCI resources; exact edition not proved"
+          },
+          "on_disc_text": null
         },
         {
           "name": "FRANK",
@@ -120,7 +154,24 @@
           "bytes": 98037129,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "video",
+            "image",
+            "audio",
+            "game-data",
+            "installer",
+            "executable",
+            "docs",
+            "other"
+          ],
+          "description": {
+            "title": "Frankenstein game demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "FRANKIE.LIB, QuickTime movies and lab content folders; exact title not proved"
+          },
+          "on_disc_text": null
         },
         {
           "name": "CRUSADER",
@@ -130,7 +181,24 @@
           "bytes": 93674361,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "video",
+            "executable",
+            "game-data",
+            "installer",
+            "archive",
+            "library",
+            "docs"
+          ],
+          "description": {
+            "title": "Crusader: No Remorse demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "CRUSADER.EXE, RUNCRUS.BAT and FLICS movies inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "WC4DEMO",
@@ -140,7 +208,25 @@
           "bytes": 62715224,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "executable",
+            "video",
+            "image",
+            "library",
+            "docs",
+            "other",
+            "installer",
+            "config"
+          ],
+          "description": {
+            "title": "Wing Commander IV demo",
+            "kind": "demo",
+            "confidence": "confirmed",
+            "basis": "WC4DEMO.EXE and WC4.BAT inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "CYBERSPD",
@@ -150,7 +236,23 @@
           "bytes": 43284907,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "video",
+            "library",
+            "image",
+            "other",
+            "audio",
+            "executable",
+            "game-data"
+          ],
+          "description": {
+            "title": "CyberSpeed demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "CYBER.EXE, CYBERSP.EXE, movies and PowerPoint slides inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "ICEBREAK",
@@ -160,7 +262,26 @@
           "bytes": 36931420,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "image",
+            "game-data",
+            "archive",
+            "audio",
+            "installer",
+            "executable",
+            "docs",
+            "library",
+            "config",
+            "other"
+          ],
+          "description": {
+            "title": "Icebreaker demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "ICE.EXE and ICE.Z in a plainly named folder"
+          },
+          "on_disc_text": null
         },
         {
           "name": "STEEL",
@@ -170,7 +291,20 @@
           "bytes": 30932788,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "video",
+            "other",
+            "executable",
+            "library",
+            "docs",
+            "image",
+            "patch",
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "TBDEMO",
@@ -180,7 +314,25 @@
           "bytes": 17170821,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "game-data",
+            "executable",
+            "library",
+            "other",
+            "installer",
+            "config",
+            "docs",
+            "image"
+          ],
+          "description": {
+            "title": "TB demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "ALUNSER",
@@ -190,7 +342,19 @@
           "bytes": 16344858,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "docs",
+            "game-data",
+            "executable",
+            "library",
+            "audio",
+            "image",
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SHOCK",
@@ -200,7 +364,17 @@
           "bytes": 15256733,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "executable",
+            "game-data",
+            "library",
+            "docs",
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "GENIE",
@@ -210,7 +384,25 @@
           "bytes": 14229845,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "other",
+            "executable",
+            "installer",
+            "docs",
+            "patch",
+            "image",
+            "game-data",
+            "config"
+          ],
+          "description": {
+            "title": "GEnie online service games",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "CYBERSTK and AIRWARRI child folders; IA Oct 1995 list names Genie service"
+          },
+          "on_disc_text": null
         },
         {
           "name": "RESOURCE.SFX",
@@ -220,7 +412,12 @@
           "bytes": 10428006,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "audio"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DATA",
@@ -230,7 +427,19 @@
           "bytes": 6642416,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "video",
+            "other",
+            "game-data"
+          ],
+          "description": {
+            "title": "Game data files (disc dependent)",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "Different data each disc: PREVIEW.EXE in 1995, map and banner files in 1996"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DERBY",
@@ -240,7 +449,15 @@
           "bytes": 5560945,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "game-data",
+            "executable",
+            "installer"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "RESSCI.000",
@@ -250,7 +467,12 @@
           "bytes": 5004165,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "other"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "RESOURCE.AUD",
@@ -260,7 +482,12 @@
           "bytes": 4987331,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "audio"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SU27",
@@ -270,7 +497,17 @@
           "bytes": 4967582,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "image",
+            "executable",
+            "installer",
+            "docs",
+            "game-data"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "AIRPOWER",
@@ -280,7 +517,14 @@
           "bytes": 4847516,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "executable",
+            "docs",
+            "installer"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "GREEDEMO",
@@ -290,7 +534,18 @@
           "bytes": 4535056,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "executable"
+          ],
+          "description": {
+            "title": "GREE demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DOGZ",
@@ -300,7 +555,20 @@
           "bytes": 4141234,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "archive",
+            "executable",
+            "image",
+            "installer",
+            "library",
+            "other",
+            "docs",
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DATA.A00",
@@ -310,7 +578,12 @@
           "bytes": 3757361,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "PATCHES",
@@ -320,7 +593,17 @@
           "bytes": 3409574,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "patch"
+          ],
+          "description": {
+            "title": "Game patches",
+            "kind": "patch",
+            "confidence": "confirmed",
+            "basis": "Patch executables and zips in a plainly named folder"
+          },
+          "on_disc_text": null
         },
         {
           "name": "BOWLING",
@@ -330,7 +613,15 @@
           "bytes": 2267484,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "installer",
+            "game-data",
+            "other"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DOOM",
@@ -340,7 +631,20 @@
           "bytes": 2033594,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "archive",
+            "docs",
+            "executable"
+          ],
+          "description": {
+            "title": "Doom add-on levels",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".WAD level files, level folders and zips inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PCG14.EXE",
@@ -350,7 +654,12 @@
           "bytes": 1550782,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "PLAYNET",
@@ -360,7 +669,20 @@
           "bytes": 1474076,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "executable",
+            "archive",
+            "docs",
+            "other"
+          ],
+          "description": {
+            "title": "PlayNet online play software",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "DOOM1N2.EXE and HERETIC.EXE; IA Oct 1995 list names PlayNet service"
+          },
+          "on_disc_text": null
         },
         {
           "name": "INSTALL",
@@ -370,7 +692,19 @@
           "bytes": 1368244,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "executable",
+            "other",
+            "installer",
+            "image",
+            "docs",
+            "library",
+            "archive",
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SOUND",
@@ -380,7 +714,13 @@
           "bytes": 1219981,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "audio"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SIERRAH.EXE",
@@ -390,7 +730,12 @@
           "bytes": 923061,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DESCENT",
@@ -400,7 +745,20 @@
           "bytes": 799902,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "archive",
+            "docs",
+            "other"
+          ],
+          "description": {
+            "title": "Descent add-on levels",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".HOG, .MSN and .RDL level files and zips inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "SIERRAWH.EXE",
@@ -410,7 +768,12 @@
           "bytes": 786080,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "HERETIC",
@@ -420,7 +783,20 @@
           "bytes": 337411,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "archive",
+            "other",
+            "docs"
+          ],
+          "description": {
+            "title": "Heretic add-on levels",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".WAD level files, level folders and zips inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "SETUP.SOL",
@@ -430,7 +806,12 @@
           "bytes": 318081,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "PWPCGAME.EXE",
@@ -440,7 +821,12 @@
           "bytes": 210558,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SETSNDE.EXE",
@@ -450,7 +836,12 @@
           "bytes": 161281,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "INSTALL.EXE",
@@ -460,7 +851,17 @@
           "bytes": 149412,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "installer"
+          ],
+          "description": {
+            "title": "Disc installer",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Root install executable; exact role varies by disc"
+          },
+          "on_disc_text": null
         },
         {
           "name": "SCIDLL.DLL",
@@ -470,7 +871,12 @@
           "bytes": 143642,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "PWPCINTR.EXE",
@@ -480,7 +886,12 @@
           "bytes": 133950,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DEARJ.EXE",
@@ -490,7 +901,12 @@
           "bytes": 39441,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SETUP.EXE",
@@ -500,7 +916,17 @@
           "bytes": 26016,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "installer"
+          ],
+          "description": {
+            "title": "Disc setup program",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Root setup executable; exact role varies by disc"
+          },
+          "on_disc_text": null
         },
         {
           "name": "INST.EXE",
@@ -510,7 +936,12 @@
           "bytes": 13238,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SIERRA.ERR",
@@ -520,7 +951,12 @@
           "bytes": 8474,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "other"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "HELP.TXT",
@@ -530,7 +966,12 @@
           "bytes": 8456,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "docs"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "RESMAP.000",
@@ -540,7 +981,12 @@
           "bytes": 3403,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "other"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "RESMDT.000",
@@ -550,7 +996,12 @@
           "bytes": 3403,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "other"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "RUNSP.BAT",
@@ -560,7 +1011,12 @@
           "bytes": 3388,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "RUNPBALL.BAT",
@@ -570,7 +1026,12 @@
           "bytes": 3379,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SIERRA.INF",
@@ -580,7 +1041,12 @@
           "bytes": 1919,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "README.NOW",
@@ -590,7 +1056,17 @@
           "bytes": 1898,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "other"
+          ],
+          "description": {
+            "title": "Disc readme",
+            "kind": "docs",
+            "confidence": "likely",
+            "basis": "Plainly named readme at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "LANGUAGE.INF",
@@ -600,7 +1076,12 @@
           "bytes": 1283,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "STATUS.ME",
@@ -610,7 +1091,12 @@
           "bytes": 1043,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "docs"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "PWPC.EXE",
@@ -620,7 +1106,12 @@
           "bytes": 824,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "TORIN.ICO",
@@ -630,7 +1121,12 @@
           "bytes": 766,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "image"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "INSTALL.NFO",
@@ -640,7 +1136,12 @@
           "bytes": 458,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "docs"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "BOOT.NFO",
@@ -650,7 +1151,12 @@
           "bytes": 213,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "docs"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "RESOURCE.WIN",
@@ -660,7 +1166,12 @@
           "bytes": 93,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "other"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "TORDEMO",
@@ -670,7 +1181,17 @@
           "bytes": 59,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "other"
+          ],
+          "description": {
+            "title": "TOR demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PCG.BAT",
@@ -680,7 +1201,17 @@
           "bytes": 33,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Disc launcher batch file",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Plainly named PCG batch file at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "INSTSP.BAT",
@@ -690,7 +1221,12 @@
           "bytes": 30,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "INSTPINB.BAT",
@@ -700,7 +1236,12 @@
           "bytes": 27,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "PINBALL",
@@ -710,7 +1251,15 @@
           "bytes": 0,
           "source_images": [
             "SP.ISO"
-          ]
+          ],
+          "categories": [],
+          "description": {
+            "title": "Pinball demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "RUNPBALL.BAT and ABS_DEMO.EXE inside"
+          },
+          "on_disc_text": null
         }
       ]
     },

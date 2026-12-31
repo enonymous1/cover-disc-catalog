@@ -18,6 +18,7 @@ from .catalog import (
     scan_iso,
     validate_catalog,
 )
+from .descriptions import DEFAULT_DESCRIPTIONS_PATH, DescriptionError, load_descriptions
 from .export import export_sidecars
 from .iso9660 import IsoError
 
@@ -74,6 +75,7 @@ def _write_listings(catalog: dict[str, Any], scanned: list[dict[str, Any]], out_
                     "is_directory",
                     "source_image",
                     "sha256",
+                    "description_text",
                 )
             }
             for item in record.get("files", [])
@@ -157,6 +159,7 @@ def cmd_scan(args: argparse.Namespace) -> int:
         hand,
         scanned,
         source="indexer",
+        descriptions=load_descriptions(Path(args.descriptions) if args.descriptions else None),
         duplicate_files=duplicates,
         duplicate_method=method,
         scan_errors=scan_errors,
@@ -173,7 +176,11 @@ def cmd_scan(args: argparse.Namespace) -> int:
 def cmd_build(args: argparse.Namespace) -> int:
     hand = _load_metadata(Path(args.metadata))
     catalog, warnings = build_catalog(
-        hand, [], source=args.source, scan=_load_metadata_scan(Path(args.metadata))
+        hand,
+        [],
+        source=args.source,
+        scan=_load_metadata_scan(Path(args.metadata)),
+        descriptions=load_descriptions(Path(args.descriptions) if args.descriptions else None),
     )
     out = Path(args.out)
     _write_catalog(catalog, out)
@@ -211,6 +218,11 @@ def main(argv: list[str] | None = None) -> int:
     scan = subparsers.add_parser("scan", help="scan disc folders or loose ISO/BIN images")
     scan.add_argument("iso_dir", help="folder of disc folders, or loose .iso/.bin images")
     scan.add_argument("--metadata", help="hand-edited metadata JSON to merge (fills blanks only)")
+    scan.add_argument(
+        "--descriptions",
+        default=str(DEFAULT_DESCRIPTIONS_PATH),
+        help="hand-maintained contents descriptions mapping JSON",
+    )
     scan.add_argument("--out", default="public/catalog.json", help="catalog JSON to write")
     scan.add_argument(
         "--listings-dir",
@@ -223,6 +235,11 @@ def main(argv: list[str] | None = None) -> int:
     build.add_argument("--metadata", required=True, help="hand-edited metadata JSON")
     build.add_argument("--out", default="public/catalog.json", help="catalog JSON to write")
     build.add_argument("--source", default="collection", help="catalog source label")
+    build.add_argument(
+        "--descriptions",
+        default=str(DEFAULT_DESCRIPTIONS_PATH),
+        help="hand-maintained contents descriptions mapping JSON",
+    )
     build.set_defaults(func=cmd_build)
 
     export = subparsers.add_parser(
@@ -239,7 +256,7 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
     try:
         return args.func(args)
-    except (CatalogError, IsoError, OSError, json.JSONDecodeError) as exc:
+    except (CatalogError, DescriptionError, IsoError, OSError, json.JSONDecodeError) as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 2
 

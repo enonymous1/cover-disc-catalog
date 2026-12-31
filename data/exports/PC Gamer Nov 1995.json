@@ -2,12 +2,13 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.5.0",
+  "generator_version": "0.5.1",
   "disc": {
     "id": "pcg-1995-11",
     "title": "PC Gamer November 1995",
     "issue": null,
-    "issue_code": null,
+    "issue_code": "Disc 12",
+    "issue_code_source": "archive-org",
     "date": "1995-11",
     "status": "owned",
     "format": "iso",
@@ -57,8 +58,8 @@
       "categories": [
         {
           "category": "other",
-          "files": 324,
-          "bytes": 124653215
+          "files": 114,
+          "bytes": 69450955
         },
         {
           "category": "video",
@@ -71,14 +72,19 @@
           "bytes": 42577796
         },
         {
-          "category": "executable",
-          "files": 119,
-          "bytes": 24135552
+          "category": "game-data",
+          "files": 123,
+          "bytes": 37768928
         },
         {
           "category": "archive",
-          "files": 22,
-          "bytes": 18465055
+          "files": 69,
+          "bytes": 34574453
+        },
+        {
+          "category": "executable",
+          "files": 119,
+          "bytes": 24135552
         },
         {
           "category": "installer",
@@ -91,14 +97,24 @@
           "bytes": 6535211
         },
         {
+          "category": "library",
+          "files": 24,
+          "bytes": 1124681
+        },
+        {
           "category": "docs",
-          "files": 66,
-          "bytes": 510926
+          "files": 73,
+          "bytes": 704460
         },
         {
           "category": "image",
-          "files": 4,
-          "bytes": 390928
+          "files": 6,
+          "bytes": 392460
+        },
+        {
+          "category": "config",
+          "files": 7,
+          "bytes": 4187
         }
       ],
       "top_level": [
@@ -110,7 +126,20 @@
           "bytes": 57211618,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "audio",
+            "executable",
+            "installer",
+            "game-data"
+          ],
+          "description": {
+            "title": "MechWarrior 2 demo",
+            "kind": "demo",
+            "confidence": "confirmed",
+            "basis": "MW2DEMO.EXE inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "TEKWAR",
@@ -120,7 +149,24 @@
           "bytes": 36764835,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "video",
+            "executable",
+            "library",
+            "game-data",
+            "installer",
+            "docs",
+            "config"
+          ],
+          "description": {
+            "title": "William Shatner's TekWar demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "TEKD1.EXE and MANUAL.TXT inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "WETLANDS",
@@ -130,7 +176,16 @@
           "bytes": 34607991,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "video",
+            "game-data",
+            "other",
+            "executable",
+            "installer"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "CYBERMAG",
@@ -140,7 +195,17 @@
           "bytes": 23119149,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "executable",
+            "game-data",
+            "library",
+            "installer",
+            "docs"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SH",
@@ -150,7 +215,16 @@
           "bytes": 21270008,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "video",
+            "installer",
+            "executable",
+            "docs"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "ARCADE",
@@ -160,7 +234,17 @@
           "bytes": 20145890,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "installer",
+            "image",
+            "library",
+            "executable",
+            "docs"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "ASCEND",
@@ -170,7 +254,15 @@
           "bytes": 16775158,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "executable",
+            "installer",
+            "game-data"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "GENIE",
@@ -180,7 +272,25 @@
           "bytes": 14229845,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "other",
+            "executable",
+            "installer",
+            "docs",
+            "patch",
+            "image",
+            "game-data",
+            "config"
+          ],
+          "description": {
+            "title": "GEnie online service games",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "CYBERSTK and AIRWARRI child folders; IA Oct 1995 list names Genie service"
+          },
+          "on_disc_text": null
         },
         {
           "name": "INTRO.SMK",
@@ -190,7 +300,12 @@
           "bytes": 11076652,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "video"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "IMAGINE",
@@ -200,7 +315,25 @@
           "bytes": 8614337,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "executable",
+            "docs",
+            "library",
+            "installer",
+            "patch",
+            "config",
+            "image",
+            "game-data"
+          ],
+          "description": {
+            "title": "ImagiNation Network online service",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "INN child folder with INN.BAT; IA Oct 1995 list names ImagiNation service"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PATCHES",
@@ -210,7 +343,17 @@
           "bytes": 6501170,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "patch"
+          ],
+          "description": {
+            "title": "Game patches",
+            "kind": "patch",
+            "confidence": "confirmed",
+            "basis": "Patch executables and zips in a plainly named folder"
+          },
+          "on_disc_text": null
         },
         {
           "name": "CSDEMO",
@@ -220,7 +363,22 @@
           "bytes": 6381714,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "installer",
+            "archive",
+            "game-data",
+            "image",
+            "docs",
+            "executable"
+          ],
+          "description": {
+            "title": "CS demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "CAPDEMO",
@@ -230,7 +388,19 @@
           "bytes": 4355130,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "installer",
+            "executable"
+          ],
+          "description": {
+            "title": "CAP demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "CSETUP.EXE",
@@ -240,7 +410,12 @@
           "bytes": 3453902,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "installer"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "CEASAR2",
@@ -250,7 +425,17 @@
           "bytes": 3004906,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "installer",
+            "executable",
+            "docs",
+            "other",
+            "patch"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "ZONER",
@@ -260,7 +445,15 @@
           "bytes": 2169581,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "installer",
+            "docs",
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "PIPELINE",
@@ -270,7 +463,16 @@
           "bytes": 1955983,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "other",
+            "installer",
+            "docs",
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "PLAYNET",
@@ -280,7 +482,20 @@
           "bytes": 1474076,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "executable",
+            "archive",
+            "docs",
+            "other"
+          ],
+          "description": {
+            "title": "PlayNet online play software",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "DOOM1N2.EXE and HERETIC.EXE; IA Oct 1995 list names PlayNet service"
+          },
+          "on_disc_text": null
         },
         {
           "name": "ZOOP",
@@ -290,7 +505,16 @@
           "bytes": 1450038,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "executable",
+            "installer",
+            "docs",
+            "game-data",
+            "other"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "TRITRYST",
@@ -300,7 +524,14 @@
           "bytes": 1434744,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "installer",
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DOOM",
@@ -310,7 +541,20 @@
           "bytes": 1423752,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "archive",
+            "image",
+            "docs"
+          ],
+          "description": {
+            "title": "Doom add-on levels",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".WAD level files, level folders and zips inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "V2.SMK",
@@ -320,7 +564,12 @@
           "bytes": 1403064,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "video"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "PCG12.EXE",
@@ -330,7 +579,12 @@
           "bytes": 1365483,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DESCENT",
@@ -340,7 +594,20 @@
           "bytes": 1276691,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "archive",
+            "other",
+            "docs"
+          ],
+          "description": {
+            "title": "Descent add-on levels",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".HOG, .MSN and .RDL level files and zips inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "V1.SMK",
@@ -350,7 +617,12 @@
           "bytes": 1187064,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "video"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "HERETIC",
@@ -360,7 +632,19 @@
           "bytes": 173303,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "archive",
+            "docs"
+          ],
+          "description": {
+            "title": "Heretic add-on levels",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".WAD level files, level folders and zips inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "README",
@@ -370,7 +654,17 @@
           "bytes": 123562,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "docs"
+          ],
+          "description": {
+            "title": "Disc readme notes",
+            "kind": "docs",
+            "confidence": "confirmed",
+            "basis": "Readme and note text files inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DIR.TXT",
@@ -380,7 +674,12 @@
           "bytes": 2384,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "docs"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "PCG.BAT",
@@ -390,7 +689,17 @@
           "bytes": 33,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Disc launcher batch file",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Plainly named PCG batch file at disc root"
+          },
+          "on_disc_text": null
         }
       ]
     },

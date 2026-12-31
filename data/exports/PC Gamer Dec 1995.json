@@ -2,12 +2,13 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.5.0",
+  "generator_version": "0.5.1",
   "disc": {
     "id": "pcg-1995-12",
     "title": "PC Gamer December 1995",
     "issue": null,
-    "issue_code": null,
+    "issue_code": "Disc 13",
+    "issue_code_source": "archive-org",
     "date": "1995-12",
     "status": "owned",
     "format": "iso",
@@ -57,13 +58,18 @@
       "categories": [
         {
           "category": "other",
-          "files": 1167,
-          "bytes": 342353896
+          "files": 459,
+          "bytes": 217743026
         },
         {
           "category": "video",
-          "files": 45,
-          "bytes": 41777320
+          "files": 48,
+          "bytes": 85930480
+        },
+        {
+          "category": "game-data",
+          "files": 246,
+          "bytes": 60388563
         },
         {
           "category": "audio",
@@ -76,14 +82,19 @@
           "bytes": 21886956
         },
         {
-          "category": "image",
-          "files": 373,
-          "bytes": 14379057
+          "category": "archive",
+          "files": 377,
+          "bytes": 19079606
         },
         {
-          "category": "archive",
-          "files": 28,
-          "bytes": 7035038
+          "category": "image",
+          "files": 385,
+          "bytes": 15953631
+        },
+        {
+          "category": "library",
+          "files": 64,
+          "bytes": 5766542
         },
         {
           "category": "patch",
@@ -97,8 +108,13 @@
         },
         {
           "category": "docs",
-          "files": 48,
-          "bytes": 316984
+          "files": 60,
+          "bytes": 927983
+        },
+        {
+          "category": "config",
+          "files": 22,
+          "bytes": 72464
         }
       ],
       "top_level": [
@@ -110,7 +126,23 @@
           "bytes": 71387923,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "other",
+            "executable",
+            "library",
+            "installer",
+            "docs",
+            "config"
+          ],
+          "description": {
+            "title": "Chronomaster demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "RUNCHRON.BAT and INSTCHRO.BAT inside; exact title inferred"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DATA",
@@ -120,7 +152,19 @@
           "bytes": 61345598,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "executable",
+            "library"
+          ],
+          "description": {
+            "title": "Game data files (disc dependent)",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "Different data each disc: PREVIEW.EXE in 1995, map and banner files in 1996"
+          },
+          "on_disc_text": null
         },
         {
           "name": "FIFADEMO",
@@ -130,7 +174,18 @@
           "bytes": 52328787,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "executable"
+          ],
+          "description": {
+            "title": "FIFA Soccer demo",
+            "kind": "demo",
+            "confidence": "confirmed",
+            "basis": "FIFADEMO.EXE inside a plainly named folder"
+          },
+          "on_disc_text": null
         },
         {
           "name": "B&B",
@@ -140,7 +195,22 @@
           "bytes": 51080255,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "audio",
+            "video",
+            "other",
+            "executable",
+            "library",
+            "docs"
+          ],
+          "description": {
+            "title": "Beavis and Butt-Head demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "BBGAME.EXE, BBLOOGIE.EXE and videos; Dec 1995 scan lists the game"
+          },
+          "on_disc_text": null
         },
         {
           "name": "RIDDLE",
@@ -150,7 +220,22 @@
           "bytes": 48497984,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "executable",
+            "library",
+            "installer",
+            "docs",
+            "patch"
+          ],
+          "description": {
+            "title": "The Riddle of Master Lu demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "RIDDLE.EXE, RUNROML.BAT and walkthrough inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MOVIES",
@@ -160,7 +245,17 @@
           "bytes": 44153160,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "video"
+          ],
+          "description": {
+            "title": "Movie clips",
+            "kind": "video",
+            "confidence": "likely",
+            "basis": "Movie files in a plainly named Movies folder"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DAGGER",
@@ -170,7 +265,21 @@
           "bytes": 30131409,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "image",
+            "video",
+            "archive",
+            "executable",
+            "audio",
+            "installer",
+            "library",
+            "config",
+            "docs"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "JOSEPHIN",
@@ -180,7 +289,21 @@
           "bytes": 26725260,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "video",
+            "audio",
+            "image",
+            "executable",
+            "installer",
+            "archive",
+            "library",
+            "other",
+            "docs",
+            "game-data"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "BGA",
@@ -190,7 +313,21 @@
           "bytes": 15378008,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "image",
+            "video",
+            "audio",
+            "executable",
+            "library",
+            "game-data",
+            "archive",
+            "docs",
+            "installer",
+            "other"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "FURY3",
@@ -200,7 +337,19 @@
           "bytes": 13222060,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "archive",
+            "executable",
+            "docs",
+            "library",
+            "other",
+            "installer",
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "UPINBALL",
@@ -210,7 +359,20 @@
           "bytes": 11695808,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "other",
+            "executable",
+            "library",
+            "game-data",
+            "installer",
+            "config",
+            "docs",
+            "image"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "UR96",
@@ -220,7 +382,21 @@
           "bytes": 9941314,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "other",
+            "executable",
+            "audio",
+            "library",
+            "installer",
+            "archive",
+            "image",
+            "config",
+            "docs"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "TABLE",
@@ -230,7 +406,18 @@
           "bytes": 6330226,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "executable",
+            "library",
+            "installer",
+            "game-data",
+            "config",
+            "docs"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "ABUSE",
@@ -240,7 +427,19 @@
           "bytes": 6265087,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "executable",
+            "audio",
+            "library",
+            "installer",
+            "docs",
+            "game-data",
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "ENDORFUN",
@@ -250,7 +449,17 @@
           "bytes": 5130558,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "audio",
+            "image",
+            "executable",
+            "docs",
+            "other",
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "PATCHES",
@@ -260,7 +469,17 @@
           "bytes": 4487579,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "patch"
+          ],
+          "description": {
+            "title": "Game patches",
+            "kind": "patch",
+            "confidence": "confirmed",
+            "basis": "Patch executables and zips in a plainly named folder"
+          },
+          "on_disc_text": null
         },
         {
           "name": "ENTOMBED",
@@ -270,7 +489,16 @@
           "bytes": 3576945,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "installer",
+            "docs",
+            "executable",
+            "other"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "IDATA",
@@ -280,7 +508,18 @@
           "bytes": 2707175,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "executable",
+            "installer",
+            "library",
+            "other",
+            "game-data",
+            "docs",
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "AOL",
@@ -290,7 +529,17 @@
           "bytes": 1919868,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "America Online access software",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": "SETUP.EXE and FULLDIAG.EXE; IA Oct 1995 list names America Online"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DESCENT",
@@ -300,7 +549,20 @@
           "bytes": 1512390,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "archive",
+            "docs",
+            "other"
+          ],
+          "description": {
+            "title": "Descent add-on levels",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".HOG, .MSN and .RDL level files and zips inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PLAYNET",
@@ -310,7 +572,20 @@
           "bytes": 1474076,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "executable",
+            "archive",
+            "docs",
+            "other"
+          ],
+          "description": {
+            "title": "PlayNet online play software",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "DOOM1N2.EXE and HERETIC.EXE; IA Oct 1995 list names PlayNet service"
+          },
+          "on_disc_text": null
         },
         {
           "name": "SCREAMER",
@@ -320,7 +595,13 @@
           "bytes": 1421001,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "executable",
+            "installer"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "PCG13.EXE",
@@ -330,7 +611,12 @@
           "bytes": 1374984,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MANUAL",
@@ -340,7 +626,19 @@
           "bytes": 989282,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "image",
+            "executable",
+            "config"
+          ],
+          "description": {
+            "title": "Manuals",
+            "kind": "docs",
+            "confidence": "likely",
+            "basis": "Plainly named manual folder"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DOOM",
@@ -350,7 +648,19 @@
           "bytes": 864323,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "archive",
+            "docs"
+          ],
+          "description": {
+            "title": "Doom add-on levels",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".WAD level files, level folders and zips inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "HERETIC",
@@ -360,7 +670,19 @@
           "bytes": 783142,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "archive",
+            "docs"
+          ],
+          "description": {
+            "title": "Heretic add-on levels",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".WAD level files, level folders and zips inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "INSTALL.EXE",
@@ -370,7 +692,17 @@
           "bytes": 48317,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "installer"
+          ],
+          "description": {
+            "title": "Disc installer",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Root install executable; exact role varies by disc"
+          },
+          "on_disc_text": null
         },
         {
           "name": "RUNSTONE.BAT",
@@ -380,7 +712,12 @@
           "bytes": 3676,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "PCG.BAT",
@@ -390,7 +727,17 @@
           "bytes": 33,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Disc launcher batch file",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Plainly named PCG batch file at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "INSTSTON.BAT",
@@ -400,7 +747,12 @@
           "bytes": 30,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MANUAL.BAT",
@@ -410,7 +762,12 @@
           "bytes": 23,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SAVEGAME",
@@ -420,7 +777,10 @@
           "bytes": 0,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [],
+          "description": null,
+          "on_disc_text": null
         }
       ]
     },

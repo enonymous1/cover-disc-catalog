@@ -12,6 +12,7 @@ export interface CatalogFile {
   is_directory: boolean;
   source_image?: string;
   sha256?: string | null;
+  description_text?: string | null;
 }
 
 export interface ImageAccounting {
@@ -96,6 +97,24 @@ export interface ContentsCategory {
   bytes: number;
 }
 
+export type DescriptionKind =
+  | "demo"
+  | "full game"
+  | "patch"
+  | "video"
+  | "interface"
+  | "redistributable"
+  | "docs"
+  | "other";
+export type DescriptionConfidence = "confirmed" | "likely" | "unknown";
+
+export interface ContentsDescription {
+  title: string;
+  kind: DescriptionKind;
+  confidence: DescriptionConfidence;
+  basis: string;
+}
+
 export interface ContentsTopLevel {
   name: string;
   kind: "folder" | "file";
@@ -103,6 +122,9 @@ export interface ContentsTopLevel {
   directories: number;
   bytes: number;
   source_images: string[];
+  categories?: string[];
+  description?: ContentsDescription | null;
+  on_disc_text?: string | null;
 }
 
 /**
@@ -137,6 +159,7 @@ export interface Disc {
   size_bytes: number | null;
   format: DiscFormat | null;
   issue_code: string | null;
+  issue_code_source?: "filename" | "archive-org" | null;
   image_files: ImageFile[];
   multi_image: boolean;
   archive: DiscArchive | null;
@@ -263,6 +286,15 @@ function searchableText(disc: Disc, contentType: ContentType): string {
     // The shipped catalog carries top-level contents names; the full
     // per-file paths live in the lazy listing on the detail page.
     parts.push(...(disc.contents_summary?.top_level.map((entry) => entry.name) ?? []));
+    parts.push(
+      ...(disc.contents_summary?.top_level.flatMap((entry) =>
+        entry.description
+          ? [entry.description.title, entry.description.kind]
+          : entry.on_disc_text
+            ? [entry.on_disc_text]
+            : [],
+      ) ?? []),
+    );
     parts.push(...(disc.contents_summary?.categories.map((entry) => entry.category) ?? []));
   }
   return parts.join("\n").toLowerCase();
@@ -521,4 +553,122 @@ export function archiveOrgCardBadge(disc: Disc): string | null {
     default:
       return null;
   }
+}
+
+export type CatalogViewMode = "grid" | "list";
+export const VIEW_STORAGE_KEY = "cover-disc-catalog-view";
+
+export function loadViewMode(storage: Pick<Storage, "getItem">): CatalogViewMode {
+  return storage.getItem(VIEW_STORAGE_KEY) === "list" ? "list" : "grid";
+}
+
+export function saveViewMode(
+  storage: Pick<Storage, "setItem">,
+  mode: CatalogViewMode,
+): void {
+  storage.setItem(VIEW_STORAGE_KEY, mode);
+}
+
+export type DiscTableSortKey =
+  | "date"
+  | "title"
+  | "size"
+  | "format"
+  | "ratio"
+  | "files"
+  | "archive-org";
+export type SortDirection = "asc" | "desc";
+
+function discTableValue(disc: Disc, key: DiscTableSortKey): string | number | null {
+  switch (key) {
+    case "date":
+      return disc.date;
+    case "title":
+      return discTitle(disc).toLowerCase();
+    case "size":
+      return disc.size_bytes;
+    case "format":
+      return disc.status === "missing" ? null : formatLabel(disc);
+    case "ratio":
+      return disc.archive?.ratio_pct ?? null;
+    case "files":
+      return disc.files_indexed ?? null;
+    case "archive-org":
+      return archiveOrgStatusLabel(disc);
+  }
+}
+
+/** Sort the filtered discs for the table view; input is not mutated. */
+export function sortDiscsForTable(
+  discs: Disc[],
+  key: DiscTableSortKey,
+  direction: SortDirection,
+): Disc[] {
+  const sign = direction === "asc" ? 1 : -1;
+  return [...discs].sort((a, b) => {
+    const av = discTableValue(a, key);
+    const bv = discTableValue(b, key);
+    // Unknown values sort last in both directions, never first.
+    if (av === null || bv === null) {
+      if (av === bv) return discTitle(a).localeCompare(discTitle(b));
+      return av === null ? 1 : -1;
+    }
+    const compared =
+      typeof av === "number" && typeof bv === "number"
+        ? av - bv
+        : String(av).localeCompare(String(bv));
+    return sign * compared || discTitle(a).localeCompare(discTitle(b));
+  });
+}
+
+export type ListingSortKey = "name" | "size" | "modified" | "category";
+
+/** Sort a full file listing; folders stay distinguishable by name. */
+export function sortListingFiles(
+  files: CatalogFile[],
+  key: ListingSortKey,
+  direction: SortDirection,
+): CatalogFile[] {
+  const sign = direction === "asc" ? 1 : -1;
+  const value = (file: CatalogFile): string | number => {
+    switch (key) {
+      case "name":
+        return file.path.toLowerCase();
+      case "size":
+        return file.size_bytes;
+      case "modified":
+        return file.modified ?? "";
+      case "category":
+        return file.is_directory ? "folder" : file.category;
+    }
+  };
+  return [...files].sort((a, b) => {
+    const av = value(a);
+    const bv = value(b);
+    const compared =
+      typeof av === "number" && typeof bv === "number"
+        ? av - bv
+        : String(av).localeCompare(String(bv));
+    return sign * compared || a.path.localeCompare(b.path);
+  });
+}
+
+export interface DiscNeighbors {
+  previous: Disc | null;
+  next: Disc | null;
+}
+
+/** Chronological neighbors, missing placeholders included in sequence. */
+export function discNeighbors(discs: Disc[], id: string): DiscNeighbors {
+  const ordered = [...discs].sort(
+    (a, b) =>
+      (a.date ?? "9999").localeCompare(b.date ?? "9999") ||
+      discTitle(a).localeCompare(discTitle(b)),
+  );
+  const index = ordered.findIndex((disc) => disc.id === id);
+  if (index === -1) return { previous: null, next: null };
+  return {
+    previous: ordered[index - 1] ?? null,
+    next: ordered[index + 1] ?? null,
+  };
 }

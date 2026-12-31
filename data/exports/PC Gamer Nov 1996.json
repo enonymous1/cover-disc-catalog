@@ -2,12 +2,13 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.5.0",
+  "generator_version": "0.5.1",
   "disc": {
     "id": "pcg-1996-11",
     "title": "PC Gamer November 1996",
     "issue": "2.10",
     "issue_code": null,
+    "issue_code_source": null,
     "date": "1996-11",
     "status": "owned",
     "format": "iso",
@@ -82,9 +83,19 @@
       "file_bytes": 661450715,
       "categories": [
         {
-          "category": "other",
-          "files": 3803,
-          "bytes": 378341104
+          "category": "game-data",
+          "files": 489,
+          "bytes": 110893978
+        },
+        {
+          "category": "video",
+          "files": 119,
+          "bytes": 109263763
+        },
+        {
+          "category": "library",
+          "files": 2107,
+          "bytes": 105644727
         },
         {
           "category": "audio",
@@ -92,9 +103,9 @@
           "bytes": 87242716
         },
         {
-          "category": "video",
-          "files": 115,
-          "bytes": 70313817
+          "category": "archive",
+          "files": 145,
+          "bytes": 69582586
         },
         {
           "category": "executable",
@@ -103,8 +114,13 @@
         },
         {
           "category": "image",
-          "files": 558,
-          "bytes": 43558478
+          "files": 605,
+          "bytes": 48061552
+        },
+        {
+          "category": "other",
+          "files": 745,
+          "bytes": 40840010
         },
         {
           "category": "patch",
@@ -112,19 +128,19 @@
           "bytes": 15849167
         },
         {
+          "category": "config",
+          "files": 266,
+          "bytes": 7431068
+        },
+        {
           "category": "installer",
           "files": 37,
           "bytes": 2314595
         },
         {
-          "category": "archive",
-          "files": 9,
-          "bytes": 755713
-        },
-        {
           "category": "docs",
-          "files": 72,
-          "bytes": 428746
+          "files": 81,
+          "bytes": 1680174
         }
       ],
       "top_level": [
@@ -136,7 +152,27 @@
           "bytes": 59348803,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "audio",
+            "video",
+            "library",
+            "image",
+            "game-data",
+            "executable",
+            "other",
+            "config",
+            "archive",
+            "docs",
+            "installer"
+          ],
+          "description": {
+            "title": "HyperBlade demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "HYPERX.EXE and HB_3D.AVI; IA Nov 1996 list names HyperBlade"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DIABLO",
@@ -146,7 +182,19 @@
           "bytes": 58963597,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "executable",
+            "library"
+          ],
+          "description": {
+            "title": "Diablo demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "DIABLO.EXE, DIABDAT.MPQ and save files; IA Nov 1996 list names Diablo"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MAXDEMO",
@@ -156,7 +204,25 @@
           "bytes": 52932928,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "audio",
+            "game-data",
+            "video",
+            "other",
+            "executable",
+            "library",
+            "installer",
+            "docs",
+            "config"
+          ],
+          "description": {
+            "title": "M.A.X. demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "MAXRUN.EXE and MAX.RES; IA Nov 1996 list names M.A.X."
+          },
+          "on_disc_text": null
         },
         {
           "name": "UGROUND",
@@ -166,7 +232,22 @@
           "bytes": 50258549,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "image",
+            "video",
+            "audio",
+            "archive",
+            "other",
+            "config"
+          ],
+          "description": {
+            "title": "PC Gamer Underground disc interface",
+            "kind": "interface",
+            "confidence": "confirmed",
+            "basis": "LAUNCHER.EXE with IMAGE and DEMOS menu assets; sleeve calls it Underground"
+          },
+          "on_disc_text": null
         },
         {
           "name": "BGS_DEMO",
@@ -176,7 +257,27 @@
           "bytes": 49673076,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "video",
+            "audio",
+            "image",
+            "archive",
+            "executable",
+            "library",
+            "game-data",
+            "docs",
+            "other",
+            "installer",
+            "config"
+          ],
+          "description": {
+            "title": "Battleground: Shiloh demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "BGSDEMO.EXE with unit AVI, WAV and BMP files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "WARWIND",
@@ -186,7 +287,24 @@
           "bytes": 48831414,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "library",
+            "config",
+            "other",
+            "game-data",
+            "executable",
+            "installer",
+            "docs"
+          ],
+          "description": {
+            "title": "War Wind demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "Plainly named folder on Nov 1996 disc"
+          },
+          "on_disc_text": null
         },
         {
           "name": "GNOME",
@@ -196,7 +314,24 @@
           "bytes": 43895619,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "library",
+            "executable",
+            "config",
+            "other",
+            "archive",
+            "installer",
+            "docs"
+          ],
+          "description": {
+            "title": "G-Nome demo (1996) and Star Wars Episode I: Racer demo (1999)",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "Disc dependent: G-NOME.EXE in 1996; RACER.EXE and SWEP1RCR.EXE in 1999"
+          },
+          "on_disc_text": null
         },
         {
           "name": "LORDSII",
@@ -206,7 +341,26 @@
           "bytes": 41680118,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "other",
+            "library",
+            "audio",
+            "game-data",
+            "video",
+            "config",
+            "executable",
+            "image",
+            "installer",
+            "docs"
+          ],
+          "description": {
+            "title": "Lords of the Realm II demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "LORDS2.EXE and Sierra installer inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "CUTS",
@@ -216,7 +370,17 @@
           "bytes": 38949946,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "video"
+          ],
+          "description": {
+            "title": "Cutscene movies",
+            "kind": "video",
+            "confidence": "likely",
+            "basis": ".JV movie files named intro, logo, win, lost; source game unproved"
+          },
+          "on_disc_text": null
         },
         {
           "name": "HINDDEMO",
@@ -226,7 +390,24 @@
           "bytes": 36131625,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "library",
+            "other",
+            "image",
+            "executable",
+            "game-data",
+            "config",
+            "installer",
+            "docs"
+          ],
+          "description": {
+            "title": "HIND demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "ACWDEMO",
@@ -236,7 +417,26 @@
           "bytes": 27468768,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "executable",
+            "audio",
+            "image",
+            "game-data",
+            "docs",
+            "archive",
+            "installer",
+            "other",
+            "library",
+            "config"
+          ],
+          "description": {
+            "title": "ACW demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MARATHON",
@@ -246,7 +446,19 @@
           "bytes": 26938865,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "library",
+            "archive",
+            "config",
+            "other",
+            "executable",
+            "game-data",
+            "installer",
+            "docs"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DDROME",
@@ -256,7 +468,19 @@
           "bytes": 24136878,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "library",
+            "archive",
+            "config",
+            "other",
+            "executable",
+            "game-data",
+            "installer",
+            "docs"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "PATCHES",
@@ -266,7 +490,17 @@
           "bytes": 15849167,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "patch"
+          ],
+          "description": {
+            "title": "Game patches",
+            "kind": "patch",
+            "confidence": "confirmed",
+            "basis": "Patch executables and zips in a plainly named folder"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DIRECTX",
@@ -276,7 +510,23 @@
           "bytes": 14575145,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "library",
+            "config",
+            "other",
+            "game-data",
+            "executable",
+            "installer",
+            "docs"
+          ],
+          "description": {
+            "title": "Microsoft DirectX redistributable",
+            "kind": "redistributable",
+            "confidence": "confirmed",
+            "basis": "DXSETUP.EXE plus DirectDraw and Direct3D DLLs and drivers"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MTMTRIAL",
@@ -286,7 +536,12 @@
           "bytes": 12229632,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "VFPCR",
@@ -296,7 +551,15 @@
           "bytes": 11873226,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "image",
+            "executable",
+            "docs"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "GUBBLE",
@@ -306,7 +569,12 @@
           "bytes": 9507937,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "NECRO-DL",
@@ -316,7 +584,20 @@
           "bytes": 8459800,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "executable",
+            "image",
+            "game-data",
+            "library",
+            "installer",
+            "docs",
+            "other",
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "AOLMOV.AVI",
@@ -326,7 +607,17 @@
           "bytes": 5795846,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "video"
+          ],
+          "description": {
+            "title": "America Online movie",
+            "kind": "video",
+            "confidence": "confirmed",
+            "basis": "Plainly named AOL movie file at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DECATHLN",
@@ -336,7 +627,18 @@
           "bytes": 5274653,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "other",
+            "installer"
+          ],
+          "description": {
+            "title": "Decathlon demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "DEMOZIP.ZIP and 10THLON.SUP inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "Z.PAC",
@@ -346,7 +648,12 @@
           "bytes": 4145556,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "other"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "AOL.EXE",
@@ -356,7 +663,17 @@
           "bytes": 3353680,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "America Online installer",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "Plainly named AOL executable at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "SMARTGMS",
@@ -366,7 +683,12 @@
           "bytes": 1935423,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "WELCOME.EXE",
@@ -376,7 +698,17 @@
           "bytes": 1578997,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Disc welcome program",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Plainly named welcome executable at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "KALI",
@@ -386,7 +718,12 @@
           "bytes": 1065163,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "Z",
@@ -396,7 +733,13 @@
           "bytes": 1014555,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "other",
+            "game-data"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "VB40016.DLL",
@@ -406,7 +749,12 @@
           "bytes": 935632,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "FANTASY",
@@ -416,7 +764,15 @@
           "bytes": 884110,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "installer",
+            "executable",
+            "docs"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "GAMEGURU",
@@ -426,7 +782,13 @@
           "bytes": 602043,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "docs"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "OC25.DLL",
@@ -436,7 +798,12 @@
           "bytes": 536048,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "RACEMONK",
@@ -446,7 +813,13 @@
           "bytes": 357498,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "installer"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DOOM2",
@@ -456,7 +829,20 @@
           "bytes": 298468,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "archive",
+            "docs",
+            "executable"
+          ],
+          "description": {
+            "title": "Doom II add-on levels",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".WAD and .ZIP level files with level text files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "WAR2",
@@ -466,7 +852,20 @@
           "bytes": 288982,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "other",
+            "archive",
+            "docs",
+            "executable"
+          ],
+          "description": {
+            "title": "Warcraft II add-on scenarios",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".PUD scenario files and text files inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "AUTORUN.EXE",
@@ -476,7 +875,17 @@
           "bytes": 186368,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "installer"
+          ],
+          "description": {
+            "title": "Disc autorun launcher",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Plainly named autorun executable at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "TYPELIB.DLL",
@@ -486,7 +895,12 @@
           "bytes": 177824,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DUKE3D",
@@ -496,7 +910,20 @@
           "bytes": 102822,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "archive",
+            "docs",
+            "executable"
+          ],
+          "description": {
+            "title": "Duke Nukem 3D shareware and add-on maps (disc dependent)",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "1996 has DUKE3D.EXE and DUKE3D.GRP; later discs hold .MAP add-on levels"
+          },
+          "on_disc_text": null
         },
         {
           "name": "HEXEN",
@@ -506,7 +933,20 @@
           "bytes": 101266,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "archive",
+            "docs",
+            "executable"
+          ],
+          "description": {
+            "title": "Hexen add-on levels",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".WAD level files, level zips and text files inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "VFPCINST.DLL",
@@ -516,7 +956,12 @@
           "bytes": 92160,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MSCOMSTF.DLL",
@@ -526,7 +971,12 @@
           "bytes": 87552,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "VFPCUS.DLL",
@@ -536,7 +986,12 @@
           "bytes": 70656,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "VFPCGE.DLL",
@@ -546,7 +1001,12 @@
           "bytes": 69120,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "VFPCSP.DLL",
@@ -556,7 +1016,12 @@
           "bytes": 69120,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MSINSSTF.DLL",
@@ -566,7 +1031,12 @@
           "bytes": 68608,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "VFPCFR.DLL",
@@ -576,7 +1046,12 @@
           "bytes": 68608,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SSP.EXE",
@@ -586,7 +1061,12 @@
           "bytes": 51712,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MSUILSTF.DLL",
@@ -596,7 +1076,12 @@
           "bytes": 48640,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DSETUPE.DLL",
@@ -606,7 +1091,17 @@
           "bytes": 41984,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "DirectX setup library",
+            "kind": "redistributable",
+            "confidence": "likely",
+            "basis": "DSETUP DLL shipped with DirectX setup files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DSETUPJ.DLL",
@@ -616,7 +1111,17 @@
           "bytes": 41984,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "DirectX setup library",
+            "kind": "redistributable",
+            "confidence": "likely",
+            "basis": "DSETUP DLL shipped with DirectX setup files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "INSTALL.EXE",
@@ -626,7 +1131,17 @@
           "bytes": 35414,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "installer"
+          ],
+          "description": {
+            "title": "Disc installer",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Root install executable; exact role varies by disc"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DSETUP6E.DLL",
@@ -636,7 +1151,17 @@
           "bytes": 34400,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "DirectX setup library",
+            "kind": "redistributable",
+            "confidence": "likely",
+            "basis": "DSETUP DLL shipped with DirectX setup files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DSETUP6J.DLL",
@@ -646,7 +1171,17 @@
           "bytes": 34288,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "DirectX setup library",
+            "kind": "redistributable",
+            "confidence": "likely",
+            "basis": "DSETUP DLL shipped with DirectX setup files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DSETUP16.DLL",
@@ -656,7 +1191,17 @@
           "bytes": 33536,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "DirectX setup library",
+            "kind": "redistributable",
+            "confidence": "likely",
+            "basis": "DSETUP DLL shipped with DirectX setup files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MSGGE.DLL",
@@ -666,7 +1211,12 @@
           "bytes": 31232,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MSGFR.DLL",
@@ -676,7 +1226,12 @@
           "bytes": 30720,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MSGSP.DLL",
@@ -686,7 +1241,12 @@
           "bytes": 30720,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MSGUS.DLL",
@@ -696,7 +1256,12 @@
           "bytes": 30720,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "ZSETUP.EXE",
@@ -706,7 +1271,12 @@
           "bytes": 29104,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "installer"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SETUP.EXE",
@@ -716,7 +1286,17 @@
           "bytes": 24624,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "installer"
+          ],
+          "description": {
+            "title": "Disc setup program",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Root setup executable; exact role varies by disc"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MSSHLSTF.DLL",
@@ -726,7 +1306,12 @@
           "bytes": 23552,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DSETUP.DLL",
@@ -736,7 +1321,17 @@
           "bytes": 20992,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "DirectX setup library",
+            "kind": "redistributable",
+            "confidence": "likely",
+            "basis": "DSETUP DLL shipped with DirectX setup files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MSDETSTF.DLL",
@@ -746,7 +1341,12 @@
           "bytes": 19968,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MENU.BAT",
@@ -756,7 +1356,17 @@
           "bytes": 9026,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Disc menu launcher",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Plainly named menu batch file at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "STKIT416.DLL",
@@ -766,7 +1376,12 @@
           "bytes": 5120,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "VFPC.INF",
@@ -776,7 +1391,12 @@
           "bytes": 2828,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DIRECTX.INF",
@@ -786,7 +1406,12 @@
           "bytes": 2308,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SSP.INI",
@@ -796,7 +1421,12 @@
           "bytes": 1061,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SETUP.LST",
@@ -806,7 +1436,17 @@
           "bytes": 881,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "other"
+          ],
+          "description": {
+            "title": "Setup file list",
+            "kind": "docs",
+            "confidence": "likely",
+            "basis": "Plainly named setup list at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "AUTORUN.INF",
@@ -816,7 +1456,17 @@
           "bytes": 50,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "config"
+          ],
+          "description": {
+            "title": "Disc autorun configuration",
+            "kind": "interface",
+            "confidence": "confirmed",
+            "basis": "Plainly named autorun file at disc root"
+          },
+          "on_disc_text": null
         }
       ]
     },

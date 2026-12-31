@@ -2,7 +2,7 @@
   "manifest_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.5.0",
+  "generator_version": "0.5.1",
   "disc_count": 45,
   "discs": [
     {
@@ -11,7 +11,8 @@
       "date": "1995-07",
       "status": "owned",
       "format": "iso",
-      "issue_code": "",
+      "issue_code": "Disc 8",
+      "issue_code_source": "archive-org",
       "size_bytes": 478828544,
       "image_files": 1,
       "archive_file": "PC Gamer July 1995.7z",
@@ -19,7 +20,9 @@
       "archive_ratio_pct": 50.8,
       "archive_sha256": "482e3ea9459dadc03bb00f0f2e591604d0007a0f99ae6ab9fc9a89ece8946dae",
       "archive_test_result": "pass",
-      "archive_org_status": "exact-match"
+      "archive_org_status": "exact-match",
+      "described_top_level": 21,
+      "described_titles": "Brain Dead 13 demo; The Journeyman Project 2: Buried in Time demo; Necrobius demo; Shanghai: Great Moments demo; Hodj 'n' Podj demo; GEnie online service games; Game patches; BC Racers demo; ImagiNation Network online service; Super Street Fighter II Turbo demo; Doom add-on levels; Game data files (disc dependent); Microsoft Video for Windows runtime; Screenshots; PlayNet online play software; Cheats and game editors; Disc readme notes; Disc menu launcher; Disc readme; Disc readme; Disc launcher batch file"
     },
     {
       "id": "pcg-1995-10",
@@ -27,7 +30,8 @@
       "date": "1995-10",
       "status": "owned",
       "format": "iso",
-      "issue_code": "",
+      "issue_code": "Disc 11",
+      "issue_code_source": "archive-org",
       "size_bytes": 452126720,
       "image_files": 1,
       "archive_file": "PC Gamer Oct 1995.7z",
@@ -35,7 +39,9 @@
       "archive_ratio_pct": 55.5,
       "archive_sha256": "fa51b8d3baa593e3bed64a418f013ffb674926066d0816cfdda3413010718f87",
       "archive_test_result": "pass",
-      "archive_org_status": "exact-match"
+      "archive_org_status": "exact-match",
+      "described_top_level": 20,
+      "described_titles": "Film and video clips; Game video files; Need for Speed demo; ENTO demo (unidentified); TANG demo (unidentified); GEnie online service games; ImagiNation Network online service; APCH demo (unidentified); Game patches; America Online access software; PlayNet online play software; Pinball demo; Heretic add-on levels; Descent add-on levels; Doom add-on levels; Disc readme notes; Disc readme; Disc readme; Disc setup program; Disc launcher batch file"
     },
     {
       "id": "pcg-1995-11",
@@ -43,7 +49,8 @@
       "date": "1995-11",
       "status": "owned",
       "format": "iso",
-      "issue_code": "",
+      "issue_code": "Disc 12",
+      "issue_code_source": "archive-org",
       "size_bytes": 284104704,
       "image_files": 1,
       "archive_file": "PC Gamer Nov 1995.7z",
@@ -51,7 +58,9 @@
       "archive_ratio_pct": 64.6,
       "archive_sha256": "7f822b71d887554b3929c0f9fc164a859223fed2b834e8870aa547f8d8d87835",
       "archive_test_result": "pass",
-      "archive_org_status": "exact-match"
+      "archive_org_status": "exact-match",
+      "described_top_level": 13,
+      "described_titles": "MechWarrior 2 demo; William Shatner's TekWar demo; GEnie online service games; ImagiNation Network online service; Game patches; CS demo (unidentified); CAP demo (unidentified); PlayNet online play software; Doom add-on levels; Descent add-on levels; Heretic add-on levels; Disc readme notes; Disc launcher batch file"
     },
     {
       "id": "pcg-1995-12",
@@ -59,7 +68,8 @@
       "date": "1995-12",
       "status": "owned",
       "format": "iso",
-      "issue_code": "",
+      "issue_code": "Disc 13",
+      "issue_code_source": "archive-org",
       "size_bytes": 477865984,
       "image_files": 1,
       "archive_file": "PC Gamer Dec 1995.7z",
@@ -67,7 +77,9 @@
       "archive_ratio_pct": 56.8,
       "archive_sha256": "e35d490ec2ba6df4ad978ab49eb9b55c32cf5d3ae679c9bf5f736801f76c6f18",
       "archive_test_result": "pass",
-      "archive_org_status": "exact-match"
+      "archive_org_status": "exact-match",
+      "described_top_level": 15,
+      "described_titles": "Chronomaster demo; Game data files (disc dependent); FIFA Soccer demo; Beavis and Butt-Head demo; The Riddle of Master Lu demo; Movie clips; Game patches; America Online access software; Descent add-on levels; PlayNet online play software; Manuals; Doom add-on levels; Heretic add-on levels; Disc installer; Disc launcher batch file"
     },
     {
       "id": "pcg-1996-01",
@@ -75,7 +87,8 @@
       "date": "1996-01",
       "status": "owned",
       "format": "iso",
-      "issue_code": "",
+      "issue_code": "Disc 14",
+      "issue_code_source": "archive-org",
       "size_bytes": 641359872,
       "image_files": 1,
       "archive_file": "PC Gamer January 1996.7z",
@@ -83,7 +96,9 @@
       "archive_ratio_pct": 57.3,
       "archive_sha256": "678ea2db83f52235b7e79e0fdd5c892ef66e914766b29c053807fa5a1f437d81",
       "archive_test_result": "pass",
-      "archive_org_status": "exact-match"
+      "archive_org_status": "exact-match",
+      "described_top_level": 21,
+      "described_titles": "Hoyle Classic Games demo; Frankenstein game demo; Crusader: No Remorse demo; Wing Commander IV demo; CyberSpeed demo; Icebreaker demo; TB demo (unidentified); GEnie online service games; Game data files (disc dependent); GREE demo (unidentified); Game patches; Doom add-on levels; PlayNet online play software; Descent add-on levels; Heretic add-on levels; Disc installer; Disc setup program; Disc readme; TOR demo (unidentified); Disc launcher batch file; Pinball demo"
     },
     {
       "id": "pcg-1996-05",
@@ -91,7 +106,8 @@
       "date": "1996-05",
       "status": "owned",
       "format": "bin-cue",
-      "issue_code": "",
+      "issue_code": "Disc 2.4",
+      "issue_code_source": "archive-org",
       "size_bytes": 770235509,
       "image_files": 2,
       "archive_file": "PC Gamer May 1996.7z",
@@ -99,7 +115,9 @@
       "archive_ratio_pct": 61.1,
       "archive_sha256": "6f31172e404220c56d8e48cf96918b1616849b6ab2547c45c0e5b371500fcce2",
       "archive_test_result": "pass",
-      "archive_org_status": "different-rip"
+      "archive_org_status": "different-rip",
+      "described_top_level": 28,
+      "described_titles": "VR Soccer demo; DEMO50 demo data (unidentified); PC Gamer Underground disc interface; Allied General demo; Terra Nova: Strike Force Centauri demo; BGG demo (unidentified); VK demo (unidentified); Duke Nukem 3D shareware and add-on maps (disc dependent); AT demo (unidentified); Game patches; WHIP demo (unidentified); America Online movie; Doom II add-on levels; Manuals; America Online installer; OC demo (unidentified); Microsoft Video for Windows runtime; America Online installer; Hexen add-on levels; Disc autorun launcher; Heretic add-on levels; Descent add-on levels; Disc readme; Disc setup program; Warcraft add-on scenarios; Disc menu launcher; Setup file list; Disc autorun configuration"
     },
     {
       "id": "pcg-1996-06",
@@ -107,7 +125,8 @@
       "date": "1996-06",
       "status": "owned",
       "format": "iso",
-      "issue_code": "",
+      "issue_code": "Disc 2.5",
+      "issue_code_source": "archive-org",
       "size_bytes": 534200320,
       "image_files": 1,
       "archive_file": "PC Gamer June 1996.7z",
@@ -115,7 +134,9 @@
       "archive_ratio_pct": 57.4,
       "archive_sha256": "f020ab5f3bb41747881e789e8e50f9b1ee3b134f978f3bac74d9688111049aaa",
       "archive_test_result": "pass",
-      "archive_org_status": "exact-match"
+      "archive_org_status": "exact-match",
+      "described_top_level": 28,
+      "described_titles": "Level 6 movie and game data; PC Gamer Underground disc interface; Opening movie data; Credits movie data; Time Gate: Knight's Chase demo; Assault Rigs demo; ALF demo (unidentified); AE demo (unidentified); Game patches; Decathlon demo; America Online movie; BRR demo (unidentified); Doom II add-on levels; America Online installer; Device drivers; Disc launcher files; America Online installer; Heretic add-on levels; Hexen add-on levels; Descent add-on levels; Warcraft add-on scenarios; Disc autorun launcher; Disc setup program; Disc readme; Disc menu launcher; Setup file list; Disc autorun configuration; Disc readme"
     },
     {
       "id": "pcg-1996-08",
@@ -123,7 +144,8 @@
       "date": "1996-08",
       "status": "owned",
       "format": "iso",
-      "issue_code": "",
+      "issue_code": "Disc 2.7",
+      "issue_code_source": "archive-org",
       "size_bytes": 546240512,
       "image_files": 1,
       "archive_file": "PC Gamer August 1996.7z",
@@ -131,7 +153,9 @@
       "archive_ratio_pct": 68.3,
       "archive_sha256": "fadb37c6171c25c232fddee705c57260798f57362d773f7913bae37c5cdd360d",
       "archive_test_result": "pass",
-      "archive_org_status": "exact-match"
+      "archive_org_status": "exact-match",
+      "described_top_level": 20,
+      "described_titles": "Time Lapse demo; Top Gun demo; MegaRace 2 demo; PC Gamer Underground disc interface; CMTS demo (unidentified); AOR demo (unidentified); Game patches; America Online movie; America Online access software; America Online installer; Doom II add-on levels; America Online installer; Descent II add-on levels; Warcraft II add-on scenarios; Hexen add-on levels; Disc autorun launcher; Disc setup program; Disc menu launcher; Setup file list; Disc autorun configuration"
     },
     {
       "id": "pcg-1996-10",
@@ -139,7 +163,8 @@
       "date": "1996-10",
       "status": "owned",
       "format": "iso",
-      "issue_code": "",
+      "issue_code": "Disc 2.9",
+      "issue_code_source": "archive-org",
       "size_bytes": 621848576,
       "image_files": 1,
       "archive_file": "PC Gamer Oct 1996.7z",
@@ -147,7 +172,9 @@
       "archive_ratio_pct": 58.9,
       "archive_sha256": "ac28d1b361ebb7ac9cfbecd0018b7f1819242164c1908ea8a0ac48d43e3ac257",
       "archive_test_result": "pass",
-      "archive_org_status": "exact-match"
+      "archive_org_status": "exact-match",
+      "described_top_level": 24,
+      "described_titles": "Caddyshack golf game demo; Muppet Treasure Island demo; Time Commando demo; PC Gamer Underground disc interface; Albion demo; Eradicator demo; Hellbender trial; Deadlock demo; Game art assets; Mplayer online play software; Disc welcome program; America Online installer; Game patches; Doom II add-on levels; Hexen add-on levels; Coconut Monkey extras; Warcraft II add-on scenarios; Duke Nukem 3D shareware and add-on maps (disc dependent); Disc autorun launcher; Disc setup program; Disc menu launcher; Setup file list; Disc autorun configuration; Descent II add-on levels"
     },
     {
       "id": "pcg-1996-11",
@@ -156,6 +183,7 @@
       "status": "owned",
       "format": "iso",
       "issue_code": "",
+      "issue_code_source": "",
       "size_bytes": 667828224,
       "image_files": 1,
       "archive_file": "PC Gamer Nov 1996.7z",
@@ -163,7 +191,9 @@
       "archive_ratio_pct": 55.1,
       "archive_sha256": "fe4a25c890967d651cc87c24ab023526f3d5d3c1f46acd9db489d78f31305e10",
       "archive_test_result": "pass",
-      "archive_org_status": "exact-match"
+      "archive_org_status": "exact-match",
+      "described_top_level": 33,
+      "described_titles": "HyperBlade demo; Diablo demo; M.A.X. demo; PC Gamer Underground disc interface; Battleground: Shiloh demo; War Wind demo; G-Nome demo (1996) and Star Wars Episode I: Racer demo (1999); Lords of the Realm II demo; Cutscene movies; HIND demo (unidentified); ACW demo (unidentified); Game patches; Microsoft DirectX redistributable; America Online movie; Decathlon demo; America Online installer; Disc welcome program; Doom II add-on levels; Warcraft II add-on scenarios; Disc autorun launcher; Duke Nukem 3D shareware and add-on maps (disc dependent); Hexen add-on levels; DirectX setup library; DirectX setup library; Disc installer; DirectX setup library; DirectX setup library; DirectX setup library; Disc setup program; DirectX setup library; Disc menu launcher; Setup file list; Disc autorun configuration"
     },
     {
       "id": "pcg-1996-12",
@@ -172,6 +202,7 @@
       "status": "owned",
       "format": "iso",
       "issue_code": "",
+      "issue_code_source": "",
       "size_bytes": 669040640,
       "image_files": 1,
       "archive_file": "PC Gamer Dec 1996.7z",
@@ -179,7 +210,9 @@
       "archive_ratio_pct": 62.7,
       "archive_sha256": "ea4397de13dddf24edd255c9055bbb142189d6b4a2e70691cc4dfb5219138f75",
       "archive_test_result": "pass",
-      "archive_org_status": "exact-match"
+      "archive_org_status": "exact-match",
+      "described_top_level": 24,
+      "described_titles": "Star Control 3 demo; Battleground: Waterloo demo; PC Gamer Underground disc interface; Gene Wars demo; NBA Full Court Press trial; SIX demo (unidentified); America Online installer; Total Entertainment Network online play software; N2 demo (unidentified); SG demo (unidentified); DirectX redistributable files; MAD demo (unidentified); Game patches; Disc welcome program; Quake add-on levels; Star Wars: Dark Forces add-on levels; Doom II add-on levels; Duke Nukem 3D shareware and add-on maps (disc dependent); Warcraft II add-on scenarios; Disc autorun launcher; Disc setup program; Disc menu launcher; Setup file list; Disc autorun configuration"
     },
     {
       "id": "pcg-1997-02",
@@ -187,7 +220,8 @@
       "date": "1997-02",
       "status": "owned",
       "format": "iso",
-      "issue_code": "",
+      "issue_code": "Disc 2.13",
+      "issue_code_source": "archive-org",
       "size_bytes": 636827648,
       "image_files": 1,
       "archive_file": "PC Gamer Feb 1997.7z",
@@ -195,7 +229,9 @@
       "archive_ratio_pct": 52.3,
       "archive_sha256": "0d3ac5c2812fc6b5697d2b4b65203c86dd0d8aafa3dcd8df88170487fe554ae7",
       "archive_test_result": "pass",
-      "archive_org_status": "exact-match"
+      "archive_org_status": "exact-match",
+      "described_top_level": 33,
+      "described_titles": "Leisure Suit Larry 7 demo; PC Gamer Underground disc interface; Terminator: Skynet demo; PowerSlave demo; Game data files (disc dependent); JF3 demo (unidentified); Microsoft DirectX redistributable; Mplayer online play software; America Online installer; BGA demo (unidentified); Game patches; MV demo (unidentified); Disc welcome program; Tomb Raider demo; BUG demo (unidentified); Quake add-on levels; Doom II add-on levels; Star Wars: Dark Forces add-on levels; Warcraft II add-on scenarios; Disc autorun launcher; Duke Nukem 3D shareware and add-on maps (disc dependent); Interface button sound; Disc launcher files; DirectX setup library; DirectX setup library; DirectX setup library; DirectX setup library; Disc installer; Disc setup program; DirectX setup library; Disc menu launcher; Setup file list; Disc autorun configuration"
     },
     {
       "id": "pcg-1997-04",
@@ -203,7 +239,8 @@
       "date": "1997-04",
       "status": "owned",
       "format": "iso",
-      "issue_code": "",
+      "issue_code": "Disc 3.1",
+      "issue_code_source": "archive-org",
       "size_bytes": 678735872,
       "image_files": 1,
       "archive_file": "PC Gamer April 1997.7z",
@@ -211,7 +248,9 @@
       "archive_ratio_pct": 54.7,
       "archive_sha256": "93133af7c98cb7bf9bc4403b165c63d8a507daf5f5b161fe71430de2854ae7cb",
       "archive_test_result": "pass",
-      "archive_org_status": "exact-match"
+      "archive_org_status": "exact-match",
+      "described_top_level": 28,
+      "described_titles": "Krazy Ivan demo; Bundled game demos; Banzai Bug demo; Shivers II demo; NCAA sports game demo; SP demo (unidentified); Mplayer online play software; Disc interface media; Game patches; Links LS golf demo; ST demo (unidentified); EN demo (unidentified); AOS demo (unidentified); America Online access software; BOA demo (unidentified); Total Entertainment Network online play software; XS demo (unidentified); Quake add-on levels; The Palace online chat software; Disc interface launcher for Windows 95; Disc interface launcher for Windows 3.1; Duke Nukem 3D shareware and add-on maps (disc dependent); Star Wars: Dark Forces add-on levels; Doom II add-on levels; Warcraft II add-on scenarios; Interface support library; Interface support library; Disc menu launcher"
     },
     {
       "id": "pcg-1997-06",
@@ -219,7 +258,8 @@
       "date": "1997-06",
       "status": "owned",
       "format": "iso",
-      "issue_code": "",
+      "issue_code": "Disc 3.3",
+      "issue_code_source": "archive-org",
       "size_bytes": 582574080,
       "image_files": 1,
       "archive_file": "PC Gamer June 1997.7z",
@@ -227,7 +267,9 @@
       "archive_ratio_pct": 58.3,
       "archive_sha256": "65b33d3829e273966eccc5c8f122c8df2d53e161d0143e9793c33b22cf694cbe",
       "archive_test_result": "pass",
-      "archive_org_status": "exact-match"
+      "archive_org_status": "exact-match",
+      "described_top_level": 28,
+      "described_titles": "Theme Hospital demo; Interstate '76 demo; Front Page Sports: Golf demo; Front Page Sports: Football Pro '97 demo; Banzai Bug demo; Disc interface media; MD demo (unidentified); America Online access software; WAR demo (unidentified); Game patches; Duke Nukem 3D shareware and add-on maps (disc dependent); POD demo (unidentified); XCAR demo (unidentified); SCAR demo (unidentified); KKND demo (unidentified); Quake add-on levels; The Palace online chat software; LYM demo (unidentified); Disc interface launcher for Windows 95; Disc interface launcher for Windows 3.1; Warcraft II add-on scenarios; Doom II add-on levels; Interface support library; Interface support library; Command & Conquer: Red Alert add-on maps; Legal notices; Disc menu launcher; Disc autorun configuration"
     },
     {
       "id": "pcg-1997-07",
@@ -235,7 +277,8 @@
       "date": "1997-07",
       "status": "owned",
       "format": "iso",
-      "issue_code": "",
+      "issue_code": "Disc 3.4",
+      "issue_code_source": "archive-org",
       "size_bytes": 626614272,
       "image_files": 1,
       "archive_file": "PC Gamer July 1997.7z",
@@ -243,7 +286,9 @@
       "archive_ratio_pct": 61.7,
       "archive_sha256": "fe84d0cfd3ca0e5e830127ad59ee4b651b796e7459b2d623b90a7c999c616085",
       "archive_test_result": "pass",
-      "archive_org_status": "exact-match"
+      "archive_org_status": "exact-match",
+      "described_top_level": 31,
+      "described_titles": "The Curse of Monkey Island demo; Legacy of Kain demo; TIME demo (unidentified); X-COM: Apocalypse demo; CARM demo (unidentified); Outpost 2 demo; Disc interface media; Game patches; FRAG demo (unidentified); OTR demo (unidentified); America Online access software; PW demo (unidentified); FA18 demo (unidentified); DC demo (unidentified); SR3D demo (unidentified); Quake add-on levels; Doom II add-on levels; YODA demo (unidentified); The Palace online chat software; Duke Nukem 3D shareware and add-on maps (disc dependent); Disc interface launcher for Windows 95; Disc interface launcher for Windows 3.1; Coconut Monkey extras; Warcraft II add-on scenarios; Interface support library; Interface support library; Command & Conquer: Red Alert add-on maps; Disc boot marker note; Legal notices; Disc menu launcher; Disc autorun configuration"
     },
     {
       "id": "pcg-1997-08",
@@ -251,7 +296,8 @@
       "date": "1997-08",
       "status": "owned",
       "format": "iso",
-      "issue_code": "",
+      "issue_code": "Disc 3.5",
+      "issue_code_source": "archive-org",
       "size_bytes": 648634368,
       "image_files": 1,
       "archive_file": "PC Gamer Aug 1997.7z",
@@ -259,7 +305,9 @@
       "archive_ratio_pct": 60.5,
       "archive_sha256": "26ef5c9d6065164ba5b95400a8ba6e3ae5b8500e7fe64393f730d0ff8045f460",
       "archive_test_result": "pass",
-      "archive_org_status": "exact-match"
+      "archive_org_status": "exact-match",
+      "described_top_level": 46,
+      "described_titles": "The Simpsons: Virtual Springfield demo data; MindSpring PipeLine+ internet access software; EarthLink internet access software; NIR demo (unidentified); Disc interface media; BGBR demo (unidentified); BAT demo (unidentified); FALL demo (unidentified); YDKJ demo (unidentified); MEAT demo (unidentified); Game patches; America Online access software; Moto Racer demo; NFS demo (unidentified); Microsoft DirectX redistributable; SW demo (unidentified); EST demo (unidentified); ZAR demo (unidentified); HOTW demo (unidentified); TAO demo (unidentified); Pinball demo; Quake add-on levels; Motorhead demo (1998) and smaller MH installer (1997); BAM2 demo (unidentified); The Palace online chat software; Disc interface launcher for Windows 95; Disc interface launcher for Windows 3.1; Disc setup program; Duke Nukem 3D shareware and add-on maps (disc dependent); Doom II add-on levels; Coconut Monkey extras; Interface support library; Warcraft II add-on scenarios; DirectX redistributable files; Interface support library; DirectX setup library; DirectX setup library; DirectX setup library; DirectX setup library; DirectX setup library; Command & Conquer: Red Alert add-on maps; Disc readme; Disc boot marker note; Legal notices; Disc menu launcher; Disc autorun configuration"
     },
     {
       "id": "pcg-1997-09",
@@ -267,7 +315,8 @@
       "date": "1997-09",
       "status": "owned",
       "format": "iso",
-      "issue_code": "",
+      "issue_code": "Disc 3.6",
+      "issue_code_source": "archive-org",
       "size_bytes": 557408256,
       "image_files": 1,
       "archive_file": "PC Gamer Sept 1997.7z",
@@ -275,7 +324,9 @@
       "archive_ratio_pct": 67.2,
       "archive_sha256": "8baff8bd675cec1e0682b954a51d61fb7f265fbbb3e6d2c8e3094c9e04aefafc",
       "archive_test_result": "pass",
-      "archive_org_status": "exact-match"
+      "archive_org_status": "exact-match",
+      "described_top_level": 31,
+      "described_titles": "DogDay demo; Constructor demo; Bundled game demos; MindSpring PipeLine+ internet access software; Panzer General II demo (1997) and unidentified PG demo (1998); Wipeout demo; Disc interface media; BOMB demo (unidentified); IMP demo (unidentified); Game patches; America Online access software; ATOM demo (unidentified); TERA demo (unidentified); PAC demo (unidentified); TWIN demo (unidentified); Microsoft DirectX redistributable; TP98 demo (unidentified); The Palace online chat software; Disc interface launcher for Windows 95; Quake add-on levels; Duke Nukem 3D shareware and add-on maps (disc dependent); Disc interface launcher for Windows 3.1; Doom II add-on levels; Warcraft II add-on scenarios; Interface support library; Interface support library; Command & Conquer: Red Alert add-on maps; Disc boot marker note; License text; Disc menu launcher; Disc autorun configuration"
     },
     {
       "id": "pcg-1997-11",
@@ -284,6 +335,7 @@
       "status": "owned",
       "format": "bin-cue",
       "issue_code": "PCGAMER3_8",
+      "issue_code_source": "filename",
       "size_bytes": 770886892,
       "image_files": 2,
       "archive_file": "PC Gamer Nov 1997.7z",
@@ -291,7 +343,9 @@
       "archive_ratio_pct": 67.3,
       "archive_sha256": "1509d0b7fb73d53e96c2835e07e5e7f395b21b88025547efd3ac3f6f0f4d2e64",
       "archive_test_result": "pass",
-      "archive_org_status": "different-rip"
+      "archive_org_status": "different-rip",
+      "described_top_level": 31,
+      "described_titles": "Dungeon Keeper demo; The Last Express demo; C3 demo (unidentified); MindSpring PipeLine+ internet access software; EarthLink internet access software; War Wind II demo; Front Page Sports: Baseball demo; Bundled trial software sampler; Hexen II demo (1997) and likely Heretic II demo (1999); Game patches; Disc interface media; GP demo (unidentified); Quake add-on levels; DR demo (unidentified); WB2 demo (unidentified); DirectX redistributable files; VF2 demo (unidentified); HEAT online play software; The Palace online chat software; Disc interface launcher for Windows 95; Disc interface launcher for Windows 3.1; Doom II add-on levels; Duke Nukem 3D shareware and add-on maps (disc dependent); Warcraft II add-on scenarios; Interface support library; Interface support library; Command & Conquer: Red Alert add-on maps; Disc boot marker note; License text; Disc menu launcher; Disc autorun configuration"
     },
     {
       "id": "pcg-1997-12",
@@ -300,6 +354,7 @@
       "status": "owned",
       "format": "bin-cue",
       "issue_code": "PCG3_9_1",
+      "issue_code_source": "filename",
       "size_bytes": 1514572898,
       "image_files": 4,
       "archive_file": "PC Gamer Dec 1997.7z",
@@ -307,7 +362,9 @@
       "archive_ratio_pct": 70.2,
       "archive_sha256": "3ebb3fd2403c635b74752fa03b29dbb8915c9589169f617e0b3a4a3d7bf5a06d",
       "archive_test_result": "pass",
-      "archive_org_status": "mixed"
+      "archive_org_status": "mixed",
+      "described_top_level": 48,
+      "described_titles": "Resident Evil game data; Bundled trial software sampler; Dark Earth demo; Golf Pro demo; Zork: Grand Inquisitor demo; MindSpring PipeLine+ internet access software; Disc interface media; EarthLink internet access software; Incubation demo; Moto Racer demo; Microsoft DirectX redistributable; PPTS demo (unidentified); CWG2 demo (unidentified); TNP demo (unidentified); SP3 demo (unidentified); Links LS golf demo; Game patches; Interstate '76 demo; Quake add-on levels; 7th demo (unidentified); DA demo (unidentified); MOW demo (unidentified); Tomb Raider demo; SW demo (unidentified); Device drivers; HEAT online play software; The Palace online chat software; Duke Nukem 3D shareware and add-on maps (disc dependent); Doom II add-on levels; Disc autorun launcher; Warcraft II add-on scenarios; Disc setup program; DirectX setup library; DirectX setup library; DirectX setup library; DirectX setup library; DirectX setup library; DirectX setup library; DirectX setup library; DirectX setup library; DirectX setup library; DirectX setup library; Disc boot marker note; PC Gamer disc readme; License text; Disc readme; Disc readme; Disc autorun configuration"
     },
     {
       "id": "pcg-1998-01",
@@ -315,7 +372,8 @@
       "date": "1998-01",
       "status": "missing",
       "format": "",
-      "issue_code": "",
+      "issue_code": "Disc 3.10",
+      "issue_code_source": "archive-org",
       "size_bytes": "",
       "image_files": 0,
       "archive_file": "",
@@ -323,7 +381,9 @@
       "archive_ratio_pct": "",
       "archive_sha256": "",
       "archive_test_result": "",
-      "archive_org_status": "available"
+      "archive_org_status": "available",
+      "described_top_level": 0,
+      "described_titles": ""
     },
     {
       "id": "pcg-1998-03",
@@ -332,6 +392,7 @@
       "status": "owned",
       "format": "iso",
       "issue_code": "PCGAMER3_12",
+      "issue_code_source": "filename",
       "size_bytes": 664983552,
       "image_files": 1,
       "archive_file": "PC Gamer Mar 1998.7z",
@@ -339,7 +400,9 @@
       "archive_ratio_pct": 77.4,
       "archive_sha256": "8e5a8a98d1e8f282888eb806655b860e72611266c3d1f6c477b0392e812c4290",
       "archive_test_result": "pass",
-      "archive_org_status": "exact-match"
+      "archive_org_status": "exact-match",
+      "described_top_level": 26,
+      "described_titles": "Try before you buy game installers; Sanitarium demo; Falcon 4.0 demo; Wing Commander Prophecy demo; MindSpring PipeLine+ internet access software; Oddworld: Abe's Oddysee demo; DL2 demo (unidentified); EarthLink internet access software; Jn5 demo (unidentified); Disc interface media; SMG demo (unidentified); Game patches; Quake add-on levels; Microsoft DirectX redistributable; Disc interface launcher for Windows 95; Disc interface launcher for Windows 3.1; Doom II add-on levels; Duke Nukem 3D shareware and add-on maps (disc dependent); Extras; Warcraft II add-on scenarios; Interface support library; Interface support library; Command & Conquer: Red Alert add-on maps; License text; PC Gamer disc readme; Disc autorun configuration"
     },
     {
       "id": "pcg-1998-05",
@@ -348,6 +411,7 @@
       "status": "owned",
       "format": "bin-cue",
       "issue_code": "PCGAMER3_14",
+      "issue_code_source": "filename",
       "size_bytes": 783138651,
       "image_files": 2,
       "archive_file": "PC Gamer May 1998.7z",
@@ -355,7 +419,9 @@
       "archive_ratio_pct": 82.4,
       "archive_sha256": "efaee22d5260ea70b5a77f28a4b3d34e3bc417dab2a814fba66e167b387a3337",
       "archive_test_result": "pass",
-      "archive_org_status": "exact-match"
+      "archive_org_status": "exact-match",
+      "described_top_level": 25,
+      "described_titles": "Quest for Glory V demo; Game add-ons, levels and mods; Jedi Knight: Mysteries of the Sith demo; Interstate '76: Arsenal demo; MindSpring PipeLine+ internet access software; Forsaken demo; EarthLink internet access software; Disc interface media; FF demo (unidentified); CROC demo (unidentified); Microsoft DirectX redistributable; BOS demo (unidentified); Game patches; FL demo (unidentified); Disc interface launcher for Windows 95; Disc interface launcher for Windows 3.1; Extras; Interface support library; Interface support library; DirectX setup library; DirectX setup library; DirectX setup library; PC Gamer disc readme; License text; Disc autorun configuration"
     },
     {
       "id": "pcg-1998-06",
@@ -364,6 +430,7 @@
       "status": "owned",
       "format": "iso",
       "issue_code": "PCGAMER3_15",
+      "issue_code_source": "filename",
       "size_bytes": 654618624,
       "image_files": 1,
       "archive_file": "PC Gamer June 1998.7z",
@@ -371,7 +438,9 @@
       "archive_ratio_pct": 77.4,
       "archive_sha256": "813d5dd1250d88f177b8ffe13d627e9c0ef0e27790a62b476640a52b584ab4c8",
       "archive_test_result": "pass",
-      "archive_org_status": "exact-match"
+      "archive_org_status": "exact-match",
+      "described_top_level": 28,
+      "described_titles": "Heavy Gear demo; Net Fighter demo; Final Fantasy VII demo; Game add-ons, levels and mods; Disc interface media; MindSpring PipeLine+ internet access software; Quake II demo; Armored Command demo; EarthLink internet access software; PA demo (unidentified); Game patches; ES3A demo (unidentified); Microsoft DirectX redistributable; DINK demo (unidentified); DEER demo (unidentified); HEAT online play software; Disc interface launcher for Windows 95; Disc interface launcher for Windows 3.1; Extras; Interface support library; Interface support library; DirectX setup library; DirectX setup library; DirectX setup library; Disc setup program; PC Gamer disc readme; License text; Disc autorun configuration"
     },
     {
       "id": "pcg-1998-07",
@@ -380,6 +449,7 @@
       "status": "owned",
       "format": "iso",
       "issue_code": "PCGAMER4_1A",
+      "issue_code_source": "filename",
       "size_bytes": 629760000,
       "image_files": 1,
       "archive_file": "PC Gamer July 1998.7z",
@@ -387,7 +457,9 @@
       "archive_ratio_pct": 74.4,
       "archive_sha256": "daebc4ecb884f38a7603812317acb460c56fd6e443a56a3ab79903c907d520f7",
       "archive_test_result": "pass",
-      "archive_org_status": "exact-match"
+      "archive_org_status": "exact-match",
+      "described_top_level": 23,
+      "described_titles": "Game add-ons, levels and mods; EarthLink internet access software; Shanghai: Dynasty demo; Spec Ops demo; MindSpring PipeLine+ internet access software; Swarm demo; Grand Prix Legends demo; Game patches; SF demo (unidentified); LDAY demo (unidentified); BD demo (unidentified); P2 demo (unidentified); ENT demo (unidentified); AE demo (unidentified); PC Gamer disc interface; PC Gamer reviews, demos and patches database; HEAT online play software; NC demo (unidentified); WinZip archive utility; Interface support library; License text; PC Gamer disc readme; Disc autorun configuration"
     },
     {
       "id": "pcg-1998-10",
@@ -396,6 +468,7 @@
       "status": "owned",
       "format": "iso",
       "issue_code": "PCGAMER4_4",
+      "issue_code_source": "filename",
       "size_bytes": 1123946496,
       "image_files": 2,
       "archive_file": "PC Gamer Oct 1998.7z",
@@ -403,7 +476,9 @@
       "archive_ratio_pct": 83.8,
       "archive_sha256": "1b4d98de37deece02484895672ca049888b0df6c7c48920f094eb2760b8cd164",
       "archive_test_result": "pass",
-      "archive_org_status": "mixed"
+      "archive_org_status": "mixed",
+      "described_top_level": 41,
+      "described_titles": "EarthLink internet access software; Jagged Alliance 2 demo; Panzer General II demo (1997) and unidentified PG demo (1998); The Operational Art of War demo; WayPoint Zeta demo; CyberStorm 2: Corporate Wars demo; Get Medieval demo; Mini Golf Deluxe demo; Motorhead demo (1998) and smaller MH installer (1997); MindSpring PipeLine+ internet access software; Morpheus demo; ROM demo (unidentified); AC demo (unidentified); SIN demo (unidentified); SC demo (unidentified); Coconut Monkey disc feature; Microsoft DirectX redistributable; BIG demo (unidentified); 101 demo (unidentified); BZ demo (unidentified); MAX2 demo (unidentified); TR demo (unidentified); Game add-ons, levels and mods; HOTD demo (unidentified); GM demo (unidentified); EAW demo (unidentified); LC demo (unidentified); Game patches; Coconut Monkey PDF extras with Acrobat Reader; PC Gamer reviews, demos and patches database; PC Gamer disc interface; Coconut Monkey mini-games; WinZip archive utility; Interface support library; Interface sound effect; Interface button sound; License text; Interface button sound; PC Gamer disc readme; Disc icon; Disc autorun configuration"
     },
     {
       "id": "pcg-1998-11",
@@ -412,6 +487,7 @@
       "status": "owned",
       "format": "bin-cue",
       "issue_code": "PCGAMER4_5",
+      "issue_code_source": "filename",
       "size_bytes": 686141980,
       "image_files": 2,
       "archive_file": "PC Gamer Nov 1998.7z",
@@ -419,7 +495,9 @@
       "archive_ratio_pct": 78.3,
       "archive_sha256": "23a1f0ce614b573ea86046f8cee354f7049073b80b25021da513efcf202768d3",
       "archive_test_result": "pass",
-      "archive_org_status": "different-rip"
+      "archive_org_status": "different-rip",
+      "described_top_level": 29,
+      "described_titles": "Game add-ons, levels and mods; EarthLink internet access software; Ares demo; West Front demo; Army Men demo; MindSpring PipeLine+ internet access software; Game patches; RSIX demo (unidentified); Coconut Monkey disc feature; F16 demo (unidentified); MCM demo (unidentified); Microsoft DirectX redistributable; KM demo (unidentified); UA demo (unidentified); Sanctum online game installer; Coconut Monkey PDF extras with Acrobat Reader; CROP demo (unidentified); PC Gamer reviews, demos and patches database; PC Gamer disc interface; Coconut Monkey mini-games; WinZip archive utility; Interface support library; Interface sound effect; Interface button sound; License text; Interface button sound; PC Gamer disc readme; Disc icon; Disc autorun configuration"
     },
     {
       "id": "pcg-1999-01",
@@ -428,6 +506,7 @@
       "status": "owned",
       "format": "bin-cue",
       "issue_code": "PCG4_7",
+      "issue_code_source": "filename",
       "size_bytes": 782352888,
       "image_files": 2,
       "archive_file": "PC Gamer Jan 1999.7z",
@@ -435,7 +514,9 @@
       "archive_ratio_pct": 77.0,
       "archive_sha256": "8942338087ee8c08426437d55cca3e2f9e76d03fa3a32513cb91252394c9fb26",
       "archive_test_result": "pass",
-      "archive_org_status": "different-rip"
+      "archive_org_status": "different-rip",
+      "described_top_level": 29,
+      "described_titles": "EarthLink internet access software; Aliens versus Predator demo; Blood II demo; Blitzkrieg demo; Railroad Tycoon II demo; Microsoft DirectX redistributable; Hexen II demo (1997) and likely Heretic II demo (1999); MindSpring PipeLine+ internet access software; TT demo (unidentified); D3 demo (unidentified); Coconut Monkey disc feature; Game patches; AOEX demo (unidentified); POP demo (unidentified); Sanctum online game installer; RF2 demo (unidentified); Coconut Monkey PDF extras with Acrobat Reader; PC Gamer reviews, demos and patches database; PC Gamer disc interface; Coconut Monkey mini-games; WinZip archive utility; Interface support library; Interface sound effect; Interface button sound; License text; Interface button sound; PC Gamer disc readme; Disc icon; Disc autorun configuration"
     },
     {
       "id": "pcg-1999-02",
@@ -444,6 +525,7 @@
       "status": "owned",
       "format": "bin-cue",
       "issue_code": "PCG4_8",
+      "issue_code_source": "filename",
       "size_bytes": 782990280,
       "image_files": 2,
       "archive_file": "PC Gamer Feb 1999.7z",
@@ -451,7 +533,9 @@
       "archive_ratio_pct": 86.3,
       "archive_sha256": "fc68a12431c9de3cb37d9cc386de6dfbb15a52d154ef6d595099559dcfab7c00",
       "archive_test_result": "pass",
-      "archive_org_status": "exact-match"
+      "archive_org_status": "exact-match",
+      "described_top_level": 28,
+      "described_titles": "Resident Evil 2 demo; The Elder Scrolls Adventures: Redguard demo; EarthLink internet access software; Wargasm demo; Heavy Gear II demo; Game patches; World Opponent Network online play software; MindSpring PipeLine+ internet access software; KHG demo (unidentified); Game add-ons, levels and mods; BR demo (unidentified); Coconut Monkey disc feature; FC demo (unidentified); Coconut Monkey PDF extras with Acrobat Reader; PC Gamer reviews, demos and patches database; Coconut Monkey mini-games; PC Gamer disc interface; Microsoft DirectX redistributable; PP demo (unidentified); WinZip archive utility; Interface support library; Interface sound effect; Interface button sound; License text; Interface button sound; PC Gamer disc readme; Disc icon; Disc autorun configuration"
     },
     {
       "id": "pcg-1999-03",
@@ -459,7 +543,8 @@
       "date": "1999-03",
       "status": "missing",
       "format": "",
-      "issue_code": "",
+      "issue_code": "Disc 4.9",
+      "issue_code_source": "archive-org",
       "size_bytes": "",
       "image_files": 0,
       "archive_file": "",
@@ -467,7 +552,9 @@
       "archive_ratio_pct": "",
       "archive_sha256": "",
       "archive_test_result": "",
-      "archive_org_status": "available"
+      "archive_org_status": "available",
+      "described_top_level": 0,
+      "described_titles": ""
     },
     {
       "id": "pcg-1999-05",
@@ -476,6 +563,7 @@
       "status": "owned",
       "format": "bin-cue",
       "issue_code": "PCG4_11",
+      "issue_code_source": "filename",
       "size_bytes": 758458921,
       "image_files": 2,
       "archive_file": "PC Gamer May 1999.7z",
@@ -483,7 +571,9 @@
       "archive_ratio_pct": 93.0,
       "archive_sha256": "b57abaaf70ba081ba14b17744fa2c178869977d5c4ccec8688b57f90e9e42ab6",
       "archive_test_result": "pass",
-      "archive_org_status": "different-rip"
+      "archive_org_status": "different-rip",
+      "described_top_level": 30,
+      "described_titles": "Myth demo; EarthLink internet access software; Redline demo; Gangsters demo; Half-Life: Uplink demo; Quest for Glory V demo; Game add-ons, levels and mods; MindSpring PipeLine+ internet access software; Rollcage demo; IMP2 demo (unidentified); Game patches; CC3 demo (unidentified); Coconut Monkey disc feature; Sanctum online game installer; CBCD demo (unidentified); DART demo (unidentified); Coconut Monkey PDF extras with Acrobat Reader; Microsoft DirectX redistributable; PC Gamer disc interface; Coconut Monkey mini-games; PC Gamer reviews, demos and patches database; WinZip archive utility; Interface support library; Interface sound effect; Interface button sound; License text; Interface button sound; PC Gamer disc readme; Disc icon; Disc autorun configuration"
     },
     {
       "id": "pcg-1999-06",
@@ -492,6 +582,7 @@
       "status": "owned",
       "format": "bin-cue",
       "issue_code": "PCG4_12",
+      "issue_code_source": "filename",
       "size_bytes": 750998377,
       "image_files": 2,
       "archive_file": "PC Gamer June 1999.7z",
@@ -499,7 +590,9 @@
       "archive_ratio_pct": 86.4,
       "archive_sha256": "575aea5f2b60567f82ccc7cb595c038c1091afa40145e4d344fe225e2d2d17df",
       "archive_test_result": "pass",
-      "archive_org_status": "different-rip"
+      "archive_org_status": "different-rip",
+      "described_top_level": 25,
+      "described_titles": "Kingpin demo; Aliens versus Predator demo; EarthLink internet access software; West Front demo; Slave Zero demo; MechWarrior 3 demo; MindSpring PipeLine+ internet access software; S3 demo (unidentified); HHBB demo (unidentified); SCGT demo (unidentified); Game add-ons, levels and mods; Game patches; Coconut Monkey PDF extras with Acrobat Reader; Microsoft DirectX redistributable; PC Gamer disc interface; PC Gamer reviews, demos and patches database; WinZip archive utility; Interface support library; Interface sound effect; Interface button sound; License text; Interface button sound; PC Gamer disc readme; Disc icon; Disc autorun configuration"
     },
     {
       "id": "pcg-1999-07",
@@ -508,6 +601,7 @@
       "status": "owned",
       "format": "bin-cue",
       "issue_code": "PCG4_13",
+      "issue_code_source": "filename",
       "size_bytes": 763880281,
       "image_files": 2,
       "archive_file": "PC Gamer July 1999.7z",
@@ -515,7 +609,9 @@
       "archive_ratio_pct": 92.7,
       "archive_sha256": "d57a0623f0971aab9bca354c9e67d678ceee19b36c66c5e5336130ffaed94d6d",
       "archive_test_result": "pass",
-      "archive_org_status": "exact-match"
+      "archive_org_status": "exact-match",
+      "described_top_level": 26,
+      "described_titles": "Heroes of Might and Magic III demo; Game add-ons, levels and mods; Apache Havoc demo; EarthLink internet access software; Starsiege demo; MindSpring PipeLine+ internet access software; REQ demo (unidentified); SL demo (unidentified); XWA demo (unidentified); RV demo (unidentified); TB3D demo (unidentified); WA demo (unidentified); Coconut Monkey PDF extras with Acrobat Reader; Microsoft DirectX redistributable; Game patches; PC Gamer disc interface; PC Gamer reviews, demos and patches database; WinZip archive utility; Interface support library; Interface sound effect; Interface button sound; License text; Interface button sound; PC Gamer disc readme; Disc icon; Disc autorun configuration"
     },
     {
       "id": "pcg-1999-10",
@@ -524,6 +620,7 @@
       "status": "owned",
       "format": "bin-cue",
       "issue_code": "PCG5_1",
+      "issue_code_source": "filename",
       "size_bytes": 768078600,
       "image_files": 2,
       "archive_file": "PC Gamer Oct 1999.7z",
@@ -531,7 +628,9 @@
       "archive_ratio_pct": 89.8,
       "archive_sha256": "627a2a8974c293aa1892a61fde4eba09a7dda00a6f68662faded6116bc559c98",
       "archive_test_result": "pass",
-      "archive_org_status": "exact-match"
+      "archive_org_status": "exact-match",
+      "described_top_level": 20,
+      "described_titles": "G-Nome demo (1996) and Star Wars Episode I: Racer demo (1999); Septerra Core demo; System Shock 2 demo; Mr demo (unidentified); EarthLink internet access software; MindSpring PipeLine+ internet access software; TPM demo (unidentified); PG3 demo (unidentified); Microsoft DirectX redistributable; Game add-ons, levels and mods; Disc interface engine and browser setup; Game patches; PC Gamer reviews, demos and patches databases; PC Gamer disc interface; Coconut Monkey fan art and extras; WinZip archive utility; License text; PC Gamer disc readme; PC Gamer disc icon; Disc autorun configuration"
     },
     {
       "id": "pcg-1999-11",
@@ -540,6 +639,7 @@
       "status": "owned",
       "format": "bin-cue",
       "issue_code": "PCG5_2",
+      "issue_code_source": "filename",
       "size_bytes": 748498200,
       "image_files": 2,
       "archive_file": "PC Gamer Nov 1999.7z",
@@ -547,7 +647,9 @@
       "archive_ratio_pct": 91.7,
       "archive_sha256": "7706c4651892daf50d185a89f461cffc3801e48de2f85a3a27160c34d07f261c",
       "archive_test_result": "pass",
-      "archive_org_status": "different-rip"
+      "archive_org_status": "different-rip",
+      "described_top_level": 21,
+      "described_titles": "Pharaoh demo; Nocturne demo; Odium demo; Tachyon: The Fringe demo; Seven Kingdoms II demo; EarthLink internet access software; Game add-ons, levels and mods; MindSpring PipeLine+ internet access software; DA2 demo (unidentified); Microsoft DirectX redistributable; BZ2 demo (unidentified); Game patches; Disc interface engine and browser setup; PC Gamer reviews, demos and patches databases; PC Gamer disc interface; Coconut Monkey fan art and extras; WinZip archive utility; License text; PC Gamer disc readme; PC Gamer disc icon; Disc autorun configuration"
     },
     {
       "id": "pcg-1999-12",
@@ -556,6 +658,7 @@
       "status": "owned",
       "format": "bin-cue",
       "issue_code": "PCG5_3",
+      "issue_code_source": "filename",
       "size_bytes": 712049256,
       "image_files": 2,
       "archive_file": "PC Gamer Dec 1999.7z",
@@ -563,7 +666,9 @@
       "archive_ratio_pct": 86.3,
       "archive_sha256": "3f79698f678fe01fd0277c5b1bcf56e6424bebedc529d0fc5ade553180c2bb8d",
       "archive_test_result": "pass",
-      "archive_org_status": "different-rip"
+      "archive_org_status": "different-rip",
+      "described_top_level": 21,
+      "described_titles": "Rayman 2 demo; Delta Force 2 demo; Darkstone demo; EarthLink internet access software; Unreal Tournament demo; Rainbow Six: Rogue Spear demo; NHL 2000 demo; Disciples demo; MindSpring PipeLine+ internet access software; Disc interface engine and browser setup; Game patches; Microsoft DirectX redistributable; Game add-ons, levels and mods; PC Gamer reviews, demos and patches databases; PC Gamer disc interface; Coconut Monkey fan art and extras; WinZip archive utility; License text; PC Gamer disc readme; PC Gamer disc icon; Disc autorun configuration"
     },
     {
       "id": "pcg-2000-03",
@@ -572,6 +677,7 @@
       "status": "owned",
       "format": "bin-cue",
       "issue_code": "PCG5_6",
+      "issue_code_source": "filename",
       "size_bytes": 662930088,
       "image_files": 2,
       "archive_file": "PC Gamer March 2000.7z",
@@ -579,7 +685,9 @@
       "archive_ratio_pct": 93.8,
       "archive_sha256": "06ec3eae1e8735b1e3b8b21569bb880524d13d07f667aa9003d9889188749be4",
       "archive_test_result": "pass",
-      "archive_org_status": "exact-match"
+      "archive_org_status": "exact-match",
+      "described_top_level": 21,
+      "described_titles": "Allegiance demo; Gabriel Knight 3 demo; Game add-ons, levels and mods; EarthLink internet access software; Battlezone demo; Quake III Arena demo; SWAT 3 demo; MindSpring PipeLine+ internet access software; Disc interface engine and browser setup; Game patches; Microsoft DirectX redistributable; PC Gamer reviews, demos and patches databases; PC Gamer disc interface; PC Gamer disc interface; Coconut Monkey fan art and extras; WinZip archive utility; Disc launcher; License text; PC Gamer disc readme; PC Gamer disc icon; Disc autorun configuration"
     },
     {
       "id": "pcg-2000-04",
@@ -588,6 +696,7 @@
       "status": "owned",
       "format": "bin-cue",
       "issue_code": "PCG5_7",
+      "issue_code_source": "filename",
       "size_bytes": 742808712,
       "image_files": 2,
       "archive_file": "PC Gamer April 2000.7z",
@@ -595,7 +704,9 @@
       "archive_ratio_pct": 93.1,
       "archive_sha256": "08960b6209c72990000de87ea3b7e7863808a2822dee4b41c49e76d976c5636e",
       "archive_test_result": "pass",
-      "archive_org_status": "exact-match"
+      "archive_org_status": "exact-match",
+      "described_top_level": 20,
+      "described_titles": "Thief II demo; Game add-ons, levels and mods; Soldier of Fortune demo; EarthLink internet access software; Command & Conquer: Tiberian Sun demo; Links LS 2000 demo; Majesty demo; Game patches; Disc interface engine and browser setup; Microsoft DirectX redistributable; Coconut Monkey fan art and extras; PC Gamer disc interface; PC Gamer disc interface; PC Gamer reviews, demos and patches databases; WinZip archive utility; Disc launcher; License text; PC Gamer disc readme; PC Gamer disc icon; Disc autorun configuration"
     },
     {
       "id": "pcg-2000-06",
@@ -603,7 +714,8 @@
       "date": "2000-06",
       "status": "missing",
       "format": "",
-      "issue_code": "",
+      "issue_code": "Disc 5.9",
+      "issue_code_source": "archive-org",
       "size_bytes": "",
       "image_files": 0,
       "archive_file": "",
@@ -611,7 +723,9 @@
       "archive_ratio_pct": "",
       "archive_sha256": "",
       "archive_test_result": "",
-      "archive_org_status": "available"
+      "archive_org_status": "available",
+      "described_top_level": 0,
+      "described_titles": ""
     },
     {
       "id": "pcg-2000-08",
@@ -620,6 +734,7 @@
       "status": "owned",
       "format": "bin-cue",
       "issue_code": "PCG5_11",
+      "issue_code_source": "filename",
       "size_bytes": 774297289,
       "image_files": 2,
       "archive_file": "PC Gamer Aug 2000.7z",
@@ -627,7 +742,9 @@
       "archive_ratio_pct": 94.3,
       "archive_sha256": "8fed6f664e171be4c86556ab9fd7740cbfa3589eb2bfdd13d13f1ba5b6a79e96",
       "archive_test_result": "pass",
-      "archive_org_status": "different-rip"
+      "archive_org_status": "different-rip",
+      "described_top_level": 21,
+      "described_titles": "Halo E3 2000 movie; Warlords Battlecry demo; Force Commander demo; The Time Machine demo; EarthLink internet access software; Game add-ons, levels and mods; Motocross Madness 2 demo; Lemmings demo; Game patches; Disc interface engine and browser setup; Microsoft DirectX redistributable; PC Gamer disc interface; PC Gamer disc interface; PC Gamer reviews, demos and patches databases; Coconut Monkey fan art and extras; WinZip archive utility; Disc launcher; License text; PC Gamer disc readme; PC Gamer disc icon; Disc autorun configuration"
     },
     {
       "id": "pcg-2000-09",
@@ -636,6 +753,7 @@
       "status": "owned",
       "format": "bin-cue",
       "issue_code": "PCG5_12",
+      "issue_code_source": "filename",
       "size_bytes": 784074553,
       "image_files": 2,
       "archive_file": "PC Gamer Sept 2000.7z",
@@ -643,7 +761,9 @@
       "archive_ratio_pct": 93.5,
       "archive_sha256": "0d54102302b05dfdaa4f49cd11cf1136bfb6ad8250d7970b5c2a56b92d1abab1",
       "archive_test_result": "pass",
-      "archive_org_status": "different-rip"
+      "archive_org_status": "different-rip",
+      "described_top_level": 20,
+      "described_titles": "Game add-ons, levels and mods; Star Trek: Deep Space Nine: The Fallen demo; MDK2 demo; Star Trek: Armada demo; Movie clips; Game patches; EarthLink internet access software; Bonus software and extras; Disc interface engine and browser setup; Microsoft DirectX redistributable; PC Gamer disc interface; PC Gamer disc interface; PC Gamer reviews, demos and patches databases; Coconut Monkey fan art and extras; WinZip archive utility; Disc launcher; License text; PC Gamer disc readme; PC Gamer disc icon; Disc autorun configuration"
     },
     {
       "id": "pcg-2001-01",
@@ -651,7 +771,8 @@
       "date": "2001-01",
       "status": "missing",
       "format": "",
-      "issue_code": "",
+      "issue_code": "Disc 6.3",
+      "issue_code_source": "archive-org",
       "size_bytes": "",
       "image_files": 0,
       "archive_file": "",
@@ -659,7 +780,9 @@
       "archive_ratio_pct": "",
       "archive_sha256": "",
       "archive_test_result": "",
-      "archive_org_status": "available"
+      "archive_org_status": "available",
+      "described_top_level": 0,
+      "described_titles": ""
     },
     {
       "id": "pcg-2001-02",
@@ -668,6 +791,7 @@
       "status": "owned",
       "format": "bin-cue",
       "issue_code": "PCG6_4",
+      "issue_code_source": "filename",
       "size_bytes": 782524584,
       "image_files": 2,
       "archive_file": "PC Gamer Feb 2001.7z",
@@ -675,7 +799,9 @@
       "archive_ratio_pct": 92.8,
       "archive_sha256": "5495451b66f7aa45e6acd9a4020a089b3c69e04d174302afd407dc12a6fdbc4d",
       "archive_test_result": "pass",
-      "archive_org_status": "exact-match"
+      "archive_org_status": "exact-match",
+      "described_top_level": 16,
+      "described_titles": "MechWarrior 4 demo; No Escape demo; Rune demo; Oni demo; EarthLink internet access software; Game patches; Bonus software and extras; PC Gamer reviews, demos and patches databases; Game add-ons, levels and mods; Disc interface engine and browser setup; Coconut Monkey fan art and extras; WinZip archive utility; PC Gamer disc interface; License text; PC Gamer disc readme; Disc autorun configuration"
     },
     {
       "id": "pcg-2001-03",
@@ -683,7 +809,8 @@
       "date": "2001-03",
       "status": "owned",
       "format": "bin-cue",
-      "issue_code": "",
+      "issue_code": "Disc 6.5",
+      "issue_code_source": "archive-org",
       "size_bytes": 776068344,
       "image_files": 2,
       "archive_file": "PC Gamer March 2001.7z",
@@ -691,7 +818,9 @@
       "archive_ratio_pct": 95.3,
       "archive_sha256": "8863511e4e2483fdc23f828906ec4b16724ddbcd12fb1449bd1c8d6fa8d6695e",
       "archive_test_result": "pass",
-      "archive_org_status": "different-rip"
+      "archive_org_status": "different-rip",
+      "described_top_level": 18,
+      "described_titles": "Diablo II demo; Quake III: Team Arena demo; American McGee's Alice demo; High Heat Baseball 2002 demo; Bonus software and extras; Game patches; Zeus: Master of Olympus demo; Hitman demo; EarthLink internet access software; PC Gamer reviews, demos and patches databases; Game add-ons, levels and mods; Coconut Monkey fan art and extras; Disc interface engine and browser setup; WinZip archive utility; PC Gamer disc interface; License text; PC Gamer disc readme; Disc autorun configuration"
     },
     {
       "id": "pcg-2001-04",
@@ -700,6 +829,7 @@
       "status": "owned",
       "format": "bin-cue",
       "issue_code": "PCG7_1",
+      "issue_code_source": "filename",
       "size_bytes": 780487752,
       "image_files": 2,
       "archive_file": "PC Gamer April 2001.7z",
@@ -707,7 +837,9 @@
       "archive_ratio_pct": 97.1,
       "archive_sha256": "bfc5322c9da2f5fb752cf34f8d9becf73d95f5978b5eec5cfd30587dcccca982",
       "archive_test_result": "pass",
-      "archive_org_status": "exact-match"
+      "archive_org_status": "exact-match",
+      "described_top_level": 5,
+      "described_titles": "Disc software bundle: demos and extras; Game data files (disc dependent); PC Gamer disc interface; PC Gamer disc readme; Disc autorun configuration"
     },
     {
       "id": "pcg-2005-02",
@@ -715,7 +847,8 @@
       "date": "2005-02",
       "status": "missing",
       "format": "",
-      "issue_code": "",
+      "issue_code": "Issue 145",
+      "issue_code_source": "archive-org",
       "size_bytes": "",
       "image_files": 0,
       "archive_file": "",
@@ -723,7 +856,9 @@
       "archive_ratio_pct": "",
       "archive_sha256": "",
       "archive_test_result": "",
-      "archive_org_status": "available"
+      "archive_org_status": "available",
+      "described_top_level": 0,
+      "described_titles": ""
     }
   ],
   "scan": {

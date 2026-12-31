@@ -2,12 +2,13 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.5.0",
+  "generator_version": "0.5.1",
   "disc": {
     "id": "pcg-1997-04",
     "title": "PC Gamer April 1997",
     "issue": null,
-    "issue_code": null,
+    "issue_code": "Disc 3.1",
+    "issue_code_source": "archive-org",
     "date": "1997-04",
     "status": "owned",
     "format": "iso",
@@ -57,8 +58,23 @@
       "categories": [
         {
           "category": "other",
-          "files": 3461,
-          "bytes": 453507045
+          "files": 1325,
+          "bytes": 246083635
+        },
+        {
+          "category": "library",
+          "files": 1376,
+          "bytes": 71491915
+        },
+        {
+          "category": "archive",
+          "files": 55,
+          "bytes": 62804141
+        },
+        {
+          "category": "video",
+          "files": 54,
+          "bytes": 56011602
         },
         {
           "category": "installer",
@@ -71,9 +87,9 @@
           "bytes": 40659526
         },
         {
-          "category": "video",
-          "files": 42,
-          "bytes": 31709382
+          "category": "game-data",
+          "files": 507,
+          "bytes": 32318752
         },
         {
           "category": "patch",
@@ -81,24 +97,24 @@
           "bytes": 31011513
         },
         {
-          "category": "image",
-          "files": 479,
-          "bytes": 18712862
+          "category": "audio",
+          "files": 174,
+          "bytes": 23766538
         },
         {
-          "category": "audio",
-          "files": 173,
-          "bytes": 15069953
+          "category": "image",
+          "files": 485,
+          "bytes": 18733138
         },
         {
           "category": "docs",
-          "files": 208,
-          "bytes": 2495573
+          "files": 228,
+          "bytes": 7219423
         },
         {
-          "category": "archive",
-          "files": 10,
-          "bytes": 1290739
+          "category": "config",
+          "files": 169,
+          "bytes": 4356410
         }
       ],
       "top_level": [
@@ -110,7 +126,23 @@
           "bytes": 73449627,
           "source_images": [
             "APRIL.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "library",
+            "executable",
+            "game-data",
+            "config",
+            "installer",
+            "docs"
+          ],
+          "description": {
+            "title": "Krazy Ivan demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "KRAZY.EXE, movies and PSYGLOGO.PMM inside an IVANDEMO folder"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DEMOS",
@@ -120,7 +152,26 @@
           "bytes": 43143251,
           "source_images": [
             "APRIL.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "library",
+            "image",
+            "executable",
+            "archive",
+            "docs",
+            "game-data",
+            "config",
+            "installer",
+            "video"
+          ],
+          "description": {
+            "title": "Bundled game demos",
+            "kind": "demo",
+            "confidence": "confirmed",
+            "basis": "Generic folder; holds SIMGOLF/SIMGOLF.EXE on one disc, DC/FIRST.Z on another"
+          },
+          "on_disc_text": null
         },
         {
           "name": "BANZAI",
@@ -130,7 +181,27 @@
           "bytes": 37758130,
           "source_images": [
             "APRIL.ISO"
-          ]
+          ],
+          "categories": [
+            "library",
+            "video",
+            "audio",
+            "docs",
+            "other",
+            "executable",
+            "config",
+            "game-data",
+            "archive",
+            "installer",
+            "image"
+          ],
+          "description": {
+            "title": "Banzai Bug demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "Banzai.exe, DEMO2.EXE and BBUGPUBDEMO1.TXT inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "SHIVERS2",
@@ -140,7 +211,26 @@
           "bytes": 37525381,
           "source_images": [
             "APRIL.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "audio",
+            "library",
+            "game-data",
+            "executable",
+            "archive",
+            "installer",
+            "docs",
+            "config",
+            "image"
+          ],
+          "description": {
+            "title": "Shivers II demo",
+            "kind": "demo",
+            "confidence": "confirmed",
+            "basis": "RSHIVERS.EXE and S2DEMO.ICO inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "NCAA",
@@ -150,7 +240,25 @@
           "bytes": 37237235,
           "source_images": [
             "APRIL.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "library",
+            "config",
+            "other",
+            "game-data",
+            "executable",
+            "installer",
+            "docs",
+            "image"
+          ],
+          "description": {
+            "title": "NCAA sports game demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "NCAA.ICO and DATA.Z inside; exact title not proved"
+          },
+          "on_disc_text": null
         },
         {
           "name": "CHILL",
@@ -160,7 +268,19 @@
           "bytes": 33861547,
           "source_images": [
             "APRIL.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "audio",
+            "executable",
+            "image",
+            "game-data",
+            "docs",
+            "config",
+            "installer"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SPDEMO",
@@ -170,7 +290,26 @@
           "bytes": 32965296,
           "source_images": [
             "APRIL.ISO"
-          ]
+          ],
+          "categories": [
+            "library",
+            "other",
+            "video",
+            "docs",
+            "executable",
+            "config",
+            "archive",
+            "game-data",
+            "installer",
+            "image"
+          ],
+          "description": {
+            "title": "SP demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MPLAYER",
@@ -180,7 +319,26 @@
           "bytes": 30913108,
           "source_images": [
             "APRIL.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "executable",
+            "patch",
+            "game-data",
+            "installer",
+            "docs",
+            "other",
+            "library",
+            "image",
+            "config"
+          ],
+          "description": {
+            "title": "Mplayer online play software",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": "Plainly named folder; IA Nov 1996 list names Mplayer"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MEDIA",
@@ -190,7 +348,20 @@
           "bytes": 28515488,
           "source_images": [
             "APRIL.ISO"
-          ]
+          ],
+          "categories": [
+            "video",
+            "other",
+            "patch",
+            "library"
+          ],
+          "description": {
+            "title": "Disc interface media",
+            "kind": "interface",
+            "confidence": "confirmed",
+            "basis": "Director files MAIN.DXR, DEMOS.DXR, REVIEWS.DXR, INTRO.DXR plus databases"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PATCHES",
@@ -200,7 +371,17 @@
           "bytes": 28408562,
           "source_images": [
             "APRIL.ISO"
-          ]
+          ],
+          "categories": [
+            "patch"
+          ],
+          "description": {
+            "title": "Game patches",
+            "kind": "patch",
+            "confidence": "confirmed",
+            "basis": "Patch executables and zips in a plainly named folder"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MERIDIAN",
@@ -210,7 +391,19 @@
           "bytes": 26400681,
           "source_images": [
             "APRIL.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "archive",
+            "executable",
+            "game-data",
+            "library",
+            "installer",
+            "image",
+            "docs"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "LINKSLS",
@@ -220,7 +413,26 @@
           "bytes": 24682121,
           "source_images": [
             "APRIL.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "game-data",
+            "executable",
+            "library",
+            "archive",
+            "audio",
+            "image",
+            "installer",
+            "docs",
+            "config"
+          ],
+          "description": {
+            "title": "Links LS golf demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "LINKSLS.EXE, LATROBE_.CRX and PALMER.ANI inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "STDEMO",
@@ -230,7 +442,24 @@
           "bytes": 24285586,
           "source_images": [
             "APRIL.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "game-data",
+            "executable",
+            "audio",
+            "image",
+            "docs",
+            "patch",
+            "installer"
+          ],
+          "description": {
+            "title": "ST demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "ENDEMO",
@@ -240,7 +469,17 @@
           "bytes": 22920837,
           "source_images": [
             "APRIL.ISO"
-          ]
+          ],
+          "categories": [
+            "installer"
+          ],
+          "description": {
+            "title": "EN demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "AOS_DEMO",
@@ -250,7 +489,25 @@
           "bytes": 22749495,
           "source_images": [
             "APRIL.ISO"
-          ]
+          ],
+          "categories": [
+            "image",
+            "audio",
+            "game-data",
+            "library",
+            "executable",
+            "docs",
+            "archive",
+            "other",
+            "installer"
+          ],
+          "description": {
+            "title": "AOS demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "AOL",
@@ -260,7 +517,17 @@
           "bytes": 21243278,
           "source_images": [
             "APRIL.ISO"
-          ]
+          ],
+          "categories": [
+            "installer"
+          ],
+          "description": {
+            "title": "America Online access software",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": "SETUP.EXE and FULLDIAG.EXE; IA Oct 1995 list names America Online"
+          },
+          "on_disc_text": null
         },
         {
           "name": "BOADEMO",
@@ -270,7 +537,23 @@
           "bytes": 20439767,
           "source_images": [
             "APRIL.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "game-data",
+            "archive",
+            "installer",
+            "executable",
+            "library",
+            "config"
+          ],
+          "description": {
+            "title": "BOA demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "AMBER",
@@ -280,7 +563,19 @@
           "bytes": 20368380,
           "source_images": [
             "APRIL.ISO"
-          ]
+          ],
+          "categories": [
+            "video",
+            "executable",
+            "audio",
+            "other",
+            "library",
+            "game-data",
+            "docs",
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "TEN",
@@ -290,7 +585,25 @@
           "bytes": 17271483,
           "source_images": [
             "APRIL.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "game-data",
+            "image",
+            "installer",
+            "other",
+            "executable",
+            "library",
+            "config",
+            "docs"
+          ],
+          "description": {
+            "title": "Total Entertainment Network online play software",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "InstallShield DATA.Z; IA Nov 1996 list names Total Entertainment Network"
+          },
+          "on_disc_text": null
         },
         {
           "name": "XSDEMO",
@@ -300,7 +613,23 @@
           "bytes": 16460249,
           "source_images": [
             "APRIL.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "video",
+            "game-data",
+            "executable",
+            "docs",
+            "image",
+            "config"
+          ],
+          "description": {
+            "title": "XS demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "CAVEWARS",
@@ -310,7 +639,17 @@
           "bytes": 15711842,
           "source_images": [
             "APRIL.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "game-data",
+            "executable",
+            "audio",
+            "installer",
+            "docs"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "FIFA97",
@@ -320,7 +659,14 @@
           "bytes": 12550413,
           "source_images": [
             "APRIL.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "executable",
+            "game-data"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "QUAKE",
@@ -330,7 +676,20 @@
           "bytes": 3501938,
           "source_images": [
             "APRIL.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "archive",
+            "docs",
+            "executable"
+          ],
+          "description": {
+            "title": "Quake add-on levels",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".BSP, .MAP and .ZIP level files with readmes; no Quake executable"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PALACE",
@@ -340,7 +699,17 @@
           "bytes": 3300030,
           "source_images": [
             "APRIL.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "The Palace online chat software",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "PAL-201.EXE, 32Pal_30.EXE and 16PAL_21.EXE installers inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "START95.EXE",
@@ -350,7 +719,17 @@
           "bytes": 1478463,
           "source_images": [
             "APRIL.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Disc interface launcher for Windows 95",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Root launcher beside MEDIA on Windows 95 era discs"
+          },
+          "on_disc_text": null
         },
         {
           "name": "START31.EXE",
@@ -360,7 +739,17 @@
           "bytes": 1002093,
           "source_images": [
             "APRIL.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Disc interface launcher for Windows 3.1",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Root launcher beside MEDIA on Windows 3.1 era discs"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DUKE3D",
@@ -370,7 +759,20 @@
           "bytes": 427724,
           "source_images": [
             "APRIL.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "archive",
+            "docs",
+            "executable"
+          ],
+          "description": {
+            "title": "Duke Nukem 3D shareware and add-on maps (disc dependent)",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "1996 has DUKE3D.EXE and DUKE3D.GRP; later discs hold .MAP add-on levels"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DARKFORC",
@@ -380,7 +782,20 @@
           "bytes": 365017,
           "source_images": [
             "APRIL.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "archive",
+            "docs",
+            "executable"
+          ],
+          "description": {
+            "title": "Star Wars: Dark Forces add-on levels",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": ".GOB level files with batch launchers inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DOOM2",
@@ -390,7 +805,20 @@
           "bytes": 294020,
           "source_images": [
             "APRIL.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "archive",
+            "docs",
+            "executable"
+          ],
+          "description": {
+            "title": "Doom II add-on levels",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".WAD and .ZIP level files with level text files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "WAR2",
@@ -400,7 +828,20 @@
           "bytes": 281346,
           "source_images": [
             "APRIL.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "archive",
+            "docs",
+            "executable"
+          ],
+          "description": {
+            "title": "Warcraft II add-on scenarios",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".PUD scenario files and text files inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "V12LIB.DLL",
@@ -410,7 +851,17 @@
           "bytes": 211076,
           "source_images": [
             "APRIL.ISO"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "Interface support library",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "Root DLL beside disc interface files; specific vendor unproved"
+          },
+          "on_disc_text": null
         },
         {
           "name": "V12BASE.DLL",
@@ -420,7 +871,17 @@
           "bytes": 146880,
           "source_images": [
             "APRIL.ISO"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "Interface support library",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "Root DLL beside disc interface files; specific vendor unproved"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MENU.BAT",
@@ -430,7 +891,17 @@
           "bytes": 8202,
           "source_images": [
             "APRIL.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Disc menu launcher",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Plainly named menu batch file at disc root"
+          },
+          "on_disc_text": null
         }
       ]
     },

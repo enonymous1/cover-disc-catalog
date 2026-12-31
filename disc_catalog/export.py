@@ -62,6 +62,7 @@ def sidecar_record(disc: dict[str, Any]) -> dict[str, Any]:
             "title": disc.get("title"),
             "issue": disc.get("issue"),
             "issue_code": disc.get("issue_code"),
+            "issue_code_source": disc.get("issue_code_source"),
             "date": disc.get("date"),
             "status": disc.get("status"),
             "format": disc.get("format"),
@@ -100,6 +101,7 @@ def manifest_rows(discs: list[dict[str, Any]]) -> list[dict[str, Any]]:
                 "status": disc.get("status") or "",
                 "format": disc.get("format") or "",
                 "issue_code": disc.get("issue_code") or "",
+                "issue_code_source": disc.get("issue_code_source") or "",
                 "size_bytes": disc.get("size_bytes") if disc.get("size_bytes") is not None else "",
                 "image_files": len(disc.get("image_files", [])),
                 "archive_file": disc.get("archive_file")
@@ -110,6 +112,16 @@ def manifest_rows(discs: list[dict[str, Any]]) -> list[dict[str, Any]]:
                 "archive_test_result": archive.get("test_result", ""),
                 "archive_org_status": (disc.get("archive_org_status") or {}).get(
                     "status", "unknown"
+                ),
+                "described_top_level": sum(
+                    1
+                    for row in (disc.get("contents_summary") or {}).get("top_level", [])
+                    if row.get("description")
+                ),
+                "described_titles": "; ".join(
+                    row["description"]["title"]
+                    for row in (disc.get("contents_summary") or {}).get("top_level", [])
+                    if row.get("description")
                 ),
             }
         )

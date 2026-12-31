@@ -2,12 +2,13 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.5.0",
+  "generator_version": "0.5.1",
   "disc": {
     "id": "pcg-1996-08",
     "title": "PC Gamer August 1996",
     "issue": null,
-    "issue_code": null,
+    "issue_code": "Disc 2.7",
+    "issue_code_source": "archive-org",
     "date": "1996-08",
     "status": "owned",
     "format": "iso",
@@ -57,8 +58,13 @@
       "categories": [
         {
           "category": "other",
-          "files": 932,
-          "bytes": 370253475
+          "files": 490,
+          "bytes": 174128375
+        },
+        {
+          "category": "audio",
+          "files": 88,
+          "bytes": 139167607
         },
         {
           "category": "executable",
@@ -66,9 +72,19 @@
           "bytes": 85612498
         },
         {
+          "category": "game-data",
+          "files": 87,
+          "bytes": 36693041
+        },
+        {
           "category": "image",
-          "files": 410,
-          "bytes": 30679323
+          "files": 416,
+          "bytes": 31479043
+        },
+        {
+          "category": "archive",
+          "files": 183,
+          "bytes": 28337410
         },
         {
           "category": "video",
@@ -81,24 +97,24 @@
           "bytes": 13941362
         },
         {
-          "category": "audio",
-          "files": 80,
-          "bytes": 10213092
-        },
-        {
           "category": "installer",
           "files": 22,
           "bytes": 6573605
         },
         {
-          "category": "archive",
-          "files": 14,
-          "bytes": 3736804
+          "category": "library",
+          "files": 139,
+          "bytes": 4594599
         },
         {
           "category": "docs",
-          "files": 45,
-          "bytes": 163672
+          "files": 54,
+          "bytes": 391067
+        },
+        {
+          "category": "config",
+          "files": 24,
+          "bytes": 255224
         }
       ],
       "top_level": [
@@ -110,7 +126,25 @@
           "bytes": 142434464,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "executable",
+            "other",
+            "game-data",
+            "archive",
+            "video",
+            "library",
+            "installer",
+            "docs",
+            "config"
+          ],
+          "description": {
+            "title": "Time Lapse demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "LAPSE.EXE, TLOVIEW.EXE and TL.EXE inside; exact subtitle not proved"
+          },
+          "on_disc_text": null
         },
         {
           "name": "TOPGUN",
@@ -120,7 +154,26 @@
           "bytes": 140907076,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "other",
+            "audio",
+            "game-data",
+            "executable",
+            "library",
+            "installer",
+            "docs",
+            "patch",
+            "config",
+            "image"
+          ],
+          "description": {
+            "title": "Top Gun demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "Plainly named folder with movies, sound, maps and install files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MEGARACE",
@@ -130,7 +183,24 @@
           "bytes": 92518178,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "audio",
+            "other",
+            "image",
+            "executable",
+            "game-data",
+            "docs",
+            "config",
+            "installer"
+          ],
+          "description": {
+            "title": "MegaRace 2 demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "MEGA2.BAT plus cars and tracks folders"
+          },
+          "on_disc_text": null
         },
         {
           "name": "UGROUND",
@@ -140,7 +210,22 @@
           "bytes": 50072891,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "image",
+            "video",
+            "audio",
+            "archive",
+            "other",
+            "config"
+          ],
+          "description": {
+            "title": "PC Gamer Underground disc interface",
+            "kind": "interface",
+            "confidence": "confirmed",
+            "basis": "LAUNCHER.EXE with IMAGE and DEMOS menu assets; sleeve calls it Underground"
+          },
+          "on_disc_text": null
         },
         {
           "name": "CMTSDEMO",
@@ -150,7 +235,23 @@
           "bytes": 39536172,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "other",
+            "library",
+            "executable",
+            "config",
+            "docs",
+            "installer",
+            "game-data"
+          ],
+          "description": {
+            "title": "CMTS demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "AORDEMO",
@@ -160,7 +261,21 @@
           "bytes": 17954026,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "installer",
+            "executable",
+            "docs",
+            "other"
+          ],
+          "description": {
+            "title": "AOR demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "FBPRO96",
@@ -170,7 +285,20 @@
           "bytes": 17812993,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "executable",
+            "other",
+            "image",
+            "video",
+            "library",
+            "installer",
+            "docs",
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "PATCHES",
@@ -180,7 +308,17 @@
           "bytes": 13940466,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "patch"
+          ],
+          "description": {
+            "title": "Game patches",
+            "kind": "patch",
+            "confidence": "confirmed",
+            "basis": "Patch executables and zips in a plainly named folder"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MONTY",
@@ -190,7 +328,20 @@
           "bytes": 8468264,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "executable",
+            "image",
+            "archive",
+            "library",
+            "installer",
+            "docs",
+            "other",
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "AOLMOV.AVI",
@@ -200,7 +351,17 @@
           "bytes": 5795846,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "video"
+          ],
+          "description": {
+            "title": "America Online movie",
+            "kind": "video",
+            "confidence": "confirmed",
+            "basis": "Plainly named AOL movie file at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "SQUEST",
@@ -210,7 +371,17 @@
           "bytes": 3221591,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "installer",
+            "executable",
+            "other",
+            "docs",
+            "game-data"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "AOL",
@@ -220,7 +391,17 @@
           "bytes": 1919868,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "installer"
+          ],
+          "description": {
+            "title": "America Online access software",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": "SETUP.EXE and FULLDIAG.EXE; IA Oct 1995 list names America Online"
+          },
+          "on_disc_text": null
         },
         {
           "name": "AOLINSTL",
@@ -230,7 +411,17 @@
           "bytes": 1919868,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "installer"
+          ],
+          "description": {
+            "title": "America Online installer",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "Only SETUP.EXE inside; name plainly encodes AOL install"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DOOM2",
@@ -240,7 +431,20 @@
           "bytes": 1481801,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "archive",
+            "executable",
+            "docs"
+          ],
+          "description": {
+            "title": "Doom II add-on levels",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".WAD and .ZIP level files with level text files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "INDIANA",
@@ -250,7 +454,16 @@
           "bytes": 1409569,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "executable",
+            "installer",
+            "docs",
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "AOL.EXE",
@@ -260,7 +473,17 @@
           "bytes": 1259309,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "America Online installer",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "Plainly named AOL executable at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "H2O",
@@ -270,7 +493,14 @@
           "bytes": 984595,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "installer",
+            "other",
+            "docs"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "TWINBLOK",
@@ -280,7 +510,14 @@
           "bytes": 663443,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "installer",
+            "other",
+            "docs"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DESCENT2",
@@ -290,7 +527,20 @@
           "bytes": 421442,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "archive",
+            "docs",
+            "other"
+          ],
+          "description": {
+            "title": "Descent II add-on levels",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".HOG and .MN2 level files with readmes inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "WAR2",
@@ -300,7 +550,19 @@
           "bytes": 416299,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "other",
+            "archive",
+            "docs"
+          ],
+          "description": {
+            "title": "Warcraft II add-on scenarios",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".PUD scenario files and text files inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "HEXEN",
@@ -310,7 +572,19 @@
           "bytes": 354718,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "archive",
+            "docs"
+          ],
+          "description": {
+            "title": "Hexen add-on levels",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".WAD level files, level zips and text files inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "AUTORUN.EXE",
@@ -320,7 +594,17 @@
           "bytes": 186368,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "installer"
+          ],
+          "description": {
+            "title": "Disc autorun launcher",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Plainly named autorun executable at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "SETUP.EXE",
@@ -330,7 +614,17 @@
           "bytes": 24624,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "installer"
+          ],
+          "description": {
+            "title": "Disc setup program",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Root setup executable; exact role varies by disc"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MENU.BAT",
@@ -340,7 +634,17 @@
           "bytes": 4367,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Disc menu launcher",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Plainly named menu batch file at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "SETUP.LST",
@@ -350,7 +654,17 @@
           "bytes": 881,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "other"
+          ],
+          "description": {
+            "title": "Setup file list",
+            "kind": "docs",
+            "confidence": "likely",
+            "basis": "Plainly named setup list at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "AUTORUN.INF",
@@ -360,7 +674,17 @@
           "bytes": 50,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "config"
+          ],
+          "description": {
+            "title": "Disc autorun configuration",
+            "kind": "interface",
+            "confidence": "confirmed",
+            "basis": "Plainly named autorun file at disc root"
+          },
+          "on_disc_text": null
         }
       ]
     },

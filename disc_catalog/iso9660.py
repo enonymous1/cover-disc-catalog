@@ -247,6 +247,22 @@ def parse_iso(path: str | Path) -> IsoImage:
         )
 
 
+def read_iso_file(path: str | Path, extent: int, size_bytes: int) -> bytes:
+    """Read one file's bytes from inside an ISO or raw BIN image."""
+    chunks = []
+    remaining = size_bytes
+    sector = extent
+    with open(path, "rb") as handle:
+        reader = _detect_reader(handle, path)
+        while remaining > 0:
+            chunk = reader.read_sector(sector)
+            take = min(remaining, SECTOR_SIZE)
+            chunks.append(chunk[:take])
+            remaining -= take
+            sector += 1
+    return b"".join(chunks)
+
+
 def hash_iso_file(path: str | Path, extent: int, size_bytes: int) -> str:
     """SHA-256 of one file's bytes inside an ISO or raw BIN image."""
     import hashlib

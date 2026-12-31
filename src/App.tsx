@@ -3,6 +3,7 @@ import {
   archiveOrgCardBadge,
   archiveOrgStatusLabel,
   catalogStats,
+  discNeighbors,
   discSizeLabel,
   discTitle,
   formatBytes,
@@ -10,13 +11,21 @@ import {
   formatLabel,
   formatDate,
   hasCatalogedContents,
+  loadViewMode,
   parseRoute,
   queryCatalog,
+  saveViewMode,
+  sortDiscsForTable,
+  sortListingFiles,
   timelineBarHeights,
   timelineGroups,
   trackLayoutSummary,
   type Catalog,
   type CatalogFile,
+  type CatalogViewMode,
+  type DiscTableSortKey,
+  type ListingSortKey,
+  type SortDirection,
   type ContentType,
   type Disc,
   type SortMode,
@@ -30,7 +39,7 @@ import {
   type ThemeMode,
 } from "./lib/theme";
 
-const CATALOG_URL = `${import.meta.env.BASE_URL}catalog.json?v=0.5.0`;
+const CATALOG_URL = `${import.meta.env.BASE_URL}catalog.json?v=0.5.1`;
 
 function ThemeIcon({ mode }: { mode: ThemeMode }) {
   if (mode === "light") {
@@ -213,11 +222,12 @@ function LazyListing({ disc }: { disc: Disc }) {
   const [error, setError] = useState<string | null>(null);
   const [loading, setLoading] = useState(false);
   const [filter, setFilter] = useState("");
+  const sort = useSortState<ListingSortKey>("name");
 
   const load = () => {
     if (!disc.listing_file || loading) return;
     setLoading(true);
-    fetch(`${import.meta.env.BASE_URL}${disc.listing_file}?v=0.5.0`)
+    fetch(`${import.meta.env.BASE_URL}${disc.listing_file}?v=0.5.1`)
       .then((response) => {
         if (!response.ok) throw new Error(`listing returned ${response.status}`);
         return response.json() as Promise<ListingPayload>;
@@ -254,7 +264,18 @@ function LazyListing({ disc }: { disc: Disc }) {
     (file) =>
       terms.length === 0 || terms.every((term) => file.path.toLowerCase().includes(term)),
   );
-  const shown = matches.slice(0, LISTING_RENDER_CAP);
+  const sorted = sortListingFiles(matches, sort.key, sort.direction);
+  const shown = sorted.slice(0, LISTING_RENDER_CAP);
+  const header = (label: string, key: ListingSortKey, className?: string) => (
+    <SortableHeader
+      label={label}
+      sortKey={key}
+      activeKey={sort.key}
+      direction={sort.direction}
+      onSort={sort.onSort}
+      className={className}
+    />
+  );
   return (
     <>
       <div className="control listing-filter">
@@ -273,32 +294,303 @@ function LazyListing({ disc }: { disc: Disc }) {
           ? `, showing the first ${shown.length} (filter to narrow)`
           : ""}
       </p>
-      <ul className="file-list">
-        {shown.map((file) => (
-          <li key={`${file.source_image ?? ""}:${file.path}`}>
-            <span className="mono">
-              {file.path}
-              {file.is_directory ? "/" : ""}
-            </span>
-            <span className="file-meta">
-              {file.is_directory ? "folder" : `${file.category} · ${formatBytes(file.size_bytes)}`}
-              {file.modified ? ` · ${file.modified.slice(0, 10)}` : ""}
-            </span>
-          </li>
-        ))}
-      </ul>
+      <div className="table-wrap">
+        <table className="listing-table">
+          <caption className="visually-hidden">
+            Full file listing in a sortable table. Activate a column heading to sort.
+          </caption>
+          <thead>
+            <tr>
+              {header("Name", "name")}
+              {header("Size", "size", "col-size")}
+              {header("Modified", "modified", "col-modified")}
+              {header("Category", "category", "col-category")}
+            </tr>
+          </thead>
+          <tbody>
+            {shown.map((file) => (
+              <tr key={`${file.source_image ?? ""}:${file.path}`}>
+                <td className="mono">
+                  {file.is_directory ? "Folder: " : ""}
+                  {file.path}
+                  {file.is_directory ? "/" : ""}
+                  {file.description_text && (
+                    <span className="description-basis">{file.description_text}</span>
+                  )}
+                </td>
+                <td className="col-size">
+                  {file.is_directory ? "folder" : formatBytes(file.size_bytes)}
+                </td>
+                <td className="col-modified">{file.modified ? file.modified.slice(0, 10) : ""}</td>
+                <td className="col-category">{file.is_directory ? "folder" : file.category}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
     </>
   );
 }
 
-function DiscDetail({ disc }: { disc: Disc }) {
+function CopyHashButton({ value, label }: { value: string; label: string }) {
+  const [copied, setCopied] = useState(false);
+  return (
+    <button
+      type="button"
+      className="copy-button"
+      aria-label={`Copy ${label}`}
+      onClick={() => {
+        void navigator.clipboard?.writeText(value).then(() => {
+          setCopied(true);
+          window.setTimeout(() => setCopied(false), 2000);
+        });
+      }}
+    >
+      {copied ? "Copied" : "Copy"}
+    </button>
+  );
+}
+
+function SortableHeader<K extends string>({
+  label,
+  sortKey,
+  activeKey,
+  direction,
+  onSort,
+  className,
+}: {
+  label: string;
+  sortKey: K;
+  activeKey: K;
+  direction: SortDirection;
+  onSort: (key: K) => void;
+  className?: string | undefined;
+}) {
+  const active = activeKey === sortKey;
+  return (
+    <th
+      scope="col"
+      className={className}
+      aria-sort={active ? (direction === "asc" ? "ascending" : "descending") : undefined}
+    >
+      <button type="button" className="sort-button" onClick={() => onSort(sortKey)}>
+        {label}
+        <span aria-hidden="true">{active ? (direction === "asc" ? " ↑" : " ↓") : ""}</span>
+      </button>
+    </th>
+  );
+}
+
+function useSortState<K extends string>(initialKey: K) {
+  const [key, setKey] = useState<K>(initialKey);
+  const [direction, setDirection] = useState<SortDirection>("asc");
+  const onSort = (next: K) => {
+    if (next === key) {
+      setDirection(direction === "asc" ? "desc" : "asc");
+    } else {
+      setKey(next);
+      setDirection("asc");
+    }
+  };
+  return { key, direction, onSort };
+}
+
+function DiscTable({ discs }: { discs: Disc[] }) {
+  const sort = useSortState<DiscTableSortKey>("date");
+  const rows = useMemo(
+    () => sortDiscsForTable(discs, sort.key, sort.direction),
+    [discs, sort.key, sort.direction],
+  );
+  const header = (label: string, key: DiscTableSortKey, className?: string) => (
+    <SortableHeader
+      label={label}
+      sortKey={key}
+      activeKey={sort.key}
+      direction={sort.direction}
+      onSort={sort.onSort}
+      className={className}
+    />
+  );
+  return (
+    <div className="table-wrap">
+      <table className="disc-table">
+        <caption className="visually-hidden">
+          Discs in a sortable table. Activate a column heading to sort.
+        </caption>
+        <thead>
+          <tr>
+            {header("Date", "date")}
+            {header("Title", "title")}
+            {header("Size", "size", "col-size")}
+            {header("Format", "format", "col-format")}
+            {header("Archive ratio", "ratio", "col-ratio")}
+            {header("Entries indexed", "files", "col-files")}
+            {header("Archive.org", "archive-org", "col-ia")}
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((disc) => (
+            <tr key={disc.id} className={disc.status === "missing" ? "is-missing" : undefined}>
+              <td className="cell-date">{formatDate(disc.date)}</td>
+              <td>
+                <a href={`#/disc/${disc.id}`}>{discTitle(disc)}</a>
+                {disc.status === "missing" && <span className="status-badge">Missing</span>}
+                <span className="cell-sub">
+                  {formatLabel(disc)}
+                  {disc.archive?.ratio_pct != null ? ` · ${disc.archive.ratio_pct}% archive` : ""}
+                  {disc.files_indexed != null
+                    ? ` · ${disc.files_indexed.toLocaleString()} entries`
+                    : ""}
+                  {archiveOrgCardBadge(disc) ? ` · ${archiveOrgCardBadge(disc)}` : ""}
+                </span>
+              </td>
+              <td className="col-size">{discSizeLabel(disc)}</td>
+              <td className="col-format">
+                {disc.status === "missing" ? "No copy yet" : formatLabel(disc)}
+              </td>
+              <td className="col-ratio">
+                {disc.archive?.ratio_pct != null ? `${disc.archive.ratio_pct}%` : "None yet"}
+              </td>
+              <td className="col-files">
+                {disc.files_indexed != null ? disc.files_indexed.toLocaleString() : "Not indexed"}
+              </td>
+              <td className="col-ia">{archiveOrgStatusLabel(disc) ?? "Not compared"}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
+const TOP_LEVEL_PAGE = 15;
+
+function ContentsSummarySection({ disc }: { disc: Disc }) {
+  const summary = disc.contents_summary;
+  const [category, setCategory] = useState<string>("all");
+  const [showAll, setShowAll] = useState(false);
+  if (!summary) return null;
+  const rows =
+    category === "all"
+      ? summary.top_level
+      : summary.top_level.filter((entry) =>
+          (entry.categories ?? []).includes(category),
+        );
+  const shown = showAll ? rows : rows.slice(0, TOP_LEVEL_PAGE);
+  return (
+    <>
+      <p className="hint">
+        Grouped summary from the 2026-12-31 indexer scan: category totals and one row per
+        top-level folder or root file. Categories are a heuristic guess from file names and
+        extensions. Identified folders show a display title with its confidence; unidentified
+        folders keep their on-disc name only. The full per-file listing loads below on request.
+      </p>
+      <div className="chip-list" role="group" aria-label="Filter contents by file category">
+        <button
+          type="button"
+          className={category === "all" ? "chip chip-button is-active" : "chip chip-button"}
+          aria-pressed={category === "all"}
+          onClick={() => setCategory("all")}
+        >
+          all: {summary.total_files.toLocaleString()} files
+        </button>
+        {summary.categories.map((entry) => (
+          <button
+            key={entry.category}
+            type="button"
+            className={
+              category === entry.category ? "chip chip-button is-active" : "chip chip-button"
+            }
+            aria-pressed={category === entry.category}
+            onClick={() => setCategory(category === entry.category ? "all" : entry.category)}
+          >
+            {entry.category}: {entry.files.toLocaleString()} · {formatBytes(entry.bytes)}
+          </button>
+        ))}
+      </div>
+      <p className="result-count" role="status">
+        {rows.length} of {summary.top_level.length} top-level entries
+        {category !== "all" ? ` containing ${category} files` : ""}
+      </p>
+      <ul className="file-list top-level-list">
+        {shown.map((entry) => (
+          <li key={`${entry.name}-${entry.source_images.join(",")}`}>
+            <span className="top-level-name">
+              {entry.description ? (
+                <>
+                  <strong>{entry.description.title}</strong>{" "}
+                  <span className="mono">
+                    {entry.name}
+                    {entry.kind === "folder" ? "/" : ""}
+                  </span>{" "}
+                  <span className="description-kind">{entry.description.kind}</span>
+                  {entry.description.confidence !== "confirmed" && (
+                    <span className="confidence-label">{entry.description.confidence}</span>
+                  )}
+                  <span className="description-basis">{entry.description.basis}</span>
+                </>
+              ) : (
+                <>
+                  <span className="mono">
+                    {entry.name}
+                    {entry.kind === "folder" ? "/" : ""}
+                  </span>
+                  {entry.on_disc_text && (
+                    <span className="description-basis">
+                      On-disc readme: {entry.on_disc_text}
+                    </span>
+                  )}
+                </>
+              )}
+            </span>
+            <span className="file-meta">
+              {entry.files.toLocaleString()} file{entry.files === 1 ? "" : "s"} ·{" "}
+              {formatBytes(entry.bytes)}
+              {disc.multi_image && entry.source_images.length > 0
+                ? ` · ${entry.source_images.join(", ")}`
+                : ""}
+            </span>
+          </li>
+        ))}
+      </ul>
+      {rows.length > TOP_LEVEL_PAGE && (
+        <button
+          type="button"
+          className="archive-link listing-button"
+          aria-expanded={showAll}
+          onClick={() => setShowAll(!showAll)}
+        >
+          {showAll ? "Show fewer entries" : `Show all ${rows.length} entries`}
+        </button>
+      )}
+    </>
+  );
+}
+
+function DiscDetail({ disc, discs }: { disc: Disc; discs: Disc[] }) {
+  const neighbors = discNeighbors(discs, disc.id);
+  const archiveSha = disc.archive?.sha256 ?? disc.sha256;
   return (
     <main className="page">
-      <p>
+      <nav className="disc-nav" aria-label="Disc navigation">
         <a href="#/" className="back-link">
           ← All discs
         </a>
-      </p>
+        <span className="disc-nav-neighbors">
+          {neighbors.previous ? (
+            <a href={`#/disc/${neighbors.previous.id}`} rel="prev">
+              ← {discTitle(neighbors.previous)}
+            </a>
+          ) : (
+            <span aria-hidden="true" />
+          )}
+          {neighbors.next && (
+            <a href={`#/disc/${neighbors.next.id}`} rel="next">
+              {discTitle(neighbors.next)} →
+            </a>
+          )}
+        </span>
+      </nav>
       <header className="detail-header">
         <p className="disc-date">
           {formatDate(disc.date)}
@@ -327,10 +619,10 @@ function DiscDetail({ disc }: { disc: Disc }) {
             <dt>Issue code</dt>
             <dd>
               {disc.issue_code
-                ? `${disc.issue_code} (from image filename)`
+                ? `${disc.issue_code} (${disc.issue_code_source === "archive-org" ? "from Internet Archive match" : "from image filename"})`
                 : disc.issue
                   ? `Issue ${disc.issue}`
-                  : "Not in filename"}
+                  : "Not recorded"}
             </dd>
           </div>
           <div>
@@ -341,29 +633,46 @@ function DiscDetail({ disc }: { disc: Disc }) {
                 : "None yet"}
             </dd>
           </div>
-          <div>
+          <div className="fact-wide">
             <dt>Archive SHA-256</dt>
-            <dd className="mono">{disc.archive?.sha256 ?? disc.sha256 ?? "Not recorded yet"}</dd>
+            <dd className="hash-value">
+              <span className="mono">{archiveSha ?? "Not recorded yet"}</span>
+              {archiveSha && <CopyHashButton value={archiveSha} label="archive SHA-256" />}
+            </dd>
           </div>
           <div>
             <dt>Volume label</dt>
             <dd>{disc.volume_label ?? "Not indexed yet"}</dd>
           </div>
           <div>
-            <dt>Files indexed</dt>
+            <dt>Entries indexed</dt>
             <dd>
-              {disc.indexed
-                ? (disc.files_indexed ?? disc.files.length).toLocaleString()
-                : "Not indexed yet"}
+              {disc.indexed && disc.contents_summary
+                ? `${disc.contents_summary.total_entries.toLocaleString()} entries (${disc.contents_summary.total_files.toLocaleString()} files + ${disc.contents_summary.total_directories.toLocaleString()} folders)`
+                : disc.indexed
+                  ? `${(disc.files_indexed ?? disc.files.length).toLocaleString()} entries`
+                  : "Not indexed yet"}
             </dd>
           </div>
           <div>
             <dt>Track layout</dt>
-            <dd>{trackLayoutSummary(disc) ?? (disc.format === "bin-cue" ? "Not indexed yet" : "Single data track (ISO)")}</dd>
+            <dd>
+              {trackLayoutSummary(disc) ??
+                (disc.status === "missing"
+                  ? "No copy yet"
+                  : disc.format === "bin-cue"
+                    ? "Not indexed yet"
+                    : "Single data track (ISO)")}
+            </dd>
           </div>
-          <div>
+          <div className="fact-wide">
             <dt>Internet Archive match</dt>
-            <dd>{archiveOrgStatusLabel(disc) ?? "Not compared yet"}</dd>
+            <dd>
+              {archiveOrgStatusLabel(disc) ?? "Not compared yet"}
+              {disc.archive_org_status?.checked
+                ? ` (checked ${disc.archive_org_status.checked} by size and CRC32)`
+                : ""}
+            </dd>
           </div>
         </dl>
         {disc.duplicate_hash && (
@@ -393,13 +702,6 @@ function DiscDetail({ disc }: { disc: Disc }) {
         {disc.archive_org_status &&
           disc.archive_org_status.status !== "unknown" && (
             <div className="ia-status">
-              <p>
-                {archiveOrgStatusLabel(disc)}
-                {disc.archive_org_status.checked
-                  ? ` (checked ${disc.archive_org_status.checked} by size and CRC32 against archive.org item metadata)`
-                  : ""}
-                .
-              </p>
               {(disc.archive_org_status.images ?? []).length > 0 ? (
                 <ul className="file-list">
                   {(disc.archive_org_status.images ?? []).map((image) => (
@@ -514,37 +816,7 @@ function DiscDetail({ disc }: { disc: Disc }) {
           )}
         </h3>
         {disc.contents_summary ? (
-          <>
-            <p className="hint">
-              Grouped summary from the 2026-12-31 indexer scan: category totals and one row
-              per top-level folder or root file. Categories are a heuristic guess from file
-              names and extensions. The full per-file listing loads below on request.
-            </p>
-            <ul className="chip-list" aria-label="File categories">
-              {disc.contents_summary.categories.map((entry) => (
-                <li key={entry.category} className="chip">
-                  {entry.category}: {entry.files.toLocaleString()} · {formatBytes(entry.bytes)}
-                </li>
-              ))}
-            </ul>
-            <ul className="file-list top-level-list">
-              {disc.contents_summary.top_level.map((entry) => (
-                <li key={`${entry.name}-${entry.source_images.join(",")}`}>
-                  <span className="mono">
-                    {entry.name}
-                    {entry.kind === "folder" ? "/" : ""}
-                  </span>
-                  <span className="file-meta">
-                    {entry.files.toLocaleString()} file{entry.files === 1 ? "" : "s"} ·{" "}
-                    {formatBytes(entry.bytes)}
-                    {disc.multi_image && entry.source_images.length > 0
-                      ? ` · ${entry.source_images.join(", ")}`
-                      : ""}
-                  </span>
-                </li>
-              ))}
-            </ul>
-          </>
+          <ContentsSummarySection disc={disc} />
         ) : (
           <p className="empty-state">
             {disc.status === "missing"
@@ -578,6 +850,9 @@ export default function App() {
   const [contentType, setContentType] = useState<ContentType>("all");
   const [status, setStatus] = useState<StatusFilter>("all");
   const [sort, setSort] = useState<SortMode>("date-asc");
+  const [viewMode, setViewMode] = useState<CatalogViewMode>(() =>
+    loadViewMode(window.localStorage),
+  );
   const scrollRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -645,7 +920,7 @@ export default function App() {
           </main>
         )}
 
-        {catalog && route.view === "disc" && detailDisc && <DiscDetail disc={detailDisc} />}
+        {catalog && route.view === "disc" && detailDisc && <DiscDetail disc={detailDisc} discs={discs} />}
 
         {catalog && route.view === "disc" && !detailDisc && (
           <main className="page">
@@ -676,7 +951,7 @@ export default function App() {
                   <dd>{stats.missing}</dd>
                 </div>
                 <div>
-                  <dt>Files listed</dt>
+                  <dt>Entries listed</dt>
                   <dd>{stats.filesIndexed.toLocaleString()}</dd>
                 </div>
                 <div>
@@ -815,15 +1090,43 @@ export default function App() {
               </div>
             </section>
 
-            <p className="result-count" role="status">
-              {results.length} of {discs.length} discs
-            </p>
+            <div className="results-bar">
+              <p className="result-count" role="status">
+                {results.length} of {discs.length} discs
+              </p>
+              <div className="view-toggle" role="group" aria-label="Catalog view">
+                <button
+                  type="button"
+                  aria-pressed={viewMode === "grid"}
+                  className={viewMode === "grid" ? "is-active" : undefined}
+                  onClick={() => {
+                    setViewMode("grid");
+                    saveViewMode(window.localStorage, "grid");
+                  }}
+                >
+                  Grid
+                </button>
+                <button
+                  type="button"
+                  aria-pressed={viewMode === "list"}
+                  className={viewMode === "list" ? "is-active" : undefined}
+                  onClick={() => {
+                    setViewMode("list");
+                    saveViewMode(window.localStorage, "list");
+                  }}
+                >
+                  List
+                </button>
+              </div>
+            </div>
 
             {results.length === 0 ? (
               <p className="empty-state">
                 Nothing matches that search. Try fewer words, or clear the year, content
                 type, and status filters.
               </p>
+            ) : viewMode === "list" ? (
+              <DiscTable discs={results} />
             ) : (
               <div className="disc-grid">
                 {results.map((disc) => (

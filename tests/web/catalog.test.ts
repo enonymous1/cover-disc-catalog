@@ -5,17 +5,23 @@ import { describe, expect, it } from "vitest";
 import {
   archiveOrgStatusLabel,
   catalogStats,
+  discNeighbors,
   discSizeLabel,
   formatApproxMb,
   formatBytes,
   formatDate,
   groupFiles,
+  loadViewMode,
   parseRoute,
   queryCatalog,
+  saveViewMode,
+  sortDiscsForTable,
+  sortListingFiles,
   timelineBarHeights,
   timelineGroups,
   trackLayoutSummary,
   type Catalog,
+  type CatalogFile,
   type Disc,
 } from "../../src/lib/catalog";
 import { isThemeMode, loadThemeMode, resolveTheme } from "../../src/lib/theme";
@@ -363,7 +369,7 @@ describe("timeline bars and polish guards (v0.3.1)", () => {
   it("favicon links are present, versioned, and the files exist", () => {
     const html = readFileSync(join(ROOT, "index.html"), "utf8");
     for (const file of ["favicon.svg", "favicon-32.png", "apple-touch-icon.png"]) {
-      expect(html, file).toContain(`${file}?v=0.5.0`);
+      expect(html, file).toContain(`${file}?v=0.5.1`);
       expect(existsSync(join(ROOT, "public", file)), file).toBe(true);
     }
     expect(html).toContain('rel="apple-touch-icon"');
@@ -435,7 +441,7 @@ describe("archive.org status in shipped catalog (v0.4.1)", () => {
   });
 });
 
-describe("full scan folded in (v0.5.0)", () => {
+describe("full scan folded in (v0.5.1)", () => {
   const catalog = JSON.parse(
     readFileSync(join(ROOT, "public", "catalog.json"), "utf8"),
   ) as Catalog;
@@ -491,5 +497,126 @@ describe("full scan folded in (v0.5.0)", () => {
     const base = { year: "all", contentType: "files" as const, status: "all" as const, sort: "date-asc" as const };
     const hits = queryCatalog(catalog.discs, { ...base, search: "brain13" });
     expect(hits.map((entry) => entry.id)).toContain("pcg-1995-07");
+  });
+});
+
+describe("descriptions, grid/list, sortable tables (v0.5.1)", () => {
+  const catalog = JSON.parse(
+    readFileSync(join(ROOT, "public", "catalog.json"), "utf8"),
+  ) as Catalog;
+
+  it("searching a real game title finds the disc by display title", () => {
+    const base = { year: "all", contentType: "all" as const, status: "all" as const, sort: "date-asc" as const };
+    // BRAIN13 folder, identified as Brain Dead 13 on July 1995.
+    expect(queryCatalog(catalog.discs, { ...base, search: "Brain Dead 13" }).map((d) => d.id)).toContain("pcg-1995-07");
+    expect(queryCatalog(catalog.discs, { ...base, search: "Buried in Time" }).map((d) => d.id)).toContain("pcg-1995-07");
+    const july = catalog.discs.find((d) => d.id === "pcg-1995-07");
+    const brain = july?.contents_summary?.top_level.find((row) => row.name === "BRAIN13");
+    expect(brain?.description?.title).toContain("Brain Dead 13");
+    expect(brain?.description?.confidence).toBe("confirmed");
+    expect(july?.issue_code).toBe("Disc 8");
+    expect(july?.issue_code_source).toBe("archive-org");
+  });
+
+  it("grid and list render the same filtered set", () => {
+    const queries = [
+      { search: "", year: "all", contentType: "all" as const, status: "all" as const, sort: "date-asc" as const },
+      { search: "directx", year: "1998", contentType: "all" as const, status: "owned" as const, sort: "date-desc" as const },
+      { search: "", year: "all", contentType: "all" as const, status: "missing" as const, sort: "title" as const },
+    ];
+    for (const query of queries) {
+      const filtered = queryCatalog(catalog.discs, query);
+      for (const key of ["date", "title", "size", "format", "ratio", "files", "archive-org"] as const) {
+        for (const direction of ["asc", "desc"] as const) {
+          const table = sortDiscsForTable(filtered, key, direction);
+          expect(new Set(table.map((d) => d.id)), `${key} ${direction}`).toEqual(
+            new Set(filtered.map((d) => d.id)),
+          );
+          expect(table).toHaveLength(filtered.length);
+        }
+      }
+    }
+    // Both views consume the same results value in the component.
+    const app = readFileSync(join(ROOT, "src", "App.tsx"), "utf8");
+    expect(app).toContain("<DiscTable discs={results} />");
+    expect(app).toContain("results.map((disc) => (");
+    expect(app).toContain('aria-pressed={viewMode === "list"}');
+  });
+
+  it("table sorting puts unknown values last in both directions", () => {
+    const missing = catalog.discs.filter((d) => d.status === "missing");
+    const owned = catalog.discs.filter((d) => d.status === "owned");
+    for (const direction of ["asc", "desc"] as const) {
+      const byRatio = sortDiscsForTable(catalog.discs, "ratio", direction);
+      expect(byRatio.slice(-missing.length).every((d) => d.status === "missing")).toBe(true);
+      const bySize = sortDiscsForTable(catalog.discs, "size", direction);
+      expect(bySize.slice(-missing.length).every((d) => d.status === "missing")).toBe(true);
+    }
+    const byRatioAsc = sortDiscsForTable(owned, "ratio", "asc");
+    const ratios = byRatioAsc.map((d) => d.archive?.ratio_pct ?? 0);
+    expect(ratios).toEqual([...ratios].sort((a, b) => a - b));
+  });
+
+  it("view preference round-trips and defaults to grid", () => {
+    const store = new Map<string, string>();
+    const storage = {
+      getItem: (key: string) => store.get(key) ?? null,
+      setItem: (key: string, value: string) => void store.set(key, value),
+    };
+    expect(loadViewMode(storage)).toBe("grid");
+    saveViewMode(storage, "list");
+    expect(loadViewMode(storage)).toBe("list");
+    store.set("cover-disc-catalog-view", "sepia");
+    expect(loadViewMode(storage)).toBe("grid");
+  });
+
+  it("listing sort is correct and fast at July 1995 scale", () => {
+    const listing = JSON.parse(
+      readFileSync(join(ROOT, "public", "disc-files", "pcg-1995-07.json"), "utf8"),
+    ) as { files: CatalogFile[] };
+    expect(listing.files).toHaveLength(2569);
+    const start = performance.now();
+    const bySize = sortListingFiles(listing.files, "size", "desc");
+    const elapsed = performance.now() - start;
+    expect(elapsed).toBeLessThan(250);
+    const sizes = bySize.filter((f) => !f.is_directory).map((f) => f.size_bytes);
+    // Directories carry size 0 in the listing, so file sizes descend.
+    expect(sizes[0]).toBe(Math.max(...listing.files.map((f) => f.size_bytes)));
+    const byName = sortListingFiles(listing.files, "name", "asc");
+    expect(byName[0]?.path.toLowerCase()).toBe(
+      [...listing.files].map((f) => f.path.toLowerCase()).sort()[0],
+    );
+    const byCategory = sortListingFiles(listing.files, "category", "asc");
+    expect(byCategory.some((f) => f.is_directory)).toBe(true);
+  });
+
+  it("prev/next neighbors are chronological and include missing discs", () => {
+    const jan1998 = discNeighbors(catalog.discs, "pcg-1998-01");
+    expect(jan1998.previous?.date).toBe("1997-12");
+    expect(jan1998.next?.date).toBe("1998-03");
+    const first = discNeighbors(catalog.discs, "pcg-1995-07");
+    expect(first.previous).toBeNull();
+    expect(first.next?.date).toBe("1995-10");
+    const last = discNeighbors(catalog.discs, "pcg-2005-02");
+    expect(last.next).toBeNull();
+    expect(last.previous?.date).toBe("2001-04");
+  });
+
+  it("detail polish structure: chips, copy, nav, no nested scroll box", () => {
+    const app = readFileSync(join(ROOT, "src", "App.tsx"), "utf8");
+    const css = readFileSync(join(ROOT, "src", "styles.css"), "utf8");
+    expect(app).toContain("aria-pressed={category === entry.category}");
+    expect(app).toContain("CopyHashButton");
+    expect(app).toContain('rel="prev"');
+    expect(app).toContain('rel="next"');
+    expect(app).toContain("entries (");
+    expect(app).toContain("files + ");
+    expect(app).toContain("from Internet Archive match");
+    expect(app).toContain("Show all ${rows.length} entries");
+    // The old nested scroll box stays gone.
+    expect(css).not.toMatch(/\.top-level-list \{[^}]*max-height: 22rem/);
+    expect(css).toMatch(/\.top-level-list \{[^}]*overflow: visible;/s);
+    // Sortable headers carry aria-sort.
+    expect(app).toContain("aria-sort={active ?");
   });
 });

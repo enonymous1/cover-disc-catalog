@@ -2,12 +2,13 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.5.0",
+  "generator_version": "0.5.1",
   "disc": {
     "id": "pcg-1998-10",
     "title": "PC Gamer October 1998",
     "issue": null,
     "issue_code": "PCGAMER4_4",
+    "issue_code_source": "filename",
     "date": "1998-10",
     "status": "owned",
     "format": "iso",
@@ -77,14 +78,24 @@
           "bytes": 504290541
         },
         {
-          "category": "other",
-          "files": 1547,
-          "bytes": 269911798
+          "category": "archive",
+          "files": 82,
+          "bytes": 299466707
         },
         {
-          "category": "archive",
-          "files": 41,
-          "bytes": 222987808
+          "category": "game-data",
+          "files": 225,
+          "bytes": 67615295
+        },
+        {
+          "category": "other",
+          "files": 298,
+          "bytes": 62840961
+        },
+        {
+          "category": "library",
+          "files": 674,
+          "bytes": 59413451
         },
         {
           "category": "installer",
@@ -98,18 +109,23 @@
         },
         {
           "category": "image",
-          "files": 243,
-          "bytes": 22544598
+          "files": 251,
+          "bytes": 22559998
         },
         {
           "category": "docs",
-          "files": 58,
-          "bytes": 16749220
+          "files": 83,
+          "bytes": 17659228
         },
         {
           "category": "patch",
           "files": 10,
           "bytes": 10933641
+        },
+        {
+          "category": "config",
+          "files": 276,
+          "bytes": 2637784
         },
         {
           "category": "video",
@@ -126,7 +142,25 @@
           "bytes": 63068848,
           "source_images": [
             "PCGAMER4_4.ISO"
-          ]
+          ],
+          "categories": [
+            "executable",
+            "archive",
+            "library",
+            "other",
+            "docs",
+            "installer",
+            "game-data",
+            "config",
+            "image"
+          ],
+          "description": {
+            "title": "EarthLink internet access software",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": "Children NSCOMM, MSIE4, DIALER; NETSCAPE.EXE and ACCESS.EXE inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "JA2DEMO",
@@ -136,7 +170,24 @@
           "bytes": 62924736,
           "source_images": [
             "PCGAMER4_4.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "image",
+            "game-data",
+            "installer",
+            "library",
+            "executable",
+            "other",
+            "config"
+          ],
+          "description": {
+            "title": "Jagged Alliance 2 demo",
+            "kind": "demo",
+            "confidence": "confirmed",
+            "basis": "InstallShield cab; IA Oct 1998 list names Jagged Alliance 2"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PGDEMO",
@@ -146,7 +197,25 @@
           "bytes": 61165697,
           "source_images": [
             "PCGAMER4_4B.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "library",
+            "executable",
+            "image",
+            "config",
+            "other",
+            "installer",
+            "game-data",
+            "docs"
+          ],
+          "description": {
+            "title": "Panzer General II demo (1997) and unidentified PG demo (1998)",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "1997 sleeve lists Panzer General II; 1998 folder has only installer and QuickTime"
+          },
+          "on_disc_text": null
         },
         {
           "name": "TOAWDEMO",
@@ -156,7 +225,27 @@
           "bytes": 53301938,
           "source_images": [
             "PCGAMER4_4.ISO"
-          ]
+          ],
+          "categories": [
+            "audio",
+            "image",
+            "video",
+            "other",
+            "executable",
+            "archive",
+            "docs",
+            "library",
+            "game-data",
+            "installer",
+            "config"
+          ],
+          "description": {
+            "title": "The Operational Art of War demo",
+            "kind": "demo",
+            "confidence": "confirmed",
+            "basis": "opart_md.exe, OPART.HLP and scenarios; IA Oct 1998 list names the game"
+          },
+          "on_disc_text": null
         },
         {
           "name": "WPZDEMO",
@@ -166,7 +255,24 @@
           "bytes": 52629977,
           "source_images": [
             "PCGAMER4_4.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "image",
+            "library",
+            "installer",
+            "game-data",
+            "executable",
+            "other",
+            "config"
+          ],
+          "description": {
+            "title": "WayPoint Zeta demo",
+            "kind": "demo",
+            "confidence": "confirmed",
+            "basis": "zeta.ico and setup cab; IA Oct 1998 list names WayPoint Zeta"
+          },
+          "on_disc_text": null
         },
         {
           "name": "CS2DEMO",
@@ -176,7 +282,17 @@
           "bytes": 50570752,
           "source_images": [
             "PCGAMER4_4.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "CyberStorm 2: Corporate Wars demo",
+            "kind": "demo",
+            "confidence": "confirmed",
+            "basis": "cs2demo.exe; IA Oct 1998 list names CyberStorm 2"
+          },
+          "on_disc_text": null
         },
         {
           "name": "GNMDEMO",
@@ -186,7 +302,27 @@
           "bytes": 46220107,
           "source_images": [
             "PCGAMER4_4B.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "other",
+            "audio",
+            "library",
+            "executable",
+            "archive",
+            "image",
+            "patch",
+            "installer",
+            "config",
+            "docs"
+          ],
+          "description": {
+            "title": "Get Medieval demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "GNM.exe with textures and data; IA Oct 1998 list names Get Medieval"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MINIGOLF",
@@ -196,7 +332,17 @@
           "bytes": 45634560,
           "source_images": [
             "PCGAMER4_4B.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Mini Golf Deluxe demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "mgdlxdmo.exe inside; title expanded from executable abbreviation"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MHDEMO",
@@ -206,7 +352,17 @@
           "bytes": 44825426,
           "source_images": [
             "PCGAMER4_4.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Motorhead demo (1998) and smaller MH installer (1997)",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "mhfoxintro.exe in 1998; IA Oct 1998 list names Motorhead"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MSPRING",
@@ -216,7 +372,25 @@
           "bytes": 41676635,
           "source_images": [
             "PCGAMER4_4.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "docs",
+            "executable",
+            "game-data",
+            "installer",
+            "image",
+            "library",
+            "other",
+            "config"
+          ],
+          "description": {
+            "title": "MindSpring PipeLine+ internet access software",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": "INSTALL and MANUAL folders; web listing names MindSpring PipeLine+ installer"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MORPHEUS",
@@ -226,7 +400,26 @@
           "bytes": 35103113,
           "source_images": [
             "PCGAMER4_4.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "archive",
+            "installer",
+            "game-data",
+            "library",
+            "image",
+            "docs",
+            "video",
+            "executable",
+            "config"
+          ],
+          "description": {
+            "title": "Morpheus demo",
+            "kind": "demo",
+            "confidence": "confirmed",
+            "basis": "MorpheusDemo folder and Demo.Map inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "ROMDEMO",
@@ -236,7 +429,18 @@
           "bytes": 34400423,
           "source_images": [
             "PCGAMER4_4B.ISO"
-          ]
+          ],
+          "categories": [
+            "executable",
+            "docs"
+          ],
+          "description": {
+            "title": "ROM demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "ACDEMO",
@@ -246,7 +450,21 @@
           "bytes": 34287374,
           "source_images": [
             "PCGAMER4_4.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "installer",
+            "library",
+            "executable",
+            "config"
+          ],
+          "description": {
+            "title": "AC demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "SINDEMO",
@@ -256,7 +474,17 @@
           "bytes": 34116608,
           "source_images": [
             "PCGAMER4_4.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "SIN demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "SCDEMO",
@@ -266,7 +494,24 @@
           "bytes": 34104914,
           "source_images": [
             "PCGAMER4_4B.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "library",
+            "game-data",
+            "installer",
+            "docs",
+            "executable",
+            "other",
+            "config"
+          ],
+          "description": {
+            "title": "SC demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "CM.EXE",
@@ -276,7 +521,17 @@
           "bytes": 33833027,
           "source_images": [
             "PCGAMER4_4.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Coconut Monkey disc feature",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Root exe beside CMCOLOR and CMGAMES; Coconut Monkey was the disc mascot"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DIRECTX",
@@ -287,7 +542,23 @@
           "source_images": [
             "PCGAMER4_4.ISO",
             "PCGAMER4_4B.ISO"
-          ]
+          ],
+          "categories": [
+            "library",
+            "config",
+            "executable",
+            "other",
+            "installer",
+            "game-data",
+            "docs"
+          ],
+          "description": {
+            "title": "Microsoft DirectX redistributable",
+            "kind": "redistributable",
+            "confidence": "confirmed",
+            "basis": "DXSETUP.EXE plus DirectDraw and Direct3D DLLs and drivers"
+          },
+          "on_disc_text": null
         },
         {
           "name": "BIGDEMO",
@@ -297,7 +568,17 @@
           "bytes": 30593024,
           "source_images": [
             "PCGAMER4_4B.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "BIG demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "101DEMO",
@@ -307,7 +588,17 @@
           "bytes": 28831731,
           "source_images": [
             "PCGAMER4_4B.ISO"
-          ]
+          ],
+          "categories": [
+            "installer"
+          ],
+          "description": {
+            "title": "101 demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "BZDEMO",
@@ -317,7 +608,17 @@
           "bytes": 28328960,
           "source_images": [
             "PCGAMER4_4B.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "BZ demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MAX2DEMO",
@@ -327,7 +628,17 @@
           "bytes": 27620914,
           "source_images": [
             "PCGAMER4_4B.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "MAX2 demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "WARGAMES",
@@ -337,7 +648,19 @@
           "bytes": 25330417,
           "source_images": [
             "PCGAMER4_4B.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "image",
+            "game-data",
+            "installer",
+            "library",
+            "executable",
+            "other",
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "IWAR",
@@ -347,7 +670,12 @@
           "bytes": 22198245,
           "source_images": [
             "PCGAMER4_4B.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "TRDEMO",
@@ -357,7 +685,23 @@
           "bytes": 21840718,
           "source_images": [
             "PCGAMER4_4B.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "archive",
+            "game-data",
+            "installer",
+            "executable",
+            "library",
+            "config"
+          ],
+          "description": {
+            "title": "TR demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MONTZUMA",
@@ -367,7 +711,12 @@
           "bytes": 21251863,
           "source_images": [
             "PCGAMER4_4.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "ADDONS",
@@ -377,7 +726,17 @@
           "bytes": 20727757,
           "source_images": [
             "PCGAMER4_4.ISO"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": {
+            "title": "Game add-ons, levels and mods",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": "Child folders QUAKE2, TA, WAR2, DUKE3D, STARCRFT with mod and level files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PLNECRZY",
@@ -387,7 +746,12 @@
           "bytes": 18889216,
           "source_images": [
             "PCGAMER4_4.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "EMERGNCY",
@@ -397,7 +761,12 @@
           "bytes": 16814592,
           "source_images": [
             "PCGAMER4_4B.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "HOTDDEMO",
@@ -407,7 +776,17 @@
           "bytes": 16189214,
           "source_images": [
             "PCGAMER4_4B.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "HOTD demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "GMDEMO",
@@ -417,7 +796,17 @@
           "bytes": 16025351,
           "source_images": [
             "PCGAMER4_4.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "GM demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "EAW_DEMO",
@@ -427,7 +816,25 @@
           "bytes": 15385955,
           "source_images": [
             "PCGAMER4_4.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "image",
+            "installer",
+            "game-data",
+            "docs",
+            "library",
+            "executable",
+            "other",
+            "config"
+          ],
+          "description": {
+            "title": "EAW demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "LCDEMO",
@@ -437,7 +844,17 @@
           "bytes": 10612224,
           "source_images": [
             "PCGAMER4_4B.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "LC demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PATCHES",
@@ -447,7 +864,17 @@
           "bytes": 10119561,
           "source_images": [
             "PCGAMER4_4.ISO"
-          ]
+          ],
+          "categories": [
+            "patch"
+          ],
+          "description": {
+            "title": "Game patches",
+            "kind": "patch",
+            "confidence": "confirmed",
+            "basis": "Patch executables and zips in a plainly named folder"
+          },
+          "on_disc_text": null
         },
         {
           "name": "CMCOLOR",
@@ -457,7 +884,18 @@
           "bytes": 7780817,
           "source_images": [
             "PCGAMER4_4.ISO"
-          ]
+          ],
+          "categories": [
+            "executable",
+            "docs"
+          ],
+          "description": {
+            "title": "Coconut Monkey PDF extras with Acrobat Reader",
+            "kind": "docs",
+            "confidence": "likely",
+            "basis": "ar32e301.exe Acrobat installer and Tragedies.pdf beside CM.EXE"
+          },
+          "on_disc_text": null
         },
         {
           "name": "AIRHOCKY",
@@ -467,7 +905,13 @@
           "bytes": 6930551,
           "source_images": [
             "PCGAMER4_4.ISO"
-          ]
+          ],
+          "categories": [
+            "executable",
+            "docs"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DATABASE",
@@ -477,7 +921,20 @@
           "bytes": 5576192,
           "source_images": [
             "PCGAMER4_4.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "executable",
+            "library",
+            "patch"
+          ],
+          "description": {
+            "title": "PC Gamer reviews, demos and patches database",
+            "kind": "docs",
+            "confidence": "confirmed",
+            "basis": "CD Demos Database.USR, Review Database.USR and PC Gamer Database.EXE"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PCGAMER.EXE",
@@ -488,7 +945,17 @@
           "source_images": [
             "PCGAMER4_4.ISO",
             "PCGAMER4_4B.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "PC Gamer disc interface",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Root interface executable beside MEDIA and CM.EXE"
+          },
+          "on_disc_text": null
         },
         {
           "name": "CMGAMES",
@@ -498,7 +965,19 @@
           "bytes": 2150747,
           "source_images": [
             "PCGAMER4_4.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "installer",
+            "docs"
+          ],
+          "description": {
+            "title": "Coconut Monkey mini-games",
+            "kind": "full game",
+            "confidence": "likely",
+            "basis": "MONKCOMM, MONKDETH, MONKMADN, MONKRACE and MONKROID game folders"
+          },
+          "on_disc_text": null
         },
         {
           "name": "WINZIP",
@@ -508,7 +987,17 @@
           "bytes": 709120,
           "source_images": [
             "PCGAMER4_4.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "WinZip archive utility",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": "winzip95.exe inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "SKY32V3C.DLL",
@@ -519,7 +1008,17 @@
           "source_images": [
             "PCGAMER4_4.ISO",
             "PCGAMER4_4B.ISO"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "Interface support library",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "Root DLL beside disc interface files; specific vendor unproved"
+          },
+          "on_disc_text": null
         },
         {
           "name": "WHEE.WAV",
@@ -529,7 +1028,17 @@
           "bytes": 44156,
           "source_images": [
             "PCGAMER4_4.ISO"
-          ]
+          ],
+          "categories": [
+            "audio"
+          ],
+          "description": {
+            "title": "Interface sound effect",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "Sound file at disc root beside interface files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "BUTTON2.WAV",
@@ -540,7 +1049,17 @@
           "source_images": [
             "PCGAMER4_4.ISO",
             "PCGAMER4_4B.ISO"
-          ]
+          ],
+          "categories": [
+            "audio"
+          ],
+          "description": {
+            "title": "Interface button sound",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "Plainly named button sound at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "LICENSE.TXT",
@@ -551,7 +1070,17 @@
           "source_images": [
             "PCGAMER4_4.ISO",
             "PCGAMER4_4B.ISO"
-          ]
+          ],
+          "categories": [
+            "docs"
+          ],
+          "description": {
+            "title": "License text",
+            "kind": "docs",
+            "confidence": "confirmed",
+            "basis": "Plainly named license file at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "BUTTON.WAV",
@@ -562,7 +1091,17 @@
           "source_images": [
             "PCGAMER4_4.ISO",
             "PCGAMER4_4B.ISO"
-          ]
+          ],
+          "categories": [
+            "audio"
+          ],
+          "description": {
+            "title": "Interface button sound",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "Plainly named button sound at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PCG-READ.TXT",
@@ -573,7 +1112,17 @@
           "source_images": [
             "PCGAMER4_4.ISO",
             "PCGAMER4_4B.ISO"
-          ]
+          ],
+          "categories": [
+            "docs"
+          ],
+          "description": {
+            "title": "PC Gamer disc readme",
+            "kind": "docs",
+            "confidence": "confirmed",
+            "basis": "Plainly named PCG readme file at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "ICON.ICO",
@@ -584,7 +1133,17 @@
           "source_images": [
             "PCGAMER4_4.ISO",
             "PCGAMER4_4B.ISO"
-          ]
+          ],
+          "categories": [
+            "image"
+          ],
+          "description": {
+            "title": "Disc icon",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": "Plainly named icon file at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "AUTORUN.INF",
@@ -595,7 +1154,17 @@
           "source_images": [
             "PCGAMER4_4.ISO",
             "PCGAMER4_4B.ISO"
-          ]
+          ],
+          "categories": [
+            "config"
+          ],
+          "description": {
+            "title": "Disc autorun configuration",
+            "kind": "interface",
+            "confidence": "confirmed",
+            "basis": "Plainly named autorun file at disc root"
+          },
+          "on_disc_text": null
         }
       ]
     },

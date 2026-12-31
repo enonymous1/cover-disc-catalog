@@ -2,12 +2,13 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.5.0",
+  "generator_version": "0.5.1",
   "disc": {
     "id": "pcg-1995-07",
     "title": "PC Gamer July 1995",
     "issue": null,
-    "issue_code": null,
+    "issue_code": "Disc 8",
+    "issue_code_source": "archive-org",
     "date": "1995-07",
     "status": "owned",
     "format": "iso",
@@ -57,8 +58,13 @@
       "categories": [
         {
           "category": "other",
-          "files": 1639,
-          "bytes": 318120073
+          "files": 936,
+          "bytes": 166666625
+        },
+        {
+          "category": "game-data",
+          "files": 358,
+          "bytes": 142000445
         },
         {
           "category": "video",
@@ -67,8 +73,13 @@
         },
         {
           "category": "image",
-          "files": 429,
-          "bytes": 28077235
+          "files": 441,
+          "bytes": 28507223
+        },
+        {
+          "category": "archive",
+          "files": 246,
+          "bytes": 17453431
         },
         {
           "category": "executable",
@@ -77,8 +88,8 @@
         },
         {
           "category": "audio",
-          "files": 113,
-          "bytes": 12997494
+          "files": 117,
+          "bytes": 13116510
         },
         {
           "category": "patch",
@@ -86,9 +97,9 @@
           "bytes": 12437625
         },
         {
-          "category": "archive",
-          "files": 20,
-          "bytes": 11699959
+          "category": "library",
+          "files": 54,
+          "bytes": 2731063
         },
         {
           "category": "installer",
@@ -97,8 +108,13 @@
         },
         {
           "category": "docs",
-          "files": 88,
-          "bytes": 642616
+          "files": 96,
+          "bytes": 1015755
+        },
+        {
+          "category": "config",
+          "files": 41,
+          "bytes": 46325
         }
       ],
       "top_level": [
@@ -110,7 +126,19 @@
           "bytes": 135942587,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "image",
+            "executable"
+          ],
+          "description": {
+            "title": "Brain Dead 13 demo",
+            "kind": "demo",
+            "confidence": "confirmed",
+            "basis": "BDDEMO.EXE; web sources identify Brain Dead 13, 1995 ReadySoft movie game"
+          },
+          "on_disc_text": null
         },
         {
           "name": "BITDATA",
@@ -120,7 +148,21 @@
           "bytes": 129273072,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "video",
+            "other",
+            "image",
+            "executable",
+            "audio"
+          ],
+          "description": {
+            "title": "The Journeyman Project 2: Buried in Time demo",
+            "kind": "demo",
+            "confidence": "confirmed",
+            "basis": "BIT2416.EXE and BIT816.EXE are documented Buried in Time demo executables"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PUNKGRUB",
@@ -130,7 +172,18 @@
           "bytes": 49228571,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "executable"
+          ],
+          "description": {
+            "title": "Necrobius demo",
+            "kind": "demo",
+            "confidence": "confirmed",
+            "basis": "N_BIUS.EXE is listed in ScummVM tables as the Necrobius demo executable"
+          },
+          "on_disc_text": null
         },
         {
           "name": "SHGMDEMO",
@@ -140,7 +193,24 @@
           "bytes": 27335818,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "archive",
+            "library",
+            "executable",
+            "docs",
+            "installer",
+            "config",
+            "audio"
+          ],
+          "description": {
+            "title": "Shanghai: Great Moments demo",
+            "kind": "demo",
+            "confidence": "confirmed",
+            "basis": "SHGM.EXE and DATA/MJONGG files; web notes place Shanghai Great Moments in SHGM"
+          },
+          "on_disc_text": null
         },
         {
           "name": "HODJPODJ",
@@ -150,7 +220,27 @@
           "bytes": 23905874,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "audio",
+            "video",
+            "image",
+            "library",
+            "archive",
+            "executable",
+            "other",
+            "game-data",
+            "installer",
+            "docs",
+            "config"
+          ],
+          "description": {
+            "title": "Hodj 'n' Podj demo",
+            "kind": "demo",
+            "confidence": "confirmed",
+            "basis": "HNPDEMO.EXE plus HNPMAZE.DLL and HNPRIDL.DLL inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "GENIE",
@@ -160,7 +250,25 @@
           "bytes": 14228127,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "other",
+            "executable",
+            "installer",
+            "docs",
+            "patch",
+            "image",
+            "game-data",
+            "config"
+          ],
+          "description": {
+            "title": "GEnie online service games",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "CYBERSTK and AIRWARRI child folders; IA Oct 1995 list names Genie service"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DAY",
@@ -170,7 +278,12 @@
           "bytes": 12446188,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "other"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "PATCHES",
@@ -180,7 +293,17 @@
           "bytes": 12405352,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "patch"
+          ],
+          "description": {
+            "title": "Game patches",
+            "kind": "patch",
+            "confidence": "confirmed",
+            "basis": "Patch executables and zips in a plainly named folder"
+          },
+          "on_disc_text": null
         },
         {
           "name": "BCRACERS",
@@ -190,7 +313,23 @@
           "bytes": 9377247,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "game-data",
+            "executable",
+            "library",
+            "installer",
+            "config",
+            "docs"
+          ],
+          "description": {
+            "title": "BC Racers demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "BCRACERS.EXE inside a plainly named folder"
+          },
+          "on_disc_text": null
         },
         {
           "name": "IMAGINE",
@@ -200,7 +339,25 @@
           "bytes": 8611502,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "executable",
+            "docs",
+            "library",
+            "installer",
+            "patch",
+            "image",
+            "config",
+            "game-data"
+          ],
+          "description": {
+            "title": "ImagiNation Network online service",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "INN child folder with INN.BAT; IA Oct 1995 list names ImagiNation service"
+          },
+          "on_disc_text": null
         },
         {
           "name": "SND",
@@ -210,7 +367,12 @@
           "bytes": 6652792,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "other"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "PRINCE",
@@ -220,7 +382,21 @@
           "bytes": 5356609,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "image",
+            "executable",
+            "game-data",
+            "video",
+            "audio",
+            "installer",
+            "library",
+            "other",
+            "docs",
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SSFII",
@@ -230,7 +406,23 @@
           "bytes": 4285103,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "installer",
+            "game-data",
+            "image",
+            "docs",
+            "executable",
+            "config"
+          ],
+          "description": {
+            "title": "Super Street Fighter II Turbo demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "SF2TURBO.1, INSTSSF2.BAT and GAMETEK.PCX inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "TERMINAL",
@@ -240,7 +432,15 @@
           "bytes": 3690164,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "installer",
+            "executable",
+            "docs"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DOOM",
@@ -250,7 +450,21 @@
           "bytes": 2998520,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "archive",
+            "executable",
+            "image",
+            "docs"
+          ],
+          "description": {
+            "title": "Doom add-on levels",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".WAD level files, level folders and zips inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "FULL.ARK",
@@ -260,7 +474,12 @@
           "bytes": 2929819,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "other"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "WARRIORS.ARK",
@@ -270,7 +489,12 @@
           "bytes": 2929819,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "other"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "PCX",
@@ -280,7 +504,12 @@
           "bytes": 2225728,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "image"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DAT",
@@ -290,7 +519,18 @@
           "bytes": 2050072,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "other"
+          ],
+          "description": {
+            "title": "Game data files (disc dependent)",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "Small .DAT files in 1995; JOCKEY.TOD and BACK.BMP in 1997"
+          },
+          "on_disc_text": null
         },
         {
           "name": "BRU",
@@ -300,7 +540,12 @@
           "bytes": 1866710,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "image"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "ROOT",
@@ -310,7 +555,16 @@
           "bytes": 1675776,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "executable",
+            "game-data",
+            "installer",
+            "other",
+            "docs"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DAN",
@@ -320,7 +574,12 @@
           "bytes": 1640918,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "image"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "PCG8.EXE",
@@ -330,7 +589,12 @@
           "bytes": 1522091,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "WINVIDEO",
@@ -340,7 +604,21 @@
           "bytes": 1434222,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "installer",
+            "other",
+            "docs",
+            "config"
+          ],
+          "description": {
+            "title": "Microsoft Video for Windows runtime",
+            "kind": "redistributable",
+            "confidence": "likely",
+            "basis": "AVICAP, AVIFILE and ICCVID setup payloads inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "BITSETUP.EXE",
@@ -350,7 +628,12 @@
           "bytes": 1275264,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "installer"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SCREENSH",
@@ -360,7 +643,17 @@
           "bytes": 1227546,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "image"
+          ],
+          "description": {
+            "title": "Screenshots",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": "PCX screenshot files in a plainly named folder"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PLAYNET",
@@ -370,7 +663,19 @@
           "bytes": 1046871,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "executable",
+            "other"
+          ],
+          "description": {
+            "title": "PlayNet online play software",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "DOOM1N2.EXE and HERETIC.EXE; IA Oct 1995 list names PlayNet service"
+          },
+          "on_disc_text": null
         },
         {
           "name": "ANM",
@@ -380,7 +685,13 @@
           "bytes": 993838,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "audio"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "PIC",
@@ -390,7 +701,12 @@
           "bytes": 975476,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "image"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "CHEATS",
@@ -400,7 +716,21 @@
           "bytes": 939608,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "executable",
+            "archive",
+            "docs",
+            "other",
+            "config"
+          ],
+          "description": {
+            "title": "Cheats and game editors",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": "CHEATS.TXT plus Panzer General editor and viewer tools"
+          },
+          "on_disc_text": null
         },
         {
           "name": "VPOOL",
@@ -410,7 +740,17 @@
           "bytes": 877461,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "executable",
+            "image",
+            "other",
+            "game-data",
+            "docs",
+            "installer"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "PER",
@@ -420,7 +760,12 @@
           "bytes": 667313,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "image"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DOT",
@@ -430,7 +775,12 @@
           "bytes": 531494,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "other"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "FAS",
@@ -440,7 +790,12 @@
           "bytes": 493761,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "other"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SNDS",
@@ -450,7 +805,12 @@
           "bytes": 395010,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "other"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "FX",
@@ -460,7 +820,13 @@
           "bytes": 379444,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "game-data"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "EDT",
@@ -470,7 +836,12 @@
           "bytes": 267720,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "other"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SPC",
@@ -480,7 +851,12 @@
           "bytes": 169084,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "image"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "README",
@@ -490,7 +866,18 @@
           "bytes": 159247,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "docs",
+            "executable"
+          ],
+          "description": {
+            "title": "Disc readme notes",
+            "kind": "docs",
+            "confidence": "confirmed",
+            "basis": "Readme and note text files inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PRC",
@@ -500,7 +887,12 @@
           "bytes": 151552,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MPK",
@@ -510,7 +902,12 @@
           "bytes": 140373,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "image"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MSK",
@@ -520,7 +917,12 @@
           "bytes": 133321,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "image"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DRV",
@@ -530,7 +932,12 @@
           "bytes": 117569,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "other"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MISC",
@@ -540,7 +947,14 @@
           "bytes": 109322,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "audio",
+            "other",
+            "game-data"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MDI",
@@ -550,7 +964,12 @@
           "bytes": 43288,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "audio"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "BITMPC.EXE",
@@ -560,7 +979,12 @@
           "bytes": 37712,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "INSTALL.COM",
@@ -570,7 +994,12 @@
           "bytes": 34857,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "installer"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "BIN",
@@ -580,7 +1009,14 @@
           "bytes": 20681,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "other",
+            "docs"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "XCOPY.EXE",
@@ -590,7 +1026,12 @@
           "bytes": 19392,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MENU.BAT",
@@ -600,7 +1041,17 @@
           "bytes": 15924,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Disc menu launcher",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Plainly named menu batch file at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "SPLAY.EXE",
@@ -610,7 +1061,12 @@
           "bytes": 15246,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DEMO.MSG",
@@ -620,7 +1076,12 @@
           "bytes": 14983,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "other"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "README.1ST",
@@ -630,7 +1091,17 @@
           "bytes": 13262,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "other"
+          ],
+          "description": {
+            "title": "Disc readme",
+            "kind": "docs",
+            "confidence": "likely",
+            "basis": "Plainly named readme at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DEARK.EXE",
@@ -640,7 +1111,12 @@
           "bytes": 7467,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "README.TXT",
@@ -650,7 +1126,17 @@
           "bytes": 4776,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "docs"
+          ],
+          "description": {
+            "title": "Disc readme",
+            "kind": "docs",
+            "confidence": "confirmed",
+            "basis": "Plainly named readme file at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "RUNWARR.BAT",
@@ -660,7 +1146,12 @@
           "bytes": 2456,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "PCG.BAT",
@@ -670,7 +1161,17 @@
           "bytes": 1795,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Disc launcher batch file",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Plainly named PCG batch file at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "INSTWARR.BAT",
@@ -680,7 +1181,12 @@
           "bytes": 51,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "PICTDATA",
@@ -690,7 +1196,12 @@
           "bytes": 26,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "CGBSDATA",
@@ -700,7 +1211,12 @@
           "bytes": 20,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "CGMBDATA",
@@ -710,7 +1226,12 @@
           "bytes": 20,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DEMODATA",
@@ -720,7 +1241,12 @@
           "bytes": 20,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "INVDATA",
@@ -730,7 +1256,12 @@
           "bytes": 19,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "VERSION",
@@ -740,7 +1271,12 @@
           "bytes": 18,
           "source_images": [
             "PC_GAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "other"
+          ],
+          "description": null,
+          "on_disc_text": null
         }
       ]
     },

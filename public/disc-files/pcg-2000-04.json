@@ -11,7 +11,8 @@
    "category": "other",
    "is_directory": true,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "ADDONS/DARKSTAR",
@@ -20,7 +21,8 @@
    "category": "other",
    "is_directory": true,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "ADDONS/DARKSTAR/DARKSTAR.EXE",
@@ -29,7 +31,8 @@
    "category": "executable",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "2553a85d585d2c79a506f0f2e1652e9c7240d0b35ee3faccf3f70416550db8af"
+   "sha256": "2553a85d585d2c79a506f0f2e1652e9c7240d0b35ee3faccf3f70416550db8af",
+   "description_text": null
   },
   {
    "path": "ADDONS/GAMESPY",
@@ -38,7 +41,8 @@
    "category": "other",
    "is_directory": true,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "ADDONS/GAMESPY/GameSpyInstaller219.EXE",
@@ -47,7 +51,8 @@
    "category": "installer",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "0c0a997976b66324ed191ee31865bf53ef077ab86d50f65885cf6d1376beac32"
+   "sha256": "0c0a997976b66324ed191ee31865bf53ef077ab86d50f65885cf6d1376beac32",
+   "description_text": null
   },
   {
    "path": "ADDONS/TheyHunger",
@@ -56,7 +61,8 @@
    "category": "other",
    "is_directory": true,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "ADDONS/TheyHunger/Hunger.exe",
@@ -65,7 +71,8 @@
    "category": "executable",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "9f354251f053f53e1f691437e5e9e78ea9a795e1457dcf994301c797e6d24d68"
+   "sha256": "9f354251f053f53e1f691437e5e9e78ea9a795e1457dcf994301c797e6d24d68",
+   "description_text": null
   },
   {
    "path": "ADDONS/VGATour",
@@ -74,16 +81,18 @@
    "category": "other",
    "is_directory": true,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "ADDONS/VGATour/_INST32I.EX_",
    "size_bytes": 296674,
    "modified": "2000-01-28T13:34:00",
-   "category": "other",
+   "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "b2ff4e8402a5160c491b1ac7eba0073fbbe2220dce107441461b250544eff35a"
+   "sha256": "b2ff4e8402a5160c491b1ac7eba0073fbbe2220dce107441461b250544eff35a",
+   "description_text": null
   },
   {
    "path": "ADDONS/VGATour/_ISDEL.EXE",
@@ -92,16 +101,18 @@
    "category": "executable",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "b5dc0feb738a91ce3cfa982647fe2779787335c6c2c598d5b49818565d7c3e84"
+   "sha256": "b5dc0feb738a91ce3cfa982647fe2779787335c6c2c598d5b49818565d7c3e84",
+   "description_text": null
   },
   {
    "path": "ADDONS/VGATour/_SETUP.DLL",
    "size_bytes": 34816,
    "modified": "2000-01-28T13:35:00",
-   "category": "other",
+   "category": "library",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "1ad637e80a25f6f885604589056814d16ccad55699be14920e2b99f2d74c1019"
+   "sha256": "1ad637e80a25f6f885604589056814d16ccad55699be14920e2b99f2d74c1019",
+   "description_text": null
   },
   {
    "path": "ADDONS/VGATour/_SYS1.CAB",
@@ -110,7 +121,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "ADDONS/VGATour/_SYS1.HDR",
@@ -119,7 +131,8 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "4b5dee0c6c0182d844815fadc726a601a29c46fc1ffd1cac72fabb2111a1720e"
+   "sha256": "4b5dee0c6c0182d844815fadc726a601a29c46fc1ffd1cac72fabb2111a1720e",
+   "description_text": null
   },
   {
    "path": "ADDONS/VGATour/_USER1.CAB",
@@ -128,7 +141,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "ADDONS/VGATour/_USER1.HDR",
@@ -137,7 +151,8 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "3b94420fb150bbd404a5c2cf29f70126989ebb4ca067178d06a58577ed4e6941"
+   "sha256": "3b94420fb150bbd404a5c2cf29f70126989ebb4ca067178d06a58577ed4e6941",
+   "description_text": null
   },
   {
    "path": "ADDONS/VGATour/AUTORUN.EXE",
@@ -146,16 +161,18 @@
    "category": "installer",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "889ab180ab6093004cfd7b97da03aab24b0dab4518f89810bc14052be3d75a82"
+   "sha256": "889ab180ab6093004cfd7b97da03aab24b0dab4518f89810bc14052be3d75a82",
+   "description_text": null
   },
   {
    "path": "ADDONS/VGATour/AUTORUN.INF",
    "size_bytes": 49,
    "modified": "2000-01-28T13:35:00",
-   "category": "other",
+   "category": "config",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "cc19ce1b281f71bdad49e45ad527e34c3345731b50dc729b4febf063ce509bc0"
+   "sha256": "cc19ce1b281f71bdad49e45ad527e34c3345731b50dc729b4febf063ce509bc0",
+   "description_text": null
   },
   {
    "path": "ADDONS/VGATour/DATA.TAG",
@@ -164,7 +181,8 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "c19c132680fb28f468cd6a13b4569ef645021870b924de9114d8540ada6ebc99"
+   "sha256": "c19c132680fb28f468cd6a13b4569ef645021870b924de9114d8540ada6ebc99",
+   "description_text": null
   },
   {
    "path": "ADDONS/VGATour/DATA1.CAB",
@@ -173,7 +191,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "c48d28fd2acd0240853003d17c43415165a3a69370597209a12c4563fa784fc5"
+   "sha256": "c48d28fd2acd0240853003d17c43415165a3a69370597209a12c4563fa784fc5",
+   "description_text": null
   },
   {
    "path": "ADDONS/VGATour/DATA1.HDR",
@@ -182,7 +201,8 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "ADDONS/VGATour/EULA.TXT",
@@ -191,34 +211,38 @@
    "category": "docs",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "ADDONS/VGATour/LANG.DAT",
    "size_bytes": 23541,
    "modified": "2000-01-28T13:35:00",
-   "category": "other",
+   "category": "game-data",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "b67a09f3fe25b08025810bbb20b8fae05672d0a723f2dbed84f04224a89e6344"
+   "sha256": "b67a09f3fe25b08025810bbb20b8fae05672d0a723f2dbed84f04224a89e6344",
+   "description_text": null
   },
   {
    "path": "ADDONS/VGATour/LAYOUT.BIN",
    "size_bytes": 714,
    "modified": "2000-01-28T13:35:00",
-   "category": "other",
+   "category": "game-data",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "4c8bd67496af21dbd40830b23dc600a86521f57ddee4fb9b094ac63e35e6837f"
+   "sha256": "4c8bd67496af21dbd40830b23dc600a86521f57ddee4fb9b094ac63e35e6837f",
+   "description_text": null
   },
   {
    "path": "ADDONS/VGATour/OS.DAT",
    "size_bytes": 450,
    "modified": "2000-01-28T13:40:00",
-   "category": "other",
+   "category": "game-data",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "be2292517342de82d50cefbacb185e36558fcdfbf686692e7df08a80331f9bee"
+   "sha256": "be2292517342de82d50cefbacb185e36558fcdfbf686692e7df08a80331f9bee",
+   "description_text": null
   },
   {
    "path": "ADDONS/VGATour/README.TXT",
@@ -227,7 +251,8 @@
    "category": "docs",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "5fd70dd855c52a9e72766821dae7ce42d4e0cde0968349ecd332fe922d20914c"
+   "sha256": "5fd70dd855c52a9e72766821dae7ce42d4e0cde0968349ecd332fe922d20914c",
+   "description_text": null
   },
   {
    "path": "ADDONS/VGATour/SETUP.EXE",
@@ -236,25 +261,28 @@
    "category": "installer",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "5656e87da0641c9dcfcd0ee8949ce72b3fa6a7d0e8b1fd985a16f6bd6c34ce52"
+   "sha256": "5656e87da0641c9dcfcd0ee8949ce72b3fa6a7d0e8b1fd985a16f6bd6c34ce52",
+   "description_text": null
   },
   {
    "path": "ADDONS/VGATour/SETUP.INI",
    "size_bytes": 93,
    "modified": "2000-01-28T13:40:00",
-   "category": "other",
+   "category": "config",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "99aa4e59c96874bd304b84395633bb74d9c6d6cc186b71bf878617b2f1d6768d"
+   "sha256": "99aa4e59c96874bd304b84395633bb74d9c6d6cc186b71bf878617b2f1d6768d",
+   "description_text": null
   },
   {
    "path": "ADDONS/VGATour/SETUP.INS",
    "size_bytes": 62389,
    "modified": "2000-01-28T13:41:00",
-   "category": "other",
+   "category": "game-data",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "ADDONS/VGATour/SETUP.LID",
@@ -263,7 +291,8 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "708d29c649525882937031b3d73cc851b7b1bc30772eb4e0e2a71523908f2eb5"
+   "sha256": "708d29c649525882937031b3d73cc851b7b1bc30772eb4e0e2a71523908f2eb5",
+   "description_text": null
   },
   {
    "path": "ADDONS/VGATour/VGABAY_H",
@@ -272,7 +301,8 @@
    "category": "other",
    "is_directory": true,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "ADDONS/VGATour/VGABAY_H/VGABAY_H.CRD",
@@ -281,16 +311,18 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "ADDONS/VGATour/VGABAY_H/VGABAY_H.CRX",
    "size_bytes": 23904515,
    "modified": "2000-01-28T13:27:00",
-   "category": "other",
+   "category": "game-data",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "ADDONS/VGATour/VGABAY_H/VGABAY_H.ENV",
@@ -299,7 +331,8 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "ADDONS/VGATour/VGABAY_H/WS_FTP.LOG",
@@ -308,7 +341,8 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "7c967a779ea4791c5502435327ee7a6b7b9fdbbe700aa2abe073d730dfab6b7e"
+   "sha256": "7c967a779ea4791c5502435327ee7a6b7b9fdbbe700aa2abe073d730dfab6b7e",
+   "description_text": null
   },
   {
    "path": "ADDONS/VGATour/VGACOG_H",
@@ -317,7 +351,8 @@
    "category": "other",
    "is_directory": true,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "ADDONS/VGATour/VGACOG_H/VGACOG_H.CRD",
@@ -326,16 +361,18 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "ADDONS/VGATour/VGACOG_H/VGACOG_H.CRX",
    "size_bytes": 25368608,
    "modified": "2000-01-28T13:31:00",
-   "category": "other",
+   "category": "game-data",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "ADDONS/VGATour/VGACOG_H/WS_FTP.LOG",
@@ -344,7 +381,8 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "459f6224adc9b81ba024d845d0a37be6e69d06924a3c1fceb2434c585ebf9517"
+   "sha256": "459f6224adc9b81ba024d845d0a37be6e69d06924a3c1fceb2434c585ebf9517",
+   "description_text": null
   },
   {
    "path": "ADDONS/VGATour/VGAFIRES",
@@ -353,7 +391,8 @@
    "category": "other",
    "is_directory": true,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "ADDONS/VGATour/VGAFIRES/VGA Tour CD",
@@ -362,7 +401,8 @@
    "category": "other",
    "is_directory": true,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "ADDONS/VGATour/VGAFIRES/VGA Tour CD/VGABAY_H",
@@ -371,7 +411,8 @@
    "category": "other",
    "is_directory": true,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "ADDONS/VGATour/VGAFIRES/VGA Tour CD/VGABAY_H/VGABAY_H.CRD",
@@ -380,16 +421,18 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "ADDONS/VGATour/VGAFIRES/VGA Tour CD/VGABAY_H/VGABAY_H.CRX",
    "size_bytes": 8025716,
    "modified": "2000-01-28T16:32:26",
-   "category": "other",
+   "category": "game-data",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "ADDONS/VGATour/VGAFIRES/VGA Tour CD/VGABAY_H/WS_FTP.LOG",
@@ -398,7 +441,8 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "5451856e929dc9dce1d9c0b540972b99611790bf34abd931734c5056c3d78344"
+   "sha256": "5451856e929dc9dce1d9c0b540972b99611790bf34abd931734c5056c3d78344",
+   "description_text": null
   },
   {
    "path": "ADDONS/VGATour/VGAFIRES/VGAFIRES.CRD",
@@ -407,16 +451,18 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "ADDONS/VGATour/VGAFIRES/VGAFIRES.CRX",
    "size_bytes": 8982593,
    "modified": "2000-01-28T13:32:00",
-   "category": "other",
+   "category": "game-data",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "ADDONS/VGATour/VGAFIRES/WS_FTP.LOG",
@@ -425,7 +471,8 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "69cd53b8dceef50f0773a1732e945ecc524cbfc9ede1f946ac705e0a055b0efb"
+   "sha256": "69cd53b8dceef50f0773a1732e945ecc524cbfc9ede1f946ac705e0a055b0efb",
+   "description_text": null
   },
   {
    "path": "ADDONS/VGATour/VGAHARBO",
@@ -434,7 +481,8 @@
    "category": "other",
    "is_directory": true,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "ADDONS/VGATour/VGAHARBO/VGAHARBO.CRD",
@@ -443,16 +491,18 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "ADDONS/VGATour/VGAHARBO/VGAHARBO.CRX",
    "size_bytes": 15143722,
    "modified": "2000-01-28T13:34:00",
-   "category": "other",
+   "category": "game-data",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "ADDONS/VGATour/VGAHARBO/WS_FTP.LOG",
@@ -461,7 +511,8 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "f5ca0c559c5f82375a96f5cc25f747687f244c84deaa78b328853b148b4a794a"
+   "sha256": "f5ca0c559c5f82375a96f5cc25f747687f244c84deaa78b328853b148b4a794a",
+   "description_text": null
   },
   {
    "path": "ADDONS/WONswapInstall.exe",
@@ -470,16 +521,18 @@
    "category": "installer",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "f251708cc0cb0c2f9718914195756f106b0c5989919e678e93cec7310bb8f936"
+   "sha256": "f251708cc0cb0c2f9718914195756f106b0c5989919e678e93cec7310bb8f936",
+   "description_text": null
   },
   {
    "path": "AUTORUN.INF",
    "size_bytes": 47,
    "modified": "1999-12-01T10:19:22",
-   "category": "other",
+   "category": "config",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "02852a288c210dc61c31c068e75b71e9415dc88072c2b3661aa279633c56a558"
+   "sha256": "02852a288c210dc61c31c068e75b71e9415dc88072c2b3661aa279633c56a558",
+   "description_text": null
   },
   {
    "path": "c&c",
@@ -488,7 +541,8 @@
    "category": "other",
    "is_directory": true,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "c&c/readme-c&c.rtf",
@@ -497,7 +551,8 @@
    "category": "docs",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "c&c/ts_demo.exe",
@@ -506,7 +561,8 @@
    "category": "executable",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "Coconut",
@@ -515,7 +571,8 @@
    "category": "other",
    "is_directory": true,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "Coconut/1960sMonkey.jpg",
@@ -524,7 +581,8 @@
    "category": "image",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "Coconut/burningbananaofthethirdkind.jpg",
@@ -533,7 +591,8 @@
    "category": "image",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "Coconut/CMFanArt.html",
@@ -542,7 +601,8 @@
    "category": "docs",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "b752b650835e60bc3ece759dab85d097b606ee8015d19b78ad56c85b197adde0"
+   "sha256": "b752b650835e60bc3ece759dab85d097b606ee8015d19b78ad56c85b197adde0",
+   "description_text": null
   },
   {
    "path": "Coconut/CocoCrab.jpg",
@@ -551,7 +611,8 @@
    "category": "image",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "Coconut/CoconutGonarch.jpg",
@@ -560,7 +621,8 @@
    "category": "image",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "Coconut/CocoNutTycoon.jpg",
@@ -569,7 +631,8 @@
    "category": "image",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "Coconut/Cocoscientist.jpg",
@@ -578,7 +641,8 @@
    "category": "image",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "Coconut/criscros.gif",
@@ -587,7 +651,8 @@
    "category": "image",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "db23058fe82c623369b1dcf0fb909d63c8a6afcab40561e712cf535de2de5694"
+   "sha256": "db23058fe82c623369b1dcf0fb909d63c8a6afcab40561e712cf535de2de5694",
+   "description_text": null
   },
   {
    "path": "Coconut/fiftybucks.jpg",
@@ -596,7 +661,8 @@
    "category": "image",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "Coconut/Fungus_Gatherer.exe",
@@ -605,7 +671,8 @@
    "category": "executable",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "f1838130e47d1f27c7786ae09fc329421fe85a6137e801bcba84c8251599cb14"
+   "sha256": "f1838130e47d1f27c7786ae09fc329421fe85a6137e801bcba84c8251599cb14",
+   "description_text": null
   },
   {
    "path": "Coconut/MHL2000.jpg",
@@ -614,7 +681,8 @@
    "category": "image",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "Coconut/NeedForCocoSpeed.jpg",
@@ -623,7 +691,8 @@
    "category": "image",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "Coconut/PCLamer.jpg",
@@ -632,7 +701,8 @@
    "category": "image",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "Coconut/pooponmonkey.jpg",
@@ -641,7 +711,8 @@
    "category": "image",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "Coconut/Rainbowmonkey.jpg",
@@ -650,7 +721,8 @@
    "category": "image",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "Databases",
@@ -659,7 +731,8 @@
    "category": "other",
    "is_directory": true,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "Databases/cd_demos.DBF",
@@ -668,7 +741,8 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "0b3541ef07121d9577e000255d2711adf5ac409402e596bb983de80fbceed0e4"
+   "sha256": "0b3541ef07121d9577e000255d2711adf5ac409402e596bb983de80fbceed0e4",
+   "description_text": null
   },
   {
    "path": "Databases/company.DBF",
@@ -677,7 +751,8 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "bec6a7a9f7679a25e852ec91f02aab91cf4af801fda32720525936a29ef0bc19"
+   "sha256": "bec6a7a9f7679a25e852ec91f02aab91cf4af801fda32720525936a29ef0bc19",
+   "description_text": null
   },
   {
    "path": "Databases/databases.exe",
@@ -686,7 +761,8 @@
    "category": "executable",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "ff0c92f7f26bafb4a7ac1ecc01cdf1fa5a73814debdb9dbae124fcb7326a8832"
+   "sha256": "ff0c92f7f26bafb4a7ac1ecc01cdf1fa5a73814debdb9dbae124fcb7326a8832",
+   "description_text": null
   },
   {
    "path": "Databases/patches.DBF",
@@ -695,7 +771,8 @@
    "category": "patch",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "194f53248d763139b341a0d1ed40347f7279286ab424ffe74be78117e0125d57"
+   "sha256": "194f53248d763139b341a0d1ed40347f7279286ab424ffe74be78117e0125d57",
+   "description_text": null
   },
   {
    "path": "Databases/reviews.DBF",
@@ -704,7 +781,8 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "0c9767fc9d052d76b268f113128bd356732209ce7948493ea36ac53ebcd8ad56"
+   "sha256": "0c9767fc9d052d76b268f113128bd356732209ce7948493ea36ac53ebcd8ad56",
+   "description_text": null
   },
   {
    "path": "DIRECTX",
@@ -713,7 +791,8 @@
    "category": "other",
    "is_directory": true,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "DIRECTX/DX70eng.exe",
@@ -722,7 +801,8 @@
    "category": "executable",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "7c2e73a4eb06a61c61c7fa141b9d34838feaa7f155fa62f5793218fef76f0742"
+   "sha256": "7c2e73a4eb06a61c61c7fa141b9d34838feaa7f155fa62f5793218fef76f0742",
+   "description_text": null
   },
   {
    "path": "ELINK",
@@ -731,7 +811,8 @@
    "category": "other",
    "is_directory": true,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "ELINK/Access",
@@ -740,7 +821,8 @@
    "category": "other",
    "is_directory": true,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "ELINK/Access/_Access.exe",
@@ -749,7 +831,8 @@
    "category": "executable",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "43feee7745e8bd15dd8aba045fe6eecc2a93034c83a3569bfa2a9ad3bfc214d9"
+   "sha256": "43feee7745e8bd15dd8aba045fe6eecc2a93034c83a3569bfa2a9ad3bfc214d9",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/_Setup.exe",
@@ -758,7 +841,8 @@
    "category": "installer",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "dadb4f39449fe43090aa8d96f8deb6a873fdf93184e70ff90ff3c3926395c49b"
+   "sha256": "dadb4f39449fe43090aa8d96f8deb6a873fdf93184e70ff90ff3c3926395c49b",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/abook.nab",
@@ -767,7 +851,8 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "854320dcb6ff6d7ea7d85e014e99616d59a27c110a8d9556a829b3c7ed516052"
+   "sha256": "854320dcb6ff6d7ea7d85e014e99616d59a27c110a8d9556a829b3c7ed516052",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/access.cnt",
@@ -776,7 +861,8 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "6bd784a09903c1257cca58014703e4378863f148342894007674f215b19d4cb7"
+   "sha256": "6bd784a09903c1257cca58014703e4378863f148342894007674f215b19d4cb7",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/Access.exe",
@@ -785,196 +871,218 @@
    "category": "executable",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "a1fa0b4359a4b3d7e16ad5498a155a8450fb5b9216cd6168403748745ac102a8"
+   "sha256": "a1fa0b4359a4b3d7e16ad5498a155a8450fb5b9216cd6168403748745ac102a8",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/Access.hlp",
    "size_bytes": 271542,
    "modified": "1999-02-15T11:23:04",
-   "category": "other",
+   "category": "docs",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "f554d116f639d19217ebb17e8cb979208a38c2e5495d55ccefbeea1227a0402e"
+   "sha256": "f554d116f639d19217ebb17e8cb979208a38c2e5495d55ccefbeea1227a0402e",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/Access.reg",
    "size_bytes": 653,
    "modified": "1999-02-01T12:57:46",
-   "category": "other",
+   "category": "config",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "487fd759217db46669ab05d6cf1d39fa5bae484e02f43c7f61c5862820be0979"
+   "sha256": "487fd759217db46669ab05d6cf1d39fa5bae484e02f43c7f61c5862820be0979",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/Account.cfg",
    "size_bytes": 454,
    "modified": "1998-10-21T19:06:44",
-   "category": "other",
+   "category": "config",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "30fe0b60cf0875b36cd2293e385d3aebe16bfb345bd1728f9b18e0027ae02eb1"
+   "sha256": "30fe0b60cf0875b36cd2293e385d3aebe16bfb345bd1728f9b18e0027ae02eb1",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/Account.dll",
    "size_bytes": 384512,
    "modified": "1999-03-04T14:22:26",
-   "category": "other",
+   "category": "library",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "1023cecaa0dc29aff4457a853bcbafdb3f69486efc3cc8b11e86d2290e0f232f"
+   "sha256": "1023cecaa0dc29aff4457a853bcbafdb3f69486efc3cc8b11e86d2290e0f232f",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/AOLAB.dll",
    "size_bytes": 25088,
    "modified": "1999-02-05T13:29:56",
-   "category": "other",
+   "category": "library",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "1c6a2137af5ebf7420059c97d9680b505dafb204b017ffb18d382fc820d43e04"
+   "sha256": "1c6a2137af5ebf7420059c97d9680b505dafb204b017ffb18d382fc820d43e04",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/AOLBM.dll",
    "size_bytes": 25600,
    "modified": "1999-02-05T13:30:02",
-   "category": "other",
+   "category": "library",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "dbd680a2ee918ef83ce0d16e6bec14adb10fba107c5cda1d523c9b9218d665e3"
+   "sha256": "dbd680a2ee918ef83ce0d16e6bec14adb10fba107c5cda1d523c9b9218d665e3",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/ATL.DLL",
    "size_bytes": 20992,
    "modified": "1997-01-24T18:33:30",
-   "category": "other",
+   "category": "library",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "507613dbd6ae0f51d0e3c995181283906ad62d042debc630753c4932d003c1ef"
+   "sha256": "507613dbd6ae0f51d0e3c995181283906ad62d042debc630753c4932d003c1ef",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/AudCodec.cfg",
    "size_bytes": 278,
    "modified": "1999-02-17T11:51:52",
-   "category": "other",
+   "category": "config",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "6db2c5739bfa543b2a17fb3fa9b3f1d498536e39805d87674d8874adf04b7b4a"
+   "sha256": "6db2c5739bfa543b2a17fb3fa9b3f1d498536e39805d87674d8874adf04b7b4a",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/AudCodec.reg",
    "size_bytes": 453,
    "modified": "1998-10-21T19:06:46",
-   "category": "other",
+   "category": "config",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "575a7a1e9cfb67006f6eeb5eb152330b08894914effa8f85db4b8cedfc782134"
+   "sha256": "575a7a1e9cfb67006f6eeb5eb152330b08894914effa8f85db4b8cedfc782134",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/bk1.url",
    "size_bytes": 51,
    "modified": "1998-10-21T19:06:46",
-   "category": "other",
+   "category": "docs",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "e97aa71dc0198e296b54ac5e8571b74592c01323a10cbf6591c8391a2e0b87d4"
+   "sha256": "e97aa71dc0198e296b54ac5e8571b74592c01323a10cbf6591c8391a2e0b87d4",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/bk2.url",
    "size_bytes": 53,
    "modified": "1998-10-21T19:06:46",
-   "category": "other",
+   "category": "docs",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "95f74397893b09368141ce6cebb4dd050bbcd0231a235241c15b9cda7b661268"
+   "sha256": "95f74397893b09368141ce6cebb4dd050bbcd0231a235241c15b9cda7b661268",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/bk3.url",
    "size_bytes": 58,
    "modified": "1998-12-29T11:22:38",
-   "category": "other",
+   "category": "docs",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "d3b9caa283b25b7dcb8e68e870942a0b1f501e6cb1fc27a2f2cbd77fbfce6d1a"
+   "sha256": "d3b9caa283b25b7dcb8e68e870942a0b1f501e6cb1fc27a2f2cbd77fbfce6d1a",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/BK4.URL",
    "size_bytes": 65,
    "modified": "1998-12-29T11:22:38",
-   "category": "other",
+   "category": "docs",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "e2fb3a3928306cfc0f36a717f364f17a40d8ab40a11f337e2d3d7b71aaef0afa"
+   "sha256": "e2fb3a3928306cfc0f36a717f364f17a40d8ab40a11f337e2d3d7b71aaef0afa",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/Bk5.url",
    "size_bytes": 51,
    "modified": "1998-12-29T11:22:38",
-   "category": "other",
+   "category": "docs",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "6e2bf0d9ca0f003a709e8721010e1a3a11cd9ccf88313d429e1ae9a20a0dd45d"
+   "sha256": "6e2bf0d9ca0f003a709e8721010e1a3a11cd9ccf88313d429e1ae9a20a0dd45d",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/BK6.URL",
    "size_bytes": 49,
    "modified": "1998-12-29T11:22:38",
-   "category": "other",
+   "category": "docs",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "81b7c053ae19035eed10366ef9ef3713dd6308e05b08aa6c8633eb45a7a285fa"
+   "sha256": "81b7c053ae19035eed10366ef9ef3713dd6308e05b08aa6c8633eb45a7a285fa",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/BK7.URL",
    "size_bytes": 96,
    "modified": "1998-12-29T11:22:38",
-   "category": "other",
+   "category": "docs",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "522d864889195a169b29c40941b04d80a3bdd86f865d1dda7c5fc134f068959d"
+   "sha256": "522d864889195a169b29c40941b04d80a3bdd86f865d1dda7c5fc134f068959d",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/BK8.URL",
    "size_bytes": 69,
    "modified": "1998-12-29T11:22:38",
-   "category": "other",
+   "category": "docs",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "73e0c3886c953d39c6136267ea576be689ba415e6598048600286e6a2744b300"
+   "sha256": "73e0c3886c953d39c6136267ea576be689ba415e6598048600286e6a2744b300",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/BLessIE4.cfg",
    "size_bytes": 1146,
    "modified": "1999-03-01T17:59:40",
-   "category": "other",
+   "category": "config",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "dc0684a81d392a2ae6aa21d82c37e3b235fc1c7846a2a023b8321d35c9a90e30"
+   "sha256": "dc0684a81d392a2ae6aa21d82c37e3b235fc1c7846a2a023b8321d35c9a90e30",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/BLessIE4.reg",
    "size_bytes": 2660,
    "modified": "1999-02-17T11:51:52",
-   "category": "other",
+   "category": "config",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "61ec2eb9cdf37f8ea2f1e051be2a699d9d3d65b2a0d59bc873901b627b669bf7"
+   "sha256": "61ec2eb9cdf37f8ea2f1e051be2a699d9d3d65b2a0d59bc873901b627b669bf7",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/BLessNS4.cfg",
    "size_bytes": 1728,
    "modified": "1999-02-17T11:51:54",
-   "category": "other",
+   "category": "config",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "1210eb3fda7799ec8babf7ae9d2c3719202c734326b2c2e4cfaa1603cdbdc8a5"
+   "sha256": "1210eb3fda7799ec8babf7ae9d2c3719202c734326b2c2e4cfaa1603cdbdc8a5",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/BLessNS4.reg",
    "size_bytes": 312,
    "modified": "1998-10-21T19:06:46",
-   "category": "other",
+   "category": "config",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "dd1b20a76bdf677af0d1d0a6a7a9fdf38acff65d681971383cfee70091cfb83c"
+   "sha256": "dd1b20a76bdf677af0d1d0a6a7a9fdf38acff65d681971383cfee70091cfb83c",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/bookmark.htm",
@@ -983,7 +1091,8 @@
    "category": "docs",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "b988c7a385a37ab70d694dbe6cd623c640e461e4eb56943d8e483e884086dd58"
+   "sha256": "b988c7a385a37ab70d694dbe6cd623c640e461e4eb56943d8e483e884086dd58",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/BrowsrLs.exe",
@@ -992,7 +1101,8 @@
    "category": "executable",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "941a4e114d55e44cbe4fe2168849c8b922b37bf8aafb5eb1a1b8ca6249f68279"
+   "sha256": "941a4e114d55e44cbe4fe2168849c8b922b37bf8aafb5eb1a1b8ca6249f68279",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/CCards.txt",
@@ -1001,7 +1111,8 @@
    "category": "docs",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "63023d3e91408eea5fcf0cd52dcbc250d750f8be860351652314db332318bec9"
+   "sha256": "63023d3e91408eea5fcf0cd52dcbc250d750f8be860351652314db332318bec9",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/cert7.db",
@@ -1010,34 +1121,38 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "0797d50646846df663cd28c031f52c624f297ddb4d0ed53116d8d673a2ce77ad"
+   "sha256": "0797d50646846df663cd28c031f52c624f297ddb4d0ed53116d8d673a2ce77ad",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/Cndition.dll",
    "size_bytes": 8704,
    "modified": "1999-02-01T13:05:48",
-   "category": "other",
+   "category": "library",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "2d3f2e2c8603bcef04a7e1dd14ec3bc37f7983d5ce9d33d7c4f254b3d9d5969c"
+   "sha256": "2d3f2e2c8603bcef04a7e1dd14ec3bc37f7983d5ce9d33d7c4f254b3d9d5969c",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/Comm.dll",
    "size_bytes": 71168,
    "modified": "1999-02-26T19:15:58",
-   "category": "other",
+   "category": "library",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "9e5694f040ab16dc9d5ba31b53ec68acbba0ad9b4d6df37f4f53fc4aafb820b0"
+   "sha256": "9e5694f040ab16dc9d5ba31b53ec68acbba0ad9b4d6df37f4f53fc4aafb820b0",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/Config.dll",
    "size_bytes": 27648,
    "modified": "1999-02-26T19:16:00",
-   "category": "other",
+   "category": "library",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "e5d837c93da9eb74ddc8714429c49036bcaeaca83757848927eb22cc7b4edbc6"
+   "sha256": "e5d837c93da9eb74ddc8714429c49036bcaeaca83757848927eb22cc7b4edbc6",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/Config.dll.org",
@@ -1046,16 +1161,18 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "51cdd976e8f742039b58c9901ca0f7b97938fb28f0daa19545b2c72b096108ec"
+   "sha256": "51cdd976e8f742039b58c9901ca0f7b97938fb28f0daa19545b2c72b096108ec",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/config.inf",
    "size_bytes": 162,
    "modified": "1999-01-26T11:57:26",
-   "category": "other",
+   "category": "config",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "a52365c3f5d410b8e9544302358546dc0e4923347ef35a91aa99a48985aa1f13"
+   "sha256": "a52365c3f5d410b8e9544302358546dc0e4923347ef35a91aa99a48985aa1f13",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/ConnMon.exe",
@@ -1064,43 +1181,48 @@
    "category": "executable",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "59bd9de727d186a11d532a8ff71133e607506d955c312c3fec6cf345d1e768d8"
+   "sha256": "59bd9de727d186a11d532a8ff71133e607506d955c312c3fec6cf345d1e768d8",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/debug.reg",
    "size_bytes": 95,
    "modified": "1998-10-21T19:06:48",
-   "category": "other",
+   "category": "config",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "19d007c3196fa408c22c7a58629c4dccc8b05c759a1f4ecd8b3e7468acbd5b64"
+   "sha256": "19d007c3196fa408c22c7a58629c4dccc8b05c759a1f4ecd8b3e7468acbd5b64",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/DialUI.dll",
    "size_bytes": 332288,
    "modified": "1999-02-26T19:15:42",
-   "category": "other",
+   "category": "library",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "302f8000c19a4a8ca65815b3845c8a8bd684695fa12dfdbeca3303b792bf3d71"
+   "sha256": "302f8000c19a4a8ca65815b3845c8a8bd684695fa12dfdbeca3303b792bf3d71",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/ELNK.ICO",
    "size_bytes": 2238,
    "modified": "1998-12-16T12:28:06",
-   "category": "other",
+   "category": "image",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "286986f407410d94910546ad21cd183802702d3d28b7c166f29002b5531be155"
+   "sha256": "286986f407410d94910546ad21cd183802702d3d28b7c166f29002b5531be155",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/ElnSock.dll",
    "size_bytes": 15872,
    "modified": "1999-02-26T19:16:08",
-   "category": "other",
+   "category": "library",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "e0c28c56fcf5de46445318def7880fe57af38bebc3ebf9ddff89b4b7aede751a"
+   "sha256": "e0c28c56fcf5de46445318def7880fe57af38bebc3ebf9ddff89b4b7aede751a",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/fat.db",
@@ -1109,52 +1231,58 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "f5084a6b22be2ec0d64a790b2eb53a3f1086e678b8d75d741380e6b785e6f943"
+   "sha256": "f5084a6b22be2ec0d64a790b2eb53a3f1086e678b8d75d741380e6b785e6f943",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/Field_.dll",
    "size_bytes": 24576,
    "modified": "1999-02-01T13:08:00",
-   "category": "other",
+   "category": "library",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "4f3f3d2d092bda71408120b0a891ed2d63bc6588b6d5be1969c92b9f1733d03b"
+   "sha256": "4f3f3d2d092bda71408120b0a891ed2d63bc6588b6d5be1969c92b9f1733d03b",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/Gui.dll",
    "size_bytes": 289280,
    "modified": "1999-02-26T19:14:38",
-   "category": "other",
+   "category": "library",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "3375813bd29234e6046734268c3fd8a0d7a9c3bae3e66d9c631f4734b833211b"
+   "sha256": "3375813bd29234e6046734268c3fd8a0d7a9c3bae3e66d9c631f4734b833211b",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/hostinfo.dat",
    "size_bytes": 214,
    "modified": "1998-10-21T19:06:58",
-   "category": "other",
+   "category": "game-data",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "44d4934cc5824221fa4fbf793f325a6592857d472a74c9f9015c9cf0d21f2904"
+   "sha256": "44d4934cc5824221fa4fbf793f325a6592857d472a74c9f9015c9cf0d21f2904",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/IApps.cfg",
    "size_bytes": 27544,
    "modified": "1999-12-28T11:35:58",
-   "category": "other",
+   "category": "config",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "ca16112b43485dda747821e306f2cd4adc7fac352c01b959df6d2441bf5fc967"
+   "sha256": "ca16112b43485dda747821e306f2cd4adc7fac352c01b959df6d2441bf5fc967",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/IApps.dll",
    "size_bytes": 107520,
    "modified": "1999-02-26T19:16:12",
-   "category": "other",
+   "category": "library",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "b85727fbd6bf25910248e56c1c04335689c319215b53225fdb690117723d0db0"
+   "sha256": "b85727fbd6bf25910248e56c1c04335689c319215b53225fdb690117723d0db0",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/IAppWait.exe",
@@ -1163,25 +1291,28 @@
    "category": "executable",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "791a625038cd0f1bdabc40e5175db45153dd9503fa9594087877ce0b1d4f00b5"
+   "sha256": "791a625038cd0f1bdabc40e5175db45153dd9503fa9594087877ce0b1d4f00b5",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/IEAB.dll",
    "size_bytes": 22528,
    "modified": "1999-02-01T13:08:40",
-   "category": "other",
+   "category": "library",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "bf2773ca6f077c191d19f218831d1eb2546981496a35aba3c9f267f49a1f31dc"
+   "sha256": "bf2773ca6f077c191d19f218831d1eb2546981496a35aba3c9f267f49a1f31dc",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/Iebm.dll",
    "size_bytes": 28672,
    "modified": "1999-02-05T13:32:38",
-   "category": "other",
+   "category": "library",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "04d5960478f4d9623d16766841033166a57b5dfd2b74ad3fa5b95fbfdfa0bc1d"
+   "sha256": "04d5960478f4d9623d16766841033166a57b5dfd2b74ad3fa5b95fbfdfa0bc1d",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/key3.db",
@@ -1190,7 +1321,8 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "f708ee4e365a5c7208381ad0c0494dbf53c841b667aa4deb761b0f15fa6aa3af"
+   "sha256": "f708ee4e365a5c7208381ad0c0494dbf53c841b667aa4deb761b0f15fa6aa3af",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/launch.aim",
@@ -1199,7 +1331,8 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "1ce5233070e709d9efa92d399fa4e848d482f4486b04619554a07abb979cd429"
+   "sha256": "1ce5233070e709d9efa92d399fa4e848d482f4486b04619554a07abb979cd429",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/License.txt",
@@ -1208,7 +1341,8 @@
    "category": "docs",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "5431e7ed4ef76893b41b2f765851158996450d05ab20467a35c5f5ec2d43fac0"
+   "sha256": "5431e7ed4ef76893b41b2f765851158996450d05ab20467a35c5f5ec2d43fac0",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/LogoLg.bmp",
@@ -1217,7 +1351,8 @@
    "category": "image",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "6995164a123b12fd93a5feddc6bb31d75681a1cf6935c66be5a39b36dd64f15d"
+   "sha256": "6995164a123b12fd93a5feddc6bb31d75681a1cf6935c66be5a39b36dd64f15d",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/LogoSm.bmp",
@@ -1226,52 +1361,58 @@
    "category": "image",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "33a11bfc8344d7ddf569c3beeb9c4444937c92bae2970b71cbce152e1e6b0cf2"
+   "sha256": "33a11bfc8344d7ddf569c3beeb9c4444937c92bae2970b71cbce152e1e6b0cf2",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/mail.dll",
    "size_bytes": 26624,
    "modified": "1999-02-26T19:16:18",
-   "category": "other",
+   "category": "library",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "d688080dba77a20bf3c3e14131b3b71c29c42b23ab5e103846327e693961edcb"
+   "sha256": "d688080dba77a20bf3c3e14131b3b71c29c42b23ab5e103846327e693961edcb",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/Main.dll",
    "size_bytes": 80896,
    "modified": "1999-02-26T19:14:50",
-   "category": "other",
+   "category": "library",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "4275fc9ec4c8937aaa6dade6b31a075f3780fddb56e8cec8edd244a6e30cbebb"
+   "sha256": "4275fc9ec4c8937aaa6dade6b31a075f3780fddb56e8cec8edd244a6e30cbebb",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/Media.dll",
    "size_bytes": 32256,
    "modified": "1999-02-26T19:16:24",
-   "category": "other",
+   "category": "library",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "001b6580c2dfd7db46342a57c265ce3e471515c375a35665ace77d28cb94cf21"
+   "sha256": "001b6580c2dfd7db46342a57c265ce3e471515c375a35665ace77d28cb94cf21",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/MFC40.DLL",
    "size_bytes": 924432,
    "modified": "1996-10-15T09:40:38",
-   "category": "other",
+   "category": "library",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "0c93f90d576fa6e157d3800411101a121bb067eb4fd0ce2df8e122e1ba948710"
+   "sha256": "0c93f90d576fa6e157d3800411101a121bb067eb4fd0ce2df8e122e1ba948710",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/MFC42.DLL",
    "size_bytes": 940304,
    "modified": "1997-06-09T15:46:46",
-   "category": "other",
+   "category": "library",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "590ee92bc1c9cf0d4a6b40e11c9272db243c59e709f940147c6085f07e297788"
+   "sha256": "590ee92bc1c9cf0d4a6b40e11c9272db243c59e709f940147c6085f07e297788",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/Mime.exe",
@@ -1280,61 +1421,68 @@
    "category": "executable",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "b7f3096ab5d3a073be50edd3cf7af1944b8adfa576843c18273e508cc47663a1"
+   "sha256": "b7f3096ab5d3a073be50edd3cf7af1944b8adfa576843c18273e508cc47663a1",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/msadp32.acm",
    "size_bytes": 17920,
    "modified": "1998-10-21T19:07:00",
-   "category": "other",
+   "category": "library",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "c5e6c132b411289f36fa50a662f93508097ee074d72180aadf1d0e5ca42e8bad"
+   "sha256": "c5e6c132b411289f36fa50a662f93508097ee074d72180aadf1d0e5ca42e8bad",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/MSVCRT.DLL",
    "size_bytes": 280576,
    "modified": "1997-05-09T15:03:10",
-   "category": "other",
+   "category": "library",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "df9f2aab7f7119f214c5d743d961fde4bf324f19011fbbb7e9cf666856fba0ba"
+   "sha256": "df9f2aab7f7119f214c5d743d961fde4bf324f19011fbbb7e9cf666856fba0ba",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/MSVCRT40.DLL",
    "size_bytes": 326656,
    "modified": "1996-10-15T09:40:38",
-   "category": "other",
+   "category": "library",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "ab55a2de2b6faf3daacd3e69473d385ceaead8033f7c79beb6bbf802f230f030"
+   "sha256": "ab55a2de2b6faf3daacd3e69473d385ceaead8033f7c79beb6bbf802f230f030",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/Nsab3.dll",
    "size_bytes": 26112,
    "modified": "1999-02-01T13:10:28",
-   "category": "other",
+   "category": "library",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "eb86a009c941d193766aa57734b4a12c78b3184b725cf88c5318a75eb5113284"
+   "sha256": "eb86a009c941d193766aa57734b4a12c78b3184b725cf88c5318a75eb5113284",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/NSAB4.dll",
    "size_bytes": 34816,
    "modified": "1999-02-01T13:10:32",
-   "category": "other",
+   "category": "library",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "139238c5bdab007863845ce11fbcf49637672073d2f5ec1206687c787cfbe0d7"
+   "sha256": "139238c5bdab007863845ce11fbcf49637672073d2f5ec1206687c787cfbe0d7",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/NSBM.dll",
    "size_bytes": 59904,
    "modified": "1999-02-05T12:50:46",
-   "category": "other",
+   "category": "library",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "469471be258931fae699260148da652347c33a52ca1cf5143939f619a8780d3d"
+   "sha256": "469471be258931fae699260148da652347c33a52ca1cf5143939f619a8780d3d",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/Phones.txt",
@@ -1343,7 +1491,8 @@
    "category": "docs",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "7ef6fc22ba52b67636762fe42a6fda9670bf38f15d0930c645311a0f9634e18f"
+   "sha256": "7ef6fc22ba52b67636762fe42a6fda9670bf38f15d0930c645311a0f9634e18f",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/prefs.js",
@@ -1352,7 +1501,8 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "72afc6a6a24b4992ef22553112f055af9ec8f9236c2b43c7ef3603280b2f4fd5"
+   "sha256": "72afc6a6a24b4992ef22553112f055af9ec8f9236c2b43c7ef3603280b2f4fd5",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/Products.txt",
@@ -1361,16 +1511,18 @@
    "category": "docs",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "6f5524cca0590bf451db19a2f47e348e4383021904ef5e38e186b282f337a975"
+   "sha256": "6f5524cca0590bf451db19a2f47e348e4383021904ef5e38e186b282f337a975",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/Rasapi32.dll",
    "size_bytes": 184320,
    "modified": "1997-07-11T02:58:02",
-   "category": "other",
+   "category": "library",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "ef17b5709b561780226d137df320db1114bd68160cd47d9b08b97052c2c2c767"
+   "sha256": "ef17b5709b561780226d137df320db1114bd68160cd47d9b08b97052c2c2c767",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/REGSVR32.EXE",
@@ -1379,25 +1531,28 @@
    "category": "executable",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "2de629aa34cd062e4ad03d33fa866aaaef44890d11fe6320305d88fc8d22f9e7"
+   "sha256": "2de629aa34cd062e4ad03d33fa866aaaef44890d11fe6320305d88fc8d22f9e7",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/Rnaph.dll",
    "size_bytes": 9728,
    "modified": "1997-03-22T16:44:22",
-   "category": "other",
+   "category": "library",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "a72e6d59937affc14ceaf55bd5663968c4e78c1399d45c55283552e23a8a86be"
+   "sha256": "a72e6d59937affc14ceaf55bd5663968c4e78c1399d45c55283552e23a8a86be",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/Script.dll",
    "size_bytes": 144896,
    "modified": "1999-02-26T19:14:42",
-   "category": "other",
+   "category": "library",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "285ed4d7f7f8ed31d4310afe996082bf58fa72ee80f93e2bba537ceb8cb52b29"
+   "sha256": "285ed4d7f7f8ed31d4310afe996082bf58fa72ee80f93e2bba537ceb8cb52b29",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/secmod.db",
@@ -1406,16 +1561,18 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "d4dfb19bb9774bb7ecfa6494c14adc592b543f58fd6f9e3d93d5da72aed850de"
+   "sha256": "d4dfb19bb9774bb7ecfa6494c14adc592b543f58fd6f9e3d93d5da72aed850de",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/SETUP.CFG",
    "size_bytes": 8691,
    "modified": "1999-12-28T11:26:58",
-   "category": "other",
+   "category": "config",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "b0f35548e25d1c5fc2168f2c9070992e18fa54c7eaaa22dfc63a54e7dd20a0c1"
+   "sha256": "b0f35548e25d1c5fc2168f2c9070992e18fa54c7eaaa22dfc63a54e7dd20a0c1",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/Splash.bmp",
@@ -1424,16 +1581,18 @@
    "category": "image",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "1128a096dae524dd3122093417d6dd6a1c75a631501c8ad1f971efa46538b704"
+   "sha256": "1128a096dae524dd3122093417d6dd6a1c75a631501c8ad1f971efa46538b704",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/TADisk.ico",
    "size_bytes": 1078,
    "modified": "1998-10-21T19:07:06",
-   "category": "other",
+   "category": "image",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "97a3309252f87a2525f8543935abc2e32268bf7416c85d4c77611fbf1ceaacc9"
+   "sha256": "97a3309252f87a2525f8543935abc2e32268bf7416c85d4c77611fbf1ceaacc9",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/TAUninst.exe",
@@ -1442,7 +1601,8 @@
    "category": "executable",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "386f06b43893523a9236e3ec8285e638bd77855b11fd7da0b4956846b56b24d2"
+   "sha256": "386f06b43893523a9236e3ec8285e638bd77855b11fd7da0b4956846b56b24d2",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/TempFile.10",
@@ -1451,7 +1611,8 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "1bbb1691d64b3f9c56770874949af8412628793fed2fdf49d747297fa2c5e950"
+   "sha256": "1bbb1691d64b3f9c56770874949af8412628793fed2fdf49d747297fa2c5e950",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/TempFile.11",
@@ -1460,7 +1621,8 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "b72b1bbe5130e94c88cbad25f45b38cdcf0f09d2f215407b5e2ffb5bc7ba460c"
+   "sha256": "b72b1bbe5130e94c88cbad25f45b38cdcf0f09d2f215407b5e2ffb5bc7ba460c",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/TempFile.12",
@@ -1469,7 +1631,8 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "c3e35b15dff295a689c76e5ceba255472e9d2d2827ae64c3cbfdf6dcaf86948a"
+   "sha256": "c3e35b15dff295a689c76e5ceba255472e9d2d2827ae64c3cbfdf6dcaf86948a",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/TempFile.9",
@@ -1478,34 +1641,38 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "557ce961a54bdca96a6f16156e09402621cf1c61d3f603de209223f07d72ea5c"
+   "sha256": "557ce961a54bdca96a6f16156e09402621cf1c61d3f603de209223f07d72ea5c",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/Tutor.cfg",
    "size_bytes": 1440,
    "modified": "1998-10-21T19:07:08",
-   "category": "other",
+   "category": "config",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "99a346295c8e0d651b4acdc53356413b8e4bc52fd29cb0e375d8aa9be9d681f2"
+   "sha256": "99a346295c8e0d651b4acdc53356413b8e4bc52fd29cb0e375d8aa9be9d681f2",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/Tutor.dll",
    "size_bytes": 48640,
    "modified": "1999-02-26T19:16:40",
-   "category": "other",
+   "category": "library",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "a89ebd0588d4cb1e8df5eec2f3ea68c24fff6d2f57c81246c15271f869483bcb"
+   "sha256": "a89ebd0588d4cb1e8df5eec2f3ea68c24fff6d2f57c81246c15271f869483bcb",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/Utils.dll",
    "size_bytes": 245760,
    "modified": "1999-02-26T19:14:22",
-   "category": "other",
+   "category": "library",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "4f57362f8cb9adb1ecb5d21d6131aa375504d1f028282a3b3bbf767114ec0a0d"
+   "sha256": "4f57362f8cb9adb1ecb5d21d6131aa375504d1f028282a3b3bbf767114ec0a0d",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/Welcome.txt",
@@ -1514,7 +1681,8 @@
    "category": "docs",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "1d37fea8aebc70c747e4b7a3950584055ae678994fd6c0ecc9b5d08181d22ee7"
+   "sha256": "1d37fea8aebc70c747e4b7a3950584055ae678994fd6c0ecc9b5d08181d22ee7",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/Win95.cnt",
@@ -1523,7 +1691,8 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "44b574d80130cf9f2a65da0276291e941929fe0eba98e114c756501041b4f7e2"
+   "sha256": "44b574d80130cf9f2a65da0276291e941929fe0eba98e114c756501041b4f7e2",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/WIN95.GID",
@@ -1532,25 +1701,28 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "e8276813876b7373cf1a509deed9f40eb4d1a6050f76a85ee92592704e2efbad"
+   "sha256": "e8276813876b7373cf1a509deed9f40eb4d1a6050f76a85ee92592704e2efbad",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/WIN95.HLP",
    "size_bytes": 310467,
    "modified": "1999-03-05T11:25:10",
-   "category": "other",
+   "category": "docs",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "80e28703fdf3493d3e78901ca13460cbf84abb9ca47f37ca65b374c97dd0bfef"
+   "sha256": "80e28703fdf3493d3e78901ca13460cbf84abb9ca47f37ca65b374c97dd0bfef",
+   "description_text": null
   },
   {
    "path": "ELINK/Access/WININET.DLL",
    "size_bytes": 299280,
    "modified": "1997-03-22T16:44:22",
-   "category": "other",
+   "category": "library",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "8bc6c527f822405446a999aa753f18a3e297cd91a219d7475e9c98b538b6400b"
+   "sha256": "8bc6c527f822405446a999aa753f18a3e297cd91a219d7475e9c98b538b6400b",
+   "description_text": null
   },
   {
    "path": "ELINK/Config",
@@ -1559,7 +1731,8 @@
    "category": "other",
    "is_directory": true,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "ELINK/Config/Config.exe",
@@ -1568,16 +1741,18 @@
    "category": "executable",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "2a93f58ea3290bbf09fbad8affd8bb7e93a89359dd18d314379219ac61954378"
+   "sha256": "2a93f58ea3290bbf09fbad8affd8bb7e93a89359dd18d314379219ac61954378",
+   "description_text": null
   },
   {
    "path": "ELINK/Config/Eln.inf",
    "size_bytes": 4223,
    "modified": "1999-02-25T15:48:34",
-   "category": "other",
+   "category": "config",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "8fcb5aa59d47187843fa3b61d476de642b764381cddb38899fecf9eaa15d3948"
+   "sha256": "8fcb5aa59d47187843fa3b61d476de642b764381cddb38899fecf9eaa15d3948",
+   "description_text": null
   },
   {
    "path": "ELINK/Config/eln950.cab",
@@ -1586,7 +1761,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "ed0396d88332768d7b96467e03ec4ffb94ee1cdce7b1f664565b180dda15727a"
+   "sha256": "ed0396d88332768d7b96467e03ec4ffb94ee1cdce7b1f664565b180dda15727a",
+   "description_text": null
   },
   {
    "path": "ELINK/Config/eln950a.cab",
@@ -1595,7 +1771,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "66393a34f63dac3d258cb698317bf40d5d4bcde5d666401a299825d85705647f"
+   "sha256": "66393a34f63dac3d258cb698317bf40d5d4bcde5d666401a299825d85705647f",
+   "description_text": null
   },
   {
    "path": "ELINK/Config/eln950b.cab",
@@ -1604,7 +1781,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "2b4474ea0c05c64ce2db3d6b99e17bed640046bc1f8b23161bed7d5b20dabcd4"
+   "sha256": "2b4474ea0c05c64ce2db3d6b99e17bed640046bc1f8b23161bed7d5b20dabcd4",
+   "description_text": null
   },
   {
    "path": "ELINK/Config/eln950c.cab",
@@ -1613,7 +1791,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "e0a59989b1bc6a4dd92c090ab80c28c28c26871496053fedcbf125ed57228730"
+   "sha256": "e0a59989b1bc6a4dd92c090ab80c28c28c26871496053fedcbf125ed57228730",
+   "description_text": null
   },
   {
    "path": "ELINK/Config/eln98.cab",
@@ -1622,7 +1801,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "4f6b38c2232ab5b4c6acd04353140128da60c9482a96e55913a6d776a5084808"
+   "sha256": "4f6b38c2232ab5b4c6acd04353140128da60c9482a96e55913a6d776a5084808",
+   "description_text": null
   },
   {
    "path": "ELINK/Convert",
@@ -1631,16 +1811,18 @@
    "category": "other",
    "is_directory": true,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "ELINK/Convert/CONVERT.CFG",
    "size_bytes": 2761,
    "modified": "1999-02-25T11:29:20",
-   "category": "other",
+   "category": "config",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "069ae027893cf0c4b551f394f2127757fb49d19a61007f0c265a5baa71dc85c5"
+   "sha256": "069ae027893cf0c4b551f394f2127757fb49d19a61007f0c265a5baa71dc85c5",
+   "description_text": null
   },
   {
    "path": "ELINK/Convert/Convert.CNT",
@@ -1649,7 +1831,8 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "9efa23ff13457bf78bc73d4b6d46492395a9c2740297663518570c1e27b59173"
+   "sha256": "9efa23ff13457bf78bc73d4b6d46492395a9c2740297663518570c1e27b59173",
+   "description_text": null
   },
   {
    "path": "ELINK/Convert/Convert.exe",
@@ -1658,25 +1841,28 @@
    "category": "executable",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "0344ca56e95e9d88ef9a6d98127f416329e670a5768abdf9b37dfd1734ad6d9b"
+   "sha256": "0344ca56e95e9d88ef9a6d98127f416329e670a5768abdf9b37dfd1734ad6d9b",
+   "description_text": null
   },
   {
    "path": "ELINK/Convert/Convert.hlp",
    "size_bytes": 30128,
    "modified": "1999-02-15T11:23:08",
-   "category": "other",
+   "category": "docs",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "b75e8e93c96c49576fa4ebf3ce5f837dd672ebc988e362c012e6780d26029ccf"
+   "sha256": "b75e8e93c96c49576fa4ebf3ce5f837dd672ebc988e362c012e6780d26029ccf",
+   "description_text": null
   },
   {
    "path": "ELINK/Convert/Convert.reg",
    "size_bytes": 284,
    "modified": "1998-11-24T20:14:16",
-   "category": "other",
+   "category": "config",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "21f448ede324b8008966a18d5a5a9eee0c70d165af1adf554d72384ecba7fa4d"
+   "sha256": "21f448ede324b8008966a18d5a5a9eee0c70d165af1adf554d72384ecba7fa4d",
+   "description_text": null
   },
   {
    "path": "ELINK/Convert/Notify.exe",
@@ -1685,7 +1871,8 @@
    "category": "executable",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "4f9f179ccdb85595180b22cd03eebebd3dcd1b74edce4a698c3f374ca1f3276f"
+   "sha256": "4f9f179ccdb85595180b22cd03eebebd3dcd1b74edce4a698c3f374ca1f3276f",
+   "description_text": null
   },
   {
    "path": "ELINK/Dialer",
@@ -1694,16 +1881,18 @@
    "category": "other",
    "is_directory": true,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "ELINK/Dialer/AutoDial.dll",
    "size_bytes": 9216,
    "modified": "1999-02-05T13:30:10",
-   "category": "other",
+   "category": "library",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "4aaad7b1ba27dad55ca46fe3726a461b3add719c01b1b16fc3593d4c8645306b"
+   "sha256": "4aaad7b1ba27dad55ca46fe3726a461b3add719c01b1b16fc3593d4c8645306b",
+   "description_text": null
   },
   {
    "path": "ELINK/Dialer/ConnMon.exe",
@@ -1712,25 +1901,28 @@
    "category": "executable",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "1cd97b9eddd348ca727c8c59c027286da6de344e4e38d528c5527341929ce490"
+   "sha256": "1cd97b9eddd348ca727c8c59c027286da6de344e4e38d528c5527341929ce490",
+   "description_text": null
   },
   {
    "path": "ELINK/Dialer/Dialer.cfg",
    "size_bytes": 1441,
    "modified": "1999-03-05T11:24:48",
-   "category": "other",
+   "category": "config",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "37d2482d1490a96d9ee89e864141e3ec5708b8e28affb26d6c51e5fe330c917a"
+   "sha256": "37d2482d1490a96d9ee89e864141e3ec5708b8e28affb26d6c51e5fe330c917a",
+   "description_text": null
   },
   {
    "path": "ELINK/Dialer/Dialer.reg",
    "size_bytes": 1778,
    "modified": "1998-11-24T20:14:16",
-   "category": "other",
+   "category": "config",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "47765c5a97d87739976fa399eaeb28b7aaffaec34cef54e0f0508783f0c357e4"
+   "sha256": "47765c5a97d87739976fa399eaeb28b7aaffaec34cef54e0f0508783f0c357e4",
+   "description_text": null
   },
   {
    "path": "ELINK/Dialer/Media",
@@ -1739,7 +1931,8 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "4bb76b93ef23ee90e4418dd896a2ed8c56fd8d29408e201764526314ca8380f7"
+   "sha256": "4bb76b93ef23ee90e4418dd896a2ed8c56fd8d29408e201764526314ca8380f7",
+   "description_text": null
   },
   {
    "path": "ELINK/Dialer/tadial.cnt",
@@ -1748,7 +1941,8 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "a5d44c8ae31060597ae7830a63341e5dc72df857a8faf44612c0fcf51ea79b18"
+   "sha256": "a5d44c8ae31060597ae7830a63341e5dc72df857a8faf44612c0fcf51ea79b18",
+   "description_text": null
   },
   {
    "path": "ELINK/Dialer/TADial.exe",
@@ -1757,7 +1951,8 @@
    "category": "executable",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "1741b84b82f46e2a93984d6945288a8af6902e34f09704fe057c727e43bd91e5"
+   "sha256": "1741b84b82f46e2a93984d6945288a8af6902e34f09704fe057c727e43bd91e5",
+   "description_text": null
   },
   {
    "path": "ELINK/Dialer/tadial.GID",
@@ -1766,16 +1961,18 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "cbf4bf0505f0e51f3bcb10e3d0a3549f50b80d8f25333a6f81d36f11ecd686a1"
+   "sha256": "cbf4bf0505f0e51f3bcb10e3d0a3549f50b80d8f25333a6f81d36f11ecd686a1",
+   "description_text": null
   },
   {
    "path": "ELINK/Dialer/TADial.hlp",
    "size_bytes": 117078,
    "modified": "1999-02-15T11:23:26",
-   "category": "other",
+   "category": "docs",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "c733e252cd1aaffcd88d9341956f06b6206aac0289998fd3724a418777a6da04"
+   "sha256": "c733e252cd1aaffcd88d9341956f06b6206aac0289998fd3724a418777a6da04",
+   "description_text": null
   },
   {
    "path": "ELINK/Media",
@@ -1784,7 +1981,8 @@
    "category": "other",
    "is_directory": true,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "ELINK/Media/casvaaae.wav",
@@ -1793,7 +1991,8 @@
    "category": "audio",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "34e2d040071af1968e30dfdac09e24fc80097b04d2de052979bf7ffd566a0d37"
+   "sha256": "34e2d040071af1968e30dfdac09e24fc80097b04d2de052979bf7ffd566a0d37",
+   "description_text": null
   },
   {
    "path": "ELINK/Media/Connect1.wav",
@@ -1802,7 +2001,8 @@
    "category": "audio",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "32ef0a81baf58eab480fb0b06af9a0a59cdac7ac0044d11f0e596e0c5487a3c7"
+   "sha256": "32ef0a81baf58eab480fb0b06af9a0a59cdac7ac0044d11f0e596e0c5487a3c7",
+   "description_text": null
   },
   {
    "path": "ELINK/Media/Disconn1.wav",
@@ -1811,7 +2011,8 @@
    "category": "audio",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "0f62b7ecb04bf353e2db9d51b228663dda099b3c8fa21d379575ceb8716e64a5"
+   "sha256": "0f62b7ecb04bf353e2db9d51b228663dda099b3c8fa21d379575ceb8716e64a5",
+   "description_text": null
   },
   {
    "path": "ELINK/Media/issaaaaae.wav",
@@ -1820,7 +2021,8 @@
    "category": "audio",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "4f41286f5a3255085cf26fb0c14e0fa76e9cf1f96102cc481364da9bbda52e56"
+   "sha256": "4f41286f5a3255085cf26fb0c14e0fa76e9cf1f96102cc481364da9bbda52e56",
+   "description_text": null
   },
   {
    "path": "ELINK/Media/issvaaae.wav",
@@ -1829,7 +2031,8 @@
    "category": "audio",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "814ba15e0b7f88222a03e5b7bec5aa952055568da5568ec99fc71cbfd3154338"
+   "sha256": "814ba15e0b7f88222a03e5b7bec5aa952055568da5568ec99fc71cbfd3154338",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540",
@@ -1838,7 +2041,8 @@
    "category": "other",
    "is_directory": true,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/ADVAUTH.CAB",
@@ -1847,7 +2051,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "3f354c5d37fe2cf445572b879265aa59a33ffdaab829a025ce77c78a5c314d70"
+   "sha256": "3f354c5d37fe2cf445572b879265aa59a33ffdaab829a025ce77c78a5c314d70",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/AOLSUPP.CAB",
@@ -1856,7 +2061,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "ea97d75b2360e8fa7f83fe619dd963bfd4f842b4316b0a191dbaf28e8d83aa1b"
+   "sha256": "ea97d75b2360e8fa7f83fe619dd963bfd4f842b4316b0a191dbaf28e8d83aa1b",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/AXA.CAB",
@@ -1865,7 +2071,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "4268e88687e43ec64d57ec6a15daa104913bc4a3113c89c3e85adede9a440b86"
+   "sha256": "4268e88687e43ec64d57ec6a15daa104913bc4a3113c89c3e85adede9a440b86",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/AXA2.CAB",
@@ -1874,7 +2081,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "39ecee6ae1e3a5a4ddcceb8e8bc91a49a6232e4ba8fc9954bdb72ba6de12e9d5"
+   "sha256": "39ecee6ae1e3a5a4ddcceb8e8bc91a49a6232e4ba8fc9954bdb72ba6de12e9d5",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/AXA3.CAB",
@@ -1883,7 +2091,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "cccdc0912118a742d9ee886c339327d663f47da736c0956e8f13da8717cb03e9"
+   "sha256": "cccdc0912118a742d9ee886c339327d663f47da736c0956e8f13da8717cb03e9",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/BRANDING.CAB",
@@ -1892,7 +2101,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "a14857125d6fcd53275ca241f375edbeb3bf6c3c234f55785d146cfe50f5b1d1"
+   "sha256": "a14857125d6fcd53275ca241f375edbeb3bf6c3c234f55785d146cfe50f5b1d1",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/DCOM95.EXE",
@@ -1901,7 +2111,8 @@
    "category": "executable",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "c4882732628f44fd955e663857a37ae903c369a03694dcfba98bbcf808ff04d7"
+   "sha256": "c4882732628f44fd955e663857a37ae903c369a03694dcfba98bbcf808ff04d7",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/DXDDEX.CAB",
@@ -1910,7 +2121,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "0f368f1116b9bcef70c84648c3d07f6ebaac9b2838ae8404af522a72044bdf55"
+   "sha256": "0f368f1116b9bcef70c84648c3d07f6ebaac9b2838ae8404af522a72044bdf55",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/DXMINI.CAB",
@@ -1919,7 +2131,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "ee065e260f56234f06f313942820af75121973c32c6e7245ec12606030959cfb"
+   "sha256": "ee065e260f56234f06f313942820af75121973c32c6e7245ec12606030959cfb",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/FONTCORE.CAB",
@@ -1928,7 +2141,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "4770bf164152b4efb55c12ae48426bba7a4bc079fa7a778f3d925bb506a93664"
+   "sha256": "4770bf164152b4efb55c12ae48426bba7a4bc079fa7a778f3d925bb506a93664",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/FONTSUP.CAB",
@@ -1937,7 +2151,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "facfd3c02d0d7b19bd6e698d629341330eb6f51bc9d7f1e14405fe4873b84cbe"
+   "sha256": "facfd3c02d0d7b19bd6e698d629341330eb6f51bc9d7f1e14405fe4873b84cbe",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/FPESETUP.CAB",
@@ -1946,7 +2161,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "8b1b02953336a099eda6a284d35f34c4ef98fa2bc490bc3fd4af1eecdc9706fa"
+   "sha256": "8b1b02953336a099eda6a284d35f34c4ef98fa2bc490bc3fd4af1eecdc9706fa",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/GSETUP95.CAB",
@@ -1955,7 +2171,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "8a8d7a02d21e15a706f3e0d603501354e90d64c8942a5aa4c8412bf9a00f1252"
+   "sha256": "8a8d7a02d21e15a706f3e0d603501354e90d64c8942a5aa4c8412bf9a00f1252",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/HHUPD.CAB",
@@ -1964,7 +2181,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "97918a2e9943104894f3542c5e6f76e042af56a233a80905412437e66f11ef71"
+   "sha256": "97918a2e9943104894f3542c5e6f76e042af56a233a80905412437e66f11ef71",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/ICW.CAB",
@@ -1973,7 +2191,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "b70caf3d65e6b52661b6e1b51e2f92ae589041352b5b0c5262223ef131900b42"
+   "sha256": "b70caf3d65e6b52661b6e1b51e2f92ae589041352b5b0c5262223ef131900b42",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/ICWICOFX.EXE",
@@ -1982,7 +2201,8 @@
    "category": "executable",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "42441c6b17ac727eaee101eabc69d669a025d9ea8bf8135ea56350706bba61ec"
+   "sha256": "42441c6b17ac727eaee101eabc69d669a025d9ea8bf8135ea56350706bba61ec",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/IE4MFC40.CAB",
@@ -1991,7 +2211,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "793862ee74c72966bf5c0616379a0027aab667f28e265570b078a6c5df64dbe0"
+   "sha256": "793862ee74c72966bf5c0616379a0027aab667f28e265570b078a6c5df64dbe0",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/IE4SHL95.CAB",
@@ -2000,7 +2221,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "d275ec22c436787cade8d57195d662ce083e50d090439ae58efe4097b402acf1"
+   "sha256": "d275ec22c436787cade8d57195d662ce083e50d090439ae58efe4097b402acf1",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/IE5COMP.EXE",
@@ -2009,7 +2231,8 @@
    "category": "executable",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "d1f872e4fb099d89146f73d7cf5d362ee0eb61355f95abfb6e21990a8e287ea0"
+   "sha256": "d1f872e4fb099d89146f73d7cf5d362ee0eb61355f95abfb6e21990a8e287ea0",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/IE5SETUP.EXE",
@@ -2018,7 +2241,8 @@
    "category": "installer",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "44b6be03cf0d1cdca5d11f8cc2d3acb4801b712937352dbde3a02246436720ae"
+   "sha256": "44b6be03cf0d1cdca5d11f8cc2d3acb4801b712937352dbde3a02246436720ae",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/IE_EXTRA.CAB",
@@ -2027,7 +2251,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "2ed714e77ad154e6c4465916960efed5280fe01c3428e82c24e6a15b8339dd62"
+   "sha256": "2ed714e77ad154e6c4465916960efed5280fe01c3428e82c24e6a15b8339dd62",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/IE_S1.CAB",
@@ -2036,7 +2261,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "163ea064132fd99db35aaccd46b0033b245f04d5ecb6cf8c8c5101fb13f649a7"
+   "sha256": "163ea064132fd99db35aaccd46b0033b245f04d5ecb6cf8c8c5101fb13f649a7",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/IE_S2.CAB",
@@ -2045,7 +2271,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "1441a136fe1d2ec5ba757653895a5426a558bee292408ab82230ecdce3b47faa"
+   "sha256": "1441a136fe1d2ec5ba757653895a5426a558bee292408ab82230ecdce3b47faa",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/IE_S3.CAB",
@@ -2054,7 +2281,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "91bcaa7246488baf9b0707969d41935bf2d28095b43d36e3f8e1d9c44ba2eb18"
+   "sha256": "91bcaa7246488baf9b0707969d41935bf2d28095b43d36e3f8e1d9c44ba2eb18",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/IE_S4.CAB",
@@ -2063,7 +2291,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "84f1801a89228fb56aefb63dc3a78fdb911c6d14feb75fa3d323ec6f296d4f65"
+   "sha256": "84f1801a89228fb56aefb63dc3a78fdb911c6d14feb75fa3d323ec6f296d4f65",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/IEAccnt.exe",
@@ -2072,7 +2301,8 @@
    "category": "executable",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "8b045d0755b246e175808faf6921de81cfa75e872eb996012cba68b65b2e277b"
+   "sha256": "8b045d0755b246e175808faf6921de81cfa75e872eb996012cba68b65b2e277b",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/IECIF.CAB",
@@ -2081,7 +2311,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "763263e7e3e47ab6057724e2fd6c306a999345a03e0826785be92036a8c696c3"
+   "sha256": "763263e7e3e47ab6057724e2fd6c306a999345a03e0826785be92036a8c696c3",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/IEDATA.CAB",
@@ -2090,7 +2321,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "056f112bb0968d8698e3c2bb6f2b09778115883ff6f809962f5410fb2ad5bbda"
+   "sha256": "056f112bb0968d8698e3c2bb6f2b09778115883ff6f809962f5410fb2ad5bbda",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/IEDATAJA.CAB",
@@ -2099,7 +2331,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "218fcbc71a34a92bb9a02c83eeaf33aaa75ba45127bb8c73afe0f3fb8088c510"
+   "sha256": "218fcbc71a34a92bb9a02c83eeaf33aaa75ba45127bb8c73afe0f3fb8088c510",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/IEJAVA.CAB",
@@ -2108,7 +2341,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "9ac4505e146e75e661f5f957809043fa3996a899f6bb4f4899db088eb6159fd9"
+   "sha256": "9ac4505e146e75e661f5f957809043fa3996a899f6bb4f4899db088eb6159fd9",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/IELPKAD.CAB",
@@ -2117,16 +2351,18 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "c482459604f09d522cd2bea81002a0a27a49990de68dff60dd82dcf98eaa0883"
+   "sha256": "c482459604f09d522cd2bea81002a0a27a49990de68dff60dd82dcf98eaa0883",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/IESETUP.INI",
    "size_bytes": 157,
    "modified": "1999-06-04T10:21:20",
-   "category": "other",
+   "category": "config",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "380a3918bc7361164752891160bab006567d2bf6e54a5bdddb73c1bb5e4e7f4e"
+   "sha256": "380a3918bc7361164752891160bab006567d2bf6e54a5bdddb73c1bb5e4e7f4e",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/MAILNEWS.CAB",
@@ -2135,7 +2371,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "3849d9b301f8256aeb18c168a206007d1cf781c7610ebe585db799ffedd90eb7"
+   "sha256": "3849d9b301f8256aeb18c168a206007d1cf781c7610ebe585db799ffedd90eb7",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/MDAC_IE5.CAB",
@@ -2144,7 +2381,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "6104970656db5c7be5ad92386d79c41978639e98a99f60b9805a00b9b341e1c6"
+   "sha256": "6104970656db5c7be5ad92386d79c41978639e98a99f60b9805a00b9b341e1c6",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/MOBILE95.CAB",
@@ -2153,7 +2391,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "e808f856ae42f1cd3c38224cf1c9dc8425e39b26acca4d4392dfb1193c01fb2c"
+   "sha256": "e808f856ae42f1cd3c38224cf1c9dc8425e39b26acca4d4392dfb1193c01fb2c",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/MPCDCS.CAB",
@@ -2162,7 +2401,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "84b80dc3cfbaa721dce6f1f97d456c4633d6216c87933ff6f5afe4b2fefe5ab4"
+   "sha256": "84b80dc3cfbaa721dce6f1f97d456c4633d6216c87933ff6f5afe4b2fefe5ab4",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/MPLAYER2.CAB",
@@ -2171,7 +2411,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "5c9aa811a404a85931d9ab4653f3623648b6323fc3877238a4cd69335a00418a"
+   "sha256": "5c9aa811a404a85931d9ab4653f3623648b6323fc3877238a4cd69335a00418a",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/MSCHAT25.CAB",
@@ -2180,25 +2421,28 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "f40abbc6d72e5439f863a6393d5e769dad67f70a32aee3b949536d2fa808a14e"
+   "sha256": "f40abbc6d72e5439f863a6393d5e769dad67f70a32aee3b949536d2fa808a14e",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/MSIE5.REG",
    "size_bytes": 2852,
    "modified": "1999-02-17T12:52:04",
-   "category": "other",
+   "category": "config",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "e3c8c6013f156226f3b33d029e00493d895632175e5eb6598987d3794a240b52"
+   "sha256": "e3c8c6013f156226f3b33d029e00493d895632175e5eb6598987d3794a240b52",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/MSIE540.CFG",
    "size_bytes": 1166,
    "modified": "1999-06-11T09:48:48",
-   "category": "other",
+   "category": "config",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "33dd2a7f36b2b104a434bfae6ec3b545a9b214780cac7dbfb22aa560b63e02e2"
+   "sha256": "33dd2a7f36b2b104a434bfae6ec3b545a9b214780cac7dbfb22aa560b63e02e2",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/MSN_AUTH.CAB",
@@ -2207,7 +2451,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "390e203a44fd5a36cff7c5dfac6041ca3303c4e1faa16fe305548d5b2806fc0e"
+   "sha256": "390e203a44fd5a36cff7c5dfac6041ca3303c4e1faa16fe305548d5b2806fc0e",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/MSWALLET.CAB",
@@ -2216,7 +2461,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "36be063ce48cdf3c6d499f9daef8a0d36aec5aa05f7851347ce4ded9a0accd19"
+   "sha256": "36be063ce48cdf3c6d499f9daef8a0d36aec5aa05f7851347ce4ded9a0accd19",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/NM2.CAB",
@@ -2225,7 +2471,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "c6ee2b92adee58f96a4c8cb7c63a4a77b9928c08c23cb7ea3cc554e6714fe17b"
+   "sha256": "c6ee2b92adee58f96a4c8cb7c63a4a77b9928c08c23cb7ea3cc554e6714fe17b",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/SETUPW95.CAB",
@@ -2234,7 +2481,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "08d32571fba5cd73c8cfb8ca1491c7711148d722a513769a010c5ea09c2940ed"
+   "sha256": "08d32571fba5cd73c8cfb8ca1491c7711148d722a513769a010c5ea09c2940ed",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/TS95.CAB",
@@ -2243,7 +2491,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "c6f5c1caf39c6c433b0a54f02b8c5ed1ece7645268753559280547aa136a3839"
+   "sha256": "c6f5c1caf39c6c433b0a54f02b8c5ed1ece7645268753559280547aa136a3839",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/USP10.CAB",
@@ -2252,7 +2501,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "0b5af21f95af34dcf4ed81dbd7b95e4c7184f69bcdd59f00083830939508f4a1"
+   "sha256": "0b5af21f95af34dcf4ed81dbd7b95e4c7184f69bcdd59f00083830939508f4a1",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/VBSCRIPT.CAB",
@@ -2261,7 +2511,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "992aa7fc2d397a1516a95099ac46d8615811623b407e19f2fd14328115e678f6"
+   "sha256": "992aa7fc2d397a1516a95099ac46d8615811623b407e19f2fd14328115e678f6",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/VGX.CAB",
@@ -2270,7 +2521,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "d76528fb644a0008d5fa3c9bf9c7d76a24e72ad7c76cd41a897364c2b2ec2091"
+   "sha256": "d76528fb644a0008d5fa3c9bf9c7d76a24e72ad7c76cd41a897364c2b2ec2091",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/VMX86_01.CAB",
@@ -2279,7 +2531,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "8ce8ba2fa8f04c7900b6cbb07940552a4a65e665e964264d827edec00fafb375"
+   "sha256": "8ce8ba2fa8f04c7900b6cbb07940552a4a65e665e964264d827edec00fafb375",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/VMX86_02.CAB",
@@ -2288,7 +2541,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "eff87e976f2a329ff0d31f285f1716a5c55d369ff0440caf3d303ce2dedd1658"
+   "sha256": "eff87e976f2a329ff0d31f285f1716a5c55d369ff0440caf3d303ce2dedd1658",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/WAB.CAB",
@@ -2297,7 +2551,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "e7587e5f2b5883cab44668b68143bfde98ac3f798a48eb9ea1d6febb3d786f31"
+   "sha256": "e7587e5f2b5883cab44668b68143bfde98ac3f798a48eb9ea1d6febb3d786f31",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/WEBFLDRS.CAB",
@@ -2306,7 +2561,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "74521229055603dc315a754f889aca7dbc739003deaf5ead6dff78bbc70cc366"
+   "sha256": "74521229055603dc315a754f889aca7dbc739003deaf5ead6dff78bbc70cc366",
+   "description_text": null
   },
   {
    "path": "ELINK/Msie540/WPIE5X86.CAB",
@@ -2315,7 +2571,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "b3858fbf6b62f62557d734d7bad37456fbdb90d56c7b9cda56efd85fa28c8037"
+   "sha256": "b3858fbf6b62f62557d734d7bad37456fbdb90d56c7b9cda56efd85fa28c8037",
+   "description_text": null
   },
   {
    "path": "ELINK/ReadMe.txt",
@@ -2324,7 +2581,8 @@
    "category": "docs",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "ffeffd9c08635f5a3e4439230689b519fe543b46296c012dc5f138526b6c6d51"
+   "sha256": "ffeffd9c08635f5a3e4439230689b519fe543b46296c012dc5f138526b6c6d51",
+   "description_text": null
   },
   {
    "path": "ELINK/SETUP.EXE",
@@ -2333,7 +2591,8 @@
    "category": "installer",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "9428d5353130b9ef6b9cbf2d1067b20cc253e20c6a2d26e607c42db99158f951"
+   "sha256": "9428d5353130b9ef6b9cbf2d1067b20cc253e20c6a2d26e607c42db99158f951",
+   "description_text": null
   },
   {
    "path": "ELINK/SupWiz",
@@ -2342,7 +2601,8 @@
    "category": "other",
    "is_directory": true,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "ELINK/SupWiz/Comps.txt",
@@ -2351,16 +2611,18 @@
    "category": "docs",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "02959e3400864ff6b4d64c4cdd107abbe7a1aa0dc55e28ba8f154f2cb21861fe"
+   "sha256": "02959e3400864ff6b4d64c4cdd107abbe7a1aa0dc55e28ba8f154f2cb21861fe",
+   "description_text": null
   },
   {
    "path": "ELINK/SupWiz/TASupWiz.cfg",
    "size_bytes": 895,
    "modified": "1999-02-17T11:52:14",
-   "category": "other",
+   "category": "config",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "f8b8de55070e12d4726929b0235e77245541b7073b768b88967ad7f6ae8127f3"
+   "sha256": "f8b8de55070e12d4726929b0235e77245541b7073b768b88967ad7f6ae8127f3",
+   "description_text": null
   },
   {
    "path": "ELINK/SupWiz/tasupwiz.cnt",
@@ -2369,7 +2631,8 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "da34d6e023484d948d8949a1eeda437ec0ca57720552c89d089fbbaf9be869ea"
+   "sha256": "da34d6e023484d948d8949a1eeda437ec0ca57720552c89d089fbbaf9be869ea",
+   "description_text": null
   },
   {
    "path": "ELINK/SupWiz/TASupWiz.exe",
@@ -2378,25 +2641,28 @@
    "category": "executable",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "aa0577843e800d1b4de744c88dea5c5a2f4fdf75f6e0f77a88ff0fcfc5f32b42"
+   "sha256": "aa0577843e800d1b4de744c88dea5c5a2f4fdf75f6e0f77a88ff0fcfc5f32b42",
+   "description_text": null
   },
   {
    "path": "ELINK/SupWiz/TASupWiz.hlp",
    "size_bytes": 60962,
    "modified": "1999-02-15T11:23:26",
-   "category": "other",
+   "category": "docs",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "b59fece16d85957e5df4577e4ed6f40fc19d77ffe6df5693e6affda6e3df4f58"
+   "sha256": "b59fece16d85957e5df4577e4ed6f40fc19d77ffe6df5693e6affda6e3df4f58",
+   "description_text": null
   },
   {
    "path": "ELINK/SupWiz/TASupWiz.reg",
    "size_bytes": 152,
    "modified": "1998-11-24T20:14:28",
-   "category": "other",
+   "category": "config",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "c55b5ff202fdfd7be12c88fc5de3b8557b0e0a347759369f0db1910073f4dc71"
+   "sha256": "c55b5ff202fdfd7be12c88fc5de3b8557b0e0a347759369f0db1910073f4dc71",
+   "description_text": null
   },
   {
    "path": "ELINK/ToolBar",
@@ -2405,16 +2671,18 @@
    "category": "other",
    "is_directory": true,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "ELINK/ToolBar/ToolBar.cfg",
    "size_bytes": 2017,
    "modified": "1999-02-17T11:52:16",
-   "category": "other",
+   "category": "config",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "717137d6476a0b7f1435fe6b18f804032b77e3c18157657aa9b3a75a730f5244"
+   "sha256": "717137d6476a0b7f1435fe6b18f804032b77e3c18157657aa9b3a75a730f5244",
+   "description_text": null
   },
   {
    "path": "ELINK/ToolBar/toolbar.cnt",
@@ -2423,7 +2691,8 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "e8d198bf8db177a480db4db423f3e96f7d267469a95623549fa14220120caacb"
+   "sha256": "e8d198bf8db177a480db4db423f3e96f7d267469a95623549fa14220120caacb",
+   "description_text": null
   },
   {
    "path": "ELINK/ToolBar/ToolBar.exe",
@@ -2432,25 +2701,28 @@
    "category": "executable",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "d0093246e27261512cb9801c80cf569ee97d916389754be4f492c27e973c65ae"
+   "sha256": "d0093246e27261512cb9801c80cf569ee97d916389754be4f492c27e973c65ae",
+   "description_text": null
   },
   {
    "path": "ELINK/ToolBar/Toolbar.hlp",
    "size_bytes": 120047,
    "modified": "1999-02-15T11:23:28",
-   "category": "other",
+   "category": "docs",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "b34901920adc25e7398cf902552c1c567731c0ace7ed56a414e9ed2a199cefe8"
+   "sha256": "b34901920adc25e7398cf902552c1c567731c0ace7ed56a414e9ed2a199cefe8",
+   "description_text": null
   },
   {
    "path": "ELINK/ToolBar/ToolBar.reg",
    "size_bytes": 150,
    "modified": "1998-11-24T20:14:30",
-   "category": "other",
+   "category": "config",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "42ee9709a038c7d951c8659d252444f53539b54c9a8bafb6ff7d9b3a5b42072f"
+   "sha256": "42ee9709a038c7d951c8659d252444f53539b54c9a8bafb6ff7d9b3a5b42072f",
+   "description_text": null
   },
   {
    "path": "ELINK/ToolBar/ToolBar.tod",
@@ -2459,7 +2731,8 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "a3ebc1446483ba8d324dac9c7eb53d8d91b4d6732b47772a72f2d351b16ae1ec"
+   "sha256": "a3ebc1446483ba8d324dac9c7eb53d8d91b4d6732b47772a72f2d351b16ae1ec",
+   "description_text": null
   },
   {
    "path": "Engine",
@@ -2468,7 +2741,8 @@
    "category": "other",
    "is_directory": true,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "Engine/data",
@@ -2477,7 +2751,8 @@
    "category": "other",
    "is_directory": true,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "Engine/data/discdata.pcg",
@@ -2486,7 +2761,8 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "dffea8b8e65afa05d09216252b789aaa084c10a73b6e5d1d632bcde2063c172a"
+   "sha256": "dffea8b8e65afa05d09216252b789aaa084c10a73b6e5d1d632bcde2063c172a",
+   "description_text": null
   },
   {
    "path": "Engine/explorer",
@@ -2495,7 +2771,8 @@
    "category": "other",
    "is_directory": true,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "Engine/explorer/ADVAUTH.CAB",
@@ -2504,7 +2781,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "3f354c5d37fe2cf445572b879265aa59a33ffdaab829a025ce77c78a5c314d70"
+   "sha256": "3f354c5d37fe2cf445572b879265aa59a33ffdaab829a025ce77c78a5c314d70",
+   "description_text": null
   },
   {
    "path": "Engine/explorer/BRANDING.CAB",
@@ -2513,7 +2791,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "7b982b961e9f1be3cec5a0ae8bc55bfa3381f6661106f7f8a89c38c24e72bf72"
+   "sha256": "7b982b961e9f1be3cec5a0ae8bc55bfa3381f6661106f7f8a89c38c24e72bf72",
+   "description_text": null
   },
   {
    "path": "Engine/explorer/DCOM95.EXE",
@@ -2522,7 +2801,8 @@
    "category": "executable",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "c4882732628f44fd955e663857a37ae903c369a03694dcfba98bbcf808ff04d7"
+   "sha256": "c4882732628f44fd955e663857a37ae903c369a03694dcfba98bbcf808ff04d7",
+   "description_text": null
   },
   {
    "path": "Engine/explorer/DXDDEX.CAB",
@@ -2531,7 +2811,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "0f368f1116b9bcef70c84648c3d07f6ebaac9b2838ae8404af522a72044bdf55"
+   "sha256": "0f368f1116b9bcef70c84648c3d07f6ebaac9b2838ae8404af522a72044bdf55",
+   "description_text": null
   },
   {
    "path": "Engine/explorer/DXMINI.CAB",
@@ -2540,16 +2821,18 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "ee065e260f56234f06f313942820af75121973c32c6e7245ec12606030959cfb"
+   "sha256": "ee065e260f56234f06f313942820af75121973c32c6e7245ec12606030959cfb",
+   "description_text": null
   },
   {
    "path": "Engine/explorer/filelist.dat",
    "size_bytes": 1976,
    "modified": "1999-10-01T13:11:16",
-   "category": "other",
+   "category": "game-data",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "19d7b708413274eb82ebeb06d4229a01f64aef76343c928ca4b8dc1e08a1c749"
+   "sha256": "19d7b708413274eb82ebeb06d4229a01f64aef76343c928ca4b8dc1e08a1c749",
+   "description_text": null
   },
   {
    "path": "Engine/explorer/GSETUP95.CAB",
@@ -2558,7 +2841,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "8a8d7a02d21e15a706f3e0d603501354e90d64c8942a5aa4c8412bf9a00f1252"
+   "sha256": "8a8d7a02d21e15a706f3e0d603501354e90d64c8942a5aa4c8412bf9a00f1252",
+   "description_text": null
   },
   {
    "path": "Engine/explorer/HELPCONT.CAB",
@@ -2567,7 +2851,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "175df62ed4ec270392bc38f197979f2adbde52b80bc137fa7331712aafb14f20"
+   "sha256": "175df62ed4ec270392bc38f197979f2adbde52b80bc137fa7331712aafb14f20",
+   "description_text": null
   },
   {
    "path": "Engine/explorer/HHUPD.CAB",
@@ -2576,7 +2861,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "97918a2e9943104894f3542c5e6f76e042af56a233a80905412437e66f11ef71"
+   "sha256": "97918a2e9943104894f3542c5e6f76e042af56a233a80905412437e66f11ef71",
+   "description_text": null
   },
   {
    "path": "Engine/explorer/ICW.CAB",
@@ -2585,7 +2871,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "b70caf3d65e6b52661b6e1b51e2f92ae589041352b5b0c5262223ef131900b42"
+   "sha256": "b70caf3d65e6b52661b6e1b51e2f92ae589041352b5b0c5262223ef131900b42",
+   "description_text": null
   },
   {
    "path": "Engine/images",
@@ -2594,7 +2881,8 @@
    "category": "other",
    "is_directory": true,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "Engine/images/banners",
@@ -2603,7 +2891,8 @@
    "category": "other",
    "is_directory": true,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "Engine/images/banners.dxg",
@@ -2612,7 +2901,8 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "fd572f6ff71f4119ee207fef5eca11b856737d2edfd699eed427b3c494bc786c"
+   "sha256": "fd572f6ff71f4119ee207fef5eca11b856737d2edfd699eed427b3c494bc786c",
+   "description_text": null
   },
   {
    "path": "Engine/images/banners/banner1.gif",
@@ -2621,7 +2911,8 @@
    "category": "image",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "78d3d2f3fbd652653dff159fa91a35329de45854036d7d3596c7a89f93de82ea"
+   "sha256": "78d3d2f3fbd652653dff159fa91a35329de45854036d7d3596c7a89f93de82ea",
+   "description_text": null
   },
   {
    "path": "Engine/images/banners/banner2.gif",
@@ -2630,7 +2921,8 @@
    "category": "image",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "b18d499478c1a6937950a855fad562ca820d70e217c56c45592fa18b77736f1e"
+   "sha256": "b18d499478c1a6937950a855fad562ca820d70e217c56c45592fa18b77736f1e",
+   "description_text": null
   },
   {
    "path": "Engine/images/banners/banner3.gif",
@@ -2639,7 +2931,8 @@
    "category": "image",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "9c5581e84c7a762e1ad0d696c45a003709308db5692c3432fa34d130990b4b10"
+   "sha256": "9c5581e84c7a762e1ad0d696c45a003709308db5692c3432fa34d130990b4b10",
+   "description_text": null
   },
   {
    "path": "Engine/images/banners/cocbanner2.gif",
@@ -2648,7 +2941,8 @@
    "category": "image",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "dcc16a169586915cc16a3c4b81c5a5bd4073ded264b2000b6ba93dd4639e94d5"
+   "sha256": "dcc16a169586915cc16a3c4b81c5a5bd4073ded264b2000b6ba93dd4639e94d5",
+   "description_text": null
   },
   {
    "path": "Engine/images/banners/freeissue_adbar.gif",
@@ -2657,7 +2951,8 @@
    "category": "image",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "0557f1f8feaba8bd09f3ba2073a13e27cefd8e95e415a4896e2b440bf9297a8e"
+   "sha256": "0557f1f8feaba8bd09f3ba2073a13e27cefd8e95e415a4896e2b440bf9297a8e",
+   "description_text": null
   },
   {
    "path": "Engine/images/banners/mb1.gif",
@@ -2666,7 +2961,8 @@
    "category": "image",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "07e63e19c3a51360fa7b0125b641b8ba2bca09e2b9f79ab8d6113fd8026d87fd"
+   "sha256": "07e63e19c3a51360fa7b0125b641b8ba2bca09e2b9f79ab8d6113fd8026d87fd",
+   "description_text": null
   },
   {
    "path": "Engine/images/banners/mb2.gif",
@@ -2675,7 +2971,8 @@
    "category": "image",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "25dcb276a8ed1fc94a83b06331660e53666038797ebc9764efb1d7ec244dd416"
+   "sha256": "25dcb276a8ed1fc94a83b06331660e53666038797ebc9764efb1d7ec244dd416",
+   "description_text": null
   },
   {
    "path": "Engine/images/banners/mp3.gif",
@@ -2684,7 +2981,8 @@
    "category": "image",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "22846aaa61775b4e7b34920d6ac41ae7a8d5ad32a8df13db7ced731c9d324aa5"
+   "sha256": "22846aaa61775b4e7b34920d6ac41ae7a8d5ad32a8df13db7ced731c9d324aa5",
+   "description_text": null
   },
   {
    "path": "Engine/images/banners/pcgonline.gif",
@@ -2693,7 +2991,8 @@
    "category": "image",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "a3ac12217c077d77eca9d7470776122c2c06c95787fdbae191f129d8b1051d11"
+   "sha256": "a3ac12217c077d77eca9d7470776122c2c06c95787fdbae191f129d8b1051d11",
+   "description_text": null
   },
   {
    "path": "Engine/images/mainbg.bmp",
@@ -2702,7 +3001,8 @@
    "category": "image",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "16416416e193277dc3343fa7826f7d62ea3f589740020cc54e57485dacf9b9e5"
+   "sha256": "16416416e193277dc3343fa7826f7d62ea3f589740020cc54e57485dacf9b9e5",
+   "description_text": null
   },
   {
    "path": "Engine/images/panels.dxg",
@@ -2711,7 +3011,8 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "Engine/images/slider.dxg",
@@ -2720,7 +3021,8 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "Engine/images/slider2.dxg",
@@ -2729,7 +3031,8 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "d21cb420b0b3debe4670a8aed0f6b440e097227fd2fb94f4247d492caf75384e"
+   "sha256": "d21cb420b0b3debe4670a8aed0f6b440e097227fd2fb94f4247d492caf75384e",
+   "description_text": null
   },
   {
    "path": "Engine/images/top_panels.dxg",
@@ -2738,7 +3041,8 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "d5da24fc80bda744ccf74c8aa822d5c4412c4c1fbf0d29367ea4f2f9e00a9106"
+   "sha256": "d5da24fc80bda744ccf74c8aa822d5c4412c4c1fbf0d29367ea4f2f9e00a9106",
+   "description_text": null
   },
   {
    "path": "Engine/images/webbg.gif",
@@ -2747,7 +3051,8 @@
    "category": "image",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "6f20022c4710d26254b92c81180fdd077253e57b5cd3f6eaffea508300cc6351"
+   "sha256": "6f20022c4710d26254b92c81180fdd077253e57b5cd3f6eaffea508300cc6351",
+   "description_text": null
   },
   {
    "path": "Engine/loading.html",
@@ -2756,7 +3061,8 @@
    "category": "docs",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "27bfedcc8cec7df4856b4776bd7764290876399c597f7c236869352c6176fe30"
+   "sha256": "27bfedcc8cec7df4856b4776bd7764290876399c597f7c236869352c6176fe30",
+   "description_text": null
   },
   {
    "path": "LICENSE.TXT",
@@ -2765,7 +3071,8 @@
    "category": "docs",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "37cf3f02320371b9504459aa7dcfe22b0492833784ad5d5794631bc35ed71f95"
+   "sha256": "37cf3f02320371b9504459aa7dcfe22b0492833784ad5d5794631bc35ed71f95",
+   "description_text": null
   },
   {
    "path": "links2000",
@@ -2774,7 +3081,8 @@
    "category": "other",
    "is_directory": true,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "links2000/LinksLS2000.EXE",
@@ -2783,7 +3091,8 @@
    "category": "executable",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "links2000/readme-links.rtf",
@@ -2792,7 +3101,8 @@
    "category": "docs",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "Majesty",
@@ -2801,16 +3111,18 @@
    "category": "other",
    "is_directory": true,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "Majesty/_inst32i.ex_",
    "size_bytes": 296674,
    "modified": "1999-02-23T12:45:46",
-   "category": "other",
+   "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "b2ff4e8402a5160c491b1ac7eba0073fbbe2220dce107441461b250544eff35a"
+   "sha256": "b2ff4e8402a5160c491b1ac7eba0073fbbe2220dce107441461b250544eff35a",
+   "description_text": null
   },
   {
    "path": "Majesty/_ISDel.exe",
@@ -2819,16 +3131,18 @@
    "category": "executable",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "b5dc0feb738a91ce3cfa982647fe2779787335c6c2c598d5b49818565d7c3e84"
+   "sha256": "b5dc0feb738a91ce3cfa982647fe2779787335c6c2c598d5b49818565d7c3e84",
+   "description_text": null
   },
   {
    "path": "Majesty/_Setup.dll",
    "size_bytes": 34816,
    "modified": "1998-09-29T16:34:56",
-   "category": "other",
+   "category": "library",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "1ad637e80a25f6f885604589056814d16ccad55699be14920e2b99f2d74c1019"
+   "sha256": "1ad637e80a25f6f885604589056814d16ccad55699be14920e2b99f2d74c1019",
+   "description_text": null
   },
   {
    "path": "Majesty/_sys1.cab",
@@ -2837,7 +3151,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "de74659ef1d733259c484387eadac4a53eb36f4273eef81835894304d3e85842"
+   "sha256": "de74659ef1d733259c484387eadac4a53eb36f4273eef81835894304d3e85842",
+   "description_text": null
   },
   {
    "path": "Majesty/_sys1.hdr",
@@ -2846,7 +3161,8 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "bdff60c05cf68e8fa3a278893cbbf77689ee33e2ed513fce832811f9fb562498"
+   "sha256": "bdff60c05cf68e8fa3a278893cbbf77689ee33e2ed513fce832811f9fb562498",
+   "description_text": null
   },
   {
    "path": "Majesty/_user1.cab",
@@ -2855,7 +3171,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "5d40be6a782775f9b50e2d7a2084dd397dbae19187cd731952b19a0d07c0b73e"
+   "sha256": "5d40be6a782775f9b50e2d7a2084dd397dbae19187cd731952b19a0d07c0b73e",
+   "description_text": null
   },
   {
    "path": "Majesty/_user1.hdr",
@@ -2864,7 +3181,8 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "Majesty/background.bmp",
@@ -2873,7 +3191,8 @@
    "category": "image",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "33a0383f35a406f2086ad20b07e1a7c7edafa556a04b33cf7888141daf75bf97"
+   "sha256": "33a0383f35a406f2086ad20b07e1a7c7edafa556a04b33cf7888141daf75bf97",
+   "description_text": null
   },
   {
    "path": "Majesty/DATA.TAG",
@@ -2882,7 +3201,8 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "23985e68e57bc5d80a7e1a07be8121bcdf788323243e60e36c81ead32d6ba690"
+   "sha256": "23985e68e57bc5d80a7e1a07be8121bcdf788323243e60e36c81ead32d6ba690",
+   "description_text": null
   },
   {
    "path": "Majesty/data1.cab",
@@ -2891,7 +3211,8 @@
    "category": "archive",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "Majesty/data1.hdr",
@@ -2900,34 +3221,38 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "Majesty/lang.dat",
    "size_bytes": 23541,
    "modified": "1999-01-12T12:34:42",
-   "category": "other",
+   "category": "game-data",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "b67a09f3fe25b08025810bbb20b8fae05672d0a723f2dbed84f04224a89e6344"
+   "sha256": "b67a09f3fe25b08025810bbb20b8fae05672d0a723f2dbed84f04224a89e6344",
+   "description_text": null
   },
   {
    "path": "Majesty/layout.bin",
    "size_bytes": 633,
    "modified": "1999-11-08T14:20:42",
-   "category": "other",
+   "category": "game-data",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "46182c37008c83d8b847c061b371e65ca3b2d8419edafc0be89d92edff3e12f5"
+   "sha256": "46182c37008c83d8b847c061b371e65ca3b2d8419edafc0be89d92edff3e12f5",
+   "description_text": null
   },
   {
    "path": "Majesty/os.dat",
    "size_bytes": 450,
    "modified": "1998-07-27T17:41:06",
-   "category": "other",
+   "category": "game-data",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "be2292517342de82d50cefbacb185e36558fcdfbf686692e7df08a80331f9bee"
+   "sha256": "be2292517342de82d50cefbacb185e36558fcdfbf686692e7df08a80331f9bee",
+   "description_text": null
   },
   {
    "path": "Majesty/readme-majesty.rtf",
@@ -2936,7 +3261,8 @@
    "category": "docs",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "5bc48dbf03cc48d9377b4427179117e36fd26d36d9582fde6b990efd301b24b7"
+   "sha256": "5bc48dbf03cc48d9377b4427179117e36fd26d36d9582fde6b990efd301b24b7",
+   "description_text": null
   },
   {
    "path": "Majesty/Readme.txt",
@@ -2945,7 +3271,8 @@
    "category": "docs",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "Majesty/setup.bmp",
@@ -2954,7 +3281,8 @@
    "category": "image",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "e544ad74b101349b04866203e0a14cb5d13506b2043c6302f9b51ac641775caf"
+   "sha256": "e544ad74b101349b04866203e0a14cb5d13506b2043c6302f9b51ac641775caf",
+   "description_text": null
   },
   {
    "path": "Majesty/Setup.exe",
@@ -2963,25 +3291,28 @@
    "category": "installer",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "5656e87da0641c9dcfcd0ee8949ce72b3fa6a7d0e8b1fd985a16f6bd6c34ce52"
+   "sha256": "5656e87da0641c9dcfcd0ee8949ce72b3fa6a7d0e8b1fd985a16f6bd6c34ce52",
+   "description_text": null
   },
   {
    "path": "Majesty/SETUP.INI",
    "size_bytes": 97,
    "modified": "1999-11-08T14:19:28",
-   "category": "other",
+   "category": "config",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "e93b663ace869708079796e2fdfd90a651dea5a24911e6fe45c203316a829b3c"
+   "sha256": "e93b663ace869708079796e2fdfd90a651dea5a24911e6fe45c203316a829b3c",
+   "description_text": null
   },
   {
    "path": "Majesty/setup.ins",
    "size_bytes": 58973,
    "modified": "1999-11-08T14:19:26",
-   "category": "other",
+   "category": "game-data",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "Majesty/setup.lid",
@@ -2990,7 +3321,8 @@
    "category": "other",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "708d29c649525882937031b3d73cc851b7b1bc30772eb4e0e2a71523908f2eb5"
+   "sha256": "708d29c649525882937031b3d73cc851b7b1bc30772eb4e0e2a71523908f2eb5",
+   "description_text": null
   },
   {
    "path": "MetalFatigue",
@@ -2999,7 +3331,8 @@
    "category": "other",
    "is_directory": true,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "MetalFatigue/MetalFatigue.exe",
@@ -3008,7 +3341,8 @@
    "category": "executable",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "MetalFatigue/readme-metalfatigue.rtf",
@@ -3017,7 +3351,8 @@
    "category": "docs",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "18f363b38d97cea635dbaca6b9939f4271a4b0817658eabf2a0bea40bfb79fae"
+   "sha256": "18f363b38d97cea635dbaca6b9939f4271a4b0817658eabf2a0bea40bfb79fae",
+   "description_text": null
   },
   {
    "path": "Patches",
@@ -3026,7 +3361,8 @@
    "category": "patch",
    "is_directory": true,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "Patches/aow131.exe",
@@ -3035,7 +3371,8 @@
    "category": "patch",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "Patches/MSAOE10C.EXE",
@@ -3044,7 +3381,8 @@
    "category": "patch",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "Patches/nocturnepatch2.exe",
@@ -3053,7 +3391,8 @@
    "category": "patch",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "Patches/Q3PointRelease_Jan1300.exe",
@@ -3062,7 +3401,8 @@
    "category": "patch",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "Patches/SWAT311Up.EXE",
@@ -3071,7 +3411,8 @@
    "category": "patch",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "Patches/USAFPatch.exe",
@@ -3080,7 +3421,8 @@
    "category": "patch",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "Patches/UTPatch405B.exe",
@@ -3089,7 +3431,8 @@
    "category": "patch",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "PCG-READ.TXT",
@@ -3098,7 +3441,8 @@
    "category": "docs",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "c0c57c6b71b19410bb49ac48c7c57066925e3492531fc2ed2e328078bb8303a5"
+   "sha256": "c0c57c6b71b19410bb49ac48c7c57066925e3492531fc2ed2e328078bb8303a5",
+   "description_text": null
   },
   {
    "path": "pcgamer.exe",
@@ -3107,7 +3451,8 @@
    "category": "executable",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "pcgamer2.exe",
@@ -3116,16 +3461,18 @@
    "category": "executable",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "5b61596e041ddce84a4c46468c39b43cdc8fae88f76ff67a1b1e63ed1fd895bc"
+   "sha256": "5b61596e041ddce84a4c46468c39b43cdc8fae88f76ff67a1b1e63ed1fd895bc",
+   "description_text": null
   },
   {
    "path": "PCGICON.ICO",
    "size_bytes": 766,
    "modified": "1997-02-27T20:14:44",
-   "category": "other",
+   "category": "image",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "39ca42f74065ad7168af1aaee1407badac9f43426ce08fc65f01d9f4e9b978a9"
+   "sha256": "39ca42f74065ad7168af1aaee1407badac9f43426ce08fc65f01d9f4e9b978a9",
+   "description_text": null
   },
   {
    "path": "sof",
@@ -3134,7 +3481,8 @@
    "category": "other",
    "is_directory": true,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "sof/readme-sof.rtf",
@@ -3143,7 +3491,8 @@
    "category": "docs",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "245546f93763ff62f95d55d730f9effca4b5883e5f943cf1ee8af23186900c77"
+   "sha256": "245546f93763ff62f95d55d730f9effca4b5883e5f943cf1ee8af23186900c77",
+   "description_text": null
   },
   {
    "path": "sof/sof.exe",
@@ -3152,7 +3501,8 @@
    "category": "executable",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "startdisc.exe",
@@ -3161,7 +3511,8 @@
    "category": "executable",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "5d9ea74a37b6364897b4b086aad34c044c07f5b6a699e2d0eedc6cdcbe96c7f4"
+   "sha256": "5d9ea74a37b6364897b4b086aad34c044c07f5b6a699e2d0eedc6cdcbe96c7f4",
+   "description_text": null
   },
   {
    "path": "testdrive6",
@@ -3170,7 +3521,8 @@
    "category": "other",
    "is_directory": true,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "testdrive6/readme-testdrive.rtf",
@@ -3179,7 +3531,8 @@
    "category": "docs",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "testdrive6/testdrive6.exe",
@@ -3188,7 +3541,8 @@
    "category": "executable",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "thief2",
@@ -3197,7 +3551,8 @@
    "category": "other",
    "is_directory": true,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "thief2/readme-thief2.rtf",
@@ -3206,7 +3561,8 @@
    "category": "docs",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "thief2/thief2.exe",
@@ -3215,7 +3571,8 @@
    "category": "executable",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "WINZIP",
@@ -3224,7 +3581,8 @@
    "category": "other",
    "is_directory": true,
    "source_image": "PCG5_7.BIN",
-   "sha256": null
+   "sha256": null,
+   "description_text": null
   },
   {
    "path": "WINZIP/winzip70.exe",
@@ -3233,7 +3591,8 @@
    "category": "executable",
    "is_directory": false,
    "source_image": "PCG5_7.BIN",
-   "sha256": "805a0dc8f4cf4f33597a7c797fee00ec79e53ada9b94d4db1a630a88b81e9962"
+   "sha256": "805a0dc8f4cf4f33597a7c797fee00ec79e53ada9b94d4db1a630a88b81e9962",
+   "description_text": null
   }
  ]
 }

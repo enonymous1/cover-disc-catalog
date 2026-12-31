@@ -2,12 +2,13 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.5.0",
+  "generator_version": "0.5.1",
   "disc": {
     "id": "pcg-1998-06",
     "title": "PC Gamer June 1998",
     "issue": null,
     "issue_code": "PCGAMER3_15",
+    "issue_code_source": "filename",
     "date": "1998-06",
     "status": "owned",
     "format": "iso",
@@ -61,24 +62,29 @@
           "bytes": 234096791
         },
         {
-          "category": "other",
-          "files": 1312,
-          "bytes": 180993070
-        },
-        {
           "category": "archive",
-          "files": 44,
-          "bytes": 107042403
+          "files": 77,
+          "bytes": 162420184
         },
         {
           "category": "video",
-          "files": 5,
-          "bytes": 49925526
+          "files": 18,
+          "bytes": 68630582
+        },
+        {
+          "category": "other",
+          "files": 451,
+          "bytes": 63369989
+        },
+        {
+          "category": "library",
+          "files": 305,
+          "bytes": 32017972
         },
         {
           "category": "image",
-          "files": 514,
-          "bytes": 25906553
+          "files": 794,
+          "bytes": 31407838
         },
         {
           "category": "patch",
@@ -92,13 +98,23 @@
         },
         {
           "category": "docs",
-          "files": 55,
-          "bytes": 12693131
+          "files": 78,
+          "bytes": 14073351
+        },
+        {
+          "category": "game-data",
+          "files": 77,
+          "bytes": 3708351
         },
         {
           "category": "installer",
           "files": 17,
           "bytes": 1892328
+        },
+        {
+          "category": "config",
+          "files": 130,
+          "bytes": 932416
         }
       ],
       "top_level": [
@@ -110,7 +126,27 @@
           "bytes": 86599877,
           "source_images": [
             "PCGAMER3_15.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "image",
+            "library",
+            "audio",
+            "executable",
+            "game-data",
+            "archive",
+            "docs",
+            "installer",
+            "config",
+            "patch"
+          ],
+          "description": {
+            "title": "Heavy Gear demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "HG.EXE, HEAVYG.PRJ and HGSHELL.DLL inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "NETFGHTR",
@@ -120,7 +156,17 @@
           "bytes": 62212230,
           "source_images": [
             "PCGAMER3_15.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Net Fighter demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "Only NF20.EXE inside; title expanded from folder abbreviation"
+          },
+          "on_disc_text": null
         },
         {
           "name": "FF7DEMO",
@@ -130,7 +176,26 @@
           "bytes": 55124545,
           "source_images": [
             "PCGAMER3_15.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "audio",
+            "image",
+            "executable",
+            "game-data",
+            "installer",
+            "library",
+            "docs",
+            "other",
+            "config"
+          ],
+          "description": {
+            "title": "Final Fantasy VII demo",
+            "kind": "demo",
+            "confidence": "confirmed",
+            "basis": "Character bitmaps cloudres.bmp, aerithres.bmp, tifares.bmp inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "ADDONS",
@@ -140,7 +205,20 @@
           "bytes": 46783406,
           "source_images": [
             "PCGAMER3_15.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "executable",
+            "other",
+            "docs"
+          ],
+          "description": {
+            "title": "Game add-ons, levels and mods",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": "Child folders QUAKE2, TA, WAR2, DUKE3D, STARCRFT with mod and level files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MEDIA",
@@ -150,7 +228,22 @@
           "bytes": 46710580,
           "source_images": [
             "PCGAMER3_15.ISO"
-          ]
+          ],
+          "categories": [
+            "video",
+            "other",
+            "image",
+            "patch",
+            "docs",
+            "game-data"
+          ],
+          "description": {
+            "title": "Disc interface media",
+            "kind": "interface",
+            "confidence": "confirmed",
+            "basis": "Director files MAIN.DXR, DEMOS.DXR, REVIEWS.DXR, INTRO.DXR plus databases"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MSPRING",
@@ -160,7 +253,25 @@
           "bytes": 41676635,
           "source_images": [
             "PCGAMER3_15.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "docs",
+            "executable",
+            "game-data",
+            "installer",
+            "image",
+            "library",
+            "other",
+            "config"
+          ],
+          "description": {
+            "title": "MindSpring PipeLine+ internet access software",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": "INSTALL and MANUAL folders; web listing names MindSpring PipeLine+ installer"
+          },
+          "on_disc_text": null
         },
         {
           "name": "Q2DEMO",
@@ -170,7 +281,17 @@
           "bytes": 39015499,
           "source_images": [
             "PCGAMER3_15.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Quake II demo",
+            "kind": "demo",
+            "confidence": "confirmed",
+            "basis": "q2demo.exe inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "ARMRCMD",
@@ -180,7 +301,27 @@
           "bytes": 35471894,
           "source_images": [
             "PCGAMER3_15.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "video",
+            "image",
+            "audio",
+            "executable",
+            "library",
+            "archive",
+            "game-data",
+            "installer",
+            "docs",
+            "config"
+          ],
+          "description": {
+            "title": "Armored Command demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "armrcmd.exe inside an abbreviated folder"
+          },
+          "on_disc_text": null
         },
         {
           "name": "EARTHL",
@@ -190,7 +331,25 @@
           "bytes": 31535167,
           "source_images": [
             "PCGAMER3_15.ISO"
-          ]
+          ],
+          "categories": [
+            "executable",
+            "archive",
+            "library",
+            "other",
+            "docs",
+            "installer",
+            "game-data",
+            "config",
+            "image"
+          ],
+          "description": {
+            "title": "EarthLink internet access software",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": "Children 14DAY, 3DAY, IEXPLOR, QUIKTIME; browser and QuickTime installers"
+          },
+          "on_disc_text": null
         },
         {
           "name": "REALM",
@@ -200,7 +359,19 @@
           "bytes": 26128048,
           "source_images": [
             "PCGAMER3_15.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "image",
+            "game-data",
+            "installer",
+            "library",
+            "executable",
+            "config",
+            "other"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "PNZRCMDR",
@@ -210,7 +381,19 @@
           "bytes": 25561389,
           "source_images": [
             "PCGAMER3_15.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "game-data",
+            "executable",
+            "image",
+            "installer",
+            "other",
+            "library",
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "PADEMO",
@@ -220,7 +403,27 @@
           "bytes": 25490442,
           "source_images": [
             "PCGAMER3_15.ISO"
-          ]
+          ],
+          "categories": [
+            "video",
+            "executable",
+            "other",
+            "docs",
+            "audio",
+            "archive",
+            "game-data",
+            "image",
+            "library",
+            "installer",
+            "config"
+          ],
+          "description": {
+            "title": "PA demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "INCOMING",
@@ -230,7 +433,14 @@
           "bytes": 21183645,
           "source_images": [
             "PCGAMER3_15.ISO"
-          ]
+          ],
+          "categories": [
+            "executable",
+            "docs",
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "PATCHES",
@@ -240,7 +450,17 @@
           "bytes": 20629820,
           "source_images": [
             "PCGAMER3_15.ISO"
-          ]
+          ],
+          "categories": [
+            "patch"
+          ],
+          "description": {
+            "title": "Game patches",
+            "kind": "patch",
+            "confidence": "confirmed",
+            "basis": "Patch executables and zips in a plainly named folder"
+          },
+          "on_disc_text": null
         },
         {
           "name": "ES3ADEMO",
@@ -250,7 +470,17 @@
           "bytes": 16026112,
           "source_images": [
             "PCGAMER3_15.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "ES3A demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DIRECTX",
@@ -260,7 +490,23 @@
           "bytes": 15983434,
           "source_images": [
             "PCGAMER3_15.ISO"
-          ]
+          ],
+          "categories": [
+            "library",
+            "config",
+            "executable",
+            "other",
+            "installer",
+            "game-data",
+            "docs"
+          ],
+          "description": {
+            "title": "Microsoft DirectX redistributable",
+            "kind": "redistributable",
+            "confidence": "confirmed",
+            "basis": "DXSETUP.EXE plus DirectDraw and Direct3D DLLs and drivers"
+          },
+          "on_disc_text": null
         },
         {
           "name": "EMPRIANA",
@@ -270,7 +516,12 @@
           "bytes": 14066583,
           "source_images": [
             "PCGAMER3_15.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DINKDEMO",
@@ -280,7 +531,17 @@
           "bytes": 11087360,
           "source_images": [
             "PCGAMER3_15.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "DINK demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DEERDEMO",
@@ -290,7 +551,17 @@
           "bytes": 7521674,
           "source_images": [
             "PCGAMER3_15.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "DEER demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "BURNOUT",
@@ -300,7 +571,12 @@
           "bytes": 7123839,
           "source_images": [
             "PCGAMER3_15.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "HEAT",
@@ -310,7 +586,17 @@
           "bytes": 5484493,
           "source_images": [
             "PCGAMER3_15.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "HEAT online play software",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "katalyst installer in a HEAT folder"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DIRECTSHOW",
@@ -320,7 +606,12 @@
           "bytes": 3735552,
           "source_images": [
             "PCGAMER3_15.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "beatnik-plugin-1_1_7.exe",
@@ -330,7 +621,12 @@
           "bytes": 1981149,
           "source_images": [
             "PCGAMER3_15.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "START95.EXE",
@@ -340,7 +636,17 @@
           "bytes": 1596849,
           "source_images": [
             "PCGAMER3_15.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Disc interface launcher for Windows 95",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Root launcher beside MEDIA on Windows 95 era discs"
+          },
+          "on_disc_text": null
         },
         {
           "name": "START31.EXE",
@@ -350,7 +656,17 @@
           "bytes": 1320235,
           "source_images": [
             "PCGAMER3_15.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Disc interface launcher for Windows 3.1",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Root launcher beside MEDIA on Windows 3.1 era discs"
+          },
+          "on_disc_text": null
         },
         {
           "name": "XTRAS",
@@ -360,7 +676,17 @@
           "bytes": 478464,
           "source_images": [
             "PCGAMER3_15.ISO"
-          ]
+          ],
+          "categories": [
+            "other"
+          ],
+          "description": {
+            "title": "Extras",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "Plainly named extras folder"
+          },
+          "on_disc_text": null
         },
         {
           "name": "V12LIB.DLL",
@@ -370,7 +696,17 @@
           "bytes": 211076,
           "source_images": [
             "PCGAMER3_15.ISO"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "Interface support library",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "Root DLL beside disc interface files; specific vendor unproved"
+          },
+          "on_disc_text": null
         },
         {
           "name": "V12BASE.DLL",
@@ -380,7 +716,17 @@
           "bytes": 146880,
           "source_images": [
             "PCGAMER3_15.ISO"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "Interface support library",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "Root DLL beside disc interface files; specific vendor unproved"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DSETUP.DLL",
@@ -390,7 +736,17 @@
           "bytes": 127488,
           "source_images": [
             "PCGAMER3_15.ISO"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "DirectX setup library",
+            "kind": "redistributable",
+            "confidence": "likely",
+            "basis": "DSETUP DLL shipped with DirectX setup files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DSETUP16.DLL",
@@ -400,7 +756,17 @@
           "bytes": 63056,
           "source_images": [
             "PCGAMER3_15.ISO"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "DirectX setup library",
+            "kind": "redistributable",
+            "confidence": "likely",
+            "basis": "DSETUP DLL shipped with DirectX setup files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DSETUP32.DLL",
@@ -410,7 +776,17 @@
           "bytes": 41984,
           "source_images": [
             "PCGAMER3_15.ISO"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "DirectX setup library",
+            "kind": "redistributable",
+            "confidence": "likely",
+            "basis": "DSETUP DLL shipped with DirectX setup files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "SETUP.EXE",
@@ -420,7 +796,17 @@
           "bytes": 33792,
           "source_images": [
             "PCGAMER3_15.ISO"
-          ]
+          ],
+          "categories": [
+            "installer"
+          ],
+          "description": {
+            "title": "Disc setup program",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Root setup executable; exact role varies by disc"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PCG-READ.TXT",
@@ -430,7 +816,17 @@
           "bytes": 9325,
           "source_images": [
             "PCGAMER3_15.ISO"
-          ]
+          ],
+          "categories": [
+            "docs"
+          ],
+          "description": {
+            "title": "PC Gamer disc readme",
+            "kind": "docs",
+            "confidence": "confirmed",
+            "basis": "Plainly named PCG readme file at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "LICENSE.TXT",
@@ -440,7 +836,17 @@
           "bytes": 7337,
           "source_images": [
             "PCGAMER3_15.ISO"
-          ]
+          ],
+          "categories": [
+            "docs"
+          ],
+          "description": {
+            "title": "License text",
+            "kind": "docs",
+            "confidence": "confirmed",
+            "basis": "Plainly named license file at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "_SETUP.DLL",
@@ -450,7 +856,12 @@
           "bytes": 6128,
           "source_images": [
             "PCGAMER3_15.ISO"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "AUTORUN.INF",
@@ -460,7 +871,17 @@
           "bytes": 48,
           "source_images": [
             "PCGAMER3_15.ISO"
-          ]
+          ],
+          "categories": [
+            "config"
+          ],
+          "description": {
+            "title": "Disc autorun configuration",
+            "kind": "interface",
+            "confidence": "confirmed",
+            "basis": "Plainly named autorun file at disc root"
+          },
+          "on_disc_text": null
         }
       ]
     },

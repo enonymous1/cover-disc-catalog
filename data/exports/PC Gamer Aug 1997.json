@@ -2,12 +2,13 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.5.0",
+  "generator_version": "0.5.1",
   "disc": {
     "id": "pcg-1997-08",
     "title": "PC Gamer August 1997",
     "issue": null,
-    "issue_code": null,
+    "issue_code": "Disc 3.5",
+    "issue_code_source": "archive-org",
     "date": "1997-08",
     "status": "owned",
     "format": "iso",
@@ -56,9 +57,14 @@
       "file_bytes": 644856245,
       "categories": [
         {
-          "category": "other",
-          "files": 1018,
-          "bytes": 378055764
+          "category": "archive",
+          "files": 159,
+          "bytes": 160526180
+        },
+        {
+          "category": "game-data",
+          "files": 223,
+          "bytes": 156597937
         },
         {
           "category": "executable",
@@ -71,14 +77,19 @@
           "bytes": 38875733
         },
         {
-          "category": "image",
-          "files": 85,
-          "bytes": 25777050
+          "category": "video",
+          "files": 54,
+          "bytes": 37861824
         },
         {
-          "category": "video",
-          "files": 41,
-          "bytes": 24398350
+          "category": "other",
+          "files": 134,
+          "bytes": 28910353
+        },
+        {
+          "category": "image",
+          "files": 127,
+          "bytes": 25846574
         },
         {
           "category": "patch",
@@ -91,14 +102,19 @@
           "bytes": 20116210
         },
         {
-          "category": "docs",
-          "files": 53,
-          "bytes": 10984911
+          "category": "library",
+          "files": 365,
+          "bytes": 18183399
         },
         {
-          "category": "archive",
-          "files": 8,
-          "bytes": 1869267
+          "category": "docs",
+          "files": 77,
+          "bytes": 12123638
+        },
+        {
+          "category": "config",
+          "files": 66,
+          "bytes": 1035437
         }
       ],
       "top_level": [
@@ -110,7 +126,17 @@
           "bytes": 132790328,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data"
+          ],
+          "description": {
+            "title": "The Simpsons: Virtual Springfield demo data",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": ".VSR resource files DEMO.VSR, CHARS.VSR, FRONTEND.VSR on Aug 1997 disc"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MSPRING",
@@ -120,7 +146,25 @@
           "bytes": 41676635,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "docs",
+            "executable",
+            "game-data",
+            "installer",
+            "image",
+            "library",
+            "other",
+            "config"
+          ],
+          "description": {
+            "title": "MindSpring PipeLine+ internet access software",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": "INSTALL and MANUAL folders; web listing names MindSpring PipeLine+ installer"
+          },
+          "on_disc_text": null
         },
         {
           "name": "EARTHL",
@@ -130,7 +174,24 @@
           "bytes": 40510619,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "executable",
+            "archive",
+            "installer",
+            "library",
+            "other",
+            "docs",
+            "game-data",
+            "config"
+          ],
+          "description": {
+            "title": "EarthLink internet access software",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": "Children 14DAY, 3DAY, IEXPLOR, QUIKTIME; browser and QuickTime installers"
+          },
+          "on_disc_text": null
         },
         {
           "name": "NIR_DEMO",
@@ -140,7 +201,27 @@
           "bytes": 36379568,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "image",
+            "audio",
+            "video",
+            "archive",
+            "executable",
+            "library",
+            "game-data",
+            "docs",
+            "other",
+            "installer",
+            "config"
+          ],
+          "description": {
+            "title": "NIR demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MEDIA",
@@ -150,7 +231,21 @@
           "bytes": 29701644,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "video",
+            "other",
+            "patch",
+            "docs",
+            "image"
+          ],
+          "description": {
+            "title": "Disc interface media",
+            "kind": "interface",
+            "confidence": "confirmed",
+            "basis": "Director files MAIN.DXR, DEMOS.DXR, REVIEWS.DXR, INTRO.DXR plus databases"
+          },
+          "on_disc_text": null
         },
         {
           "name": "BGBRDEMO",
@@ -160,7 +255,27 @@
           "bytes": 28244084,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "image",
+            "audio",
+            "video",
+            "archive",
+            "executable",
+            "library",
+            "docs",
+            "game-data",
+            "other",
+            "installer",
+            "config"
+          ],
+          "description": {
+            "title": "BGBR demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "BATDEMO",
@@ -170,7 +285,17 @@
           "bytes": 26739228,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "BAT demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "FALLDEMO",
@@ -180,7 +305,24 @@
           "bytes": 24750147,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "executable",
+            "installer",
+            "game-data",
+            "library",
+            "image",
+            "other",
+            "config"
+          ],
+          "description": {
+            "title": "FALL demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "YDKJDEMO",
@@ -190,7 +332,18 @@
           "bytes": 24546615,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "installer",
+            "executable"
+          ],
+          "description": {
+            "title": "YDKJ demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MEATDEMO",
@@ -200,7 +353,17 @@
           "bytes": 23327532,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "MEAT demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PATCHES",
@@ -210,7 +373,17 @@
           "bytes": 22416183,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "patch"
+          ],
+          "description": {
+            "title": "Game patches",
+            "kind": "patch",
+            "confidence": "confirmed",
+            "basis": "Patch executables and zips in a plainly named folder"
+          },
+          "on_disc_text": null
         },
         {
           "name": "AOL",
@@ -220,7 +393,17 @@
           "bytes": 21243278,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "installer"
+          ],
+          "description": {
+            "title": "America Online access software",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": "SETUP.EXE and FULLDIAG.EXE; IA Oct 1995 list names America Online"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MOTORACE",
@@ -230,7 +413,24 @@
           "bytes": 21031020,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "executable",
+            "installer",
+            "game-data",
+            "library",
+            "image",
+            "other",
+            "config"
+          ],
+          "description": {
+            "title": "Moto Racer demo",
+            "kind": "demo",
+            "confidence": "confirmed",
+            "basis": "PlayDemo.exe and Moto data; web listing identifies MOTORACE as Moto Racer demo"
+          },
+          "on_disc_text": null
         },
         {
           "name": "NFSDEMO",
@@ -240,7 +440,24 @@
           "bytes": 19618377,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "executable",
+            "installer",
+            "game-data",
+            "library",
+            "image",
+            "other",
+            "config"
+          ],
+          "description": {
+            "title": "NFS demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DIRECTX",
@@ -250,7 +467,23 @@
           "bytes": 16270635,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "library",
+            "config",
+            "other",
+            "game-data",
+            "executable",
+            "installer",
+            "docs"
+          ],
+          "description": {
+            "title": "Microsoft DirectX redistributable",
+            "kind": "redistributable",
+            "confidence": "confirmed",
+            "basis": "DXSETUP.EXE plus DirectDraw and Direct3D DLLs and drivers"
+          },
+          "on_disc_text": null
         },
         {
           "name": "SWDEMO",
@@ -260,7 +493,24 @@
           "bytes": 15834211,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "executable",
+            "installer",
+            "game-data",
+            "library",
+            "image",
+            "other",
+            "config"
+          ],
+          "description": {
+            "title": "SW demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "ESTDEMO",
@@ -270,7 +520,24 @@
           "bytes": 14264368,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "executable",
+            "installer",
+            "game-data",
+            "library",
+            "image",
+            "other",
+            "config"
+          ],
+          "description": {
+            "title": "EST demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "SWDOS",
@@ -280,7 +547,14 @@
           "bytes": 12898498,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "installer",
+            "docs"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "ZARDEMO",
@@ -290,7 +564,24 @@
           "bytes": 8081374,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "executable",
+            "installer",
+            "game-data",
+            "library",
+            "image",
+            "other",
+            "config"
+          ],
+          "description": {
+            "title": "ZAR demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "BAM2DOS",
@@ -300,7 +591,18 @@
           "bytes": 7943082,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "audio",
+            "executable",
+            "docs",
+            "image",
+            "other",
+            "installer"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "ZARDOS",
@@ -310,7 +612,16 @@
           "bytes": 7672331,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "executable",
+            "game-data",
+            "docs",
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "HOTWDEMO",
@@ -320,7 +631,24 @@
           "bytes": 7577403,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "executable",
+            "installer",
+            "game-data",
+            "library",
+            "image",
+            "other",
+            "config"
+          ],
+          "description": {
+            "title": "HOTW demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PANDFULL",
@@ -330,7 +658,18 @@
           "bytes": 7328777,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "executable",
+            "library",
+            "installer",
+            "audio",
+            "docs",
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "TAODEMO",
@@ -340,7 +679,17 @@
           "bytes": 6374170,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "TAO demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PINBALL",
@@ -350,7 +699,21 @@
           "bytes": 6288066,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "other",
+            "executable",
+            "installer",
+            "config"
+          ],
+          "description": {
+            "title": "Pinball demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "RUNPBALL.BAT and ABS_DEMO.EXE inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "QUAKE",
@@ -360,7 +723,20 @@
           "bytes": 5300476,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "archive",
+            "docs",
+            "executable"
+          ],
+          "description": {
+            "title": "Quake add-on levels",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".BSP, .MAP and .ZIP level files with readmes; no Quake executable"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MHDEMO",
@@ -370,7 +746,24 @@
           "bytes": 5045063,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "executable",
+            "installer",
+            "game-data",
+            "library",
+            "image",
+            "other",
+            "config"
+          ],
+          "description": {
+            "title": "Motorhead demo (1998) and smaller MH installer (1997)",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "mhfoxintro.exe in 1998; IA Oct 1998 list names Motorhead"
+          },
+          "on_disc_text": null
         },
         {
           "name": "BAM2DEMO",
@@ -380,7 +773,24 @@
           "bytes": 4891365,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "executable",
+            "installer",
+            "game-data",
+            "library",
+            "image",
+            "other",
+            "config"
+          ],
+          "description": {
+            "title": "BAM2 demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PALACE",
@@ -390,7 +800,17 @@
           "bytes": 3696904,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "The Palace online chat software",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "PAL-201.EXE, 32Pal_30.EXE and 16PAL_21.EXE installers inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PANDEMON",
@@ -400,7 +820,19 @@
           "bytes": 2955709,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "executable",
+            "installer",
+            "game-data",
+            "library",
+            "image",
+            "other",
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "INSTTXTR.VSR",
@@ -410,7 +842,12 @@
           "bytes": 2898116,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "EFFECTS.VSR",
@@ -420,7 +857,12 @@
           "bytes": 1913924,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "START95.EXE",
@@ -430,7 +872,17 @@
           "bytes": 1479419,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Disc interface launcher for Windows 95",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Root launcher beside MEDIA on Windows 95 era discs"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DOSSENT.EXE",
@@ -440,7 +892,12 @@
           "bytes": 1372379,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "WINSENT.EXE",
@@ -450,7 +907,12 @@
           "bytes": 1341952,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "START31.EXE",
@@ -460,7 +922,17 @@
           "bytes": 1003049,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Disc interface launcher for Windows 3.1",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Root launcher beside MEDIA on Windows 3.1 era discs"
+          },
+          "on_disc_text": null
         },
         {
           "name": "INST.EXE",
@@ -470,7 +942,12 @@
           "bytes": 964703,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "AUTOMOG.VSR",
@@ -480,7 +957,12 @@
           "bytes": 937740,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SETUP.EXE",
@@ -490,7 +972,17 @@
           "bytes": 881152,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "installer"
+          ],
+          "description": {
+            "title": "Disc setup program",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Root setup executable; exact role varies by disc"
+          },
+          "on_disc_text": null
         },
         {
           "name": "ARUNSPCH.VSR",
@@ -500,7 +992,12 @@
           "bytes": 745616,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "EFFECT.VSR",
@@ -510,7 +1007,12 @@
           "bytes": 656496,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "INST.VSR",
@@ -520,7 +1022,12 @@
           "bytes": 651404,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DUKE3D",
@@ -530,7 +1037,20 @@
           "bytes": 479394,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "archive",
+            "docs",
+            "executable"
+          ],
+          "description": {
+            "title": "Duke Nukem 3D shareware and add-on maps (disc dependent)",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "1996 has DUKE3D.EXE and DUKE3D.GRP; later discs hold .MAP add-on levels"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DOSDRV",
@@ -540,7 +1060,14 @@
           "bytes": 464525,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "executable",
+            "other"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DOOM2",
@@ -550,7 +1077,20 @@
           "bytes": 420865,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "archive",
+            "docs",
+            "executable"
+          ],
+          "description": {
+            "title": "Doom II add-on levels",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".WAD and .ZIP level files with level text files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PALETTES.VSR",
@@ -560,7 +1100,12 @@
           "bytes": 329928,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "UVCONFIG.EXE",
@@ -570,7 +1115,12 @@
           "bytes": 309382,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MONKEY",
@@ -580,7 +1130,18 @@
           "bytes": 296993,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "installer"
+          ],
+          "description": {
+            "title": "Coconut Monkey extras",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "Monkey folder beside disc interface files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DOS4GW.EXE",
@@ -590,7 +1151,12 @@
           "bytes": 265396,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SENTIENT.HLP",
@@ -600,7 +1166,12 @@
           "bytes": 249757,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "docs"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SENT_REM.EXE",
@@ -610,7 +1181,12 @@
           "bytes": 238080,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "V12LIB.DLL",
@@ -620,7 +1196,17 @@
           "bytes": 211076,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "Interface support library",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "Root DLL beside disc interface files; specific vendor unproved"
+          },
+          "on_disc_text": null
         },
         {
           "name": "WAR2",
@@ -630,7 +1216,20 @@
           "bytes": 208877,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "archive",
+            "docs",
+            "executable"
+          ],
+          "description": {
+            "title": "Warcraft II add-on scenarios",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".PUD scenario files and text files inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "REDIST",
@@ -640,7 +1239,17 @@
           "bytes": 206688,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "DirectX redistributable files",
+            "kind": "redistributable",
+            "confidence": "confirmed",
+            "basis": "DIRECTX child folder, DSETUP.DLL and DirectX setup executables"
+          },
+          "on_disc_text": null
         },
         {
           "name": "BUTTONS.VSR",
@@ -650,7 +1259,12 @@
           "bytes": 184836,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "INSTPAL.VSR",
@@ -660,7 +1274,12 @@
           "bytes": 165000,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "V12BASE.DLL",
@@ -670,7 +1289,17 @@
           "bytes": 146880,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "Interface support library",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "Root DLL beside disc interface files; specific vendor unproved"
+          },
+          "on_disc_text": null
         },
         {
           "name": "INSTFNT.VSR",
@@ -680,7 +1309,12 @@
           "bytes": 55564,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DSETUPE.DLL",
@@ -690,7 +1324,17 @@
           "bytes": 46080,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "DirectX setup library",
+            "kind": "redistributable",
+            "confidence": "likely",
+            "basis": "DSETUP DLL shipped with DirectX setup files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DSETUPJ.DLL",
@@ -700,7 +1344,17 @@
           "bytes": 46080,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "DirectX setup library",
+            "kind": "redistributable",
+            "confidence": "likely",
+            "basis": "DSETUP DLL shipped with DirectX setup files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DSETUP6E.DLL",
@@ -710,7 +1364,17 @@
           "bytes": 45104,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "DirectX setup library",
+            "kind": "redistributable",
+            "confidence": "likely",
+            "basis": "DSETUP DLL shipped with DirectX setup files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DSETUP6J.DLL",
@@ -720,7 +1384,17 @@
           "bytes": 44848,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "DirectX setup library",
+            "kind": "redistributable",
+            "confidence": "likely",
+            "basis": "DSETUP DLL shipped with DirectX setup files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DSETUP.DLL",
@@ -730,7 +1404,17 @@
           "bytes": 24576,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "DirectX setup library",
+            "kind": "redistributable",
+            "confidence": "likely",
+            "basis": "DSETUP DLL shipped with DirectX setup files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "REDALERT",
@@ -740,7 +1424,20 @@
           "bytes": 21093,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "archive",
+            "docs",
+            "executable"
+          ],
+          "description": {
+            "title": "Command & Conquer: Red Alert add-on maps",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": ".MPR map files, zips and FAQ text inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "README.TXT",
@@ -750,7 +1447,17 @@
           "bytes": 18876,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "docs"
+          ],
+          "description": {
+            "title": "Disc readme",
+            "kind": "docs",
+            "confidence": "confirmed",
+            "basis": "Plainly named readme file at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "BOOTMARK.TXT",
@@ -760,7 +1467,17 @@
           "bytes": 15791,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "docs"
+          ],
+          "description": {
+            "title": "Disc boot marker note",
+            "kind": "docs",
+            "confidence": "likely",
+            "basis": "Plainly named boot marker text file; exact purpose unproved"
+          },
+          "on_disc_text": null
         },
         {
           "name": "LOG.BAK",
@@ -770,7 +1487,12 @@
           "bytes": 15595,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "other"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DSPDIB32.DLL",
@@ -780,7 +1502,12 @@
           "bytes": 14848,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "HANG.DAT",
@@ -790,7 +1517,12 @@
           "bytes": 13904,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "HANGDEM.DAT",
@@ -800,7 +1532,12 @@
           "bytes": 13904,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "LEGALESE.TXT",
@@ -810,7 +1547,17 @@
           "bytes": 10584,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "docs"
+          ],
+          "description": {
+            "title": "Legal notices",
+            "kind": "docs",
+            "confidence": "confirmed",
+            "basis": "Plainly named legal text file at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "FONTS.VSR",
@@ -820,7 +1567,12 @@
           "bytes": 8904,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SENTMOG.VSR",
@@ -830,7 +1582,12 @@
           "bytes": 8852,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SENTIENT.GID",
@@ -840,7 +1597,12 @@
           "bytes": 8628,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "other"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MENU.BAT",
@@ -850,7 +1612,17 @@
           "bytes": 8375,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Disc menu launcher",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Plainly named menu batch file at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "CURSORS.VSR",
@@ -860,7 +1632,12 @@
           "bytes": 5472,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DSPDIB16.DLL",
@@ -870,7 +1647,12 @@
           "bytes": 3616,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "FILES.SCP",
@@ -880,7 +1662,12 @@
           "bytes": 2164,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "other"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SENTDEMO.REG",
@@ -890,7 +1677,12 @@
           "bytes": 1001,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "INSTALL.BAT",
@@ -900,7 +1692,12 @@
           "bytes": 510,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "installer"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SENTALL.VSR",
@@ -910,7 +1707,12 @@
           "bytes": 416,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "BLASTER.BAT",
@@ -920,7 +1722,12 @@
           "bytes": 55,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "AUTORUN.INF",
@@ -930,7 +1737,17 @@
           "bytes": 48,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "config"
+          ],
+          "description": {
+            "title": "Disc autorun configuration",
+            "kind": "interface",
+            "confidence": "confirmed",
+            "basis": "Plainly named autorun file at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MYSTIQUE.BAT",
@@ -940,7 +1757,12 @@
           "bytes": 40,
           "source_images": [
             "SENT14D.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         }
       ]
     },

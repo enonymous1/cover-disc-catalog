@@ -2,12 +2,13 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.5.0",
+  "generator_version": "0.5.1",
   "disc": {
     "id": "pcg-1996-12",
     "title": "PC Gamer December 1996",
     "issue": null,
     "issue_code": null,
+    "issue_code_source": null,
     "date": "1996-12",
     "status": "owned",
     "format": "iso",
@@ -56,9 +57,29 @@
       "file_bytes": 663180813,
       "categories": [
         {
+          "category": "audio",
+          "files": 196,
+          "bytes": 115542187
+        },
+        {
+          "category": "image",
+          "files": 1089,
+          "bytes": 102475929
+        },
+        {
           "category": "other",
-          "files": 3122,
-          "bytes": 441834536
+          "files": 761,
+          "bytes": 93329420
+        },
+        {
+          "category": "archive",
+          "files": 228,
+          "bytes": 89127913
+        },
+        {
+          "category": "game-data",
+          "files": 921,
+          "bytes": 79957976
         },
         {
           "category": "video",
@@ -66,14 +87,9 @@
           "bytes": 66059842
         },
         {
-          "category": "audio",
-          "files": 195,
-          "bytes": 49567915
-        },
-        {
-          "category": "image",
-          "files": 862,
-          "bytes": 37323863
+          "category": "library",
+          "files": 864,
+          "bytes": 45577315
         },
         {
           "category": "executable",
@@ -91,14 +107,14 @@
           "bytes": 12597078
         },
         {
-          "category": "archive",
-          "files": 6,
-          "bytes": 1134309
+          "category": "config",
+          "files": 114,
+          "bytes": 3009202
         },
         {
           "category": "docs",
-          "files": 54,
-          "bytes": 288319
+          "files": 66,
+          "bytes": 1129000
         }
       ],
       "top_level": [
@@ -110,7 +126,24 @@
           "bytes": 158264900,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "audio",
+            "image",
+            "other",
+            "executable",
+            "archive",
+            "game-data",
+            "installer",
+            "docs"
+          ],
+          "description": {
+            "title": "Star Control 3 demo",
+            "kind": "demo",
+            "confidence": "confirmed",
+            "basis": "Folder plainly encodes SC3 demo; IA disc list names Star Control 3"
+          },
+          "on_disc_text": null
         },
         {
           "name": "BGW_DEMO",
@@ -120,7 +153,27 @@
           "bytes": 51865654,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "audio",
+            "image",
+            "video",
+            "archive",
+            "executable",
+            "game-data",
+            "library",
+            "docs",
+            "other",
+            "installer",
+            "config"
+          ],
+          "description": {
+            "title": "Battleground: Waterloo demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "BGWDEMO.EXE with unit AVI, WAV and BMP files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "UGROUND",
@@ -130,7 +183,22 @@
           "bytes": 51681792,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "image",
+            "video",
+            "audio",
+            "archive",
+            "other",
+            "config"
+          ],
+          "description": {
+            "title": "PC Gamer Underground disc interface",
+            "kind": "interface",
+            "confidence": "confirmed",
+            "basis": "LAUNCHER.EXE with IMAGE and DEMOS menu assets; sleeve calls it Underground"
+          },
+          "on_disc_text": null
         },
         {
           "name": "GENE",
@@ -140,7 +208,22 @@
           "bytes": 49351951,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "other",
+            "game-data",
+            "video",
+            "executable",
+            "installer",
+            "docs"
+          ],
+          "description": {
+            "title": "Gene Wars demo",
+            "kind": "demo",
+            "confidence": "confirmed",
+            "basis": "DEMO.EXE and speech files SGEN.SPE, ZGEN.SPE; IA list names Gene Wars"
+          },
+          "on_disc_text": null
         },
         {
           "name": "WW",
@@ -150,7 +233,20 @@
           "bytes": 37152122,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "archive",
+            "video",
+            "other",
+            "audio",
+            "image",
+            "executable",
+            "installer",
+            "library"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "FCPRESS",
@@ -160,7 +256,23 @@
           "bytes": 36590077,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "other",
+            "library",
+            "config",
+            "game-data",
+            "installer",
+            "executable",
+            "docs"
+          ],
+          "description": {
+            "title": "NBA Full Court Press trial",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "FCPTRIAL files; IA Nov 1996 list names NBA Full Court Press"
+          },
+          "on_disc_text": null
         },
         {
           "name": "HUNTED",
@@ -170,7 +282,20 @@
           "bytes": 35708462,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "audio",
+            "archive",
+            "game-data",
+            "executable",
+            "library",
+            "installer",
+            "config",
+            "docs",
+            "image"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SIXDEMO",
@@ -180,7 +305,24 @@
           "bytes": 32828626,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "video",
+            "archive",
+            "game-data",
+            "installer",
+            "docs",
+            "library",
+            "executable",
+            "other"
+          ],
+          "description": {
+            "title": "SIX demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "QBC97",
@@ -190,7 +332,21 @@
           "bytes": 31128296,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "other",
+            "game-data",
+            "image",
+            "executable",
+            "installer",
+            "video",
+            "audio",
+            "docs",
+            "library",
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "BASS",
@@ -200,7 +356,21 @@
           "bytes": 28838394,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "library",
+            "archive",
+            "config",
+            "executable",
+            "other",
+            "game-data",
+            "image",
+            "audio",
+            "installer",
+            "docs"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MPATH",
@@ -210,7 +380,22 @@
           "bytes": 22354610,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "library",
+            "image",
+            "other",
+            "audio",
+            "executable",
+            "game-data",
+            "docs",
+            "patch",
+            "installer",
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "AOLINSTL",
@@ -220,7 +405,17 @@
           "bytes": 21243278,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "installer"
+          ],
+          "description": {
+            "title": "America Online installer",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "Only SETUP.EXE inside; name plainly encodes AOL install"
+          },
+          "on_disc_text": null
         },
         {
           "name": "TEN",
@@ -230,7 +425,24 @@
           "bytes": 20122744,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "game-data",
+            "image",
+            "installer",
+            "other",
+            "library",
+            "executable",
+            "config"
+          ],
+          "description": {
+            "title": "Total Entertainment Network online play software",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "InstallShield DATA.Z; IA Nov 1996 list names Total Entertainment Network"
+          },
+          "on_disc_text": null
         },
         {
           "name": "N2DEMO",
@@ -240,7 +452,24 @@
           "bytes": 18730391,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "executable",
+            "image",
+            "installer",
+            "library",
+            "other",
+            "docs",
+            "config"
+          ],
+          "description": {
+            "title": "N2 demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "SGDEMO",
@@ -250,7 +479,24 @@
           "bytes": 14960345,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "executable",
+            "library",
+            "image",
+            "game-data",
+            "installer",
+            "other",
+            "config"
+          ],
+          "description": {
+            "title": "SG demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "REDIST",
@@ -260,7 +506,23 @@
           "bytes": 14748793,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "library",
+            "config",
+            "other",
+            "game-data",
+            "executable",
+            "installer",
+            "docs"
+          ],
+          "description": {
+            "title": "DirectX redistributable files",
+            "kind": "redistributable",
+            "confidence": "confirmed",
+            "basis": "DIRECTX child folder, DSETUP.DLL and DirectX setup executables"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MADDEMO",
@@ -270,7 +532,19 @@
           "bytes": 13244861,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "executable",
+            "installer",
+            "docs"
+          ],
+          "description": {
+            "title": "MAD demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PATCHES",
@@ -280,7 +554,17 @@
           "bytes": 12484438,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "patch"
+          ],
+          "description": {
+            "title": "Game patches",
+            "kind": "patch",
+            "confidence": "confirmed",
+            "basis": "Patch executables and zips in a plainly named folder"
+          },
+          "on_disc_text": null
         },
         {
           "name": "WELCOME.EXE",
@@ -290,7 +574,17 @@
           "bytes": 5449019,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Disc welcome program",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Plainly named welcome executable at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "QUAKE",
@@ -300,7 +594,20 @@
           "bytes": 2381159,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "archive",
+            "docs",
+            "executable"
+          ],
+          "description": {
+            "title": "Quake add-on levels",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".BSP, .MAP and .ZIP level files with readmes; no Quake executable"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DARKFORC",
@@ -310,7 +617,21 @@
           "bytes": 1896658,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "archive",
+            "docs",
+            "config",
+            "executable"
+          ],
+          "description": {
+            "title": "Star Wars: Dark Forces add-on levels",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": ".GOB level files with batch launchers inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DOOM2",
@@ -320,7 +641,20 @@
           "bytes": 860475,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "archive",
+            "docs",
+            "executable"
+          ],
+          "description": {
+            "title": "Doom II add-on levels",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".WAD and .ZIP level files with level text files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MONKROID",
@@ -330,7 +664,13 @@
           "bytes": 471752,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "installer"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DUKE3D",
@@ -340,7 +680,19 @@
           "bytes": 355938,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "docs",
+            "executable"
+          ],
+          "description": {
+            "title": "Duke Nukem 3D shareware and add-on maps (disc dependent)",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "1996 has DUKE3D.EXE and DUKE3D.GRP; later discs hold .MAP add-on levels"
+          },
+          "on_disc_text": null
         },
         {
           "name": "WAR2",
@@ -350,7 +702,19 @@
           "bytes": 247249,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "other",
+            "docs",
+            "executable"
+          ],
+          "description": {
+            "title": "Warcraft II add-on scenarios",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".PUD scenario files and text files inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "AUTORUN.EXE",
@@ -360,7 +724,17 @@
           "bytes": 186368,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "installer"
+          ],
+          "description": {
+            "title": "Disc autorun launcher",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Plainly named autorun executable at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "SETUP.EXE",
@@ -370,7 +744,17 @@
           "bytes": 24624,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "installer"
+          ],
+          "description": {
+            "title": "Disc setup program",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Root setup executable; exact role varies by disc"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MENU.BAT",
@@ -380,7 +764,17 @@
           "bytes": 6906,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Disc menu launcher",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Plainly named menu batch file at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "SETUP.LST",
@@ -390,7 +784,17 @@
           "bytes": 881,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "other"
+          ],
+          "description": {
+            "title": "Setup file list",
+            "kind": "docs",
+            "confidence": "likely",
+            "basis": "Plainly named setup list at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "AUTORUN.INF",
@@ -400,7 +804,17 @@
           "bytes": 50,
           "source_images": [
             "Image.iso"
-          ]
+          ],
+          "categories": [
+            "config"
+          ],
+          "description": {
+            "title": "Disc autorun configuration",
+            "kind": "interface",
+            "confidence": "confirmed",
+            "basis": "Plainly named autorun file at disc root"
+          },
+          "on_disc_text": null
         }
       ]
     },

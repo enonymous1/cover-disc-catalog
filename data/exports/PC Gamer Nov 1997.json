@@ -2,12 +2,13 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.5.0",
+  "generator_version": "0.5.1",
   "disc": {
     "id": "pcg-1997-11",
     "title": "PC Gamer November 1997",
     "issue": null,
     "issue_code": "PCGAMER3_8",
+    "issue_code_source": "filename",
     "date": "1997-11",
     "status": "owned",
     "format": "bin-cue",
@@ -90,9 +91,9 @@
       "file_bytes": 665705825,
       "categories": [
         {
-          "category": "other",
-          "files": 2647,
-          "bytes": 363843396
+          "category": "game-data",
+          "files": 1763,
+          "bytes": 208644385
         },
         {
           "category": "executable",
@@ -101,18 +102,28 @@
         },
         {
           "category": "archive",
-          "files": 21,
-          "bytes": 34874110
-        },
-        {
-          "category": "image",
-          "files": 431,
-          "bytes": 29170804
+          "files": 59,
+          "bytes": 105845187
         },
         {
           "category": "video",
-          "files": 3,
-          "bytes": 27885756
+          "files": 16,
+          "bytes": 42544224
+        },
+        {
+          "category": "other",
+          "files": 141,
+          "bytes": 35953259
+        },
+        {
+          "category": "library",
+          "files": 552,
+          "bytes": 31834392
+        },
+        {
+          "category": "image",
+          "files": 432,
+          "bytes": 29171570
         },
         {
           "category": "patch",
@@ -121,8 +132,8 @@
         },
         {
           "category": "docs",
-          "files": 69,
-          "bytes": 11275959
+          "files": 88,
+          "bytes": 11293218
         },
         {
           "category": "audio",
@@ -133,6 +144,11 @@
           "category": "installer",
           "files": 19,
           "bytes": 5905862
+        },
+        {
+          "category": "config",
+          "files": 120,
+          "bytes": 1763790
         }
       ],
       "top_level": [
@@ -144,7 +160,26 @@
           "bytes": 64661318,
           "source_images": [
             "PCGAMER3_8.BIN"
-          ]
+          ],
+          "categories": [
+            "video",
+            "library",
+            "game-data",
+            "other",
+            "executable",
+            "config",
+            "archive",
+            "image",
+            "installer",
+            "docs"
+          ],
+          "description": {
+            "title": "Dungeon Keeper demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "KEEPER95.EXE and Keeper data inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "TLEDEMO",
@@ -154,7 +189,21 @@
           "bytes": 59197632,
           "source_images": [
             "PCGAMER3_8.BIN"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "executable",
+            "installer",
+            "docs",
+            "other"
+          ],
+          "description": {
+            "title": "The Last Express demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "EXPRESS.EXE, DEMO.HPF and blue.egg inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "C3DEMO",
@@ -164,7 +213,18 @@
           "bytes": 58121435,
           "source_images": [
             "PCGAMER3_8.BIN"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "installer"
+          ],
+          "description": {
+            "title": "C3 demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "LEGEND98",
@@ -174,7 +234,17 @@
           "bytes": 43441903,
           "source_images": [
             "PCGAMER3_8.BIN"
-          ]
+          ],
+          "categories": [
+            "image",
+            "other",
+            "audio",
+            "game-data",
+            "executable",
+            "docs"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MSPRING",
@@ -184,7 +254,25 @@
           "bytes": 41676635,
           "source_images": [
             "PCGAMER3_8.BIN"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "docs",
+            "executable",
+            "game-data",
+            "installer",
+            "image",
+            "library",
+            "other",
+            "config"
+          ],
+          "description": {
+            "title": "MindSpring PipeLine+ internet access software",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": "INSTALL and MANUAL folders; web listing names MindSpring PipeLine+ installer"
+          },
+          "on_disc_text": null
         },
         {
           "name": "EARTHL",
@@ -194,7 +282,24 @@
           "bytes": 40510619,
           "source_images": [
             "PCGAMER3_8.BIN"
-          ]
+          ],
+          "categories": [
+            "executable",
+            "archive",
+            "installer",
+            "library",
+            "other",
+            "docs",
+            "game-data",
+            "config"
+          ],
+          "description": {
+            "title": "EarthLink internet access software",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": "Children 14DAY, 3DAY, IEXPLOR, QUIKTIME; browser and QuickTime installers"
+          },
+          "on_disc_text": null
         },
         {
           "name": "WARWIND2",
@@ -204,7 +309,24 @@
           "bytes": 35045736,
           "source_images": [
             "PCGAMER3_8.BIN"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "executable",
+            "game-data",
+            "installer",
+            "image",
+            "library",
+            "other",
+            "config"
+          ],
+          "description": {
+            "title": "War Wind II demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "InstallShield setup in a plainly named folder"
+          },
+          "on_disc_text": null
         },
         {
           "name": "FPSBASEB",
@@ -214,7 +336,17 @@
           "bytes": 33160003,
           "source_images": [
             "PCGAMER3_8.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Front Page Sports: Baseball demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "BB98DML.EXE inside an abbreviated folder"
+          },
+          "on_disc_text": null
         },
         {
           "name": "STORE",
@@ -224,7 +356,17 @@
           "bytes": 30989043,
           "source_images": [
             "PCGAMER3_8.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Bundled trial software sampler",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "Trial programs brickspc.exe, eudorapc.exe, Marblespc.EXE, Vegaspc.exe"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PAXIMPER",
@@ -234,7 +376,20 @@
           "bytes": 28314128,
           "source_images": [
             "PCGAMER3_8.BIN"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "image",
+            "installer",
+            "game-data",
+            "docs",
+            "library",
+            "executable",
+            "other",
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "H2DEMO",
@@ -244,7 +399,25 @@
           "bytes": 27482419,
           "source_images": [
             "PCGAMER3_8.BIN"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "image",
+            "executable",
+            "archive",
+            "library",
+            "docs",
+            "installer",
+            "other",
+            "config"
+          ],
+          "description": {
+            "title": "Hexen II demo (1997) and likely Heretic II demo (1999)",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "1997 has Install/Hexen2/h2.exe; 1999 h2demo.exe size matches Heretic II demo"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PATCHES",
@@ -254,7 +427,17 @@
           "bytes": 23638586,
           "source_images": [
             "PCGAMER3_8.BIN"
-          ]
+          ],
+          "categories": [
+            "patch"
+          ],
+          "description": {
+            "title": "Game patches",
+            "kind": "patch",
+            "confidence": "confirmed",
+            "basis": "Patch executables and zips in a plainly named folder"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MEDIA",
@@ -264,7 +447,22 @@
           "bytes": 22535740,
           "source_images": [
             "PCGAMER3_8.BIN"
-          ]
+          ],
+          "categories": [
+            "video",
+            "audio",
+            "other",
+            "patch",
+            "docs",
+            "image"
+          ],
+          "description": {
+            "title": "Disc interface media",
+            "kind": "interface",
+            "confidence": "confirmed",
+            "basis": "Director files MAIN.DXR, DEMOS.DXR, REVIEWS.DXR, INTRO.DXR plus databases"
+          },
+          "on_disc_text": null
         },
         {
           "name": "GPDEMO",
@@ -274,7 +472,25 @@
           "bytes": 20872867,
           "source_images": [
             "PCGAMER3_8.BIN"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "executable",
+            "image",
+            "archive",
+            "other",
+            "installer",
+            "library",
+            "docs",
+            "config"
+          ],
+          "description": {
+            "title": "GP demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "YOUNGBLD",
@@ -284,7 +500,13 @@
           "bytes": 20814764,
           "source_images": [
             "PCGAMER3_8.BIN"
-          ]
+          ],
+          "categories": [
+            "other",
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "QUAKE",
@@ -294,7 +516,20 @@
           "bytes": 20464043,
           "source_images": [
             "PCGAMER3_8.BIN"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "archive",
+            "docs",
+            "executable"
+          ],
+          "description": {
+            "title": "Quake add-on levels",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".BSP, .MAP and .ZIP level files with readmes; no Quake executable"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DR_DEMO",
@@ -304,7 +539,20 @@
           "bytes": 20312038,
           "source_images": [
             "PCGAMER3_8.BIN"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "executable",
+            "library",
+            "docs"
+          ],
+          "description": {
+            "title": "DR demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "WB2DEMO",
@@ -314,7 +562,17 @@
           "bytes": 16964480,
           "source_images": [
             "PCGAMER3_8.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "WB2 demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "REDIST",
@@ -324,7 +582,23 @@
           "bytes": 16215997,
           "source_images": [
             "PCGAMER3_8.BIN"
-          ]
+          ],
+          "categories": [
+            "library",
+            "config",
+            "executable",
+            "other",
+            "installer",
+            "game-data",
+            "docs"
+          ],
+          "description": {
+            "title": "DirectX redistributable files",
+            "kind": "redistributable",
+            "confidence": "confirmed",
+            "basis": "DIRECTX child folder, DSETUP.DLL and DirectX setup executables"
+          },
+          "on_disc_text": null
         },
         {
           "name": "VF2DEMO",
@@ -334,7 +608,17 @@
           "bytes": 16097602,
           "source_images": [
             "PCGAMER3_8.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "VF2 demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "CLAW",
@@ -344,7 +628,12 @@
           "bytes": 11275313,
           "source_images": [
             "PCGAMER3_8.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "HEAT",
@@ -354,7 +643,17 @@
           "bytes": 5217238,
           "source_images": [
             "PCGAMER3_8.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "HEAT online play software",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "katalyst installer in a HEAT folder"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PALACE",
@@ -364,7 +663,17 @@
           "bytes": 4394944,
           "source_images": [
             "PCGAMER3_8.BIN"
-          ]
+          ],
+          "categories": [
+            "installer"
+          ],
+          "description": {
+            "title": "The Palace online chat software",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "PAL-201.EXE, 32Pal_30.EXE and 16PAL_21.EXE installers inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "START95.EXE",
@@ -374,7 +683,17 @@
           "bytes": 1595697,
           "source_images": [
             "PCGAMER3_8.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Disc interface launcher for Windows 95",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Root launcher beside MEDIA on Windows 95 era discs"
+          },
+          "on_disc_text": null
         },
         {
           "name": "START31.EXE",
@@ -384,7 +703,17 @@
           "bytes": 1217647,
           "source_images": [
             "PCGAMER3_8.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Disc interface launcher for Windows 3.1",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Root launcher beside MEDIA on Windows 3.1 era discs"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DOOM2",
@@ -394,7 +723,20 @@
           "bytes": 381268,
           "source_images": [
             "PCGAMER3_8.BIN"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "archive",
+            "docs",
+            "executable"
+          ],
+          "description": {
+            "title": "Doom II add-on levels",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".WAD and .ZIP level files with level text files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DUKE3D",
@@ -404,7 +746,20 @@
           "bytes": 376866,
           "source_images": [
             "PCGAMER3_8.BIN"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "archive",
+            "docs",
+            "executable"
+          ],
+          "description": {
+            "title": "Duke Nukem 3D shareware and add-on maps (disc dependent)",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "1996 has DUKE3D.EXE and DUKE3D.GRP; later discs hold .MAP add-on levels"
+          },
+          "on_disc_text": null
         },
         {
           "name": "WAR2",
@@ -414,7 +769,20 @@
           "bytes": 280716,
           "source_images": [
             "PCGAMER3_8.BIN"
-          ]
+          ],
+          "categories": [
+            "other",
+            "archive",
+            "docs",
+            "executable"
+          ],
+          "description": {
+            "title": "Warcraft II add-on scenarios",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".PUD scenario files and text files inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "V12LIB.DLL",
@@ -424,7 +792,17 @@
           "bytes": 211076,
           "source_images": [
             "PCGAMER3_8.BIN"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "Interface support library",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "Root DLL beside disc interface files; specific vendor unproved"
+          },
+          "on_disc_text": null
         },
         {
           "name": "V12BASE.DLL",
@@ -434,7 +812,17 @@
           "bytes": 146880,
           "source_images": [
             "PCGAMER3_8.BIN"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "Interface support library",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "Root DLL beside disc interface files; specific vendor unproved"
+          },
+          "on_disc_text": null
         },
         {
           "name": "REDALERT",
@@ -444,7 +832,20 @@
           "bytes": 61369,
           "source_images": [
             "PCGAMER3_8.BIN"
-          ]
+          ],
+          "categories": [
+            "other",
+            "archive",
+            "docs",
+            "executable"
+          ],
+          "description": {
+            "title": "Command & Conquer: Red Alert add-on maps",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": ".MPR map files, zips and FAQ text inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "BOOTMARK.TXT",
@@ -454,7 +855,17 @@
           "bytes": 15791,
           "source_images": [
             "PCGAMER3_8.BIN"
-          ]
+          ],
+          "categories": [
+            "docs"
+          ],
+          "description": {
+            "title": "Disc boot marker note",
+            "kind": "docs",
+            "confidence": "likely",
+            "basis": "Plainly named boot marker text file; exact purpose unproved"
+          },
+          "on_disc_text": null
         },
         {
           "name": "LICENSE.TXT",
@@ -464,7 +875,17 @@
           "bytes": 7337,
           "source_images": [
             "PCGAMER3_8.BIN"
-          ]
+          ],
+          "categories": [
+            "docs"
+          ],
+          "description": {
+            "title": "License text",
+            "kind": "docs",
+            "confidence": "confirmed",
+            "basis": "Plainly named license file at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MENU.BAT",
@@ -474,7 +895,17 @@
           "bytes": 6647,
           "source_images": [
             "PCGAMER3_8.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Disc menu launcher",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Plainly named menu batch file at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "AUTORUN.INF",
@@ -484,7 +915,17 @@
           "bytes": 48,
           "source_images": [
             "PCGAMER3_8.BIN"
-          ]
+          ],
+          "categories": [
+            "config"
+          ],
+          "description": {
+            "title": "Disc autorun configuration",
+            "kind": "interface",
+            "confidence": "confirmed",
+            "basis": "Plainly named autorun file at disc root"
+          },
+          "on_disc_text": null
         }
       ]
     },

@@ -2,12 +2,13 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.5.0",
+  "generator_version": "0.5.1",
   "disc": {
     "id": "pcg-1999-02",
     "title": "PC Gamer February 1999",
     "issue": null,
     "issue_code": "PCG4_8",
+    "issue_code_source": "filename",
     "date": "1999-02",
     "status": "owned",
     "format": "bin-cue",
@@ -96,13 +97,13 @@
         },
         {
           "category": "archive",
-          "files": 95,
-          "bytes": 190178067
+          "files": 100,
+          "bytes": 194548689
         },
         {
           "category": "other",
-          "files": 1818,
-          "bytes": 126236088
+          "files": 565,
+          "bytes": 88383683
         },
         {
           "category": "patch",
@@ -115,9 +116,19 @@
           "bytes": 32435440
         },
         {
+          "category": "game-data",
+          "files": 1136,
+          "bytes": 27224970
+        },
+        {
           "category": "docs",
-          "files": 27,
-          "bytes": 5766303
+          "files": 37,
+          "bytes": 6039311
+        },
+        {
+          "category": "library",
+          "files": 56,
+          "bytes": 5913504
         },
         {
           "category": "audio",
@@ -126,8 +137,13 @@
         },
         {
           "category": "image",
-          "files": 6,
-          "bytes": 426011
+          "files": 10,
+          "bytes": 429699
+        },
+        {
+          "category": "config",
+          "files": 42,
+          "bytes": 66613
         }
       ],
       "top_level": [
@@ -139,7 +155,20 @@
           "bytes": 82702044,
           "source_images": [
             "PCG4_8.BIN"
-          ]
+          ],
+          "categories": [
+            "other",
+            "game-data",
+            "executable",
+            "docs"
+          ],
+          "description": {
+            "title": "Resident Evil 2 demo",
+            "kind": "demo",
+            "confidence": "confirmed",
+            "basis": "RESIDENT.EXE and LEONU.EXE inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "REDGUARD",
@@ -149,7 +178,25 @@
           "bytes": 70980078,
           "source_images": [
             "PCG4_8.BIN"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "executable",
+            "image",
+            "game-data",
+            "installer",
+            "library",
+            "docs",
+            "other",
+            "config"
+          ],
+          "description": {
+            "title": "The Elder Scrolls Adventures: Redguard demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "Demo preinstall readme.txt, RGFX.EXE and BethSoft.URL inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "ELINK",
@@ -159,7 +206,26 @@
           "bytes": 64007532,
           "source_images": [
             "PCG4_8.BIN"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "executable",
+            "library",
+            "audio",
+            "other",
+            "docs",
+            "game-data",
+            "installer",
+            "image",
+            "config"
+          ],
+          "description": {
+            "title": "EarthLink internet access software",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": "Children NSCOMM, MSIE4, DIALER; NETSCAPE.EXE and ACCESS.EXE inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "WARGASM",
@@ -169,7 +235,24 @@
           "bytes": 54639256,
           "source_images": [
             "PCG4_8.BIN"
-          ]
+          ],
+          "categories": [
+            "other",
+            "archive",
+            "executable",
+            "library",
+            "image",
+            "game-data",
+            "installer",
+            "config"
+          ],
+          "description": {
+            "title": "Wargasm demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "tank.exe and wargasm.xfs in a plainly named folder"
+          },
+          "on_disc_text": null
         },
         {
           "name": "HG2DEMO",
@@ -179,7 +262,17 @@
           "bytes": 47997440,
           "source_images": [
             "PCG4_8.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Heavy Gear II demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "Only hg2demo.exe inside; title expanded from abbreviation"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PATCHES",
@@ -189,7 +282,17 @@
           "bytes": 39354421,
           "source_images": [
             "PCG4_8.BIN"
-          ]
+          ],
+          "categories": [
+            "patch"
+          ],
+          "description": {
+            "title": "Game patches",
+            "kind": "patch",
+            "confidence": "confirmed",
+            "basis": "Patch executables and zips in a plainly named folder"
+          },
+          "on_disc_text": null
         },
         {
           "name": "WON",
@@ -199,7 +302,17 @@
           "bytes": 36816452,
           "source_images": [
             "PCG4_8.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "World Opponent Network online play software",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "Only WON.EXE; web listing shows Sierra WON contents inside the Feb 1999 file"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MSPRING",
@@ -209,7 +322,26 @@
           "bytes": 36103627,
           "source_images": [
             "PCG4_8.BIN"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "executable",
+            "library",
+            "installer",
+            "other",
+            "game-data",
+            "audio",
+            "docs",
+            "config",
+            "image"
+          ],
+          "description": {
+            "title": "MindSpring PipeLine+ internet access software",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": "INSTALL and MANUAL folders; web listing names MindSpring PipeLine+ installer"
+          },
+          "on_disc_text": null
         },
         {
           "name": "KHGDEMO",
@@ -219,7 +351,17 @@
           "bytes": 32685922,
           "source_images": [
             "PCG4_8.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "KHG demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "CHRONX",
@@ -229,7 +371,13 @@
           "bytes": 30247408,
           "source_images": [
             "PCG4_8.BIN"
-          ]
+          ],
+          "categories": [
+            "installer",
+            "docs"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "ADDONS",
@@ -239,7 +387,20 @@
           "bytes": 29073713,
           "source_images": [
             "PCG4_8.BIN"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "game-data",
+            "executable",
+            "docs"
+          ],
+          "description": {
+            "title": "Game add-ons, levels and mods",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": "Child folders QUAKE2, TA, WAR2, DUKE3D, STARCRFT with mod and level files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "BRDEMO",
@@ -249,7 +410,17 @@
           "bytes": 28650803,
           "source_images": [
             "PCG4_8.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "BR demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "SETTLER3",
@@ -259,7 +430,12 @@
           "bytes": 25442304,
           "source_images": [
             "PCG4_8.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "CM.EXE",
@@ -269,7 +445,17 @@
           "bytes": 24823594,
           "source_images": [
             "PCG4_8.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Coconut Monkey disc feature",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Root exe beside CMCOLOR and CMGAMES; Coconut Monkey was the disc mascot"
+          },
+          "on_disc_text": null
         },
         {
           "name": "FCDEMO",
@@ -279,7 +465,17 @@
           "bytes": 23693671,
           "source_images": [
             "PCG4_8.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "FC demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "TDOR2DEM",
@@ -289,7 +485,12 @@
           "bytes": 19895547,
           "source_images": [
             "PCG4_8.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "TOMB3",
@@ -299,7 +500,13 @@
           "bytes": 7782301,
           "source_images": [
             "PCG4_8.BIN"
-          ]
+          ],
+          "categories": [
+            "executable",
+            "docs"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "CMCOLOR",
@@ -309,7 +516,18 @@
           "bytes": 7780817,
           "source_images": [
             "PCG4_8.BIN"
-          ]
+          ],
+          "categories": [
+            "executable",
+            "docs"
+          ],
+          "description": {
+            "title": "Coconut Monkey PDF extras with Acrobat Reader",
+            "kind": "docs",
+            "confidence": "likely",
+            "basis": "ar32e301.exe Acrobat installer and Tragedies.pdf beside CM.EXE"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DATABASE",
@@ -319,7 +537,20 @@
           "bytes": 5904741,
           "source_images": [
             "PCG4_8.BIN"
-          ]
+          ],
+          "categories": [
+            "other",
+            "executable",
+            "library",
+            "patch"
+          ],
+          "description": {
+            "title": "PC Gamer reviews, demos and patches database",
+            "kind": "docs",
+            "confidence": "confirmed",
+            "basis": "CD Demos Database.USR, Review Database.USR and PC Gamer Database.EXE"
+          },
+          "on_disc_text": null
         },
         {
           "name": "CMGAMES",
@@ -329,7 +560,17 @@
           "bytes": 3354364,
           "source_images": [
             "PCG4_8.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Coconut Monkey mini-games",
+            "kind": "full game",
+            "confidence": "likely",
+            "basis": "MONKCOMM, MONKDETH, MONKMADN, MONKRACE and MONKROID game folders"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PCGAMER.EXE",
@@ -339,7 +580,17 @@
           "bytes": 2806693,
           "source_images": [
             "PCG4_8.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "PC Gamer disc interface",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Root interface executable beside MEDIA and CM.EXE"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DIRECTX",
@@ -349,7 +600,17 @@
           "bytes": 1598704,
           "source_images": [
             "PCG4_8.BIN"
-          ]
+          ],
+          "categories": [
+            "installer"
+          ],
+          "description": {
+            "title": "Microsoft DirectX redistributable",
+            "kind": "redistributable",
+            "confidence": "confirmed",
+            "basis": "DXSETUP.EXE plus DirectDraw and Direct3D DLLs and drivers"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PPDEMO",
@@ -359,7 +620,17 @@
           "bytes": 1044480,
           "source_images": [
             "PCG4_8.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "PP demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "WINZIP",
@@ -369,7 +640,17 @@
           "bytes": 709120,
           "source_images": [
             "PCG4_8.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "WinZip archive utility",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": "winzip95.exe inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "SKY32V3C.DLL",
@@ -379,7 +660,17 @@
           "bytes": 258048,
           "source_images": [
             "PCG4_8.BIN"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "Interface support library",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "Root DLL beside disc interface files; specific vendor unproved"
+          },
+          "on_disc_text": null
         },
         {
           "name": "Whee.wav",
@@ -389,7 +680,17 @@
           "bytes": 44156,
           "source_images": [
             "PCG4_8.BIN"
-          ]
+          ],
+          "categories": [
+            "audio"
+          ],
+          "description": {
+            "title": "Interface sound effect",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "Sound file at disc root beside interface files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "BUTTON2.WAV",
@@ -399,7 +700,17 @@
           "bytes": 13908,
           "source_images": [
             "PCG4_8.BIN"
-          ]
+          ],
+          "categories": [
+            "audio"
+          ],
+          "description": {
+            "title": "Interface button sound",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "Plainly named button sound at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "LICENSE.TXT",
@@ -409,7 +720,17 @@
           "bytes": 7337,
           "source_images": [
             "PCG4_8.BIN"
-          ]
+          ],
+          "categories": [
+            "docs"
+          ],
+          "description": {
+            "title": "License text",
+            "kind": "docs",
+            "confidence": "confirmed",
+            "basis": "Plainly named license file at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "BUTTON.WAV",
@@ -419,7 +740,17 @@
           "bytes": 4604,
           "source_images": [
             "PCG4_8.BIN"
-          ]
+          ],
+          "categories": [
+            "audio"
+          ],
+          "description": {
+            "title": "Interface button sound",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "Plainly named button sound at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PCG-READ.TXT",
@@ -429,7 +760,17 @@
           "bytes": 4000,
           "source_images": [
             "PCG4_8.BIN"
-          ]
+          ],
+          "categories": [
+            "docs"
+          ],
+          "description": {
+            "title": "PC Gamer disc readme",
+            "kind": "docs",
+            "confidence": "confirmed",
+            "basis": "Plainly named PCG readme file at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "ICON.ICO",
@@ -439,7 +780,17 @@
           "bytes": 766,
           "source_images": [
             "PCG4_8.BIN"
-          ]
+          ],
+          "categories": [
+            "image"
+          ],
+          "description": {
+            "title": "Disc icon",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": "Plainly named icon file at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "AUTORUN.INF",
@@ -449,7 +800,17 @@
           "bytes": 42,
           "source_images": [
             "PCG4_8.BIN"
-          ]
+          ],
+          "categories": [
+            "config"
+          ],
+          "description": {
+            "title": "Disc autorun configuration",
+            "kind": "interface",
+            "confidence": "confirmed",
+            "basis": "Plainly named autorun file at disc root"
+          },
+          "on_disc_text": null
         }
       ]
     },

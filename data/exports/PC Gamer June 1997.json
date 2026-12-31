@@ -2,12 +2,13 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.5.0",
+  "generator_version": "0.5.1",
   "disc": {
     "id": "pcg-1997-06",
     "title": "PC Gamer June 1997",
     "issue": null,
-    "issue_code": null,
+    "issue_code": "Disc 3.3",
+    "issue_code_source": "archive-org",
     "date": "1997-06",
     "status": "owned",
     "format": "iso",
@@ -57,8 +58,23 @@
       "categories": [
         {
           "category": "other",
-          "files": 3256,
-          "bytes": 373627138
+          "files": 723,
+          "bytes": 125201601
+        },
+        {
+          "category": "game-data",
+          "files": 637,
+          "bytes": 87225855
+        },
+        {
+          "category": "library",
+          "files": 1587,
+          "bytes": 76244412
+        },
+        {
+          "category": "video",
+          "files": 27,
+          "bytes": 73850928
         },
         {
           "category": "executable",
@@ -66,9 +82,9 @@
           "bytes": 67248776
         },
         {
-          "category": "video",
-          "files": 14,
-          "bytes": 61131744
+          "category": "archive",
+          "files": 26,
+          "bytes": 60719020
         },
         {
           "category": "installer",
@@ -81,24 +97,24 @@
           "bytes": 19817826
         },
         {
-          "category": "audio",
-          "files": 285,
-          "bytes": 12637727
-        },
-        {
           "category": "image",
-          "files": 117,
-          "bytes": 11170435
+          "files": 187,
+          "bytes": 12826957
         },
         {
-          "category": "archive",
-          "files": 10,
-          "bytes": 7483092
+          "category": "audio",
+          "files": 289,
+          "bytes": 12714185
         },
         {
           "category": "docs",
-          "files": 115,
-          "bytes": 567326
+          "files": 124,
+          "bytes": 12693599
+        },
+        {
+          "category": "config",
+          "files": 197,
+          "bytes": 5140905
         }
       ],
       "top_level": [
@@ -110,7 +126,27 @@
           "bytes": 114836787,
           "source_images": [
             "DEMO2FLAV1.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "game-data",
+            "library",
+            "video",
+            "executable",
+            "image",
+            "config",
+            "installer",
+            "archive",
+            "audio",
+            "docs"
+          ],
+          "description": {
+            "title": "Theme Hospital demo",
+            "kind": "demo",
+            "confidence": "confirmed",
+            "basis": "HOSP/HOSPITAL.EXE; IA Jun 1997 list names Theme Hospital"
+          },
+          "on_disc_text": null
         },
         {
           "name": "I76DEMO",
@@ -120,7 +156,27 @@
           "bytes": 72150953,
           "source_images": [
             "DEMO2FLAV1.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "library",
+            "video",
+            "image",
+            "audio",
+            "executable",
+            "config",
+            "game-data",
+            "archive",
+            "docs",
+            "installer"
+          ],
+          "description": {
+            "title": "Interstate '76 demo",
+            "kind": "demo",
+            "confidence": "confirmed",
+            "basis": "I76.EXE and I76DEMO.EXE inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "FPSGOLF",
@@ -130,7 +186,25 @@
           "bytes": 55575235,
           "source_images": [
             "DEMO2FLAV1.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "video",
+            "library",
+            "installer",
+            "image",
+            "audio",
+            "executable",
+            "config",
+            "docs"
+          ],
+          "description": {
+            "title": "Front Page Sports: Golf demo",
+            "kind": "demo",
+            "confidence": "confirmed",
+            "basis": "Sierra golf files and course.sol; IA Jun 1997 list names Front Page Sports Golf"
+          },
+          "on_disc_text": null
         },
         {
           "name": "FBPRO97",
@@ -140,7 +214,26 @@
           "bytes": 49627110,
           "source_images": [
             "DEMO2FLAV1.ISO"
-          ]
+          ],
+          "categories": [
+            "library",
+            "game-data",
+            "docs",
+            "image",
+            "other",
+            "audio",
+            "config",
+            "video",
+            "executable",
+            "installer"
+          ],
+          "description": {
+            "title": "Front Page Sports: Football Pro '97 demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "HIKE.EXE plus football help and data in an FBPRO97 folder"
+          },
+          "on_disc_text": null
         },
         {
           "name": "BANZAI",
@@ -150,7 +243,27 @@
           "bytes": 37792212,
           "source_images": [
             "DEMO2FLAV1.ISO"
-          ]
+          ],
+          "categories": [
+            "library",
+            "video",
+            "audio",
+            "docs",
+            "other",
+            "executable",
+            "config",
+            "game-data",
+            "archive",
+            "installer",
+            "image"
+          ],
+          "description": {
+            "title": "Banzai Bug demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "Banzai.exe, DEMO2.EXE and BBUGPUBDEMO1.TXT inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MEDIA",
@@ -160,7 +273,21 @@
           "bytes": 28880632,
           "source_images": [
             "DEMO2FLAV1.ISO"
-          ]
+          ],
+          "categories": [
+            "video",
+            "other",
+            "patch",
+            "docs",
+            "image"
+          ],
+          "description": {
+            "title": "Disc interface media",
+            "kind": "interface",
+            "confidence": "confirmed",
+            "basis": "Director files MAIN.DXR, DEMOS.DXR, REVIEWS.DXR, INTRO.DXR plus databases"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MDDEMO",
@@ -170,7 +297,25 @@
           "bytes": 23548322,
           "source_images": [
             "DEMO2FLAV1.ISO"
-          ]
+          ],
+          "categories": [
+            "library",
+            "game-data",
+            "audio",
+            "config",
+            "executable",
+            "archive",
+            "other",
+            "docs",
+            "installer"
+          ],
+          "description": {
+            "title": "MD demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "AOL",
@@ -180,7 +325,17 @@
           "bytes": 21243278,
           "source_images": [
             "DEMO2FLAV1.ISO"
-          ]
+          ],
+          "categories": [
+            "installer"
+          ],
+          "description": {
+            "title": "America Online access software",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": "SETUP.EXE and FULLDIAG.EXE; IA Oct 1995 list names America Online"
+          },
+          "on_disc_text": null
         },
         {
           "name": "WARDEMO",
@@ -190,7 +345,17 @@
           "bytes": 20999965,
           "source_images": [
             "DEMO2FLAV1.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "WAR demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PATCHES",
@@ -200,7 +365,17 @@
           "bytes": 18761679,
           "source_images": [
             "DEMO2FLAV1.ISO"
-          ]
+          ],
+          "categories": [
+            "patch"
+          ],
+          "description": {
+            "title": "Game patches",
+            "kind": "patch",
+            "confidence": "confirmed",
+            "basis": "Patch executables and zips in a plainly named folder"
+          },
+          "on_disc_text": null
         },
         {
           "name": "XCARFULL",
@@ -210,7 +385,20 @@
           "bytes": 18160270,
           "source_images": [
             "DEMO2FLAV1.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "executable",
+            "library",
+            "installer",
+            "game-data",
+            "audio",
+            "docs",
+            "config",
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DUKE3D",
@@ -220,7 +408,21 @@
           "bytes": 16246058,
           "source_images": [
             "DEMO2FLAV1.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "docs",
+            "executable",
+            "installer",
+            "config"
+          ],
+          "description": {
+            "title": "Duke Nukem 3D shareware and add-on maps (disc dependent)",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "1996 has DUKE3D.EXE and DUKE3D.GRP; later discs hold .MAP add-on levels"
+          },
+          "on_disc_text": null
         },
         {
           "name": "OUTLAWS",
@@ -230,7 +432,12 @@
           "bytes": 14092939,
           "source_images": [
             "DEMO2FLAV1.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "PODDEMO",
@@ -240,7 +447,24 @@
           "bytes": 13328413,
           "source_images": [
             "DEMO2FLAV1.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "executable",
+            "installer",
+            "game-data",
+            "library",
+            "image",
+            "other",
+            "config"
+          ],
+          "description": {
+            "title": "POD demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PODMMX",
@@ -250,7 +474,19 @@
           "bytes": 13328412,
           "source_images": [
             "DEMO2FLAV1.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "executable",
+            "installer",
+            "game-data",
+            "library",
+            "image",
+            "other",
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "XCARDEMO",
@@ -260,7 +496,24 @@
           "bytes": 11540339,
           "source_images": [
             "DEMO2FLAV1.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "executable",
+            "installer",
+            "game-data",
+            "library",
+            "other",
+            "image",
+            "config"
+          ],
+          "description": {
+            "title": "XCAR demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "KRONDOR",
@@ -270,7 +523,12 @@
           "bytes": 10537992,
           "source_images": [
             "DEMO2FLAV1.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SCARDEMO",
@@ -280,7 +538,24 @@
           "bytes": 8135916,
           "source_images": [
             "DEMO2FLAV1.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "executable",
+            "installer",
+            "game-data",
+            "library",
+            "image",
+            "other",
+            "config"
+          ],
+          "description": {
+            "title": "SCAR demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "KKNDDEMO",
@@ -290,7 +565,24 @@
           "bytes": 7149500,
           "source_images": [
             "DEMO2FLAV1.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "executable",
+            "installer",
+            "game-data",
+            "library",
+            "image",
+            "other",
+            "config"
+          ],
+          "description": {
+            "title": "KKND demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "KKND",
@@ -300,7 +592,15 @@
           "bytes": 5730940,
           "source_images": [
             "DEMO2FLAV1.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "executable",
+            "docs",
+            "installer"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "QUAKE",
@@ -310,7 +610,20 @@
           "bytes": 5420608,
           "source_images": [
             "DEMO2FLAV1.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "archive",
+            "docs",
+            "executable"
+          ],
+          "description": {
+            "title": "Quake add-on levels",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".BSP, .MAP and .ZIP level files with readmes; no Quake executable"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PALACE",
@@ -320,7 +633,17 @@
           "bytes": 3300030,
           "source_images": [
             "DEMO2FLAV1.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "The Palace online chat software",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "PAL-201.EXE, 32Pal_30.EXE and 16PAL_21.EXE installers inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "LYMDEMO",
@@ -330,7 +653,17 @@
           "bytes": 2926816,
           "source_images": [
             "DEMO2FLAV1.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "LYM demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "START95.EXE",
@@ -340,7 +673,17 @@
           "bytes": 1479419,
           "source_images": [
             "DEMO2FLAV1.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Disc interface launcher for Windows 95",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Root launcher beside MEDIA on Windows 95 era discs"
+          },
+          "on_disc_text": null
         },
         {
           "name": "START31.EXE",
@@ -350,7 +693,17 @@
           "bytes": 1003049,
           "source_images": [
             "DEMO2FLAV1.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Disc interface launcher for Windows 3.1",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Root launcher beside MEDIA on Windows 3.1 era discs"
+          },
+          "on_disc_text": null
         },
         {
           "name": "WAR2",
@@ -360,7 +713,20 @@
           "bytes": 284837,
           "source_images": [
             "DEMO2FLAV1.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "archive",
+            "docs",
+            "executable"
+          ],
+          "description": {
+            "title": "Warcraft II add-on scenarios",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".PUD scenario files and text files inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DOOM2",
@@ -370,7 +736,20 @@
           "bytes": 249800,
           "source_images": [
             "DEMO2FLAV1.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "archive",
+            "docs",
+            "executable"
+          ],
+          "description": {
+            "title": "Doom II add-on levels",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".WAD and .ZIP level files with level text files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "V12LIB.DLL",
@@ -380,7 +759,17 @@
           "bytes": 211076,
           "source_images": [
             "DEMO2FLAV1.ISO"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "Interface support library",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "Root DLL beside disc interface files; specific vendor unproved"
+          },
+          "on_disc_text": null
         },
         {
           "name": "V12BASE.DLL",
@@ -390,7 +779,17 @@
           "bytes": 146880,
           "source_images": [
             "DEMO2FLAV1.ISO"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "Interface support library",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "Root DLL beside disc interface files; specific vendor unproved"
+          },
+          "on_disc_text": null
         },
         {
           "name": "REDALERT",
@@ -400,7 +799,20 @@
           "bytes": 40854,
           "source_images": [
             "DEMO2FLAV1.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "archive",
+            "docs",
+            "executable"
+          ],
+          "description": {
+            "title": "Command & Conquer: Red Alert add-on maps",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": ".MPR map files, zips and FAQ text inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "LEGALESE.TXT",
@@ -410,7 +822,17 @@
           "bytes": 10584,
           "source_images": [
             "DEMO2FLAV1.ISO"
-          ]
+          ],
+          "categories": [
+            "docs"
+          ],
+          "description": {
+            "title": "Legal notices",
+            "kind": "docs",
+            "confidence": "confirmed",
+            "basis": "Plainly named legal text file at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MENU.BAT",
@@ -420,7 +842,17 @@
           "bytes": 8153,
           "source_images": [
             "DEMO2FLAV1.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Disc menu launcher",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Plainly named menu batch file at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "AUTORUN.INF",
@@ -430,7 +862,17 @@
           "bytes": 48,
           "source_images": [
             "DEMO2FLAV1.ISO"
-          ]
+          ],
+          "categories": [
+            "config"
+          ],
+          "description": {
+            "title": "Disc autorun configuration",
+            "kind": "interface",
+            "confidence": "confirmed",
+            "basis": "Plainly named autorun file at disc root"
+          },
+          "on_disc_text": null
         }
       ]
     },

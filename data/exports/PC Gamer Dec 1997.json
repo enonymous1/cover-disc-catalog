@@ -2,12 +2,13 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.5.0",
+  "generator_version": "0.5.1",
   "disc": {
     "id": "pcg-1997-12",
     "title": "PC Gamer December 1997",
     "issue": null,
     "issue_code": "PCG3_9_1",
+    "issue_code_source": "filename",
     "date": "1997-12",
     "status": "owned",
     "format": "bin-cue",
@@ -139,14 +140,29 @@
       "file_bytes": 1308200134,
       "categories": [
         {
-          "category": "other",
-          "files": 5420,
-          "bytes": 625260311
-        },
-        {
           "category": "executable",
           "files": 122,
           "bytes": 295547394
+        },
+        {
+          "category": "other",
+          "files": 1622,
+          "bytes": 229322869
+        },
+        {
+          "category": "game-data",
+          "files": 2609,
+          "bytes": 213678464
+        },
+        {
+          "category": "archive",
+          "files": 132,
+          "bytes": 183981808
+        },
+        {
+          "category": "video",
+          "files": 43,
+          "bytes": 113443000
         },
         {
           "category": "audio",
@@ -154,19 +170,14 @@
           "bytes": 102462477
         },
         {
-          "category": "archive",
-          "files": 34,
-          "bytes": 87625220
-        },
-        {
-          "category": "video",
-          "files": 23,
-          "bytes": 78051964
-        },
-        {
           "category": "image",
-          "files": 690,
-          "bytes": 66292889
+          "files": 1090,
+          "bytes": 79526851
+        },
+        {
+          "category": "library",
+          "files": 459,
+          "bytes": 35446301
         },
         {
           "category": "patch",
@@ -180,8 +191,13 @@
         },
         {
           "category": "docs",
-          "files": 209,
-          "bytes": 11741063
+          "files": 231,
+          "bytes": 11828774
+        },
+        {
+          "category": "config",
+          "files": 190,
+          "bytes": 1743380
         }
       ],
       "top_level": [
@@ -193,7 +209,20 @@
           "bytes": 194885638,
           "source_images": [
             "PCG3_9_1.BIN"
-          ]
+          ],
+          "categories": [
+            "video",
+            "audio",
+            "game-data",
+            "other"
+          ],
+          "description": {
+            "title": "Resident Evil game data",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": "HORR/USA/MOVIE/PU.AVI plus .RDT, .EMD, .PAK files match Resident Evil PC layout"
+          },
+          "on_disc_text": null
         },
         {
           "name": "STORE",
@@ -203,7 +232,17 @@
           "bytes": 81956827,
           "source_images": [
             "RBSII1.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Bundled trial software sampler",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "Trial programs brickspc.exe, eudorapc.exe, Marblespc.EXE, Vegaspc.exe"
+          },
+          "on_disc_text": null
         },
         {
           "name": "Dkedemo",
@@ -213,7 +252,26 @@
           "bytes": 78294939,
           "source_images": [
             "RBSII1.BIN"
-          ]
+          ],
+          "categories": [
+            "audio",
+            "game-data",
+            "archive",
+            "other",
+            "docs",
+            "library",
+            "image",
+            "executable",
+            "config",
+            "installer"
+          ],
+          "description": {
+            "title": "Dark Earth demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "Abbreviated folder on Dec 1997 disc with DATAS and DIALOG data; unproved"
+          },
+          "on_disc_text": null
         },
         {
           "name": "Clusters",
@@ -223,7 +281,14 @@
           "bytes": 69654913,
           "source_images": [
             "RBSII1.BIN"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "image",
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "GOLFPRO",
@@ -233,7 +298,22 @@
           "bytes": 69397275,
           "source_images": [
             "RBSII1.BIN"
-          ]
+          ],
+          "categories": [
+            "other",
+            "image",
+            "executable",
+            "game-data",
+            "docs",
+            "config"
+          ],
+          "description": {
+            "title": "Golf Pro demo",
+            "kind": "demo",
+            "confidence": "confirmed",
+            "basis": "GOLFPRO.EXE and GOLFDEMO.ICO inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "ZGI_DEMO",
@@ -243,7 +323,26 @@
           "bytes": 49907087,
           "source_images": [
             "PCG3_9_1.BIN"
-          ]
+          ],
+          "categories": [
+            "image",
+            "video",
+            "game-data",
+            "other",
+            "executable",
+            "archive",
+            "library",
+            "docs",
+            "installer",
+            "config"
+          ],
+          "description": {
+            "title": "Zork: Grand Inquisitor demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "ZGIWIN.EXE plus Zork1.exe, Zork2.exe, Zork3.exe inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MSPRING",
@@ -253,7 +352,25 @@
           "bytes": 41676635,
           "source_images": [
             "RBSII1.BIN"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "docs",
+            "executable",
+            "game-data",
+            "installer",
+            "image",
+            "library",
+            "other",
+            "config"
+          ],
+          "description": {
+            "title": "MindSpring PipeLine+ internet access software",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": "INSTALL and MANUAL folders; web listing names MindSpring PipeLine+ installer"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MEDIA",
@@ -264,7 +381,21 @@
           "source_images": [
             "PCG3_9_1.BIN",
             "RBSII1.BIN"
-          ]
+          ],
+          "categories": [
+            "video",
+            "other",
+            "patch",
+            "docs",
+            "image"
+          ],
+          "description": {
+            "title": "Disc interface media",
+            "kind": "interface",
+            "confidence": "confirmed",
+            "basis": "Director files MAIN.DXR, DEMOS.DXR, REVIEWS.DXR, INTRO.DXR plus databases"
+          },
+          "on_disc_text": null
         },
         {
           "name": "EARTHL",
@@ -274,7 +405,24 @@
           "bytes": 40510619,
           "source_images": [
             "RBSII1.BIN"
-          ]
+          ],
+          "categories": [
+            "executable",
+            "archive",
+            "installer",
+            "library",
+            "other",
+            "docs",
+            "game-data",
+            "config"
+          ],
+          "description": {
+            "title": "EarthLink internet access software",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": "Children 14DAY, 3DAY, IEXPLOR, QUIKTIME; browser and QuickTime installers"
+          },
+          "on_disc_text": null
         },
         {
           "name": "INCDEMO",
@@ -284,7 +432,26 @@
           "bytes": 38829361,
           "source_images": [
             "PCG3_9_1.BIN"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "audio",
+            "image",
+            "other",
+            "library",
+            "executable",
+            "archive",
+            "docs",
+            "installer",
+            "config"
+          ],
+          "description": {
+            "title": "Incubation demo",
+            "kind": "demo",
+            "confidence": "confirmed",
+            "basis": "IncubationDemo.exe inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MOTORACE",
@@ -294,7 +461,20 @@
           "bytes": 36968780,
           "source_images": [
             "RBSII1.BIN"
-          ]
+          ],
+          "categories": [
+            "other",
+            "executable",
+            "docs",
+            "game-data"
+          ],
+          "description": {
+            "title": "Moto Racer demo",
+            "kind": "demo",
+            "confidence": "confirmed",
+            "basis": "PlayDemo.exe and Moto data; web listing identifies MOTORACE as Moto Racer demo"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DIRECTX",
@@ -305,7 +485,23 @@
           "source_images": [
             "PCG3_9_1.BIN",
             "RBSII1.BIN"
-          ]
+          ],
+          "categories": [
+            "library",
+            "config",
+            "executable",
+            "other",
+            "installer",
+            "game-data",
+            "docs"
+          ],
+          "description": {
+            "title": "Microsoft DirectX redistributable",
+            "kind": "redistributable",
+            "confidence": "confirmed",
+            "basis": "DXSETUP.EXE plus DirectDraw and Direct3D DLLs and drivers"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PPTSDEMO",
@@ -315,7 +511,22 @@
           "bytes": 30981011,
           "source_images": [
             "PCG3_9_1.BIN"
-          ]
+          ],
+          "categories": [
+            "other",
+            "game-data",
+            "image",
+            "executable",
+            "installer",
+            "library"
+          ],
+          "description": {
+            "title": "PPTS demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "CWG2DEMO",
@@ -325,7 +536,24 @@
           "bytes": 29736047,
           "source_images": [
             "PCG3_9_1.BIN"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "image",
+            "installer",
+            "game-data",
+            "other",
+            "library",
+            "executable",
+            "config"
+          ],
+          "description": {
+            "title": "CWG2 demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "NSTRIKE",
@@ -335,7 +563,16 @@
           "bytes": 29180612,
           "source_images": [
             "PCG3_9_1.BIN"
-          ]
+          ],
+          "categories": [
+            "other",
+            "game-data",
+            "executable",
+            "library",
+            "docs"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "TNPDEMO",
@@ -345,7 +582,26 @@
           "bytes": 28845065,
           "source_images": [
             "PCG3_9_1.BIN"
-          ]
+          ],
+          "categories": [
+            "image",
+            "other",
+            "game-data",
+            "audio",
+            "executable",
+            "archive",
+            "installer",
+            "docs",
+            "library",
+            "config"
+          ],
+          "description": {
+            "title": "TNP demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "HEROES2",
@@ -355,7 +611,12 @@
           "bytes": 27322171,
           "source_images": [
             "RBSII1.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SP3_DEMO",
@@ -365,7 +626,21 @@
           "bytes": 27321300,
           "source_images": [
             "PCG3_9_1.BIN"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "installer",
+            "executable",
+            "docs",
+            "other"
+          ],
+          "description": {
+            "title": "SP3 demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "LINKSLS",
@@ -375,7 +650,26 @@
           "bytes": 24682121,
           "source_images": [
             "RBSII1.BIN"
-          ]
+          ],
+          "categories": [
+            "other",
+            "game-data",
+            "executable",
+            "library",
+            "archive",
+            "audio",
+            "image",
+            "installer",
+            "docs",
+            "config"
+          ],
+          "description": {
+            "title": "Links LS golf demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "LINKSLS.EXE, LATROBE_.CRX and PALMER.ANI inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "NEBULA",
@@ -385,7 +679,18 @@
           "bytes": 23714077,
           "source_images": [
             "PCG3_9_1.BIN"
-          ]
+          ],
+          "categories": [
+            "other",
+            "executable",
+            "audio",
+            "installer",
+            "docs",
+            "game-data",
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "PATCHES",
@@ -395,7 +700,17 @@
           "bytes": 23287806,
           "source_images": [
             "RBSII1.BIN"
-          ]
+          ],
+          "categories": [
+            "patch"
+          ],
+          "description": {
+            "title": "Game patches",
+            "kind": "patch",
+            "confidence": "confirmed",
+            "basis": "Patch executables and zips in a plainly named folder"
+          },
+          "on_disc_text": null
         },
         {
           "name": "I76DEMO",
@@ -405,7 +720,17 @@
           "bytes": 21473259,
           "source_images": [
             "RBSII1.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Interstate '76 demo",
+            "kind": "demo",
+            "confidence": "confirmed",
+            "basis": "I76.EXE and I76DEMO.EXE inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "QUAKE",
@@ -415,7 +740,20 @@
           "bytes": 21430575,
           "source_images": [
             "RBSII1.BIN"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "game-data",
+            "docs",
+            "executable"
+          ],
+          "description": {
+            "title": "Quake add-on levels",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".BSP, .MAP and .ZIP level files with readmes; no Quake executable"
+          },
+          "on_disc_text": null
         },
         {
           "name": "JACK3",
@@ -425,7 +763,13 @@
           "bytes": 20253009,
           "source_images": [
             "PCG3_9_1.BIN"
-          ]
+          ],
+          "categories": [
+            "executable",
+            "docs"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "7thdemo",
@@ -435,7 +779,17 @@
           "bytes": 18441914,
           "source_images": [
             "PCG3_9_1.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "7th demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "BLOOD",
@@ -445,7 +799,14 @@
           "bytes": 17574207,
           "source_images": [
             "RBSII1.BIN"
-          ]
+          ],
+          "categories": [
+            "other",
+            "installer",
+            "image"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DADEMO",
@@ -455,7 +816,24 @@
           "bytes": 16286915,
           "source_images": [
             "PCG3_9_1.BIN"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "image",
+            "game-data",
+            "installer",
+            "library",
+            "executable",
+            "other",
+            "config"
+          ],
+          "description": {
+            "title": "DA demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MOWDEMO",
@@ -465,7 +843,18 @@
           "bytes": 16023146,
           "source_images": [
             "PCG3_9_1.BIN"
-          ]
+          ],
+          "categories": [
+            "executable",
+            "docs"
+          ],
+          "description": {
+            "title": "MOW demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "TOMBRAID",
@@ -475,7 +864,25 @@
           "bytes": 15744107,
           "source_images": [
             "RBSII1.BIN"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "game-data",
+            "installer",
+            "image",
+            "executable",
+            "library",
+            "docs",
+            "other",
+            "config"
+          ],
+          "description": {
+            "title": "Tomb Raider demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "LEVEL2.PHD and TITLE.PHD game data inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "Worms2",
@@ -485,7 +892,19 @@
           "bytes": 14492428,
           "source_images": [
             "PCG3_9_1.BIN"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "executable",
+            "image",
+            "game-data",
+            "installer",
+            "library",
+            "other",
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SWDEMO",
@@ -495,7 +914,18 @@
           "bytes": 13157731,
           "source_images": [
             "RBSII1.BIN"
-          ]
+          ],
+          "categories": [
+            "other",
+            "installer"
+          ],
+          "description": {
+            "title": "SW demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "HEXEN2",
@@ -505,7 +935,12 @@
           "bytes": 12244480,
           "source_images": [
             "RBSII1.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "ENT",
@@ -515,7 +950,12 @@
           "bytes": 11514880,
           "source_images": [
             "PCG3_9_1.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "BBMOGUL",
@@ -525,7 +965,19 @@
           "bytes": 11121261,
           "source_images": [
             "PCG3_9_1.BIN"
-          ]
+          ],
+          "categories": [
+            "other",
+            "game-data",
+            "archive",
+            "installer",
+            "executable",
+            "library",
+            "docs",
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SHIPWRCK",
@@ -535,7 +987,17 @@
           "bytes": 10530255,
           "source_images": [
             "PCG3_9_1.BIN"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "executable",
+            "other",
+            "library",
+            "config",
+            "docs"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "GAMECLUB",
@@ -545,7 +1007,12 @@
           "bytes": 10270485,
           "source_images": [
             "PCG3_9_1.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MDK",
@@ -555,7 +1022,12 @@
           "bytes": 7732307,
           "source_images": [
             "RBSII1.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "BYZANTIN",
@@ -565,7 +1037,13 @@
           "bytes": 7531188,
           "source_images": [
             "PCG3_9_1.BIN"
-          ]
+          ],
+          "categories": [
+            "installer",
+            "docs"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DRIVERS",
@@ -575,7 +1053,25 @@
           "bytes": 7098183,
           "source_images": [
             "PCG3_9_1.BIN"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "library",
+            "other",
+            "executable",
+            "installer",
+            "image",
+            "game-data",
+            "docs",
+            "config"
+          ],
+          "description": {
+            "title": "Device drivers",
+            "kind": "redistributable",
+            "confidence": "likely",
+            "basis": "Plainly named drivers folder"
+          },
+          "on_disc_text": null
         },
         {
           "name": "SHADOWS",
@@ -585,7 +1081,12 @@
           "bytes": 6965760,
           "source_images": [
             "RBSII1.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "HEAT",
@@ -595,7 +1096,17 @@
           "bytes": 5217238,
           "source_images": [
             "RBSII1.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "HEAT online play software",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "katalyst installer in a HEAT folder"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PALACE",
@@ -605,7 +1116,17 @@
           "bytes": 4394944,
           "source_images": [
             "RBSII1.BIN"
-          ]
+          ],
+          "categories": [
+            "installer"
+          ],
+          "description": {
+            "title": "The Palace online chat software",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "PAL-201.EXE, 32Pal_30.EXE and 16PAL_21.EXE installers inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DUKE3D",
@@ -615,7 +1136,20 @@
           "bytes": 3191292,
           "source_images": [
             "RBSII1.BIN"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "game-data",
+            "docs",
+            "executable"
+          ],
+          "description": {
+            "title": "Duke Nukem 3D shareware and add-on maps (disc dependent)",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "1996 has DUKE3D.EXE and DUKE3D.GRP; later discs hold .MAP add-on levels"
+          },
+          "on_disc_text": null
         },
         {
           "name": "Install",
@@ -625,7 +1159,14 @@
           "bytes": 2836862,
           "source_images": [
             "RBSII1.BIN"
-          ]
+          ],
+          "categories": [
+            "other",
+            "video",
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SETUP31",
@@ -635,7 +1176,20 @@
           "bytes": 2468693,
           "source_images": [
             "PCG3_9_1.BIN"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "game-data",
+            "installer",
+            "image",
+            "executable",
+            "library",
+            "docs",
+            "other",
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SETUP95",
@@ -645,7 +1199,20 @@
           "bytes": 2081423,
           "source_images": [
             "PCG3_9_1.BIN"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "game-data",
+            "installer",
+            "image",
+            "executable",
+            "library",
+            "docs",
+            "other",
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "EVIL.EXE",
@@ -655,7 +1222,12 @@
           "bytes": 1720320,
           "source_images": [
             "PCG3_9_1.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "RESIDENTEVIL.EXE",
@@ -665,7 +1237,12 @@
           "bytes": 984064,
           "source_images": [
             "PCG3_9_1.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "Sword2",
@@ -675,7 +1252,15 @@
           "bytes": 891137,
           "source_images": [
             "RBSII1.BIN"
-          ]
+          ],
+          "categories": [
+            "executable",
+            "library",
+            "game-data",
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DOOM2",
@@ -685,7 +1270,20 @@
           "bytes": 871713,
           "source_images": [
             "RBSII1.BIN"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "archive",
+            "docs",
+            "executable"
+          ],
+          "description": {
+            "title": "Doom II add-on levels",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".WAD and .ZIP level files with level text files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "LAUNCH.EXE",
@@ -695,7 +1293,12 @@
           "bytes": 662528,
           "source_images": [
             "PCG3_9_1.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SETUP.BMP",
@@ -705,7 +1308,12 @@
           "bytes": 552956,
           "source_images": [
             "PCG3_9_1.BIN"
-          ]
+          ],
+          "categories": [
+            "image"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "Smacks",
@@ -715,7 +1323,12 @@
           "bytes": 490412,
           "source_images": [
             "RBSII1.BIN"
-          ]
+          ],
+          "categories": [
+            "video"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "AutoRun.exe",
@@ -725,7 +1338,17 @@
           "bytes": 304640,
           "source_images": [
             "RBSII1.BIN"
-          ]
+          ],
+          "categories": [
+            "installer"
+          ],
+          "description": {
+            "title": "Disc autorun launcher",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Plainly named autorun executable at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "WAR2",
@@ -735,7 +1358,20 @@
           "bytes": 295476,
           "source_images": [
             "RBSII1.BIN"
-          ]
+          ],
+          "categories": [
+            "other",
+            "archive",
+            "docs",
+            "executable"
+          ],
+          "description": {
+            "title": "Warcraft II add-on scenarios",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".PUD scenario files and text files inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "SETUP.EXE",
@@ -745,7 +1381,17 @@
           "bytes": 264192,
           "source_images": [
             "RBSII1.BIN"
-          ]
+          ],
+          "categories": [
+            "installer"
+          ],
+          "description": {
+            "title": "Disc setup program",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Root setup executable; exact role varies by disc"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DSETUP.DLL",
@@ -755,7 +1401,17 @@
           "bytes": 127488,
           "source_images": [
             "PCG3_9_1.BIN"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "DirectX setup library",
+            "kind": "redistributable",
+            "confidence": "likely",
+            "basis": "DSETUP DLL shipped with DirectX setup files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "dsetup.dll",
@@ -765,7 +1421,17 @@
           "bytes": 127488,
           "source_images": [
             "RBSII1.BIN"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "DirectX setup library",
+            "kind": "redistributable",
+            "confidence": "likely",
+            "basis": "DSETUP DLL shipped with DirectX setup files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DSETUP16.DLL",
@@ -775,7 +1441,17 @@
           "bytes": 63056,
           "source_images": [
             "PCG3_9_1.BIN"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "DirectX setup library",
+            "kind": "redistributable",
+            "confidence": "likely",
+            "basis": "DSETUP DLL shipped with DirectX setup files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "dsetup16.dll",
@@ -785,7 +1461,17 @@
           "bytes": 63056,
           "source_images": [
             "RBSII1.BIN"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "DirectX setup library",
+            "kind": "redistributable",
+            "confidence": "likely",
+            "basis": "DSETUP DLL shipped with DirectX setup files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "UNINSTALL.EXE",
@@ -795,7 +1481,12 @@
           "bytes": 48640,
           "source_images": [
             "PCG3_9_1.BIN"
-          ]
+          ],
+          "categories": [
+            "installer"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DSETUPE.DLL",
@@ -805,7 +1496,17 @@
           "bytes": 46080,
           "source_images": [
             "PCG3_9_1.BIN"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "DirectX setup library",
+            "kind": "redistributable",
+            "confidence": "likely",
+            "basis": "DSETUP DLL shipped with DirectX setup files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DSETUPJ.DLL",
@@ -815,7 +1516,17 @@
           "bytes": 46080,
           "source_images": [
             "PCG3_9_1.BIN"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "DirectX setup library",
+            "kind": "redistributable",
+            "confidence": "likely",
+            "basis": "DSETUP DLL shipped with DirectX setup files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DSETUP6E.DLL",
@@ -825,7 +1536,17 @@
           "bytes": 45104,
           "source_images": [
             "PCG3_9_1.BIN"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "DirectX setup library",
+            "kind": "redistributable",
+            "confidence": "likely",
+            "basis": "DSETUP DLL shipped with DirectX setup files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DSETUP6J.DLL",
@@ -835,7 +1556,17 @@
           "bytes": 44848,
           "source_images": [
             "PCG3_9_1.BIN"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "DirectX setup library",
+            "kind": "redistributable",
+            "confidence": "likely",
+            "basis": "DSETUP DLL shipped with DirectX setup files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DSETUP32.DLL",
@@ -845,7 +1576,17 @@
           "bytes": 41984,
           "source_images": [
             "PCG3_9_1.BIN"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "DirectX setup library",
+            "kind": "redistributable",
+            "confidence": "likely",
+            "basis": "DSETUP DLL shipped with DirectX setup files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "dsetup32.dll",
@@ -855,7 +1596,17 @@
           "bytes": 41984,
           "source_images": [
             "RBSII1.BIN"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "DirectX setup library",
+            "kind": "redistributable",
+            "confidence": "likely",
+            "basis": "DSETUP DLL shipped with DirectX setup files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "CHECKER.EXE",
@@ -865,7 +1616,12 @@
           "bytes": 18432,
           "source_images": [
             "PCG3_9_1.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "BOOTMARK.TXT",
@@ -875,7 +1631,17 @@
           "bytes": 15791,
           "source_images": [
             "PCG3_9_1.BIN"
-          ]
+          ],
+          "categories": [
+            "docs"
+          ],
+          "description": {
+            "title": "Disc boot marker note",
+            "kind": "docs",
+            "confidence": "likely",
+            "basis": "Plainly named boot marker text file; exact purpose unproved"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PCG-READ.TXT",
@@ -886,7 +1652,17 @@
           "source_images": [
             "PCG3_9_1.BIN",
             "RBSII1.BIN"
-          ]
+          ],
+          "categories": [
+            "docs"
+          ],
+          "description": {
+            "title": "PC Gamer disc readme",
+            "kind": "docs",
+            "confidence": "confirmed",
+            "basis": "Plainly named PCG readme file at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "LICENSE.TXT",
@@ -896,7 +1672,17 @@
           "bytes": 7337,
           "source_images": [
             "PCG3_9_1.BIN"
-          ]
+          ],
+          "categories": [
+            "docs"
+          ],
+          "description": {
+            "title": "License text",
+            "kind": "docs",
+            "confidence": "confirmed",
+            "basis": "Plainly named license file at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "FONT2.TIM",
@@ -906,7 +1692,12 @@
           "bytes": 6688,
           "source_images": [
             "PCG3_9_1.BIN"
-          ]
+          ],
+          "categories": [
+            "other"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "README.TXT",
@@ -916,7 +1707,17 @@
           "bytes": 5903,
           "source_images": [
             "PCG3_9_1.BIN"
-          ]
+          ],
+          "categories": [
+            "docs"
+          ],
+          "description": {
+            "title": "Disc readme",
+            "kind": "docs",
+            "confidence": "confirmed",
+            "basis": "Plainly named readme file at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "Install.inf",
@@ -926,7 +1727,12 @@
           "bytes": 793,
           "source_images": [
             "RBSII1.BIN"
-          ]
+          ],
+          "categories": [
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "Bio.bat",
@@ -936,7 +1742,12 @@
           "bytes": 144,
           "source_images": [
             "RBSII1.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "Readme.txt",
@@ -946,7 +1757,17 @@
           "bytes": 86,
           "source_images": [
             "RBSII1.BIN"
-          ]
+          ],
+          "categories": [
+            "docs"
+          ],
+          "description": {
+            "title": "Disc readme",
+            "kind": "docs",
+            "confidence": "confirmed",
+            "basis": "Plainly named readme file at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "AUTORUN.INF",
@@ -956,7 +1777,17 @@
           "bytes": 30,
           "source_images": [
             "PCG3_9_1.BIN"
-          ]
+          ],
+          "categories": [
+            "config"
+          ],
+          "description": {
+            "title": "Disc autorun configuration",
+            "kind": "interface",
+            "confidence": "confirmed",
+            "basis": "Plainly named autorun file at disc root"
+          },
+          "on_disc_text": null
         }
       ]
     },

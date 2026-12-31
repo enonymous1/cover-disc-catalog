@@ -9,7 +9,9 @@
  * writes:
  *   screenshots/desktop-{light,dark}.png
  *   screenshots/mobile-{light,dark}.png
- *   screenshots/detail-desktop-dark.png
+ *   screenshots/list-desktop-dark.png
+ *   screenshots/list-mobile-dark.png
+ *   screenshots/detail-desktop-dark.png (July 1995, descriptions)
  *   screenshots/manifest.json  device, viewport, DPR, touch, UA, theme,
  *                              route, and axe results per shot
  *
@@ -117,10 +119,24 @@ const SHOT_PLAN = [
   { file: "mobile-light.png", device: "Pixel 7", theme: "light", route: "#/" },
   { file: "mobile-dark.png", device: "Pixel 7", theme: "dark", route: "#/" },
   {
+    file: "list-desktop-dark.png",
+    device: "Desktop Chrome",
+    theme: "dark",
+    route: "#/",
+    view: "list",
+  },
+  {
+    file: "list-mobile-dark.png",
+    device: "Pixel 7",
+    theme: "dark",
+    route: "#/",
+    view: "list",
+  },
+  {
     file: "detail-desktop-dark.png",
     device: "Desktop Chrome",
     theme: "dark",
-    route: "#/disc/pcg-2001-04",
+    route: "#/disc/pcg-1995-07",
     scrollTo: ".detail-section[aria-label='Contents']",
   },
 ];
@@ -145,9 +161,13 @@ async function main() {
       colorScheme: shot.theme,
       reducedMotion: "reduce",
     });
-    await context.addInitScript((theme) => {
-      window.localStorage.setItem("cover-disc-catalog-theme", theme);
-    }, shot.theme);
+    await context.addInitScript(
+      ({ theme, view }) => {
+        window.localStorage.setItem("cover-disc-catalog-theme", theme);
+        if (view) window.localStorage.setItem("cover-disc-catalog-view", view);
+      },
+      { theme: shot.theme, view: shot.view ?? null },
+    );
     const page = await context.newPage();
     const externalRequests = [];
     page.on("request", (request) => {
@@ -158,7 +178,7 @@ async function main() {
     const url = `${origin}${BASE}/${shot.route}`;
     console.log(`capturing ${shot.file} (${shot.device}, ${shot.theme}) ${url}`);
     await page.goto(url, { waitUntil: "networkidle" });
-    await page.waitForSelector(".disc-card, .detail-header", { timeout: 10000 });
+    await page.waitForSelector(".disc-card, .disc-table, .detail-header", { timeout: 10000 });
     const appliedTheme = await page.evaluate(() => document.documentElement.dataset.theme);
     if (appliedTheme !== shot.theme) {
       console.error(`  theme mismatch: wanted ${shot.theme}, page applied ${appliedTheme}`);
@@ -183,6 +203,45 @@ async function main() {
       console.error(`  external requests: ${externalRequests.join(", ")}`);
       failures += 1;
     }
+    const layout = await page.evaluate(() => {
+      const scroller = document.querySelector(".app-scroll");
+      const topLevel = document.querySelector(".top-level-list");
+      const tableWrap = document.querySelector(".table-wrap");
+      const topStyle = topLevel ? getComputedStyle(topLevel) : null;
+      return {
+        inner_width: window.innerWidth,
+        document_scroll_width: document.documentElement.scrollWidth,
+        app_scroll_client_width: scroller?.clientWidth ?? null,
+        app_scroll_scroll_width: scroller?.scrollWidth ?? null,
+        top_level_overflow_y: topStyle?.overflowY ?? null,
+        top_level_max_height: topStyle?.maxHeight ?? null,
+        top_level_client_height: topLevel?.clientHeight ?? null,
+        top_level_scroll_height: topLevel?.scrollHeight ?? null,
+        table_wrap_client_width: tableWrap?.clientWidth ?? null,
+        table_wrap_scroll_width: tableWrap?.scrollWidth ?? null,
+      };
+    });
+    if (layout.document_scroll_width > layout.inner_width + 1) {
+      console.error(`  horizontal overflow: ${JSON.stringify(layout)}`);
+      failures += 1;
+    }
+    if (
+      layout.top_level_scroll_height !== null &&
+      layout.top_level_client_height !== null &&
+      layout.top_level_scroll_height > layout.top_level_client_height + 1 &&
+      ["auto", "scroll"].includes(layout.top_level_overflow_y)
+    ) {
+      console.error(`  nested scroll trap: ${JSON.stringify(layout)}`);
+      failures += 1;
+    }
+    if (
+      layout.table_wrap_scroll_width !== null &&
+      layout.table_wrap_client_width !== null &&
+      layout.table_wrap_scroll_width > layout.table_wrap_client_width + 1
+    ) {
+      console.error(`  table horizontal scroll: ${JSON.stringify(layout)}`);
+      failures += 1;
+    }
     if (shot.scrollTo) {
       await page.evaluate((selector) => {
         document.querySelector(selector)?.scrollIntoView({ block: "start" });
@@ -200,6 +259,8 @@ async function main() {
       user_agent: descriptor.userAgent,
       theme: shot.theme,
       route: shot.route,
+      view: shot.view ?? "grid",
+      layout,
       axe_violations: axeReport,
       external_requests: externalRequests,
     });

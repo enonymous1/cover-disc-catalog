@@ -29,10 +29,18 @@ Mobile (Pixel 7 device descriptor), light and dark:
   <a href="screenshots/mobile-dark.png"><img src="screenshots/mobile-dark.png" alt="Cover Disc Catalog home page, mobile, dark theme" width="32%"></a>
 </p>
 
-Disc detail view, dark:
+List view, desktop and mobile (Pixel 7), dark. The grid/list choice
+is remembered; both views show the same filtered discs:
 
 <p>
-  <a href="screenshots/detail-desktop-dark.png"><img src="screenshots/detail-desktop-dark.png" alt="Disc detail page for PC Gamer April 2001, desktop, dark theme" width="80%"></a>
+  <a href="screenshots/list-desktop-dark.png"><img src="screenshots/list-desktop-dark.png" alt="Cover Disc Catalog list view, desktop, dark theme" width="64%"></a>
+  <a href="screenshots/list-mobile-dark.png"><img src="screenshots/list-mobile-dark.png" alt="Cover Disc Catalog list view, mobile, dark theme" width="32%"></a>
+</p>
+
+Disc detail view, dark, July 1995 contents with identified folders:
+
+<p>
+  <a href="screenshots/detail-desktop-dark.png"><img src="screenshots/detail-desktop-dark.png" alt="Disc detail page for PC Gamer July 1995 showing identified contents folders, desktop, dark theme" width="80%"></a>
 </p>
 
 Screenshot device, viewport, DPR, touch, and user agent details are
@@ -59,7 +67,10 @@ result.
   BIN/CUE pairs, including multi-image folders, inventories every image
   file with size and SHA-256, classifies files heuristically by
   extension and path (installer, patch, video, audio, docs, archive,
-  image, executable, other), and prints progress as it scans. Rock
+  image, executable, library, config, game-data, other), extracts
+  on-disc readme text (README, FILE_ID.DIZ, and kin at the top level
+  or one folder deep) for the next scan to quote verbatim, and prints
+  progress as it scans. Rock
   Ridge names are not parsed; discs that only carry Rock Ridge fall
   back to plain ISO 9660 names.
 - **Hand metadata is never overwritten.** `data/discs.json` holds the
@@ -78,14 +89,27 @@ result.
   is written: bad dates and duplicate ids fail loud, duplicate hashes
   are flagged as warnings and kept as separate entries). The viewer
   reads that file plus one lazy per-disc listing JSON on request.
+- **Content descriptions, confidence labeled.**
+  `data/content-descriptions.json` is a hand-maintained mapping from
+  cryptic 8.3-era top-level folder names (`BRAIN13`, `BITDATA`,
+  `PUNKGRUB`) to display titles with a kind, a confidence
+  (confirmed, likely, unknown), and a basis note citing the evidence:
+  file paths inside the folder first, then archive.org disc lists,
+  then titles plainly encoded in the folder name. A guess is never
+  presented as fact, likely and unknown stay labeled in the UI, and
+  unidentified folders get no entry. The mapping is authoritative on
+  rebuild; scan-extracted on-disc readme text fills its own field
+  and never overwrites a hand description.
 - **Static React viewer** (Vite, TypeScript strict, plain CSS, no
   router or state library). Search across titles, demos, extras,
-  patches, file paths, image filenames, and issue codes; filter by year, content type, and
-  owned/missing status; sort by
-  date or title; a year timeline built from the catalog data; hash
-  routes (`#/disc/<id>`) so disc links are shareable on GitHub Pages.
-  Light, Dark, and Auto themes follow the operating system live in
-  Auto, with the stored value being the mode.
+  patches, file paths, image filenames, issue codes, and identified
+  contents titles; filter by year, content type, and owned/missing
+  status; grid or compact sortable table view of the same filtered
+  discs, remembered in localStorage; a year timeline built from the
+  catalog data; hash routes (`#/disc/<id>`) so disc links are
+  shareable on GitHub Pages, with chronological prev/next navigation
+  on detail pages. Light, Dark, and Auto themes follow the operating
+  system live in Auto, with the stored value being the mode.
 - **No backend, no database, on purpose.** The catalog changes when a
   scan runs, not when a visitor arrives. A database and API would add
   hosting cost, auth surface, and uptime duty to serve a JSON file.
@@ -100,29 +124,46 @@ result.
 
 ## Proof
 
-Numbers from the gate run that produced v0.5.0, not aspirations:
+Numbers from the gate run that produced v0.5.1, not aspirations:
 
-- Python: Ruff lint and format check clean, 63 pytest tests passing,
+- Python: Ruff lint and format check clean, 80 pytest tests passing,
   including synthetic ISO 9660 and raw BIN fixtures built in-test (no
   binary fixtures, no real disc images in the repo),
   merge-preservation, duplicate-hash, and schema validation tests.
-- Web: TypeScript strict typecheck clean, 36 Vitest tests passing
+- Web: TypeScript strict typecheck clean, 43 Vitest tests passing
   (search, filter, sort, stats, timeline, theme logic, external-link,
-  app-shell, screenshot-manifest, and favicon guards), Vite production build
+  app-shell, screenshot-manifest, favicon, grid/list parity, table
+  sorting, and description guards), Vite production build
   with content-hashed JS and CSS assets. The app shell (frozen header
   and slim footer, main content scrolls) was verified by browser
   measurement on desktop and Pixel 7 viewports, not screenshots alone.
 - Accessibility: axe (WCAG 2.0/2.1 A and AA) reports zero violations
-  across the five screenshot states, and the capture script fails if
-  any request leaves localhost.
+  across the seven screenshot states (grid and list, desktop and
+  Pixel 7, detail), and the capture script fails if any request
+  leaves localhost, if the page overflows horizontally, if a table
+  needs horizontal scrolling, or if a nested scroll box returns.
 - Collection catalog: 45 entries (40 owned, 5 missing), 32 demos
   hand-cataloged across two discs, 63 exact image files inventoried,
   and all 40 owned discs indexed by the 2026-12-31 scan: 85,519 file
   entries listed inside the images, every image carrying CRC32, MD5,
-  SHA1, and SHA-256. The catalog JSON is 575 KB raw, about 46 KB
-  gzipped, because it carries grouped contents summaries; the full
-  listings are 40 lazy per-disc JSON files (22 MB raw total, loaded
-  only from a detail page on request).
+  SHA1, and SHA-256. The catalog JSON is 1.1 MB raw, about 90 KB
+  gzipped, because it carries grouped contents summaries with
+  descriptions; the full listings are 40 lazy per-disc JSON files
+  (22 MB raw total, loaded only from a detail page on request).
+- Descriptions: 269 mapping entries identify 868 of 1,597 top-level
+  rows as confirmed (472 rows, 47.4% of contents bytes) or likely
+  (396 rows, 27.0% of bytes), so 54.3% of rows and 74.5% of bytes
+  carry a real title. Another 148 rows are honest unknown demo
+  folders matched by name pattern; 581 rows (13.5% of bytes) stay
+  unidentified with their on-disc name only. Examples: `BRAIN13` is
+  the Brain Dead 13 demo, `BITDATA` is The Journeyman Project 2:
+  Buried in Time, `PUNKGRUB` is Necrobius, `HODJPODJ` is Hodj 'n'
+  Podj, each with its basis recorded in the mapping.
+- Classification: widening the heuristic categories (game-data,
+  library, config, InstallShield payloads, more media extensions)
+  cut the residual other bucket from 55,981 of 81,325 files (68.8%,
+  37.3% of bytes) to 16,146 (19.9%, 12.7% of bytes). Category chips
+  on detail pages are real filter buttons over the top-level rows.
 
 ## Collection data and provenance
 
@@ -143,7 +184,10 @@ BIN/CUE) and October 1998 (`PCGAMER4_4.ISO` plus `PCGAMER4_4B.ISO`).
 Image filenames often encode volume and issue (`PCG5_7`,
 `PCGAMER3_12`, `PCGAMER4_1A` for July 1998, suggesting a disc A);
 the catalog records those verbatim as filename-derived issue codes
-for 22 discs. CUE files run 72 to 76 bytes except May 1996 (197
+for 22 discs. Where the filename carries no code, the matched
+Internet Archive item usually does (`1995-07_Disc_8.iso`), and the
+catalog derives the code from it for 21 more discs, labeled
+archive.org-derived wherever it is shown; July 1995 is Disc 8. CUE files run 72 to 76 bytes except May 1996 (197
 bytes) and May 1998 (267 bytes), suggesting extra tracks; sizes are
 recorded, track contents are not asserted. Image file timestamps
 fall on 2024-03-10 to 2024-03-12.
@@ -196,12 +240,17 @@ duplicate list stays in the scan output.
 
 Listing granularity is explicit, not truncated: the catalog carries
 per-disc contents summaries (category totals plus one row per
-top-level folder or root file, 1,597 rows across the collection),
-and each full per-file listing ships as a lazy
-`public/disc-files/<id>.json` loaded from the detail page on
-request, filterable in the browser with the render capped and
-labeled. Search covers top-level contents names collection-wide;
-deep path search lives in the loaded listing.
+top-level folder or root file, 1,597 rows across the collection,
+each row with its category names, description, and on-disc readme
+text once a rescan populates it), and each full per-file listing
+ships as a lazy `public/disc-files/<id>.json` loaded from the
+detail page on request, filterable and sortable by name, size,
+modified date, and category in the browser with the render capped
+and labeled. Search covers top-level contents names and identified
+titles collection-wide; deep path search lives in the loaded
+listing. Counts reconcile in the labels themselves: entries indexed
+means files plus folders (July 1995: 2,569 entries, 2,471 files
+plus 98 folders), guard-tested for every disc.
 
 Demo, extra, and patch lists remain hand-cataloged for two discs
 only, November 1996 (issue 2.10) and April 2001 (issue 7.1),
@@ -279,8 +328,8 @@ Original disc images are never normalized or converted: BIN/CUE preserves audio 
 
 Instead, metadata travels with the backup. One export from the catalog data generates, deterministically (same catalog in, byte-identical files out, guard-tested):
 
-- One JSON sidecar per disc archive in `data/exports/`, same basename as the per-disc `.7z`, carrying the full disc record so a single restored disc is self-describing without this website. Copy each sidecar next to its archive in private backup storage.
-- `manifest.csv` and `manifest.json`: the whole collection in one table.
+- One JSON sidecar per disc archive in `data/exports/`, same basename as the per-disc `.7z`, carrying the full disc record including contents descriptions, so a single restored disc is self-describing without this website. Copy each sidecar next to its archive in private backup storage.
+- `manifest.csv` and `manifest.json`: the whole collection in one table, including issue code source and described contents titles per disc.
 - `cover-discs.dat`: a clrmamepro-style DAT with per-image size, CRC32, MD5, and SHA1 for all 63 image files, supplied by the 2026-12-31 scan. Unknown hashes are omitted, never fabricated.
 
 ```powershell
@@ -325,7 +374,7 @@ and `warnings`. Each disc:
 | `notes` | Hand-written notes |
 | `source_filename` | Primary image file name for this disc |
 | `format`, `multi_image` | `iso` or `bin-cue`; true when a folder holds two discs |
-| `issue_code` | Volume/issue code derived from the image filename, where it plainly encodes one |
+| `issue_code`, `issue_code_source` | Volume/issue code and where it came from: `filename` where the image filename plainly encodes one, `archive-org` where it was derived from the matched Internet Archive item filename |
 | `image_files` | Exact image inventory: `filename`, `size_bytes`, `crc32`, `sha256`, `md5`, `sha1`, `modified`, `accounting` (image bytes, file bytes on disc, padding, sector count and size; hashes beyond CRC32 arrive with a scan) |
 | `archive_file` | Per-disc backup archive filename, matching the recompress script naming |
 | `track_layout` | Cue sheet layout per cue file: track count, data/audio split, pregaps, index frames; null until scanned |
@@ -336,7 +385,7 @@ and `warnings`. Each disc:
 | `indexed` | Whether an ISO scan backs this entry |
 | `duplicate_hash` | Present and true when another entry has the same hash |
 | `files_indexed` | File entries listed inside the images by the scan, or null |
-| `contents_summary` | Grouped contents at top-level granularity: totals, category rows, and one row per top-level folder or root file with counts and bytes |
+| `contents_summary` | Grouped contents at top-level granularity: totals (entries = files + folders, validated), category rows, and one row per top-level folder or root file with counts, bytes, category names, a confidence-labeled `description` from the hand mapping (or null), and `on_disc_text` quoted from an on-disc readme by the indexer (null until a rescan populates it) |
 | `listing_file` | Lazy full listing path, `disc-files/<id>.json`, loaded on request; the catalog itself carries no raw file lists (`files` stays empty in the shipped catalog) |
 
 Top level also carries `scan` (scan date, discs indexed, files listed, and the duplicate summary: shared contents, occurrences, method with the 64 MiB cap and hashed counts, most-widespread and largest examples; the full duplicate list stays in the scan output) and `scan_errors` for folders that failed outright.

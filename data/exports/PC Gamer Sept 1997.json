@@ -2,12 +2,13 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.5.0",
+  "generator_version": "0.5.1",
   "disc": {
     "id": "pcg-1997-09",
     "title": "PC Gamer September 1997",
     "issue": null,
-    "issue_code": null,
+    "issue_code": "Disc 3.6",
+    "issue_code_source": "archive-org",
     "date": "1997-09",
     "status": "owned",
     "format": "iso",
@@ -56,9 +57,29 @@
       "file_bytes": 553644746,
       "categories": [
         {
+          "category": "archive",
+          "files": 49,
+          "bytes": 169295774
+        },
+        {
           "category": "other",
-          "files": 1763,
-          "bytes": 434126751
+          "files": 430,
+          "bytes": 121894325
+        },
+        {
+          "category": "game-data",
+          "files": 150,
+          "bytes": 81150987
+        },
+        {
+          "category": "library",
+          "files": 987,
+          "bytes": 45875996
+        },
+        {
+          "category": "video",
+          "files": 17,
+          "bytes": 37963592
         },
         {
           "category": "executable",
@@ -71,19 +92,14 @@
           "bytes": 25777277
         },
         {
-          "category": "video",
-          "files": 4,
-          "bytes": 24427000
-        },
-        {
           "category": "installer",
           "files": 27,
           "bytes": 18087628
         },
         {
           "category": "docs",
-          "files": 54,
-          "bytes": 10951726
+          "files": 55,
+          "bytes": 10953006
         },
         {
           "category": "audio",
@@ -92,13 +108,13 @@
         },
         {
           "category": "image",
-          "files": 40,
-          "bytes": 6377817
+          "files": 54,
+          "bytes": 6399653
         },
         {
-          "category": "archive",
-          "files": 10,
-          "bytes": 753419
+          "category": "config",
+          "files": 129,
+          "bytes": 3103380
         }
       ],
       "top_level": [
@@ -110,7 +126,23 @@
           "bytes": 69012846,
           "source_images": [
             "PCGAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "library",
+            "config",
+            "executable",
+            "installer",
+            "game-data",
+            "docs"
+          ],
+          "description": {
+            "title": "DogDay demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "DOGDAY.EXE with alley, arcade and hide folders inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "STRUCTOR",
@@ -120,7 +152,25 @@
           "bytes": 63205061,
           "source_images": [
             "PCGAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "executable",
+            "library",
+            "installer",
+            "audio",
+            "image",
+            "other",
+            "docs",
+            "config"
+          ],
+          "description": {
+            "title": "Constructor demo",
+            "kind": "demo",
+            "confidence": "confirmed",
+            "basis": "GAME.EXE with FLICS and GFX data; Sep 1997 sleeve lists Constructor"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DEMOS",
@@ -130,7 +180,24 @@
           "bytes": 45111841,
           "source_images": [
             "PCGAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "executable",
+            "game-data",
+            "image",
+            "installer",
+            "other",
+            "library",
+            "config"
+          ],
+          "description": {
+            "title": "Bundled game demos",
+            "kind": "demo",
+            "confidence": "confirmed",
+            "basis": "Generic folder; holds SIMGOLF/SIMGOLF.EXE on one disc, DC/FIRST.Z on another"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MSPRING",
@@ -140,7 +207,25 @@
           "bytes": 41676635,
           "source_images": [
             "PCGAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "docs",
+            "executable",
+            "game-data",
+            "installer",
+            "image",
+            "library",
+            "other",
+            "config"
+          ],
+          "description": {
+            "title": "MindSpring PipeLine+ internet access software",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": "INSTALL and MANUAL folders; web listing names MindSpring PipeLine+ installer"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PGDEMO",
@@ -150,7 +235,23 @@
           "bytes": 40926106,
           "source_images": [
             "PCGAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "executable",
+            "game-data",
+            "installer",
+            "library",
+            "other",
+            "config"
+          ],
+          "description": {
+            "title": "Panzer General II demo (1997) and unidentified PG demo (1998)",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "1997 sleeve lists Panzer General II; 1998 folder has only installer and QuickTime"
+          },
+          "on_disc_text": null
         },
         {
           "name": "WIPEOUT",
@@ -160,7 +261,26 @@
           "bytes": 34615411,
           "source_images": [
             "PCGAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "library",
+            "video",
+            "other",
+            "config",
+            "executable",
+            "game-data",
+            "archive",
+            "installer",
+            "docs",
+            "image"
+          ],
+          "description": {
+            "title": "Wipeout demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "D3DDEMO.DOC and DirectX files inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MEDIA",
@@ -170,7 +290,21 @@
           "bytes": 29767561,
           "source_images": [
             "PCGAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "video",
+            "other",
+            "patch",
+            "docs",
+            "image"
+          ],
+          "description": {
+            "title": "Disc interface media",
+            "kind": "interface",
+            "confidence": "confirmed",
+            "basis": "Director files MAIN.DXR, DEMOS.DXR, REVIEWS.DXR, INTRO.DXR plus databases"
+          },
+          "on_disc_text": null
         },
         {
           "name": "BOMBDEMO",
@@ -180,7 +314,22 @@
           "bytes": 25468862,
           "source_images": [
             "PCGAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "image",
+            "executable",
+            "game-data",
+            "docs",
+            "config"
+          ],
+          "description": {
+            "title": "BOMB demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "IMPDEMO",
@@ -190,7 +339,24 @@
           "bytes": 24841466,
           "source_images": [
             "PCGAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "executable",
+            "game-data",
+            "archive",
+            "library",
+            "installer",
+            "docs",
+            "config"
+          ],
+          "description": {
+            "title": "IMP demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PATCHES",
@@ -200,7 +366,17 @@
           "bytes": 24724747,
           "source_images": [
             "PCGAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "patch"
+          ],
+          "description": {
+            "title": "Game patches",
+            "kind": "patch",
+            "confidence": "confirmed",
+            "basis": "Patch executables and zips in a plainly named folder"
+          },
+          "on_disc_text": null
         },
         {
           "name": "AOL",
@@ -210,7 +386,18 @@
           "bytes": 22418975,
           "source_images": [
             "PCGAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "installer",
+            "executable"
+          ],
+          "description": {
+            "title": "America Online access software",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": "SETUP.EXE and FULLDIAG.EXE; IA Oct 1995 list names America Online"
+          },
+          "on_disc_text": null
         },
         {
           "name": "ATOMDEMO",
@@ -220,7 +407,24 @@
           "bytes": 21745268,
           "source_images": [
             "PCGAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "executable",
+            "installer",
+            "game-data",
+            "library",
+            "image",
+            "other",
+            "config"
+          ],
+          "description": {
+            "title": "ATOM demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "TERADEMO",
@@ -230,7 +434,25 @@
           "bytes": 21083188,
           "source_images": [
             "PCGAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "executable",
+            "audio",
+            "image",
+            "library",
+            "archive",
+            "game-data",
+            "installer",
+            "docs"
+          ],
+          "description": {
+            "title": "TERA demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PACDEMO",
@@ -240,7 +462,24 @@
           "bytes": 19530464,
           "source_images": [
             "PCGAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "game-data",
+            "executable",
+            "installer",
+            "image",
+            "library",
+            "other",
+            "config"
+          ],
+          "description": {
+            "title": "PAC demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "TWINDEMO",
@@ -250,7 +489,26 @@
           "bytes": 18909176,
           "source_images": [
             "PCGAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "audio",
+            "executable",
+            "other",
+            "image",
+            "installer",
+            "archive",
+            "library",
+            "config",
+            "docs"
+          ],
+          "description": {
+            "title": "TWIN demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DIRECTX",
@@ -260,7 +518,23 @@
           "bytes": 16279777,
           "source_images": [
             "PCGAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "library",
+            "config",
+            "other",
+            "game-data",
+            "executable",
+            "installer",
+            "docs"
+          ],
+          "description": {
+            "title": "Microsoft DirectX redistributable",
+            "kind": "redistributable",
+            "confidence": "confirmed",
+            "basis": "DXSETUP.EXE plus DirectDraw and Direct3D DLLs and drivers"
+          },
+          "on_disc_text": null
         },
         {
           "name": "SPACEBAR",
@@ -270,7 +544,19 @@
           "bytes": 11444459,
           "source_images": [
             "PCGAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "executable",
+            "installer",
+            "game-data",
+            "library",
+            "image",
+            "other",
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SLAMTILT",
@@ -280,7 +566,14 @@
           "bytes": 6814068,
           "source_images": [
             "PCGAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "executable",
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "TP98DEMO",
@@ -290,7 +583,24 @@
           "bytes": 6005263,
           "source_images": [
             "PCGAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "executable",
+            "installer",
+            "game-data",
+            "library",
+            "image",
+            "other",
+            "config"
+          ],
+          "description": {
+            "title": "TP98 demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PALACE",
@@ -300,7 +610,17 @@
           "bytes": 3696904,
           "source_images": [
             "PCGAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "The Palace online chat software",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "PAL-201.EXE, 32Pal_30.EXE and 16PAL_21.EXE installers inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "START95.EXE",
@@ -310,7 +630,17 @@
           "bytes": 1479419,
           "source_images": [
             "PCGAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Disc interface launcher for Windows 95",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Root launcher beside MEDIA on Windows 95 era discs"
+          },
+          "on_disc_text": null
         },
         {
           "name": "QUAKE",
@@ -320,7 +650,20 @@
           "bytes": 1442148,
           "source_images": [
             "PCGAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "archive",
+            "docs",
+            "executable"
+          ],
+          "description": {
+            "title": "Quake add-on levels",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".BSP, .MAP and .ZIP level files with readmes; no Quake executable"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DUKE3D",
@@ -330,7 +673,22 @@
           "bytes": 1225948,
           "source_images": [
             "PCGAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "image",
+            "game-data",
+            "archive",
+            "audio",
+            "docs",
+            "executable"
+          ],
+          "description": {
+            "title": "Duke Nukem 3D shareware and add-on maps (disc dependent)",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "1996 has DUKE3D.EXE and DUKE3D.GRP; later discs hold .MAP add-on levels"
+          },
+          "on_disc_text": null
         },
         {
           "name": "START31.EXE",
@@ -340,7 +698,17 @@
           "bytes": 1003049,
           "source_images": [
             "PCGAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Disc interface launcher for Windows 3.1",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Root launcher beside MEDIA on Windows 3.1 era discs"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DOOM2",
@@ -350,7 +718,20 @@
           "bytes": 542432,
           "source_images": [
             "PCGAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "archive",
+            "docs",
+            "executable"
+          ],
+          "description": {
+            "title": "Doom II add-on levels",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".WAD and .ZIP level files with level text files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "WAR2",
@@ -360,7 +741,20 @@
           "bytes": 235822,
           "source_images": [
             "PCGAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "archive",
+            "docs",
+            "executable"
+          ],
+          "description": {
+            "title": "Warcraft II add-on scenarios",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".PUD scenario files and text files inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "V12LIB.DLL",
@@ -370,7 +764,17 @@
           "bytes": 211076,
           "source_images": [
             "PCGAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "Interface support library",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "Root DLL beside disc interface files; specific vendor unproved"
+          },
+          "on_disc_text": null
         },
         {
           "name": "V12BASE.DLL",
@@ -380,7 +784,17 @@
           "bytes": 146880,
           "source_images": [
             "PCGAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "Interface support library",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "Root DLL beside disc interface files; specific vendor unproved"
+          },
+          "on_disc_text": null
         },
         {
           "name": "REDALERT",
@@ -390,7 +804,20 @@
           "bytes": 50200,
           "source_images": [
             "PCGAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "other",
+            "archive",
+            "docs",
+            "executable"
+          ],
+          "description": {
+            "title": "Command & Conquer: Red Alert add-on maps",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": ".MPR map files, zips and FAQ text inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "BOOTMARK.TXT",
@@ -400,7 +827,17 @@
           "bytes": 15791,
           "source_images": [
             "PCGAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "docs"
+          ],
+          "description": {
+            "title": "Disc boot marker note",
+            "kind": "docs",
+            "confidence": "likely",
+            "basis": "Plainly named boot marker text file; exact purpose unproved"
+          },
+          "on_disc_text": null
         },
         {
           "name": "LICENSE.TXT",
@@ -410,7 +847,17 @@
           "bytes": 7337,
           "source_images": [
             "PCGAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "docs"
+          ],
+          "description": {
+            "title": "License text",
+            "kind": "docs",
+            "confidence": "confirmed",
+            "basis": "Plainly named license file at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MENU.BAT",
@@ -420,7 +867,17 @@
           "bytes": 6518,
           "source_images": [
             "PCGAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Disc menu launcher",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Plainly named menu batch file at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "AUTORUN.INF",
@@ -430,7 +887,17 @@
           "bytes": 48,
           "source_images": [
             "PCGAMER.ISO"
-          ]
+          ],
+          "categories": [
+            "config"
+          ],
+          "description": {
+            "title": "Disc autorun configuration",
+            "kind": "interface",
+            "confidence": "confirmed",
+            "basis": "Plainly named autorun file at disc root"
+          },
+          "on_disc_text": null
         }
       ]
     },

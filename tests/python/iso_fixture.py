@@ -65,7 +65,13 @@ def _descriptor(
     return bytes(sector)
 
 
-def make_iso(path: Path, joliet: bool = False, filler_files: int = 0) -> Path:
+def make_iso(
+    path: Path,
+    joliet: bool = False,
+    filler_files: int = 0,
+    readme_text: bytes | None = None,
+    demo_text: bytes | None = None,
+) -> Path:
     def name(plain: str, pretty: str) -> bytes:
         return pretty.encode("utf-16-be") if joliet else plain.encode("ascii")
 
@@ -76,14 +82,20 @@ def make_iso(path: Path, joliet: bool = False, filler_files: int = 0) -> Path:
     patches_extent = demos_extent + 1
     file_extent = patches_extent + 1
 
-    demos_dir = _directory(
-        [
-            _record(b"\x00", demos_extent, SECTOR, 2),
-            _record(b"\x01", root_extent, SECTOR, 2),
-            _record(name("GAME.EXE;1", "Game.exe"), file_extent, 4096, 0),
-            _record(name("INTRO.AVI;1", "Intro.avi"), file_extent, 8192, 0),
-        ]
-    )
+    readme_extent = file_extent + 1
+    demo_extent = file_extent + 2
+    demos_entries = [
+        _record(b"\x00", demos_extent, SECTOR, 2),
+        _record(b"\x01", root_extent, SECTOR, 2),
+        _record(name("GAME.EXE;1", "Game.exe"), file_extent, 4096, 0),
+        _record(name("INTRO.AVI;1", "Intro.avi"), file_extent, 8192, 0),
+    ]
+    if demo_text is not None:
+        assert len(demo_text) <= SECTOR
+        demos_entries.append(
+            _record(name("FILE_ID.DIZ;1", "FILE_ID.DIZ"), demo_extent, len(demo_text), 0)
+        )
+    demos_dir = _directory(demos_entries)
     patches_dir = _directory(
         [
             _record(b"\x00", patches_extent, SECTOR, 2),
@@ -95,7 +107,12 @@ def make_iso(path: Path, joliet: bool = False, filler_files: int = 0) -> Path:
         _record(b"\x00", root_extent, SECTOR, 2),
         _record(b"\x01", root_extent, SECTOR, 2),
         _record(name("SETUP.EXE;1", "Setup.exe"), file_extent, 12345, 0),
-        _record(name("README.TXT;1", "ReadMe.txt"), file_extent, 321, 0),
+        _record(
+            name("README.TXT;1", "ReadMe.txt"),
+            readme_extent if readme_text is not None else file_extent,
+            len(readme_text) if readme_text is not None else 321,
+            0,
+        ),
         _record(name("DEMOS", "Demos"), demos_extent, len(demos_dir), 2),
         _record(name("PATCHES", "Patches"), patches_extent, len(patches_dir), 2),
     ]
@@ -106,7 +123,7 @@ def make_iso(path: Path, joliet: bool = False, filler_files: int = 0) -> Path:
     assert len(root_dir) <= 4 * SECTOR
     root_record = _record(b"\x00", root_extent, len(root_dir), 2)
 
-    total_sectors = file_extent + 1
+    total_sectors = file_extent + 3
     image = bytearray(total_sectors * SECTOR)
     image[16 * SECTOR : 17 * SECTOR] = _descriptor(
         1, "PCG_TEST_DISC", root_record, total_sectors, joliet=False
@@ -125,5 +142,12 @@ def make_iso(path: Path, joliet: bool = False, filler_files: int = 0) -> Path:
     image[root_extent * SECTOR : root_extent * SECTOR + len(root_dir)] = root_dir
     image[demos_extent * SECTOR : demos_extent * SECTOR + len(demos_dir)] = demos_dir
     image[patches_extent * SECTOR : patches_extent * SECTOR + len(patches_dir)] = patches_dir
+    if readme_text is not None:
+        assert len(readme_text) <= SECTOR
+        start = readme_extent * SECTOR
+        image[start : start + len(readme_text)] = readme_text
+    if demo_text is not None:
+        start = demo_extent * SECTOR
+        image[start : start + len(demo_text)] = demo_text
     path.write_bytes(bytes(image))
     return path

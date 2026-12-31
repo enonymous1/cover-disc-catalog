@@ -170,3 +170,76 @@ def test_archive_org_status_counts_and_deep_links() -> None:
             assert status["their_filename"] and status["their_crc32"]
     mixed = {disc["id"] for disc in discs if disc["archive_org_status"]["status"] == "mixed"}
     assert mixed == {"pcg-1997-12", "pcg-1998-10"}
+
+
+def test_counts_reconcile_and_descriptions_are_honest() -> None:
+    """Entries = files + folders on every disc; descriptions labeled."""
+    import json
+    import re
+
+    from disc_catalog.descriptions import description_coverage, load_descriptions
+
+    catalog = json.loads((ROOT / "public" / "catalog.json").read_text(encoding="utf-8"))
+    for disc in catalog["discs"]:
+        summary = disc["contents_summary"]
+        if summary is None:
+            continue
+        assert summary["total_entries"] == disc["files_indexed"], disc["id"]
+        assert summary["total_entries"] == (
+            summary["total_files"] + summary["total_directories"]
+        ), disc["id"]
+        assert sum(row["files"] for row in summary["top_level"]) == summary["total_files"]
+        assert sum(cat["files"] for cat in summary["categories"]) == summary["total_files"]
+        for row in summary["top_level"]:
+            description = row["description"]
+            if description is not None:
+                assert description["confidence"] in ("confirmed", "likely", "unknown")
+                assert description["basis"].strip(), row["name"]
+
+    july = next(disc for disc in catalog["discs"] if disc["id"] == "pcg-1995-07")
+    assert july["files_indexed"] == 2569
+    assert july["contents_summary"]["total_files"] == 2471
+    assert july["contents_summary"]["total_directories"] == 98
+    assert july["issue_code"] == "Disc 8"
+    assert july["issue_code_source"] == "archive-org"
+
+    coverage = description_coverage(catalog["discs"])
+    assert coverage["total_rows"] == 1597
+    described = sum(
+        coverage["by_confidence"][key]["rows"] for key in ("confirmed", "likely", "unknown")
+    )
+    assert described > 700, coverage
+    described_bytes = sum(
+        coverage["by_confidence"][key]["bytes"] for key in ("confirmed", "likely", "unknown")
+    )
+    assert described_bytes > coverage["total_bytes"] * 0.65, coverage
+
+    # Every mapping entry must match at least one shipped row, so the
+    # hand file cannot accumulate dead or mistyped patterns.
+    entries = load_descriptions(ROOT / "data" / "content-descriptions.json")
+    assert len(entries) > 200
+    names = {
+        row["name"]
+        for disc in catalog["discs"]
+        for row in (disc["contents_summary"] or {}).get("top_level", [])
+    }
+    for entry in entries:
+        if entry["match"] == "exact":
+            assert any(name.upper() == entry["pattern"].upper() for name in names), entry
+        else:
+            assert any(re.match(entry["pattern"], name, re.IGNORECASE) for name in names), entry
+
+    # Classification: the residual other bucket stays a minority.
+    total_files = sum(
+        disc["contents_summary"]["total_files"]
+        for disc in catalog["discs"]
+        if disc["contents_summary"]
+    )
+    other_files = sum(
+        cat["files"]
+        for disc in catalog["discs"]
+        if disc["contents_summary"]
+        for cat in disc["contents_summary"]["categories"]
+        if cat["category"] == "other"
+    )
+    assert other_files / total_files < 0.25, (other_files, total_files)

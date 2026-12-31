@@ -2,12 +2,13 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.5.0",
+  "generator_version": "0.5.1",
   "disc": {
     "id": "pcg-1996-05",
     "title": "PC Gamer May 1996",
     "issue": null,
-    "issue_code": null,
+    "issue_code": "Disc 2.4",
+    "issue_code_source": "archive-org",
     "date": "1996-05",
     "status": "owned",
     "format": "bin-cue",
@@ -109,14 +110,19 @@
       "file_bytes": 622714830,
       "categories": [
         {
-          "category": "other",
-          "files": 2095,
-          "bytes": 319793495
+          "category": "game-data",
+          "files": 697,
+          "bytes": 183987547
         },
         {
           "category": "audio",
-          "files": 207,
-          "bytes": 101909191
+          "files": 233,
+          "bytes": 102249322
+        },
+        {
+          "category": "other",
+          "files": 690,
+          "bytes": 96766884
         },
         {
           "category": "video",
@@ -130,13 +136,23 @@
         },
         {
           "category": "image",
-          "files": 603,
-          "bytes": 42657811
+          "files": 612,
+          "bytes": 42730749
+        },
+        {
+          "category": "archive",
+          "files": 308,
+          "bytes": 27937021
         },
         {
           "category": "docs",
-          "files": 57,
-          "bytes": 16403208
+          "files": 77,
+          "bytes": 17057928
+        },
+        {
+          "category": "library",
+          "files": 304,
+          "bytes": 15426320
         },
         {
           "category": "patch",
@@ -144,14 +160,14 @@
           "bytes": 9623216
         },
         {
-          "category": "archive",
-          "files": 13,
-          "bytes": 6125188
-        },
-        {
           "category": "installer",
           "files": 29,
           "bytes": 4533419
+        },
+        {
+          "category": "config",
+          "files": 54,
+          "bytes": 733122
         }
       ],
       "top_level": [
@@ -163,7 +179,24 @@
           "bytes": 79265012,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "audio",
+            "other",
+            "game-data",
+            "executable",
+            "library",
+            "installer",
+            "config",
+            "docs"
+          ],
+          "description": {
+            "title": "VR Soccer demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "SOCCER.EXE and VRSOCCER.BAT inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DEMO50",
@@ -173,7 +206,27 @@
           "bytes": 54970759,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "executable",
+            "library",
+            "archive",
+            "docs",
+            "audio",
+            "image",
+            "video",
+            "other",
+            "installer",
+            "config"
+          ],
+          "description": {
+            "title": "DEMO50 demo data (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Demo folder name; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "UGROUND",
@@ -183,7 +236,23 @@
           "bytes": 53307635,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "image",
+            "video",
+            "audio",
+            "library",
+            "executable",
+            "other",
+            "game-data"
+          ],
+          "description": {
+            "title": "PC Gamer Underground disc interface",
+            "kind": "interface",
+            "confidence": "confirmed",
+            "basis": "LAUNCHER.EXE with IMAGE and DEMOS menu assets; sleeve calls it Underground"
+          },
+          "on_disc_text": null
         },
         {
           "name": "AG",
@@ -193,7 +262,22 @@
           "bytes": 52862570,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "audio",
+            "executable",
+            "other",
+            "docs",
+            "image"
+          ],
+          "description": {
+            "title": "Allied General demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "AGDEMO.EXE with axis and British voice files and scenarios"
+          },
+          "on_disc_text": null
         },
         {
           "name": "TERANOVA",
@@ -203,7 +287,24 @@
           "bytes": 40604235,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "video",
+            "executable",
+            "other",
+            "installer",
+            "audio",
+            "config",
+            "docs"
+          ],
+          "description": {
+            "title": "Terra Nova: Strike Force Centauri demo",
+            "kind": "demo",
+            "confidence": "likely",
+            "basis": "REALTN.BAT plus demo sound and resource files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "CHAOS",
@@ -213,7 +314,20 @@
           "bytes": 34035543,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "audio",
+            "archive",
+            "library",
+            "executable",
+            "config",
+            "game-data",
+            "docs",
+            "installer",
+            "other"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "BGG_DEMO",
@@ -223,7 +337,27 @@
           "bytes": 32628525,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "video",
+            "image",
+            "audio",
+            "archive",
+            "executable",
+            "library",
+            "game-data",
+            "docs",
+            "other",
+            "installer",
+            "config"
+          ],
+          "description": {
+            "title": "BGG demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "TNNBASS",
@@ -233,7 +367,20 @@
           "bytes": 29528234,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "other",
+            "audio",
+            "executable",
+            "image",
+            "installer",
+            "docs",
+            "library",
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "RISE2",
@@ -243,7 +390,17 @@
           "bytes": 28004191,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "other",
+            "library",
+            "executable",
+            "game-data",
+            "docs",
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "CONQUEST",
@@ -253,7 +410,14 @@
           "bytes": 27514719,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "installer",
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MOVIE",
@@ -263,7 +427,14 @@
           "bytes": 24634718,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "executable",
+            "library",
+            "docs"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "WSIM",
@@ -273,7 +444,15 @@
           "bytes": 22751578,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "video",
+            "other",
+            "executable",
+            "library"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SAVAGE",
@@ -283,7 +462,21 @@
           "bytes": 18267370,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "docs",
+            "executable",
+            "archive",
+            "audio",
+            "installer",
+            "library",
+            "other",
+            "game-data",
+            "image",
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "WSIMINST",
@@ -293,7 +486,15 @@
           "bytes": 16606242,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "other",
+            "installer",
+            "image",
+            "docs"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "VKDEMO",
@@ -303,7 +504,24 @@
           "bytes": 12973383,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "image",
+            "executable",
+            "audio",
+            "library",
+            "other",
+            "game-data",
+            "docs",
+            "config"
+          ],
+          "description": {
+            "title": "VK demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DUKE3D",
@@ -313,7 +531,22 @@
           "bytes": 12124303,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "game-data",
+            "executable",
+            "other",
+            "installer",
+            "docs",
+            "config"
+          ],
+          "description": {
+            "title": "Duke Nukem 3D shareware and add-on maps (disc dependent)",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "1996 has DUKE3D.EXE and DUKE3D.GRP; later discs hold .MAP add-on levels"
+          },
+          "on_disc_text": null
         },
         {
           "name": "WARBIRD",
@@ -323,7 +556,20 @@
           "bytes": 11480620,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "library",
+            "executable",
+            "config",
+            "game-data",
+            "image",
+            "docs",
+            "other",
+            "installer"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "ATDEMO",
@@ -333,7 +579,24 @@
           "bytes": 10550136,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "other",
+            "executable",
+            "image",
+            "audio",
+            "game-data",
+            "video",
+            "docs",
+            "config"
+          ],
+          "description": {
+            "title": "AT demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PATCHES",
@@ -343,7 +606,17 @@
           "bytes": 9618059,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "patch"
+          ],
+          "description": {
+            "title": "Game patches",
+            "kind": "patch",
+            "confidence": "confirmed",
+            "basis": "Patch executables and zips in a plainly named folder"
+          },
+          "on_disc_text": null
         },
         {
           "name": "WHIPDEMO",
@@ -353,7 +626,24 @@
           "bytes": 8008364,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "other",
+            "game-data",
+            "executable",
+            "library",
+            "image",
+            "installer",
+            "config",
+            "docs"
+          ],
+          "description": {
+            "title": "WHIP demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "INSTALL",
@@ -363,7 +653,18 @@
           "bytes": 5829430,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "library",
+            "other",
+            "executable",
+            "installer",
+            "config",
+            "docs",
+            "patch"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "AOLMOV.AVI",
@@ -373,7 +674,17 @@
           "bytes": 5795846,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "video"
+          ],
+          "description": {
+            "title": "America Online movie",
+            "kind": "video",
+            "confidence": "confirmed",
+            "basis": "Plainly named AOL movie file at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DOOM2",
@@ -383,7 +694,18 @@
           "bytes": 5567756,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "docs"
+          ],
+          "description": {
+            "title": "Doom II add-on levels",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".WAD and .ZIP level files with level text files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "WIN386.SWP",
@@ -393,7 +715,12 @@
           "bytes": 5242880,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "other"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SOWSTUFF",
@@ -403,7 +730,14 @@
           "bytes": 4342060,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "other",
+            "installer",
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "CYLINDRX",
@@ -413,7 +747,15 @@
           "bytes": 2593302,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "other",
+            "installer",
+            "docs",
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MANUAL",
@@ -423,7 +765,19 @@
           "bytes": 2154047,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "image",
+            "executable",
+            "config"
+          ],
+          "description": {
+            "title": "Manuals",
+            "kind": "docs",
+            "confidence": "likely",
+            "basis": "Plainly named manual folder"
+          },
+          "on_disc_text": null
         },
         {
           "name": "AOLINSTL",
@@ -433,7 +787,17 @@
           "bytes": 1919868,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "installer"
+          ],
+          "description": {
+            "title": "America Online installer",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "Only SETUP.EXE inside; name plainly encodes AOL install"
+          },
+          "on_disc_text": null
         },
         {
           "name": "OCDEMO",
@@ -443,7 +807,20 @@
           "bytes": 1860439,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "other",
+            "executable",
+            "game-data",
+            "installer"
+          ],
+          "description": {
+            "title": "OC demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "WINVIDEO",
@@ -453,7 +830,21 @@
           "bytes": 1426960,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "installer",
+            "other",
+            "docs",
+            "config"
+          ],
+          "description": {
+            "title": "Microsoft Video for Windows runtime",
+            "kind": "redistributable",
+            "confidence": "likely",
+            "basis": "AVICAP, AVIFILE and ICCVID setup payloads inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "AOL.EXE",
@@ -463,7 +854,17 @@
           "bytes": 1259309,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "America Online installer",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "Plainly named AOL executable at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "0000OFFC.WA_",
@@ -473,7 +874,12 @@
           "bytes": 724469,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SETUP",
@@ -483,7 +889,16 @@
           "bytes": 554198,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "image",
+            "executable",
+            "config",
+            "docs",
+            "other"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "JUKEFX.WA_",
@@ -493,7 +908,12 @@
           "bytes": 424122,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "ESTEXAL.WA_",
@@ -503,7 +923,12 @@
           "bytes": 397590,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "HEXEN",
@@ -513,7 +938,18 @@
           "bytes": 324184,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "docs"
+          ],
+          "description": {
+            "title": "Hexen add-on levels",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".WAD level files, level zips and text files inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "ESTELEV.WA_",
@@ -523,7 +959,12 @@
           "bytes": 291976,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "AUTORUN.EXE",
@@ -533,7 +974,17 @@
           "bytes": 186368,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "installer"
+          ],
+          "description": {
+            "title": "Disc autorun launcher",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Plainly named autorun executable at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "REVIEWS4.M1_",
@@ -543,7 +994,12 @@
           "bytes": 173031,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "HERETIC",
@@ -553,7 +1009,18 @@
           "bytes": 136393,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "docs"
+          ],
+          "description": {
+            "title": "Heretic add-on levels",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".WAD level files, level folders and zips inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PCGAMER.EX_",
@@ -563,7 +1030,12 @@
           "bytes": 130750,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "WINGDE.DL_",
@@ -573,7 +1045,12 @@
           "bytes": 87460,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "IR32.DL_",
@@ -583,7 +1060,12 @@
           "bytes": 81475,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MVCL13W.DL_",
@@ -593,7 +1075,12 @@
           "bytes": 79267,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MSVIDEO.DL_",
@@ -603,7 +1090,12 @@
           "bytes": 73848,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "BKISSUE4.M1_",
@@ -613,7 +1105,12 @@
           "bytes": 62597,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DESCENT",
@@ -623,7 +1120,18 @@
           "bytes": 61721,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "docs"
+          ],
+          "description": {
+            "title": "Descent add-on levels",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".HOG, .MSN and .RDL level files and zips inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "AVIFILE.DL_",
@@ -633,7 +1141,12 @@
           "bytes": 57570,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "_MSTEST.EX_",
@@ -643,7 +1156,12 @@
           "bytes": 55370,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "INDEO.DR_",
@@ -653,7 +1171,12 @@
           "bytes": 49844,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "WING.DL_",
@@ -663,7 +1186,12 @@
           "bytes": 47327,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MCIAVI.DR_",
@@ -673,7 +1201,12 @@
           "bytes": 45479,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "AVICAP.DL_",
@@ -683,7 +1216,12 @@
           "bytes": 44171,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "README.TXT",
@@ -693,7 +1231,17 @@
           "bytes": 43901,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "docs"
+          ],
+          "description": {
+            "title": "Disc readme",
+            "kind": "docs",
+            "confidence": "confirmed",
+            "basis": "Plainly named readme file at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "LAUNCHER.EX_",
@@ -703,7 +1251,12 @@
           "bytes": 43735,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MSCOMSTF.DL_",
@@ -713,7 +1266,12 @@
           "bytes": 41320,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MSINSSTF.DL_",
@@ -723,7 +1281,12 @@
           "bytes": 40805,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "WAR2PUD",
@@ -733,7 +1296,13 @@
           "bytes": 39115,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "docs"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "ARTICLE4.M1_",
@@ -743,7 +1312,12 @@
           "bytes": 38400,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "ICCVID.DR_",
@@ -753,7 +1327,12 @@
           "bytes": 36602,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MSACM.DL_",
@@ -763,7 +1342,12 @@
           "bytes": 33633,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MVFS13W.DL_",
@@ -773,7 +1357,12 @@
           "bytes": 31203,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MVSR13W.DL_",
@@ -783,7 +1372,12 @@
           "bytes": 30092,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "IR21_R.DL_",
@@ -793,7 +1387,12 @@
           "bytes": 29161,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MVTL13W.DL_",
@@ -803,7 +1402,12 @@
           "bytes": 27522,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "UGROUND4.M1_",
@@ -813,7 +1417,12 @@
           "bytes": 26922,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SETUP.EXE",
@@ -823,7 +1432,17 @@
           "bytes": 24624,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "installer"
+          ],
+          "description": {
+            "title": "Disc setup program",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Root setup executable; exact role varies by disc"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MSVIDC.DR_",
@@ -833,7 +1452,12 @@
           "bytes": 23018,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MENU.BM_",
@@ -843,7 +1467,12 @@
           "bytes": 22185,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "QUITBOX.BM_",
@@ -853,7 +1482,12 @@
           "bytes": 22185,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "QUITNO.BM_",
@@ -863,7 +1497,12 @@
           "bytes": 22185,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "QUITYES.BM_",
@@ -873,7 +1512,12 @@
           "bytes": 22185,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MINDINFO.BM_",
@@ -883,7 +1527,12 @@
           "bytes": 21050,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "WARCRAFT",
@@ -893,7 +1542,18 @@
           "bytes": 18919,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "docs"
+          ],
+          "description": {
+            "title": "Warcraft add-on scenarios",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": ".PUD scenario files and text files inside"
+          },
+          "on_disc_text": null
         },
         {
           "name": "ROLODEX4.M1_",
@@ -903,7 +1563,12 @@
           "bytes": 18499,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SETUPHLP.DL_",
@@ -913,7 +1578,12 @@
           "bytes": 18127,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MENULEVR.WA_",
@@ -923,7 +1593,12 @@
           "bytes": 16766,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MSDETSTF.DL_",
@@ -933,7 +1608,12 @@
           "bytes": 14949,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MSACM.DR_",
@@ -943,7 +1623,12 @@
           "bytes": 14235,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SETUPAPI.IN_",
@@ -953,7 +1638,12 @@
           "bytes": 13459,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "PCGMR01.UN_",
@@ -963,7 +1653,12 @@
           "bytes": 12986,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "IMAADPCM.AC_",
@@ -973,7 +1668,12 @@
           "bytes": 10696,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MSCUISTF.DL_",
@@ -983,7 +1683,12 @@
           "bytes": 9244,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MSSHLSTF.DL_",
@@ -993,7 +1698,12 @@
           "bytes": 9226,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "CTL3D.DL_",
@@ -1003,7 +1713,12 @@
           "bytes": 9150,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MSADPCM.AC_",
@@ -1013,7 +1728,12 @@
           "bytes": 9010,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MAP_WIN.HL_",
@@ -1023,7 +1743,12 @@
           "bytes": 8412,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "ACMCMPRS.DL_",
@@ -1033,7 +1758,12 @@
           "bytes": 7776,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MSCPYDIS.DL_",
@@ -1043,7 +1773,12 @@
           "bytes": 7770,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SETUP.MS_",
@@ -1053,7 +1788,12 @@
           "bytes": 7601,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "_MSSETUP.EX_",
@@ -1063,7 +1803,12 @@
           "bytes": 7543,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MENU.BAT",
@@ -1073,7 +1818,17 @@
           "bytes": 6536,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Disc menu launcher",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Plainly named menu batch file at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MSRLE.DR_",
@@ -1083,7 +1838,12 @@
           "bytes": 6041,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "WINGDIB.DR_",
@@ -1093,7 +1853,12 @@
           "bytes": 5144,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SETUP.INF",
@@ -1103,7 +1868,12 @@
           "bytes": 5137,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "config"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MSDETECT.IN_",
@@ -1113,7 +1883,12 @@
           "bytes": 4726,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DISPDIB.DL_",
@@ -1123,7 +1898,12 @@
           "bytes": 4257,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MSUILSTF.DL_",
@@ -1133,7 +1913,12 @@
           "bytes": 3970,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "ALLIED.EXE",
@@ -1143,7 +1928,12 @@
           "bytes": 3744,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "WINGPAL.WN_",
@@ -1153,7 +1943,12 @@
           "bytes": 3326,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "RUNLIB.DL_",
@@ -1163,7 +1958,12 @@
           "bytes": 3214,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "PROFDISP.EX_",
@@ -1173,7 +1973,12 @@
           "bytes": 2794,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MENULEVR.BM_",
@@ -1183,7 +1988,12 @@
           "bytes": 2652,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "RUNTASK.MO_",
@@ -1193,7 +2003,12 @@
           "bytes": 2506,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "PROFWING.EX_",
@@ -1203,7 +2018,12 @@
           "bytes": 2402,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MSCPYDIS.IN_",
@@ -1213,7 +2033,12 @@
           "bytes": 2011,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SETUP.IN_",
@@ -1223,7 +2048,12 @@
           "bytes": 1753,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "DVA.38_",
@@ -1233,7 +2063,12 @@
           "bytes": 1162,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MSSHARED.IN_",
@@ -1243,7 +2078,12 @@
           "bytes": 1151,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "archive"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "SETUP.LST",
@@ -1253,7 +2093,17 @@
           "bytes": 737,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "other"
+          ],
+          "description": {
+            "title": "Setup file list",
+            "kind": "docs",
+            "confidence": "likely",
+            "basis": "Plainly named setup list at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "AUTORUN.INF",
@@ -1263,7 +2113,17 @@
           "bytes": 50,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "config"
+          ],
+          "description": {
+            "title": "Disc autorun configuration",
+            "kind": "interface",
+            "confidence": "confirmed",
+            "basis": "Plainly named autorun file at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "_GUARD",
@@ -1273,7 +2133,12 @@
           "bytes": 3,
           "source_images": [
             "Image.bin"
-          ]
+          ],
+          "categories": [
+            "other"
+          ],
+          "description": null,
+          "on_disc_text": null
         }
       ]
     },

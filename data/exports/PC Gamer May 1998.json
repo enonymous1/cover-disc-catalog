@@ -2,12 +2,13 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.5.0",
+  "generator_version": "0.5.1",
   "disc": {
     "id": "pcg-1998-05",
     "title": "PC Gamer May 1998",
     "issue": null,
     "issue_code": "PCGAMER3_14",
+    "issue_code_source": "filename",
     "date": "1998-05",
     "status": "owned",
     "format": "bin-cue",
@@ -124,14 +125,24 @@
           "bytes": 244216727
         },
         {
-          "category": "other",
-          "files": 742,
-          "bytes": 211320740
+          "category": "archive",
+          "files": 114,
+          "bytes": 190825269
         },
         {
-          "category": "archive",
-          "files": 55,
-          "bytes": 102794661
+          "category": "other",
+          "files": 191,
+          "bytes": 68555359
+        },
+        {
+          "category": "video",
+          "files": 18,
+          "bytes": 45492181
+        },
+        {
+          "category": "library",
+          "files": 245,
+          "bytes": 18478307
         },
         {
           "category": "patch",
@@ -139,19 +150,14 @@
           "bytes": 17599357
         },
         {
-          "category": "video",
-          "files": 2,
-          "bytes": 13601794
-        },
-        {
           "category": "docs",
-          "files": 43,
-          "bytes": 12459618
+          "files": 60,
+          "bytes": 12755895
         },
         {
           "category": "image",
-          "files": 206,
-          "bytes": 9150427
+          "files": 266,
+          "bytes": 9762213
         },
         {
           "category": "audio",
@@ -159,9 +165,19 @@
           "bytes": 3844234
         },
         {
+          "category": "game-data",
+          "files": 59,
+          "bytes": 2619801
+        },
+        {
           "category": "installer",
           "files": 21,
           "bytes": 2578257
+        },
+        {
+          "category": "config",
+          "files": 95,
+          "bytes": 838215
         }
       ],
       "top_level": [
@@ -173,7 +189,24 @@
           "bytes": 64115743,
           "source_images": [
             "PCGAMER3_14.BIN"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "executable",
+            "library",
+            "image",
+            "game-data",
+            "installer",
+            "config",
+            "other"
+          ],
+          "description": {
+            "title": "Quest for Glory V demo",
+            "kind": "demo",
+            "confidence": "confirmed",
+            "basis": "Sierra installer and SIERRA.INF; IA May 1998 list names Quest for Glory V"
+          },
+          "on_disc_text": null
         },
         {
           "name": "ADDONS",
@@ -183,7 +216,20 @@
           "bytes": 59718441,
           "source_images": [
             "PCGAMER3_14.BIN"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "executable",
+            "other",
+            "docs"
+          ],
+          "description": {
+            "title": "Game add-ons, levels and mods",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": "Child folders QUAKE2, TA, WAR2, DUKE3D, STARCRFT with mod and level files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MOTS",
@@ -193,7 +239,26 @@
           "bytes": 48904809,
           "source_images": [
             "PCGAMER3_14.BIN"
-          ]
+          ],
+          "categories": [
+            "other",
+            "video",
+            "executable",
+            "image",
+            "game-data",
+            "archive",
+            "library",
+            "docs",
+            "installer",
+            "config"
+          ],
+          "description": {
+            "title": "Jedi Knight: Mysteries of the Sith demo",
+            "kind": "demo",
+            "confidence": "confirmed",
+            "basis": "SITH.EXE and SITH.DOC; IA May 1998 list names Mysteries of the Sith"
+          },
+          "on_disc_text": null
         },
         {
           "name": "ARSENAL",
@@ -203,7 +268,27 @@
           "bytes": 46678522,
           "source_images": [
             "PCGAMER3_14.BIN"
-          ]
+          ],
+          "categories": [
+            "other",
+            "video",
+            "image",
+            "audio",
+            "library",
+            "executable",
+            "archive",
+            "docs",
+            "game-data",
+            "installer",
+            "config"
+          ],
+          "description": {
+            "title": "Interstate '76: Arsenal demo",
+            "kind": "demo",
+            "confidence": "confirmed",
+            "basis": "Arsenal.exe and Nitro.exe; IA May 1998 list names Interstate '76: Arsenal"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MSPRING",
@@ -213,7 +298,25 @@
           "bytes": 41676635,
           "source_images": [
             "PCGAMER3_14.BIN"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "docs",
+            "executable",
+            "game-data",
+            "installer",
+            "image",
+            "library",
+            "other",
+            "config"
+          ],
+          "description": {
+            "title": "MindSpring PipeLine+ internet access software",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": "INSTALL and MANUAL folders; web listing names MindSpring PipeLine+ installer"
+          },
+          "on_disc_text": null
         },
         {
           "name": "FORSAKEN",
@@ -223,7 +326,24 @@
           "bytes": 38254921,
           "source_images": [
             "PCGAMER3_14.BIN"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "executable",
+            "library",
+            "game-data",
+            "installer",
+            "other",
+            "image",
+            "config"
+          ],
+          "description": {
+            "title": "Forsaken demo",
+            "kind": "demo",
+            "confidence": "confirmed",
+            "basis": "DATA.Z and FORSAKEN.ICO; IA May 1998 list names Forsaken"
+          },
+          "on_disc_text": null
         },
         {
           "name": "TA",
@@ -233,7 +353,14 @@
           "bytes": 30039915,
           "source_images": [
             "PCGAMER3_14.BIN"
-          ]
+          ],
+          "categories": [
+            "executable",
+            "patch",
+            "docs"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "LONGBOW2",
@@ -243,7 +370,12 @@
           "bytes": 29601315,
           "source_images": [
             "PCGAMER3_14.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "EARTHL",
@@ -253,7 +385,25 @@
           "bytes": 29276626,
           "source_images": [
             "PCGAMER3_14.BIN"
-          ]
+          ],
+          "categories": [
+            "executable",
+            "archive",
+            "other",
+            "installer",
+            "docs",
+            "game-data",
+            "library",
+            "image",
+            "config"
+          ],
+          "description": {
+            "title": "EarthLink internet access software",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": "Children 14DAY, 3DAY, IEXPLOR, QUIKTIME; browser and QuickTime installers"
+          },
+          "on_disc_text": null
         },
         {
           "name": "BOOTMARK",
@@ -263,7 +413,20 @@
           "bytes": 28735249,
           "source_images": [
             "PCGAMER3_14.BIN"
-          ]
+          ],
+          "categories": [
+            "archive",
+            "other",
+            "executable",
+            "game-data",
+            "installer",
+            "library",
+            "docs",
+            "config",
+            "image"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "MEDIA",
@@ -273,7 +436,22 @@
           "bytes": 27172131,
           "source_images": [
             "PCGAMER3_14.BIN"
-          ]
+          ],
+          "categories": [
+            "video",
+            "other",
+            "image",
+            "patch",
+            "docs",
+            "game-data"
+          ],
+          "description": {
+            "title": "Disc interface media",
+            "kind": "interface",
+            "confidence": "confirmed",
+            "basis": "Director files MAIN.DXR, DEMOS.DXR, REVIEWS.DXR, INTRO.DXR plus databases"
+          },
+          "on_disc_text": null
         },
         {
           "name": "URACEPRO",
@@ -283,7 +461,12 @@
           "bytes": 26271902,
           "source_images": [
             "PCGAMER3_14.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "PBOAT",
@@ -293,7 +476,12 @@
           "bytes": 22699165,
           "source_images": [
             "PCGAMER3_14.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "FFDEMO",
@@ -303,7 +491,17 @@
           "bytes": 21425152,
           "source_images": [
             "PCGAMER3_14.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "FF demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "CROCDEMO",
@@ -313,7 +511,17 @@
           "bytes": 16800003,
           "source_images": [
             "PCGAMER3_14.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "CROC demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DIRECTX",
@@ -323,7 +531,23 @@
           "bytes": 15989438,
           "source_images": [
             "PCGAMER3_14.BIN"
-          ]
+          ],
+          "categories": [
+            "library",
+            "config",
+            "executable",
+            "other",
+            "installer",
+            "game-data",
+            "docs"
+          ],
+          "description": {
+            "title": "Microsoft DirectX redistributable",
+            "kind": "redistributable",
+            "confidence": "confirmed",
+            "basis": "DXSETUP.EXE plus DirectDraw and Direct3D DLLs and drivers"
+          },
+          "on_disc_text": null
         },
         {
           "name": "MOTS-B",
@@ -333,7 +557,12 @@
           "bytes": 14645065,
           "source_images": [
             "PCGAMER3_14.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "ADRENIX",
@@ -343,7 +572,12 @@
           "bytes": 14362172,
           "source_images": [
             "PCGAMER3_14.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "BOSDEMO",
@@ -353,7 +587,17 @@
           "bytes": 14028288,
           "source_images": [
             "PCGAMER3_14.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "BOS demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PATCHES",
@@ -363,7 +607,17 @@
           "bytes": 13335910,
           "source_images": [
             "PCGAMER3_14.BIN"
-          ]
+          ],
+          "categories": [
+            "patch"
+          ],
+          "description": {
+            "title": "Game patches",
+            "kind": "patch",
+            "confidence": "confirmed",
+            "basis": "Patch executables and zips in a plainly named folder"
+          },
+          "on_disc_text": null
         },
         {
           "name": "FLDEMO",
@@ -373,7 +627,17 @@
           "bytes": 7823872,
           "source_images": [
             "PCGAMER3_14.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "FL demo (unidentified)",
+            "kind": "demo",
+            "confidence": "unknown",
+            "basis": "Folder name ends in DEMO; the game is not identified"
+          },
+          "on_disc_text": null
         },
         {
           "name": "beatnik-plugin-1_1_7.exe",
@@ -383,7 +647,12 @@
           "bytes": 1981149,
           "source_images": [
             "PCGAMER3_14.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "START95.EXE",
@@ -393,7 +662,17 @@
           "bytes": 1596849,
           "source_images": [
             "PCGAMER3_14.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Disc interface launcher for Windows 95",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Root launcher beside MEDIA on Windows 95 era discs"
+          },
+          "on_disc_text": null
         },
         {
           "name": "START31.EXE",
@@ -403,7 +682,17 @@
           "bytes": 1320235,
           "source_images": [
             "PCGAMER3_14.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "Disc interface launcher for Windows 3.1",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Root launcher beside MEDIA on Windows 3.1 era discs"
+          },
+          "on_disc_text": null
         },
         {
           "name": "XTRAS",
@@ -413,7 +702,17 @@
           "bytes": 499968,
           "source_images": [
             "PCGAMER3_14.BIN"
-          ]
+          ],
+          "categories": [
+            "other"
+          ],
+          "description": {
+            "title": "Extras",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "Plainly named extras folder"
+          },
+          "on_disc_text": null
         },
         {
           "name": "V12LIB.DLL",
@@ -423,7 +722,17 @@
           "bytes": 211076,
           "source_images": [
             "PCGAMER3_14.BIN"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "Interface support library",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "Root DLL beside disc interface files; specific vendor unproved"
+          },
+          "on_disc_text": null
         },
         {
           "name": "V12BASE.DLL",
@@ -433,7 +742,17 @@
           "bytes": 146880,
           "source_images": [
             "PCGAMER3_14.BIN"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "Interface support library",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "Root DLL beside disc interface files; specific vendor unproved"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DSETUP.DLL",
@@ -443,7 +762,17 @@
           "bytes": 127488,
           "source_images": [
             "PCGAMER3_14.BIN"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "DirectX setup library",
+            "kind": "redistributable",
+            "confidence": "likely",
+            "basis": "DSETUP DLL shipped with DirectX setup files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DSETUP16.DLL",
@@ -453,7 +782,17 @@
           "bytes": 63056,
           "source_images": [
             "PCGAMER3_14.BIN"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "DirectX setup library",
+            "kind": "redistributable",
+            "confidence": "likely",
+            "basis": "DSETUP DLL shipped with DirectX setup files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "DSETUP32.DLL",
@@ -463,7 +802,17 @@
           "bytes": 41984,
           "source_images": [
             "PCGAMER3_14.BIN"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": {
+            "title": "DirectX setup library",
+            "kind": "redistributable",
+            "confidence": "likely",
+            "basis": "DSETUP DLL shipped with DirectX setup files"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PCG-READ.TXT",
@@ -473,7 +822,17 @@
           "bytes": 8343,
           "source_images": [
             "PCGAMER3_14.BIN"
-          ]
+          ],
+          "categories": [
+            "docs"
+          ],
+          "description": {
+            "title": "PC Gamer disc readme",
+            "kind": "docs",
+            "confidence": "confirmed",
+            "basis": "Plainly named PCG readme file at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "LICENSE.TXT",
@@ -483,7 +842,17 @@
           "bytes": 7337,
           "source_images": [
             "PCGAMER3_14.BIN"
-          ]
+          ],
+          "categories": [
+            "docs"
+          ],
+          "description": {
+            "title": "License text",
+            "kind": "docs",
+            "confidence": "confirmed",
+            "basis": "Plainly named license file at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "_SETUP.DLL",
@@ -493,7 +862,12 @@
           "bytes": 6128,
           "source_images": [
             "PCGAMER3_14.BIN"
-          ]
+          ],
+          "categories": [
+            "library"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "AUTORUN.INF",
@@ -503,7 +877,17 @@
           "bytes": 48,
           "source_images": [
             "PCGAMER3_14.BIN"
-          ]
+          ],
+          "categories": [
+            "config"
+          ],
+          "description": {
+            "title": "Disc autorun configuration",
+            "kind": "interface",
+            "confidence": "confirmed",
+            "basis": "Plainly named autorun file at disc root"
+          },
+          "on_disc_text": null
         }
       ]
     },

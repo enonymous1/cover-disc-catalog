@@ -2,12 +2,13 @@
   "sidecar_schema_version": 1,
   "catalog_schema_version": 4,
   "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
-  "generator_version": "0.5.0",
+  "generator_version": "0.5.1",
   "disc": {
     "id": "pcg-2001-04",
     "title": "PC Gamer April 2001",
     "issue": "7.1",
     "issue_code": "PCG7_1",
+    "issue_code_source": "filename",
     "date": "2001-04",
     "status": "owned",
     "format": "bin-cue",
@@ -121,13 +122,8 @@
         },
         {
           "category": "archive",
-          "files": 11,
-          "bytes": 68297693
-        },
-        {
-          "category": "other",
-          "files": 130,
-          "bytes": 18062165
+          "files": 12,
+          "bytes": 68594367
         },
         {
           "category": "patch",
@@ -135,9 +131,19 @@
           "bytes": 13163212
         },
         {
+          "category": "other",
+          "files": 42,
+          "bytes": 10952962
+        },
+        {
           "category": "video",
           "files": 5,
           "bytes": 7877350
+        },
+        {
+          "category": "library",
+          "files": 37,
+          "bytes": 5730912
         },
         {
           "category": "installer",
@@ -150,14 +156,24 @@
           "bytes": 2512198
         },
         {
-          "category": "image",
-          "files": 17,
-          "bytes": 1600895
+          "category": "docs",
+          "files": 36,
+          "bytes": 1777274
         },
         {
-          "category": "docs",
-          "files": 22,
-          "bytes": 866558
+          "category": "image",
+          "files": 20,
+          "bytes": 1608921
+        },
+        {
+          "category": "game-data",
+          "files": 5,
+          "bytes": 95110
+        },
+        {
+          "category": "config",
+          "files": 28,
+          "bytes": 67765
         }
       ],
       "top_level": [
@@ -169,7 +185,28 @@
           "bytes": 666348856,
           "source_images": [
             "PCG7_1.BIN"
-          ]
+          ],
+          "categories": [
+            "executable",
+            "archive",
+            "patch",
+            "video",
+            "library",
+            "installer",
+            "audio",
+            "image",
+            "docs",
+            "other",
+            "game-data",
+            "config"
+          ],
+          "description": {
+            "title": "Disc software bundle: demos and extras",
+            "kind": "other",
+            "confidence": "confirmed",
+            "basis": "Children Demos, Extras, Files, ELINK; demo exes for NOLF, Fallout Tactics, IGI"
+          },
+          "on_disc_text": null
         },
         {
           "name": "Data",
@@ -179,7 +216,18 @@
           "bytes": 11256603,
           "source_images": [
             "PCG7_1.BIN"
-          ]
+          ],
+          "categories": [
+            "other",
+            "docs"
+          ],
+          "description": {
+            "title": "Game data files (disc dependent)",
+            "kind": "other",
+            "confidence": "likely",
+            "basis": "Different data each disc: PREVIEW.EXE in 1995, map and banner files in 1996"
+          },
+          "on_disc_text": null
         },
         {
           "name": "PCGCD.exe",
@@ -189,7 +237,12 @@
           "bytes": 622533,
           "source_images": [
             "PCG7_1.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "PCGamer.exe",
@@ -199,7 +252,17 @@
           "bytes": 609706,
           "source_images": [
             "PCG7_1.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": {
+            "title": "PC Gamer disc interface",
+            "kind": "interface",
+            "confidence": "likely",
+            "basis": "Root interface executable beside MEDIA and CM.EXE"
+          },
+          "on_disc_text": null
         },
         {
           "name": "JSTART.exe",
@@ -209,7 +272,12 @@
           "bytes": 24576,
           "source_images": [
             "PCG7_1.BIN"
-          ]
+          ],
+          "categories": [
+            "executable"
+          ],
+          "description": null,
+          "on_disc_text": null
         },
         {
           "name": "PCG-READ.TXT",
@@ -219,7 +287,17 @@
           "bytes": 3148,
           "source_images": [
             "PCG7_1.BIN"
-          ]
+          ],
+          "categories": [
+            "docs"
+          ],
+          "description": {
+            "title": "PC Gamer disc readme",
+            "kind": "docs",
+            "confidence": "confirmed",
+            "basis": "Plainly named PCG readme file at disc root"
+          },
+          "on_disc_text": null
         },
         {
           "name": "autorun.inf",
@@ -229,7 +307,17 @@
           "bytes": 45,
           "source_images": [
             "PCG7_1.BIN"
-          ]
+          ],
+          "categories": [
+            "config"
+          ],
+          "description": {
+            "title": "Disc autorun configuration",
+            "kind": "interface",
+            "confidence": "confirmed",
+            "basis": "Plainly named autorun file at disc root"
+          },
+          "on_disc_text": null
         }
       ]
     },

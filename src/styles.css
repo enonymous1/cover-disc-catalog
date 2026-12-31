@@ -603,11 +603,10 @@ a {
 }
 
 /* Grouped contents summary: bounded height, own thin scrollbar. */
+/* Top-level rows flow with the page; no nested scroll box. */
 .top-level-list {
-  max-height: 22rem;
-  overflow-y: auto;
-  scrollbar-gutter: stable;
-  padding-right: 0.5rem;
+  max-height: none;
+  overflow: visible;
 }
 
 .listing-button {
@@ -846,5 +845,258 @@ a {
   }
   .theme-control {
     display: none;
+  }
+}
+
+/* v0.5.1: descriptions, detail polish, grid/list toggle, tables. */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.results-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.view-toggle {
+  display: inline-flex;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  overflow: hidden;
+  background: var(--paper-raised);
+}
+
+.view-toggle button {
+  font: inherit;
+  font-weight: 600;
+  padding: 0.35rem 0.95rem;
+  border: 0;
+  background: transparent;
+  color: var(--ink-soft);
+  cursor: pointer;
+}
+
+.view-toggle button.is-active {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+.table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  background: var(--paper-raised);
+  box-shadow: var(--shadow);
+}
+
+.disc-table,
+.listing-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.94rem;
+}
+
+.disc-table th,
+.disc-table td,
+.listing-table th,
+.listing-table td {
+  text-align: left;
+  padding: 0.55rem 0.8rem;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+
+.disc-table thead th,
+.listing-table thead th {
+  background: var(--chip);
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.disc-table tbody tr.is-missing {
+  color: var(--ink-soft);
+  background: repeating-linear-gradient(
+    -45deg,
+    transparent 0,
+    transparent 14px,
+    color-mix(in srgb, var(--line) 22%, transparent) 14px,
+    color-mix(in srgb, var(--line) 22%, transparent) 15px
+  );
+}
+
+.disc-table a {
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.disc-table a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.sort-button {
+  font: inherit;
+  font-weight: 700;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  text-transform: inherit;
+  letter-spacing: inherit;
+  white-space: nowrap;
+}
+
+.disc-table .col-size,
+.listing-table .col-size,
+.listing-table .col-category {
+  white-space: nowrap;
+}
+
+.cell-date {
+  white-space: nowrap;
+  color: var(--ink-soft);
+}
+
+.cell-sub {
+  display: none;
+  color: var(--ink-soft);
+  font-size: 0.85rem;
+  margin-top: 0.15rem;
+}
+
+.disc-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+}
+
+.disc-nav-neighbors {
+  display: inline-flex;
+  gap: 1.25rem;
+  margin-left: auto;
+}
+
+.disc-nav-neighbors a {
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.fact-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.fact-wide {
+  grid-column: span 2;
+}
+
+.hash-value {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+}
+
+.hash-value .mono {
+  overflow-wrap: anywhere;
+  word-break: break-all;
+}
+
+.copy-button {
+  flex: none;
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 0.15rem 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--paper);
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.chip-button {
+  font: inherit;
+  cursor: pointer;
+  color: var(--ink);
+}
+
+.chip-button.is-active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-ink);
+  font-weight: 700;
+}
+
+/* Top-level rows flow with the page; no nested scroll trap. */
+.top-level-name {
+  min-width: 0;
+}
+
+.description-kind,
+.confidence-label {
+  display: inline-block;
+  margin-left: 0.45rem;
+  padding: 0.02rem 0.5rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+  white-space: nowrap;
+}
+
+.confidence-label {
+  border-style: dashed;
+  color: var(--accent);
+}
+
+.description-basis {
+  display: block;
+  color: var(--ink-soft);
+  font-size: 0.85rem;
+  margin-top: 0.15rem;
+}
+
+@media (max-width: 52rem) {
+  .fact-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 40rem) {
+  /* Table columns drop on phones; the dropped data rides in the
+     title cell subline so nothing becomes unreachable, and the
+     table itself never needs horizontal scrolling. */
+  .disc-table .col-format,
+  .disc-table .col-ratio,
+  .disc-table .col-files,
+  .disc-table .col-ia,
+  .listing-table .col-modified {
+    display: none;
+  }
+  .cell-sub {
+    display: block;
+  }
+  .disc-table th,
+  .disc-table td,
+  .listing-table th,
+  .listing-table td {
+    padding: 0.5rem 0.55rem;
+  }
+  .fact-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .fact-wide {
+    grid-column: span 1;
   }
 }

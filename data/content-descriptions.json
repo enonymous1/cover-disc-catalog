@@ -1,0 +1,1893 @@
+{
+  "note": "Hand-maintained identifications for top-level contents entries. Confidence is confirmed only where file paths inside the folder, an archive.org disc list, or a plainly encoded title prove it; likely and unknown stay labeled in the UI. Folders with no entry are unidentified, never guessed. Sources, in trust order: scan listing paths, cached archive.org item descriptions, well-known titles plainly encoded in folder names.",
+  "entries": [
+    {
+      "pattern": "7K2DEMO",
+      "title": "Seven Kingdoms II demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "7k2Demo.exe; IA Nov 1999 list names Seven Kingdoms II"
+    },
+    {
+      "pattern": "ADDONS",
+      "title": "Game add-ons, levels and mods",
+      "kind": "other",
+      "confidence": "confirmed",
+      "basis": "Child folders QUAKE2, TA, WAR2, DUKE3D, STARCRFT with mod and level files"
+    },
+    {
+      "pattern": "AG",
+      "title": "Allied General demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "AGDEMO.EXE with axis and British voice files and scenarios"
+    },
+    {
+      "pattern": "AHDEMO",
+      "title": "Apache Havoc demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "AHDEMO.EXE; IA Jul 1999 list names Apache Havoc"
+    },
+    {
+      "pattern": "ALBION",
+      "title": "Albion demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "ALBION.EXE and DEMO.ZIP inside"
+    },
+    {
+      "pattern": "Alice",
+      "title": "American McGee's Alice demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "alice_demo.exe; IA Mar 2001 list names American McGee's Alice"
+    },
+    {
+      "pattern": "Allegiance",
+      "title": "Allegiance demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "ALLEGI_1.EXE, MSGAME.CAB and Zone files; demo status inferred"
+    },
+    {
+      "pattern": "AOL",
+      "title": "America Online access software",
+      "kind": "other",
+      "confidence": "confirmed",
+      "basis": "SETUP.EXE and FULLDIAG.EXE; IA Oct 1995 list names America Online"
+    },
+    {
+      "pattern": "AOL.EXE",
+      "title": "America Online installer",
+      "kind": "other",
+      "confidence": "likely",
+      "basis": "Plainly named AOL executable at disc root"
+    },
+    {
+      "pattern": "AOLINSTL",
+      "title": "America Online installer",
+      "kind": "other",
+      "confidence": "likely",
+      "basis": "Only SETUP.EXE inside; name plainly encodes AOL install"
+    },
+    {
+      "pattern": "AOLMOV.AVI",
+      "title": "America Online movie",
+      "kind": "video",
+      "confidence": "confirmed",
+      "basis": "Plainly named AOL movie file at disc root"
+    },
+    {
+      "pattern": "ARDEMO",
+      "title": "Assault Rigs demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "ASSAULT.EXE, RIGS.BAT and MPG movies inside"
+    },
+    {
+      "pattern": "ARESDEMO",
+      "title": "Ares demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "Only ARESDEMO.EXE inside; full game title not proved"
+    },
+    {
+      "pattern": "Armada",
+      "title": "Star Trek: Armada demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "armada_demo.exe inside; series prefix inferred from 2000 release"
+    },
+    {
+      "pattern": "ARMRCMD",
+      "title": "Armored Command demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "armrcmd.exe inside an abbreviated folder"
+    },
+    {
+      "pattern": "ARMYMEN",
+      "title": "Army Men demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "ArmymenDemo.exe inside"
+    },
+    {
+      "pattern": "ARSENAL",
+      "title": "Interstate '76: Arsenal demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "Arsenal.exe and Nitro.exe; IA May 1998 list names Interstate '76: Arsenal"
+    },
+    {
+      "pattern": "AUTORUN.EXE",
+      "title": "Disc autorun launcher",
+      "kind": "interface",
+      "confidence": "likely",
+      "basis": "Plainly named autorun executable at disc root"
+    },
+    {
+      "pattern": "AUTORUN.INF",
+      "title": "Disc autorun configuration",
+      "kind": "interface",
+      "confidence": "confirmed",
+      "basis": "Plainly named autorun file at disc root"
+    },
+    {
+      "pattern": "AVPDEMO",
+      "title": "Aliens versus Predator demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "AvP_Predator_Demo.exe and AvP_Alien_Demo.exe inside"
+    },
+    {
+      "pattern": "B&B",
+      "title": "Beavis and Butt-Head demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "BBGAME.EXE, BBLOOGIE.EXE and videos; Dec 1995 scan lists the game"
+    },
+    {
+      "pattern": "BANZAI",
+      "title": "Banzai Bug demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "Banzai.exe, DEMO2.EXE and BBUGPUBDEMO1.TXT inside"
+    },
+    {
+      "pattern": "BCRACERS",
+      "title": "BC Racers demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "BCRACERS.EXE inside a plainly named folder"
+    },
+    {
+      "pattern": "BGS_DEMO",
+      "title": "Battleground: Shiloh demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "BGSDEMO.EXE with unit AVI, WAV and BMP files"
+    },
+    {
+      "pattern": "BGW_DEMO",
+      "title": "Battleground: Waterloo demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "BGWDEMO.EXE with unit AVI, WAV and BMP files"
+    },
+    {
+      "pattern": "BITDATA",
+      "title": "The Journeyman Project 2: Buried in Time demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "BIT2416.EXE and BIT816.EXE are documented Buried in Time demo executables"
+    },
+    {
+      "pattern": "BLITZ",
+      "title": "Blitzkrieg demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "BlitzD3D.exe, blitz3fx.exe and demodata; exact title inferred"
+    },
+    {
+      "pattern": "BLOOD2",
+      "title": "Blood II demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "B2Demo.exe and B2Demo.rez inside"
+    },
+    {
+      "pattern": "BOOTMARK.TXT",
+      "title": "Disc boot marker note",
+      "kind": "docs",
+      "confidence": "likely",
+      "basis": "Plainly named boot marker text file; exact purpose unproved"
+    },
+    {
+      "pattern": "BRAIN13",
+      "title": "Brain Dead 13 demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "BDDEMO.EXE; web sources identify Brain Dead 13, 1995 ReadySoft movie game"
+    },
+    {
+      "pattern": "BUTTON.WAV",
+      "title": "Interface button sound",
+      "kind": "other",
+      "confidence": "likely",
+      "basis": "Plainly named button sound at disc root"
+    },
+    {
+      "pattern": "BUTTON2.WAV",
+      "title": "Interface button sound",
+      "kind": "other",
+      "confidence": "likely",
+      "basis": "Plainly named button sound at disc root"
+    },
+    {
+      "pattern": "Bzone",
+      "title": "Battlezone demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "bzdemo.exe inside; which Battlezone game not proved"
+    },
+    {
+      "pattern": "c&c",
+      "title": "Command & Conquer: Tiberian Sun demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "ts_demo.exe and readme-c&c.rtf; IA Apr 2000 list names Tiberian Sun"
+    },
+    {
+      "pattern": "CADYHACK",
+      "title": "Caddyshack golf game demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "HGPLAY.EXE, golf holes and Joey movies in a pun-named folder"
+    },
+    {
+      "pattern": "CHEATS",
+      "title": "Cheats and game editors",
+      "kind": "other",
+      "confidence": "confirmed",
+      "basis": "CHEATS.TXT plus Panzer General editor and viewer tools"
+    },
+    {
+      "pattern": "CHRONO",
+      "title": "Chronomaster demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "RUNCHRON.BAT and INSTCHRO.BAT inside; exact title inferred"
+    },
+    {
+      "pattern": "CM.EXE",
+      "title": "Coconut Monkey disc feature",
+      "kind": "interface",
+      "confidence": "likely",
+      "basis": "Root exe beside CMCOLOR and CMGAMES; Coconut Monkey was the disc mascot"
+    },
+    {
+      "pattern": "CMCOLOR",
+      "title": "Coconut Monkey PDF extras with Acrobat Reader",
+      "kind": "docs",
+      "confidence": "likely",
+      "basis": "ar32e301.exe Acrobat installer and Tragedies.pdf beside CM.EXE"
+    },
+    {
+      "pattern": "CMGAMES",
+      "title": "Coconut Monkey mini-games",
+      "kind": "full game",
+      "confidence": "likely",
+      "basis": "MONKCOMM, MONKDETH, MONKMADN, MONKRACE and MONKROID game folders"
+    },
+    {
+      "pattern": "Coconut",
+      "title": "Coconut Monkey fan art and extras",
+      "kind": "other",
+      "confidence": "confirmed",
+      "basis": "CMFanArt.html, Fungus_Gatherer.exe and many fan art images"
+    },
+    {
+      "pattern": "COMI",
+      "title": "The Curse of Monkey Island demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "COMI.EXE, CURSE.EXE, MONKEYTG.TXT and DEMOVID1.SAN inside"
+    },
+    {
+      "pattern": "CREDITS",
+      "title": "Credits movie data",
+      "kind": "video",
+      "confidence": "likely",
+      "basis": ".SAN and .CHK credits files beside OPEN and LEV06; game unproved"
+    },
+    {
+      "pattern": "CRUSADER",
+      "title": "Crusader: No Remorse demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "CRUSADER.EXE, RUNCRUS.BAT and FLICS movies inside"
+    },
+    {
+      "pattern": "CS2DEMO",
+      "title": "CyberStorm 2: Corporate Wars demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "cs2demo.exe; IA Oct 1998 list names CyberStorm 2"
+    },
+    {
+      "pattern": "CUTS",
+      "title": "Cutscene movies",
+      "kind": "video",
+      "confidence": "likely",
+      "basis": ".JV movie files named intro, logo, win, lost; source game unproved"
+    },
+    {
+      "pattern": "CYBERSPD",
+      "title": "CyberSpeed demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "CYBER.EXE, CYBERSP.EXE, movies and PowerPoint slides inside"
+    },
+    {
+      "pattern": "DARKFORC",
+      "title": "Star Wars: Dark Forces add-on levels",
+      "kind": "other",
+      "confidence": "likely",
+      "basis": ".GOB level files with batch launchers inside"
+    },
+    {
+      "pattern": "Darkstone",
+      "title": "Darkstone demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "DarkstoneDemo.exe inside"
+    },
+    {
+      "pattern": "DAT",
+      "title": "Game data files (disc dependent)",
+      "kind": "other",
+      "confidence": "likely",
+      "basis": "Small .DAT files in 1995; JOCKEY.TOD and BACK.BMP in 1997"
+    },
+    {
+      "pattern": "DATA",
+      "title": "Game data files (disc dependent)",
+      "kind": "other",
+      "confidence": "likely",
+      "basis": "Different data each disc: PREVIEW.EXE in 1995, map and banner files in 1996"
+    },
+    {
+      "pattern": "DATABASE",
+      "title": "PC Gamer reviews, demos and patches database",
+      "kind": "docs",
+      "confidence": "confirmed",
+      "basis": "CD Demos Database.USR, Review Database.USR and PC Gamer Database.EXE"
+    },
+    {
+      "pattern": "Databases",
+      "title": "PC Gamer reviews, demos and patches databases",
+      "kind": "docs",
+      "confidence": "confirmed",
+      "basis": "cd_demos.DBF, patches.DBF, reviews.DBF, company.DBF and databases.exe"
+    },
+    {
+      "pattern": "DEADLOCK",
+      "title": "Deadlock demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "DEADLOCK.Z plus docs and manual in a plainly named folder"
+    },
+    {
+      "pattern": "DECATHLN",
+      "title": "Decathlon demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "DEMOZIP.ZIP and 10THLON.SUP inside"
+    },
+    {
+      "pattern": "DeltaForce2",
+      "title": "Delta Force 2 demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "InstallShield cab and DF2_AUTO.BMP in a plainly named folder"
+    },
+    {
+      "pattern": "DEMOS",
+      "title": "Bundled game demos",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "Generic folder; holds SIMGOLF/SIMGOLF.EXE on one disc, DC/FIRST.Z on another"
+    },
+    {
+      "pattern": "DESCENT",
+      "title": "Descent add-on levels",
+      "kind": "other",
+      "confidence": "confirmed",
+      "basis": ".HOG, .MSN and .RDL level files and zips inside"
+    },
+    {
+      "pattern": "DESCENT2",
+      "title": "Descent II add-on levels",
+      "kind": "other",
+      "confidence": "confirmed",
+      "basis": ".HOG and .MN2 level files with readmes inside"
+    },
+    {
+      "pattern": "DIABLO",
+      "title": "Diablo demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "DIABLO.EXE, DIABDAT.MPQ and save files; IA Nov 1996 list names Diablo"
+    },
+    {
+      "pattern": "Diablo2",
+      "title": "Diablo II demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "DiabloIIDemo.exe inside; IA Mar 2001 list names Diablo II"
+    },
+    {
+      "pattern": "DIRECTX",
+      "title": "Microsoft DirectX redistributable",
+      "kind": "redistributable",
+      "confidence": "confirmed",
+      "basis": "DXSETUP.EXE plus DirectDraw and Direct3D DLLs and drivers"
+    },
+    {
+      "pattern": "Disciples",
+      "title": "Disciples demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "demosetup.EXE in a plainly named folder"
+    },
+    {
+      "pattern": "Dkedemo",
+      "title": "Dark Earth demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "Abbreviated folder on Dec 1997 disc with DATAS and DIALOG data; unproved"
+    },
+    {
+      "pattern": "DKMAGDEM",
+      "title": "Dungeon Keeper demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "KEEPER95.EXE and Keeper data inside"
+    },
+    {
+      "pattern": "DOGDAY",
+      "title": "DogDay demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "DOGDAY.EXE with alley, arcade and hide folders inside"
+    },
+    {
+      "pattern": "DOOM",
+      "title": "Doom add-on levels",
+      "kind": "other",
+      "confidence": "confirmed",
+      "basis": ".WAD level files, level folders and zips inside"
+    },
+    {
+      "pattern": "DOOM2",
+      "title": "Doom II add-on levels",
+      "kind": "other",
+      "confidence": "confirmed",
+      "basis": ".WAD and .ZIP level files with level text files"
+    },
+    {
+      "pattern": "DRIVERS",
+      "title": "Device drivers",
+      "kind": "redistributable",
+      "confidence": "likely",
+      "basis": "Plainly named drivers folder"
+    },
+    {
+      "pattern": "DSETUP.DLL",
+      "title": "DirectX setup library",
+      "kind": "redistributable",
+      "confidence": "likely",
+      "basis": "DSETUP DLL shipped with DirectX setup files"
+    },
+    {
+      "pattern": "DUKE3D",
+      "title": "Duke Nukem 3D shareware and add-on maps (disc dependent)",
+      "kind": "other",
+      "confidence": "likely",
+      "basis": "1996 has DUKE3D.EXE and DUKE3D.GRP; later discs hold .MAP add-on levels"
+    },
+    {
+      "pattern": "EARTHL",
+      "title": "EarthLink internet access software",
+      "kind": "other",
+      "confidence": "confirmed",
+      "basis": "Children 14DAY, 3DAY, IEXPLOR, QUIKTIME; browser and QuickTime installers"
+    },
+    {
+      "pattern": "ELINK",
+      "title": "EarthLink internet access software",
+      "kind": "other",
+      "confidence": "confirmed",
+      "basis": "Children NSCOMM, MSIE4, DIALER; NETSCAPE.EXE and ACCESS.EXE inside"
+    },
+    {
+      "pattern": "Engine",
+      "title": "Disc interface engine and browser setup",
+      "kind": "interface",
+      "confidence": "confirmed",
+      "basis": "loading.html, images, explorer folder, ie5setup.exe and IE4SETUP.EXE"
+    },
+    {
+      "pattern": "ERAD",
+      "title": "Eradicator demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "ERAD.001 installer data; title expanded from abbreviation"
+    },
+    {
+      "pattern": "E_VIDEO",
+      "title": "Game video files",
+      "kind": "video",
+      "confidence": "likely",
+      "basis": ".MUX files named intro, credits, dead, ice, sin; source game unproved"
+    },
+    {
+      "pattern": "FALCON4",
+      "title": "Falcon 4.0 demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "falcon4.exe, Demo.z and F4demokeys.pdf inside"
+    },
+    {
+      "pattern": "FBPRO97",
+      "title": "Front Page Sports: Football Pro '97 demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "HIKE.EXE plus football help and data in an FBPRO97 folder"
+    },
+    {
+      "pattern": "FCPRESS",
+      "title": "NBA Full Court Press trial",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "FCPTRIAL files; IA Nov 1996 list names NBA Full Court Press"
+    },
+    {
+      "pattern": "FF7DEMO",
+      "title": "Final Fantasy VII demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "Character bitmaps cloudres.bmp, aerithres.bmp, tifares.bmp inside"
+    },
+    {
+      "pattern": "FFART",
+      "title": "Game art assets",
+      "kind": "other",
+      "confidence": "likely",
+      "basis": "TGA and TIF logo and background art, EPICGREY.TIF, EPICSKY.TIF; game unproved"
+    },
+    {
+      "pattern": "FIFADEMO",
+      "title": "FIFA Soccer demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "FIFADEMO.EXE inside a plainly named folder"
+    },
+    {
+      "pattern": "FILMS",
+      "title": "Film and video clips",
+      "kind": "video",
+      "confidence": "likely",
+      "basis": "Many .SMK, .WAV and .FLI files plus DIGPSND.EXE; source game unproved"
+    },
+    {
+      "pattern": "ForceCom",
+      "title": "Force Commander demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "FocomDemo.exe inside; full title expanded from abbreviation"
+    },
+    {
+      "pattern": "FORSAKEN",
+      "title": "Forsaken demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "DATA.Z and FORSAKEN.ICO; IA May 1998 list names Forsaken"
+    },
+    {
+      "pattern": "FPSBASEB",
+      "title": "Front Page Sports: Baseball demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "BB98DML.EXE inside an abbreviated folder"
+    },
+    {
+      "pattern": "FPSGOLF",
+      "title": "Front Page Sports: Golf demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "Sierra golf files and course.sol; IA Jun 1997 list names Front Page Sports Golf"
+    },
+    {
+      "pattern": "FRANK",
+      "title": "Frankenstein game demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "FRANKIE.LIB, QuickTime movies and lab content folders; exact title not proved"
+    },
+    {
+      "pattern": "GANGDEMO",
+      "title": "Gangsters demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "gangsters.exe inside a GANGDEMO folder"
+    },
+    {
+      "pattern": "GENE",
+      "title": "Gene Wars demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "DEMO.EXE and speech files SGEN.SPE, ZGEN.SPE; IA list names Gene Wars"
+    },
+    {
+      "pattern": "GENIE",
+      "title": "GEnie online service games",
+      "kind": "other",
+      "confidence": "likely",
+      "basis": "CYBERSTK and AIRWARRI child folders; IA Oct 1995 list names Genie service"
+    },
+    {
+      "pattern": "gk3",
+      "title": "Gabriel Knight 3 demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "gabe3dem.exe inside; title expanded from abbreviation"
+    },
+    {
+      "pattern": "GNMDEMO",
+      "title": "Get Medieval demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "GNM.exe with textures and data; IA Oct 1998 list names Get Medieval"
+    },
+    {
+      "pattern": "GNOME",
+      "title": "G-Nome demo (1996) and Star Wars Episode I: Racer demo (1999)",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "Disc dependent: G-NOME.EXE in 1996; RACER.EXE and SWEP1RCR.EXE in 1999"
+    },
+    {
+      "pattern": "GOLFPRO",
+      "title": "Golf Pro demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "GOLFPRO.EXE and GOLFDEMO.ICO inside"
+    },
+    {
+      "pattern": "Goodies",
+      "title": "Bonus software and extras",
+      "kind": "other",
+      "confidence": "confirmed",
+      "basis": "Worminator full version, tuxracer zip, 3dmark2000.exe, Coconut Monkey skins"
+    },
+    {
+      "pattern": "GPLDEMO",
+      "title": "Grand Prix Legends demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "GPL.EXE and TRACKS/WATGLEN/WATGLEN.DAT inside"
+    },
+    {
+      "pattern": "H2DEMO",
+      "title": "Hexen II demo (1997) and likely Heretic II demo (1999)",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "1997 has Install/Hexen2/h2.exe; 1999 h2demo.exe size matches Heretic II demo"
+    },
+    {
+      "pattern": "H3DEMO",
+      "title": "Heroes of Might and Magic III demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "h3demo.exe; IA Jul 1999 list names Heroes of Might and Magic III"
+    },
+    {
+      "pattern": "HALFLIFE",
+      "title": "Half-Life: Uplink demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "hluplink.exe inside"
+    },
+    {
+      "pattern": "HaloMovie",
+      "title": "Halo E3 2000 movie",
+      "kind": "video",
+      "confidence": "confirmed",
+      "basis": "Only file is halo_e3_2000.mpg"
+    },
+    {
+      "pattern": "HBDEMO",
+      "title": "HyperBlade demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "HYPERX.EXE and HB_3D.AVI; IA Nov 1996 list names HyperBlade"
+    },
+    {
+      "pattern": "HEAT",
+      "title": "HEAT online play software",
+      "kind": "other",
+      "confidence": "likely",
+      "basis": "katalyst installer in a HEAT folder"
+    },
+    {
+      "pattern": "HELLBEND",
+      "title": "Hellbender trial",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "HELTRIAL.EXE and HELLBNDX.EXE inside"
+    },
+    {
+      "pattern": "HERETIC",
+      "title": "Heretic add-on levels",
+      "kind": "other",
+      "confidence": "confirmed",
+      "basis": ".WAD level files, level folders and zips inside"
+    },
+    {
+      "pattern": "HEXEN",
+      "title": "Hexen add-on levels",
+      "kind": "other",
+      "confidence": "confirmed",
+      "basis": ".WAD level files, level zips and text files inside"
+    },
+    {
+      "pattern": "HG2DEMO",
+      "title": "Heavy Gear II demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "Only hg2demo.exe inside; title expanded from abbreviation"
+    },
+    {
+      "pattern": "HGEAR",
+      "title": "Heavy Gear demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "HG.EXE, HEAVYG.PRJ and HGSHELL.DLL inside"
+    },
+    {
+      "pattern": "HighHeat",
+      "title": "High Heat Baseball 2002 demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "InstallShield cab and ReadMe_PCG.txt; IA Mar 2001 list names the game"
+    },
+    {
+      "pattern": "Hitman",
+      "title": "Hitman demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "InstallShield cab in a plainly named Hitman folder"
+    },
+    {
+      "pattern": "HODJPODJ",
+      "title": "Hodj 'n' Podj demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "HNPDEMO.EXE plus HNPMAZE.DLL and HNPRIDL.DLL inside"
+    },
+    {
+      "pattern": "HORR",
+      "title": "Resident Evil game data",
+      "kind": "other",
+      "confidence": "confirmed",
+      "basis": "HORR/USA/MOVIE/PU.AVI plus .RDT, .EMD, .PAK files match Resident Evil PC layout"
+    },
+    {
+      "pattern": "HOSPDEMO",
+      "title": "Theme Hospital demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "HOSP/HOSPITAL.EXE; IA Jun 1997 list names Theme Hospital"
+    },
+    {
+      "pattern": "HOYLE",
+      "title": "Hoyle Classic Games demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "HOYLE5.ICO plus Sierra SCI resources; exact edition not proved"
+    },
+    {
+      "pattern": "I76DEMO",
+      "title": "Interstate '76 demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "I76.EXE and I76DEMO.EXE inside"
+    },
+    {
+      "pattern": "ICEBREAK",
+      "title": "Icebreaker demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "ICE.EXE and ICE.Z in a plainly named folder"
+    },
+    {
+      "pattern": "ICON.ICO",
+      "title": "Disc icon",
+      "kind": "other",
+      "confidence": "confirmed",
+      "basis": "Plainly named icon file at disc root"
+    },
+    {
+      "pattern": "IMAGINE",
+      "title": "ImagiNation Network online service",
+      "kind": "other",
+      "confidence": "likely",
+      "basis": "INN child folder with INN.BAT; IA Oct 1995 list names ImagiNation service"
+    },
+    {
+      "pattern": "INCDEMO",
+      "title": "Incubation demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "IncubationDemo.exe inside"
+    },
+    {
+      "pattern": "INSTALL.EXE",
+      "title": "Disc installer",
+      "kind": "interface",
+      "confidence": "likely",
+      "basis": "Root install executable; exact role varies by disc"
+    },
+    {
+      "pattern": "IVANDEMO",
+      "title": "Krazy Ivan demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "KRAZY.EXE, movies and PSYGLOGO.PMM inside an IVANDEMO folder"
+    },
+    {
+      "pattern": "JA2DEMO",
+      "title": "Jagged Alliance 2 demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "InstallShield cab; IA Oct 1998 list names Jagged Alliance 2"
+    },
+    {
+      "pattern": "KAINDEMO",
+      "title": "Legacy of Kain demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "KAINDEMO.EXE and KAIN data; exact subtitle not proved"
+    },
+    {
+      "pattern": "KINGPIN",
+      "title": "Kingpin demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "Only executable is KPDEMO.EXE; IA Jun 1999 list names Kingpin"
+    },
+    {
+      "pattern": "LAUNCH",
+      "title": "Disc launcher files",
+      "kind": "interface",
+      "confidence": "likely",
+      "basis": "Plainly named launch folder"
+    },
+    {
+      "pattern": "LEGALESE.TXT",
+      "title": "Legal notices",
+      "kind": "docs",
+      "confidence": "confirmed",
+      "basis": "Plainly named legal text file at disc root"
+    },
+    {
+      "pattern": "Lemmings",
+      "title": "Lemmings demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "lemdemo.exe inside"
+    },
+    {
+      "pattern": "LEV06",
+      "title": "Level 6 movie and game data",
+      "kind": "video",
+      "confidence": "likely",
+      "basis": ".SAN and .CHK data beside OPEN and CREDITS on Jun 1996 disc; game unproved"
+    },
+    {
+      "pattern": "LICENSE.TXT",
+      "title": "License text",
+      "kind": "docs",
+      "confidence": "confirmed",
+      "basis": "Plainly named license file at disc root"
+    },
+    {
+      "pattern": "links2000",
+      "title": "Links LS 2000 demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "LinksLS2000.EXE; IA Apr 2000 list names Links LS 2000 demo"
+    },
+    {
+      "pattern": "LINKSLS",
+      "title": "Links LS golf demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "LINKSLS.EXE, LATROBE_.CRX and PALMER.ANI inside"
+    },
+    {
+      "pattern": "LORDSII",
+      "title": "Lords of the Realm II demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "LORDS2.EXE and Sierra installer inside"
+    },
+    {
+      "pattern": "LSL7",
+      "title": "Leisure Suit Larry 7 demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "Sierra SCI resources and LARPOPUP files in an LSL7 folder"
+    },
+    {
+      "pattern": "Majesty",
+      "title": "Majesty demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "InstallShield cab and readme-majesty.rtf; IA Apr 2000 list names Majesty"
+    },
+    {
+      "pattern": "MANUAL",
+      "title": "Manuals",
+      "kind": "docs",
+      "confidence": "likely",
+      "basis": "Plainly named manual folder"
+    },
+    {
+      "pattern": "MAXDEMO",
+      "title": "M.A.X. demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "MAXRUN.EXE and MAX.RES; IA Nov 1996 list names M.A.X."
+    },
+    {
+      "pattern": "MDK2",
+      "title": "MDK2 demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "MDK2Demo.exe inside"
+    },
+    {
+      "pattern": "Mech4",
+      "title": "MechWarrior 4 demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "MW4.EXE and Mechwarrior4.txt; IA Feb 2001 list names MechWarrior 4 demo"
+    },
+    {
+      "pattern": "MEDIA",
+      "title": "Disc interface media",
+      "kind": "interface",
+      "confidence": "confirmed",
+      "basis": "Director files MAIN.DXR, DEMOS.DXR, REVIEWS.DXR, INTRO.DXR plus databases"
+    },
+    {
+      "pattern": "MEGARACE",
+      "title": "MegaRace 2 demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "MEGA2.BAT plus cars and tracks folders"
+    },
+    {
+      "pattern": "MENU.BAT",
+      "title": "Disc menu launcher",
+      "kind": "interface",
+      "confidence": "likely",
+      "basis": "Plainly named menu batch file at disc root"
+    },
+    {
+      "pattern": "MHDEMO",
+      "title": "Motorhead demo (1998) and smaller MH installer (1997)",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "mhfoxintro.exe in 1998; IA Oct 1998 list names Motorhead"
+    },
+    {
+      "pattern": "MINIGOLF",
+      "title": "Mini Golf Deluxe demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "mgdlxdmo.exe inside; title expanded from executable abbreviation"
+    },
+    {
+      "pattern": "MONKEY",
+      "title": "Coconut Monkey extras",
+      "kind": "other",
+      "confidence": "likely",
+      "basis": "Monkey folder beside disc interface files"
+    },
+    {
+      "pattern": "MORPHEUS",
+      "title": "Morpheus demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "MorpheusDemo folder and Demo.Map inside"
+    },
+    {
+      "pattern": "Motocross2",
+      "title": "Motocross Madness 2 demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "MCM2PCG.exe inside; full title expanded from abbreviation"
+    },
+    {
+      "pattern": "MOTORACE",
+      "title": "Moto Racer demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "PlayDemo.exe and Moto data; web listing identifies MOTORACE as Moto Racer demo"
+    },
+    {
+      "pattern": "MOTS",
+      "title": "Jedi Knight: Mysteries of the Sith demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "SITH.EXE and SITH.DOC; IA May 1998 list names Mysteries of the Sith"
+    },
+    {
+      "pattern": "Movies",
+      "title": "Movie clips",
+      "kind": "video",
+      "confidence": "likely",
+      "basis": "Movie files in a plainly named Movies folder"
+    },
+    {
+      "pattern": "MPLAYER",
+      "title": "Mplayer online play software",
+      "kind": "other",
+      "confidence": "confirmed",
+      "basis": "Plainly named folder; IA Nov 1996 list names Mplayer"
+    },
+    {
+      "pattern": "MSPRING",
+      "title": "MindSpring PipeLine+ internet access software",
+      "kind": "other",
+      "confidence": "confirmed",
+      "basis": "INSTALL and MANUAL folders; web listing names MindSpring PipeLine+ installer"
+    },
+    {
+      "pattern": "MUPPETS",
+      "title": "Muppet Treasure Island demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "MTIWIN95.EXE, MUP_DATA.MPL and Kermit screenshots inside"
+    },
+    {
+      "pattern": "MW2DEMO",
+      "title": "MechWarrior 2 demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "MW2DEMO.EXE inside"
+    },
+    {
+      "pattern": "MW3DEMO",
+      "title": "MechWarrior 3 demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "MW3Demo.exe; IA Jun 1999 list names MechWarrior 3"
+    },
+    {
+      "pattern": "MYTHDEMO",
+      "title": "Myth demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "Plainly encoded folder name with InstallShield cab; which Myth game unproved"
+    },
+    {
+      "pattern": "NCAA",
+      "title": "NCAA sports game demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "NCAA.ICO and DATA.Z inside; exact title not proved"
+    },
+    {
+      "pattern": "NETFGHTR",
+      "title": "Net Fighter demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "Only NF20.EXE inside; title expanded from folder abbreviation"
+    },
+    {
+      "pattern": "NFS",
+      "title": "Need for Speed demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "NFS.EXE and RUNNFS.BAT; IA Oct 1995 list names Need for Speed"
+    },
+    {
+      "pattern": "NHL2000",
+      "title": "NHL 2000 demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "NHL2000DEMO.EXE inside"
+    },
+    {
+      "pattern": "NOCTURNE",
+      "title": "Nocturne demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "InstallShield cab; IA Nov 1999 list names Nocturne demo"
+    },
+    {
+      "pattern": "NoEscape",
+      "title": "No Escape demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "noescapedemo.exe inside; IA Feb 2001 list names No Escape"
+    },
+    {
+      "pattern": "ODDWRLD",
+      "title": "Oddworld: Abe's Oddysee demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "ABEODD.EXE inside an abbreviated folder"
+    },
+    {
+      "pattern": "ODIUM",
+      "title": "Odium demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "ODIUM.EXE and readme; IA Nov 1999 list names Odium"
+    },
+    {
+      "pattern": "Oni",
+      "title": "Oni demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "OniDemo.exe inside; IA Feb 2001 list names Oni"
+    },
+    {
+      "pattern": "OPEN",
+      "title": "Opening movie data",
+      "kind": "video",
+      "confidence": "likely",
+      "basis": ".SAN and .CHK opening files beside CREDITS and LEV06; game unproved"
+    },
+    {
+      "pattern": "OUTPOST2",
+      "title": "Outpost 2 demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "InstallShield setup in a plainly named folder"
+    },
+    {
+      "pattern": "PALACE",
+      "title": "The Palace online chat software",
+      "kind": "other",
+      "confidence": "likely",
+      "basis": "PAL-201.EXE, 32Pal_30.EXE and 16PAL_21.EXE installers inside"
+    },
+    {
+      "pattern": "PATCHES",
+      "title": "Game patches",
+      "kind": "patch",
+      "confidence": "confirmed",
+      "basis": "Patch executables and zips in a plainly named folder"
+    },
+    {
+      "pattern": "PCG-READ.TXT",
+      "title": "PC Gamer disc readme",
+      "kind": "docs",
+      "confidence": "confirmed",
+      "basis": "Plainly named PCG readme file at disc root"
+    },
+    {
+      "pattern": "PCG.BAT",
+      "title": "Disc launcher batch file",
+      "kind": "interface",
+      "confidence": "likely",
+      "basis": "Plainly named PCG batch file at disc root"
+    },
+    {
+      "pattern": "PCGAMER.EXE",
+      "title": "PC Gamer disc interface",
+      "kind": "interface",
+      "confidence": "likely",
+      "basis": "Root interface executable beside MEDIA and CM.EXE"
+    },
+    {
+      "pattern": "pcgamer2.exe",
+      "title": "PC Gamer disc interface",
+      "kind": "interface",
+      "confidence": "likely",
+      "basis": "Root PC Gamer interface executable"
+    },
+    {
+      "pattern": "PCGICON.ICO",
+      "title": "PC Gamer disc icon",
+      "kind": "other",
+      "confidence": "confirmed",
+      "basis": "Plainly named PCG icon file at disc root"
+    },
+    {
+      "pattern": "PGDEMO",
+      "title": "Panzer General II demo (1997) and unidentified PG demo (1998)",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "1997 sleeve lists Panzer General II; 1998 folder has only installer and QuickTime"
+    },
+    {
+      "pattern": "PHARAOH",
+      "title": "Pharaoh demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "EULADEMO.DOC and pharaoh.ico; IA Nov 1999 list names Pharaoh"
+    },
+    {
+      "pattern": "PINBALL",
+      "title": "Pinball demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "RUNPBALL.BAT and ABS_DEMO.EXE inside"
+    },
+    {
+      "pattern": "PLAYNET",
+      "title": "PlayNet online play software",
+      "kind": "other",
+      "confidence": "likely",
+      "basis": "DOOM1N2.EXE and HERETIC.EXE; IA Oct 1995 list names PlayNet service"
+    },
+    {
+      "pattern": "PSDEMO",
+      "title": "PowerSlave demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "PS.EXE and PWRSLAVE.LID inside"
+    },
+    {
+      "pattern": "PUNKGRUB",
+      "title": "Necrobius demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "N_BIUS.EXE is listed in ScummVM tables as the Necrobius demo executable"
+    },
+    {
+      "pattern": "Q2DEMO",
+      "title": "Quake II demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "q2demo.exe inside"
+    },
+    {
+      "pattern": "Q3Arena",
+      "title": "Quake III Arena demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "Q3ADemo.exe inside"
+    },
+    {
+      "pattern": "QFG5DEMO",
+      "title": "Quest for Glory V demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "Sierra installer and SIERRA.INF; IA May 1998 list names Quest for Glory V"
+    },
+    {
+      "pattern": "QUAKE",
+      "title": "Quake add-on levels",
+      "kind": "other",
+      "confidence": "confirmed",
+      "basis": ".BSP, .MAP and .ZIP level files with readmes; no Quake executable"
+    },
+    {
+      "pattern": "Rayman2",
+      "title": "Rayman 2 demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "Rayman2Demo.exe inside"
+    },
+    {
+      "pattern": "RE2DEMO",
+      "title": "Resident Evil 2 demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "RESIDENT.EXE and LEONU.EXE inside"
+    },
+    {
+      "pattern": "README",
+      "title": "Disc readme notes",
+      "kind": "docs",
+      "confidence": "confirmed",
+      "basis": "Readme and note text files inside"
+    },
+    {
+      "pattern": "README.TXT",
+      "title": "Disc readme",
+      "kind": "docs",
+      "confidence": "confirmed",
+      "basis": "Plainly named readme file at disc root"
+    },
+    {
+      "pattern": "REDALERT",
+      "title": "Command & Conquer: Red Alert add-on maps",
+      "kind": "other",
+      "confidence": "likely",
+      "basis": ".MPR map files, zips and FAQ text inside"
+    },
+    {
+      "pattern": "REDGUARD",
+      "title": "The Elder Scrolls Adventures: Redguard demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "Demo preinstall readme.txt, RGFX.EXE and BethSoft.URL inside"
+    },
+    {
+      "pattern": "REDIST",
+      "title": "DirectX redistributable files",
+      "kind": "redistributable",
+      "confidence": "confirmed",
+      "basis": "DIRECTX child folder, DSETUP.DLL and DirectX setup executables"
+    },
+    {
+      "pattern": "REDLINE",
+      "title": "Redline demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "RLSPDEMO.EXE and Redline.exe inside"
+    },
+    {
+      "pattern": "RIDDLE",
+      "title": "The Riddle of Master Lu demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "RIDDLE.EXE, RUNROML.BAT and walkthrough inside"
+    },
+    {
+      "pattern": "RogueSpear",
+      "title": "Rainbow Six: Rogue Spear demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "roguespeardemo.exe inside; series prefix inferred"
+    },
+    {
+      "pattern": "ROLLCAGE",
+      "title": "Rollcage demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "InstallShield setup in a plainly named folder"
+    },
+    {
+      "pattern": "RT2DEMO",
+      "title": "Railroad Tycoon II demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "Only SETUPEX.EXE inside; title expanded from RT2 abbreviation"
+    },
+    {
+      "pattern": "Rune",
+      "title": "Rune demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "RuneDemo.exe inside; IA Feb 2001 list names Rune"
+    },
+    {
+      "pattern": "SANCTUM",
+      "title": "Sanctum online game installer",
+      "kind": "other",
+      "confidence": "likely",
+      "basis": "SanctumCurrent.exe and SanctumSoundSetup.EXE; NIOGA Sanctum was online game"
+    },
+    {
+      "pattern": "SANIDEMO",
+      "title": "Sanitarium demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "SNTRM.EXE and ASYLUM.DAT; IA Mar 1998 list names Sanitarium"
+    },
+    {
+      "pattern": "SC3DEMO",
+      "title": "Star Control 3 demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "Folder plainly encodes SC3 demo; IA disc list names Star Control 3"
+    },
+    {
+      "pattern": "SCREENSH",
+      "title": "Screenshots",
+      "kind": "other",
+      "confidence": "confirmed",
+      "basis": "PCX screenshot files in a plainly named folder"
+    },
+    {
+      "pattern": "SEPTERRA",
+      "title": "Septerra Core demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "Only SEPTERRA.EXE inside; Core subtitle inferred from the 1999 game"
+    },
+    {
+      "pattern": "SETUP.EXE",
+      "title": "Disc setup program",
+      "kind": "interface",
+      "confidence": "likely",
+      "basis": "Root setup executable; exact role varies by disc"
+    },
+    {
+      "pattern": "SETUP.LST",
+      "title": "Setup file list",
+      "kind": "docs",
+      "confidence": "likely",
+      "basis": "Plainly named setup list at disc root"
+    },
+    {
+      "pattern": "SHANGHAI",
+      "title": "Shanghai: Dynasty demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "Dynasty Demo.exe and mdemoq3 data inside"
+    },
+    {
+      "pattern": "SHGMDEMO",
+      "title": "Shanghai: Great Moments demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "SHGM.EXE and DATA/MJONGG files; web notes place Shanghai Great Moments in SHGM"
+    },
+    {
+      "pattern": "SHIVERS2",
+      "title": "Shivers II demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "RSHIVERS.EXE and S2DEMO.ICO inside"
+    },
+    {
+      "pattern": "SHOCK2",
+      "title": "System Shock 2 demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "Only SHOCK2.EXE inside; full title expanded from abbreviation"
+    },
+    {
+      "pattern": "SKY32V3C.DLL",
+      "title": "Interface support library",
+      "kind": "other",
+      "confidence": "likely",
+      "basis": "Root DLL beside disc interface files; specific vendor unproved"
+    },
+    {
+      "pattern": "SKYNET",
+      "title": "Terminator: Skynet demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "SKYNET.EXE and SKYDEMO.ZIP inside"
+    },
+    {
+      "pattern": "sof",
+      "title": "Soldier of Fortune demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "sof.exe and readme-sof.rtf; IA Apr 2000 list names Soldier of Fortune"
+    },
+    {
+      "pattern": "Software",
+      "title": "Disc software bundle: demos and extras",
+      "kind": "other",
+      "confidence": "confirmed",
+      "basis": "Children Demos, Extras, Files, ELINK; demo exes for NOLF, Fallout Tactics, IGI"
+    },
+    {
+      "pattern": "SPECOPS",
+      "title": "Spec Ops demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "specExec.exe and spec3DFX.exe inside"
+    },
+    {
+      "pattern": "SSFII",
+      "title": "Super Street Fighter II Turbo demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "SF2TURBO.1, INSTSSF2.BAT and GAMETEK.PCX inside"
+    },
+    {
+      "pattern": "STARDEMO",
+      "title": "Starsiege demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "SSDemo.exe; IA Jul 1999 list names Starsiege"
+    },
+    {
+      "pattern": "START31.EXE",
+      "title": "Disc interface launcher for Windows 3.1",
+      "kind": "interface",
+      "confidence": "likely",
+      "basis": "Root launcher beside MEDIA on Windows 3.1 era discs"
+    },
+    {
+      "pattern": "START95.EXE",
+      "title": "Disc interface launcher for Windows 95",
+      "kind": "interface",
+      "confidence": "likely",
+      "basis": "Root launcher beside MEDIA on Windows 95 era discs"
+    },
+    {
+      "pattern": "startdisc.exe",
+      "title": "Disc launcher",
+      "kind": "interface",
+      "confidence": "likely",
+      "basis": "Plainly named start-disc executable at disc root"
+    },
+    {
+      "pattern": "STORE",
+      "title": "Bundled trial software sampler",
+      "kind": "other",
+      "confidence": "likely",
+      "basis": "Trial programs brickspc.exe, eudorapc.exe, Marblespc.EXE, Vegaspc.exe"
+    },
+    {
+      "pattern": "STRUCTOR",
+      "title": "Constructor demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "GAME.EXE with FLICS and GFX data; Sep 1997 sleeve lists Constructor"
+    },
+    {
+      "pattern": "SWARM",
+      "title": "Swarm demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "SwarmDmo.exe inside"
+    },
+    {
+      "pattern": "SWAT3",
+      "title": "SWAT 3 demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "swat3demo.exe inside"
+    },
+    {
+      "pattern": "SZDEMO",
+      "title": "Slave Zero demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "Setup cab and readme; IA Jun 1999 list names Slave Zero"
+    },
+    {
+      "pattern": "TACHYON",
+      "title": "Tachyon: The Fringe demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "InstallShield cab and TAC_BGND.BMP; IA Nov 1999 list names Tachyon"
+    },
+    {
+      "pattern": "TeamArena",
+      "title": "Quake III: Team Arena demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "TeamArenaDemo.exe; IA Mar 2001 list names Quake III: Team Arena"
+    },
+    {
+      "pattern": "TEKWAR",
+      "title": "William Shatner's TekWar demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "TEKD1.EXE and MANUAL.TXT inside"
+    },
+    {
+      "pattern": "TEN",
+      "title": "Total Entertainment Network online play software",
+      "kind": "other",
+      "confidence": "likely",
+      "basis": "InstallShield DATA.Z; IA Nov 1996 list names Total Entertainment Network"
+    },
+    {
+      "pattern": "TERANOVA",
+      "title": "Terra Nova: Strike Force Centauri demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "REALTN.BAT plus demo sound and resource files"
+    },
+    {
+      "pattern": "TheFallen",
+      "title": "Star Trek: Deep Space Nine: The Fallen demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "Plainly named TheFallen folder on Sep 2000 disc; series prefix inferred"
+    },
+    {
+      "pattern": "thief2",
+      "title": "Thief II demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "thief2.exe and readme-thief2.rtf; IA Apr 2000 list names Thief II demo"
+    },
+    {
+      "pattern": "TIMECO",
+      "title": "Time Commando demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "TIMEWIN.EXE, DEMO.HQR and stage demo files inside"
+    },
+    {
+      "pattern": "TIMEGATE",
+      "title": "Time Gate: Knight's Chase demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "TIMEGATE.EXE and DEMO.BAT inside; subtitle inferred"
+    },
+    {
+      "pattern": "TimeMachine",
+      "title": "The Time Machine demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "TimeMachineDemo.exe inside"
+    },
+    {
+      "pattern": "TLAPSE",
+      "title": "Time Lapse demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "LAPSE.EXE, TLOVIEW.EXE and TL.EXE inside; exact subtitle not proved"
+    },
+    {
+      "pattern": "TLEDEMO",
+      "title": "The Last Express demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "EXPRESS.EXE, DEMO.HPF and blue.egg inside"
+    },
+    {
+      "pattern": "TOAWDEMO",
+      "title": "The Operational Art of War demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "opart_md.exe, OPART.HLP and scenarios; IA Oct 1998 list names the game"
+    },
+    {
+      "pattern": "TOMBRAID",
+      "title": "Tomb Raider demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "LEVEL2.PHD and TITLE.PHD game data inside"
+    },
+    {
+      "pattern": "TOPGUN",
+      "title": "Top Gun demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "Plainly named folder with movies, sound, maps and install files"
+    },
+    {
+      "pattern": "tryb4uby",
+      "title": "Try before you buy game installers",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "Folder name reads try before you buy; contains fdpc.exe and qukpc.exe only"
+    },
+    {
+      "pattern": "UGROUND",
+      "title": "PC Gamer Underground disc interface",
+      "kind": "interface",
+      "confidence": "confirmed",
+      "basis": "LAUNCHER.EXE with IMAGE and DEMOS menu assets; sleeve calls it Underground"
+    },
+    {
+      "pattern": "UnrealTournament",
+      "title": "Unreal Tournament demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "UTDemo338.exe inside"
+    },
+    {
+      "pattern": "V12BASE.DLL",
+      "title": "Interface support library",
+      "kind": "other",
+      "confidence": "likely",
+      "basis": "Root DLL beside disc interface files; specific vendor unproved"
+    },
+    {
+      "pattern": "V12LIB.DLL",
+      "title": "Interface support library",
+      "kind": "other",
+      "confidence": "likely",
+      "basis": "Root DLL beside disc interface files; specific vendor unproved"
+    },
+    {
+      "pattern": "VRSOCCER",
+      "title": "VR Soccer demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "SOCCER.EXE and VRSOCCER.BAT inside"
+    },
+    {
+      "pattern": "VSRS",
+      "title": "The Simpsons: Virtual Springfield demo data",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": ".VSR resource files DEMO.VSR, CHARS.VSR, FRONTEND.VSR on Aug 1997 disc"
+    },
+    {
+      "pattern": "WAR2",
+      "title": "Warcraft II add-on scenarios",
+      "kind": "other",
+      "confidence": "confirmed",
+      "basis": ".PUD scenario files and text files inside"
+    },
+    {
+      "pattern": "WARCRAFT",
+      "title": "Warcraft add-on scenarios",
+      "kind": "other",
+      "confidence": "confirmed",
+      "basis": ".PUD scenario files and text files inside"
+    },
+    {
+      "pattern": "WARGASM",
+      "title": "Wargasm demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "tank.exe and wargasm.xfs in a plainly named folder"
+    },
+    {
+      "pattern": "Warlords",
+      "title": "Warlords Battlecry demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "WarlordsBattlecryDemo.exe inside"
+    },
+    {
+      "pattern": "WARWIND",
+      "title": "War Wind demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "Plainly named folder on Nov 1996 disc"
+    },
+    {
+      "pattern": "WARWIND2",
+      "title": "War Wind II demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "InstallShield setup in a plainly named folder"
+    },
+    {
+      "pattern": "WC4DEMO",
+      "title": "Wing Commander IV demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "WC4DEMO.EXE and WC4.BAT inside"
+    },
+    {
+      "pattern": "WCPDEMO",
+      "title": "Wing Commander Prophecy demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "WCPDEMO.EXE and .tre data; IA Mar 1998 list names Wing Commander Prophecy"
+    },
+    {
+      "pattern": "WELCOME.EXE",
+      "title": "Disc welcome program",
+      "kind": "interface",
+      "confidence": "likely",
+      "basis": "Plainly named welcome executable at disc root"
+    },
+    {
+      "pattern": "WESTDEMO",
+      "title": "West Front demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "wfdemo.exe plus unit and weapon sounds; IA Jun 1999 list names West Front"
+    },
+    {
+      "pattern": "Whee.wav",
+      "title": "Interface sound effect",
+      "kind": "other",
+      "confidence": "likely",
+      "basis": "Sound file at disc root beside interface files"
+    },
+    {
+      "pattern": "WINVIDEO",
+      "title": "Microsoft Video for Windows runtime",
+      "kind": "redistributable",
+      "confidence": "likely",
+      "basis": "AVICAP, AVIFILE and ICCVID setup payloads inside"
+    },
+    {
+      "pattern": "WINZIP",
+      "title": "WinZip archive utility",
+      "kind": "other",
+      "confidence": "confirmed",
+      "basis": "winzip95.exe inside"
+    },
+    {
+      "pattern": "WIPEOUT",
+      "title": "Wipeout demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "D3DDEMO.DOC and DirectX files inside"
+    },
+    {
+      "pattern": "WON",
+      "title": "World Opponent Network online play software",
+      "kind": "other",
+      "confidence": "likely",
+      "basis": "Only WON.EXE; web listing shows Sierra WON contents inside the Feb 1999 file"
+    },
+    {
+      "pattern": "WPZDEMO",
+      "title": "WayPoint Zeta demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "zeta.ico and setup cab; IA Oct 1998 list names WayPoint Zeta"
+    },
+    {
+      "pattern": "X-COMD~1",
+      "title": "X-COM: Apocalypse demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "Child folder XCOM3 and XCOMAPOC.EXE inside"
+    },
+    {
+      "pattern": "XTRAS",
+      "title": "Extras",
+      "kind": "other",
+      "confidence": "likely",
+      "basis": "Plainly named extras folder"
+    },
+    {
+      "pattern": "Zeus",
+      "title": "Zeus: Master of Olympus demo",
+      "kind": "demo",
+      "confidence": "confirmed",
+      "basis": "zeusdemo.exe; IA Mar 2001 list names Zeus: Master of Olympus"
+    },
+    {
+      "pattern": "ZGI_DEMO",
+      "title": "Zork: Grand Inquisitor demo",
+      "kind": "demo",
+      "confidence": "likely",
+      "basis": "ZGIWIN.EXE plus Zork1.exe, Zork2.exe, Zork3.exe inside"
+    },
+    {
+      "pattern": "^.+DEMO$",
+      "match": "regex",
+      "title": "{stem} demo (unidentified)",
+      "kind": "demo",
+      "confidence": "unknown",
+      "basis": "Folder name ends in DEMO; the game is not identified"
+    },
+    {
+      "pattern": "^DEMO[0-9]+$",
+      "match": "regex",
+      "title": "{name} demo data (unidentified)",
+      "kind": "demo",
+      "confidence": "unknown",
+      "basis": "Demo folder name; the game is not identified"
+    },
+    {
+      "pattern": "^DSETUP.*\\.DLL$",
+      "match": "regex",
+      "title": "DirectX setup library",
+      "kind": "redistributable",
+      "confidence": "likely",
+      "basis": "DSETUP DLL shipped with DirectX setup files"
+    },
+    {
+      "pattern": "^README(\\..*)?$",
+      "match": "regex",
+      "title": "Disc readme",
+      "kind": "docs",
+      "confidence": "likely",
+      "basis": "Plainly named readme at disc root"
+    },
+    {
+      "pattern": "^AUTORUN\\..*$",
+      "match": "regex",
+      "title": "Disc autorun file",
+      "kind": "interface",
+      "confidence": "likely",
+      "basis": "Plainly named autorun file at disc root"
+    }
+  ]
+}
