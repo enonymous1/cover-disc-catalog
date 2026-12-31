@@ -124,13 +124,13 @@ result.
 
 ## Proof
 
-Numbers from the gate run that produced v0.5.1, not aspirations:
+Numbers from the gate run that produced v0.5.2, not aspirations:
 
 - Python: Ruff lint and format check clean, 80 pytest tests passing,
   including synthetic ISO 9660 and raw BIN fixtures built in-test (no
   binary fixtures, no real disc images in the repo),
   merge-preservation, duplicate-hash, and schema validation tests.
-- Web: TypeScript strict typecheck clean, 43 Vitest tests passing
+- Web: TypeScript strict typecheck clean, 47 Vitest tests passing
   (search, filter, sort, stats, timeline, theme logic, external-link,
   app-shell, screenshot-manifest, favicon, grid/list parity, table
   sorting, and description guards), Vite production build

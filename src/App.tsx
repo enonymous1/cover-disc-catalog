@@ -11,12 +11,14 @@ import {
   formatLabel,
   formatDate,
   hasCatalogedContents,
+  issueMetaLabel,
   loadViewMode,
   parseRoute,
   queryCatalog,
   saveViewMode,
   sortDiscsForTable,
   sortListingFiles,
+  spineLabel,
   timelineBarHeights,
   timelineGroups,
   trackLayoutSummary,
@@ -39,7 +41,7 @@ import {
   type ThemeMode,
 } from "./lib/theme";
 
-const CATALOG_URL = `${import.meta.env.BASE_URL}catalog.json?v=0.5.1`;
+const CATALOG_URL = `${import.meta.env.BASE_URL}catalog.json?v=0.5.2`;
 
 function ThemeIcon({ mode }: { mode: ThemeMode }) {
   if (mode === "light") {
@@ -150,7 +152,7 @@ function DiscCard({ disc }: { disc: Disc }) {
   return (
     <article className={missing ? "disc-card is-missing" : "disc-card"}>
       <div className="disc-spine" aria-hidden="true">
-        <span>{disc.issue ?? disc.date?.slice(0, 4) ?? "?"}</span>
+        <span>{spineLabel(disc)}</span>
       </div>
       <div className="disc-card-body">
         <p className="disc-date">
@@ -177,6 +179,7 @@ function DiscCard({ disc }: { disc: Disc }) {
               : disc.image_files.length > 0
                 ? ` · ${disc.image_files.length} image file${disc.image_files.length === 1 ? "" : "s"}`
                 : " · not indexed yet")}
+          {issueMetaLabel(disc) ? ` · ${issueMetaLabel(disc)}` : ""}
         </p>
         {preview.length > 0 && (
           <ul className="chip-list" aria-label="Some demos on this disc">
@@ -227,7 +230,7 @@ function LazyListing({ disc }: { disc: Disc }) {
   const load = () => {
     if (!disc.listing_file || loading) return;
     setLoading(true);
-    fetch(`${import.meta.env.BASE_URL}${disc.listing_file}?v=0.5.1`)
+    fetch(`${import.meta.env.BASE_URL}${disc.listing_file}?v=0.5.2`)
       .then((response) => {
         if (!response.ok) throw new Error(`listing returned ${response.status}`);
         return response.json() as Promise<ListingPayload>;
@@ -442,6 +445,7 @@ function DiscTable({ discs }: { discs: Disc[] }) {
                     ? ` · ${disc.files_indexed.toLocaleString()} entries`
                     : ""}
                   {archiveOrgCardBadge(disc) ? ` · ${archiveOrgCardBadge(disc)}` : ""}
+                  {issueMetaLabel(disc) ? ` · ${issueMetaLabel(disc)}` : ""}
                 </span>
               </td>
               <td className="col-size">{discSizeLabel(disc)}</td>

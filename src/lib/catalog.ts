@@ -221,6 +221,33 @@ export function discYear(disc: Disc): string | null {
   return disc.date ? disc.date.slice(0, 4) : null;
 }
 
+/**
+ * Card spine label: always the four-digit year so the chronological grid
+ * scans uniformly. Issue codes live in the card meta line instead; a
+ * hand-entered issue (7.1) on the spine read as a different kind of
+ * number than its year neighbors.
+ */
+export function spineLabel(disc: Disc): string {
+  return discYear(disc) ?? "?";
+}
+
+/**
+ * Issue label for card and list meta lines. Hand-entered issue wins,
+ * then the recorded issue code with its provenance, matching the detail
+ * page fact grid wording. Null when neither is known.
+ */
+export function issueMetaLabel(disc: Disc): string | null {
+  if (disc.issue) return `Issue ${disc.issue}`;
+  if (disc.issue_code) {
+    const source =
+      disc.issue_code_source === "archive-org"
+        ? "from Internet Archive match"
+        : "from image filename";
+    return `${disc.issue_code} (${source})`;
+  }
+  return null;
+}
+
 export function discTitle(disc: Disc): string {
   return disc.title ?? disc.volume_label ?? disc.source_filename ?? disc.id;
 }

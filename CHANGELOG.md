@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.5.2 (2026-12-31)
+
+- Card spine consistency: the jewel-case spine now always shows the
+  four-digit year. April 2001 showed its hand-entered issue 7.1 and
+  November 1996 showed 2.10 while every neighbor showed a year, which
+  read as a different kind of number down the chronological grid.
+  The issue label moved into the card meta line (Issue 7.1, or the
+  recorded issue code with its provenance: from image filename, or
+  from Internet Archive match), and the list view row sub-line
+  carries the same label; it previously showed no issue code at
+  all. Detail header and fact grid wording unchanged. Guard tests
+  assert every shipped disc spine matches the year pattern and that
+  April 2001 meta carries Issue 7.1.
+
 ## 0.5.1 (2026-12-31)
 
 - Content descriptions: hand-maintained mapping in

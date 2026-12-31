@@ -11,12 +11,14 @@ import {
   formatBytes,
   formatDate,
   groupFiles,
+  issueMetaLabel,
   loadViewMode,
   parseRoute,
   queryCatalog,
   saveViewMode,
   sortDiscsForTable,
   sortListingFiles,
+  spineLabel,
   timelineBarHeights,
   timelineGroups,
   trackLayoutSummary,
@@ -369,7 +371,7 @@ describe("timeline bars and polish guards (v0.3.1)", () => {
   it("favicon links are present, versioned, and the files exist", () => {
     const html = readFileSync(join(ROOT, "index.html"), "utf8");
     for (const file of ["favicon.svg", "favicon-32.png", "apple-touch-icon.png"]) {
-      expect(html, file).toContain(`${file}?v=0.5.1`);
+      expect(html, file).toContain(`${file}?v=0.5.2`);
       expect(existsSync(join(ROOT, "public", file)), file).toBe(true);
     }
     expect(html).toContain('rel="apple-touch-icon"');
@@ -618,5 +620,57 @@ describe("descriptions, grid/list, sortable tables (v0.5.1)", () => {
     expect(css).toMatch(/\.top-level-list \{[^}]*overflow: visible;/s);
     // Sortable headers carry aria-sort.
     expect(app).toContain("aria-sort={active ?");
+  });
+});
+
+describe("card spine year and issue meta (v0.5.2)", () => {
+  const catalog = JSON.parse(
+    readFileSync(join(ROOT, "public", "catalog.json"), "utf8"),
+  ) as Catalog;
+
+  it("every shipped disc spine is its four-digit year, owned and missing", () => {
+    expect(catalog.discs).toHaveLength(45);
+    for (const entry of catalog.discs) {
+      expect(spineLabel(entry), entry.id).toMatch(/^[0-9]{4}$/);
+      expect(spineLabel(entry), entry.id).toBe(entry.date?.slice(0, 4));
+    }
+  });
+
+  it("April 2001 spine reads 2001 and its meta carries Issue 7.1", () => {
+    const april = catalog.discs.find((d) => d.id === "pcg-2001-04");
+    expect(april?.issue).toBe("7.1");
+    expect(spineLabel(april as Disc)).toBe("2001");
+    expect(issueMetaLabel(april as Disc)).toBe("Issue 7.1");
+    // November 1996 had the same hand-entered issue on its spine.
+    const november = catalog.discs.find((d) => d.id === "pcg-1996-11");
+    expect(spineLabel(november as Disc)).toBe("1996");
+    expect(issueMetaLabel(november as Disc)).toBe("Issue 2.10");
+  });
+
+  it("issue meta keeps provenance and is absent cleanly when unknown", () => {
+    expect(
+      issueMetaLabel(
+        disc({ issue_code: "PCG7_1", issue_code_source: "filename" }),
+      ),
+    ).toBe("PCG7_1 (from image filename)");
+    expect(
+      issueMetaLabel(
+        disc({ issue_code: "Disc 8", issue_code_source: "archive-org" }),
+      ),
+    ).toBe("Disc 8 (from Internet Archive match)");
+    expect(issueMetaLabel(disc({}))).toBeNull();
+    expect(spineLabel(disc({ date: null }))).toBe("?");
+    // Every shipped disc carries an issue label in meta except
+    // December 1996, which has neither an issue nor a code recorded.
+    const unlabeled = catalog.discs.filter((entry) => !issueMetaLabel(entry));
+    expect(unlabeled.map((entry) => entry.id)).toEqual(["pcg-1996-12"]);
+  });
+
+  it("card and list surfaces render spine and meta from the helpers", () => {
+    const app = readFileSync(join(ROOT, "src", "App.tsx"), "utf8");
+    expect(app).toContain("{spineLabel(disc)}");
+    expect(app).not.toContain("disc.issue ?? disc.date");
+    // Card meta line and list cell-sub both carry the issue label.
+    expect(app.match(/issueMetaLabel\(disc\)/g)?.length).toBeGreaterThanOrEqual(4);
   });
 });
