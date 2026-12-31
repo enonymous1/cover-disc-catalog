@@ -10,6 +10,8 @@ archive links only; disc images are never hosted or committed.
 - Install web: `npm ci` (Node >= 20.19)
 - Index disc folders or images: `disc-catalog scan <disc-dir> --metadata data/discs.json --out public/catalog.json`
 - Rebuild collection catalog: `disc-catalog build --metadata data/discs.json --out public/catalog.json`
+- Regenerate sidecars/manifest/DAT after catalog changes: `disc-catalog export-sidecars` (writes `data/exports/`, guard-tested byte-identical)
+- Windows scan of the extracted stash: `scripts/scan-pc-gamer.ps1` (ASCII-only, PowerShell 5.1)
 - Dev: `npm run dev` · Preview build: `npm run preview`
 - Python gate: `python -m ruff check --no-cache .`, `python -m ruff format --check .`, `python -m pytest -q`
 - Web gate: `npm test`, `npm run typecheck`, `npm run build`

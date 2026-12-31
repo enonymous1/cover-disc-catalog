@@ -1,0 +1,51 @@
+{
+  "sidecar_schema_version": 1,
+  "catalog_schema_version": 4,
+  "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
+  "generator_version": "0.4.0",
+  "disc": {
+    "id": "pcg-1997-09",
+    "title": "PC Gamer September 1997",
+    "issue": null,
+    "issue_code": null,
+    "date": "1997-09",
+    "status": "owned",
+    "format": "iso",
+    "multi_image": false,
+    "size_bytes": 557408256,
+    "volume_label": null,
+    "indexed": false,
+    "notes": null
+  },
+  "archive_file": "PC Gamer Sept 1997.7z",
+  "archive": {
+    "archive_bytes": 374641589,
+    "ratio_pct": 67.2,
+    "sha256": "8baff8bd675cec1e0682b954a51d61fb7f265fbbb3e6d2c8e3094c9e04aefafc",
+    "test_result": "pass"
+  },
+  "image_files": [
+    {
+      "filename": "PCGAMER.ISO",
+      "size_bytes": 557408256,
+      "crc32": "0FD704DA",
+      "sha256": null,
+      "modified": "2024-03-10T19:54:22"
+    }
+  ],
+  "track_layout": null,
+  "contents": {
+    "demos": [],
+    "extras": [],
+    "patches": [],
+    "files_indexed": null
+  },
+  "archive_org_status": {
+    "status": "unknown",
+    "identifier": null,
+    "url": null,
+    "checked": null
+  },
+  "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+  "scan_errors": []
+}

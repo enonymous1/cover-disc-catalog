@@ -1,0 +1,51 @@
+{
+  "sidecar_schema_version": 1,
+  "catalog_schema_version": 4,
+  "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
+  "generator_version": "0.4.0",
+  "disc": {
+    "id": "pcg-1996-08",
+    "title": "PC Gamer August 1996",
+    "issue": null,
+    "issue_code": null,
+    "date": "1996-08",
+    "status": "owned",
+    "format": "iso",
+    "multi_image": false,
+    "size_bytes": 546240512,
+    "volume_label": null,
+    "indexed": false,
+    "notes": null
+  },
+  "archive_file": "PC Gamer August 1996.7z",
+  "archive": {
+    "archive_bytes": 373300994,
+    "ratio_pct": 68.3,
+    "sha256": "fadb37c6171c25c232fddee705c57260798f57362d773f7913bae37c5cdd360d",
+    "test_result": "pass"
+  },
+  "image_files": [
+    {
+      "filename": "Image.iso",
+      "size_bytes": 546240512,
+      "crc32": "AE5D652F",
+      "sha256": null,
+      "modified": "2024-03-12T15:51:44"
+    }
+  ],
+  "track_layout": null,
+  "contents": {
+    "demos": [],
+    "extras": [],
+    "patches": [],
+    "files_indexed": null
+  },
+  "archive_org_status": {
+    "status": "unknown",
+    "identifier": null,
+    "url": null,
+    "checked": null
+  },
+  "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+  "scan_errors": []
+}

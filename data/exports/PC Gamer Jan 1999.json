@@ -1,0 +1,58 @@
+{
+  "sidecar_schema_version": 1,
+  "catalog_schema_version": 4,
+  "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
+  "generator_version": "0.4.0",
+  "disc": {
+    "id": "pcg-1999-01",
+    "title": "PC Gamer January 1999",
+    "issue": null,
+    "issue_code": "PCG4_7",
+    "date": "1999-01",
+    "status": "owned",
+    "format": "bin-cue",
+    "multi_image": false,
+    "size_bytes": 782352888,
+    "volume_label": null,
+    "indexed": false,
+    "notes": null
+  },
+  "archive_file": "PC Gamer Jan 1999.7z",
+  "archive": {
+    "archive_bytes": 602411942,
+    "ratio_pct": 77.0,
+    "sha256": "8942338087ee8c08426437d55cca3e2f9e76d03fa3a32513cb91252394c9fb26",
+    "test_result": "pass"
+  },
+  "image_files": [
+    {
+      "filename": "PCG4_7.BIN",
+      "size_bytes": 782352816,
+      "crc32": "2A832939",
+      "sha256": null,
+      "modified": "2024-03-10T19:47:44"
+    },
+    {
+      "filename": "PCG4_7.CUE",
+      "size_bytes": 72,
+      "crc32": "244DF896",
+      "sha256": null,
+      "modified": "2024-03-10T19:47:46"
+    }
+  ],
+  "track_layout": null,
+  "contents": {
+    "demos": [],
+    "extras": [],
+    "patches": [],
+    "files_indexed": null
+  },
+  "archive_org_status": {
+    "status": "unknown",
+    "identifier": null,
+    "url": null,
+    "checked": null
+  },
+  "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+  "scan_errors": []
+}

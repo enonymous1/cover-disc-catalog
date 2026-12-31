@@ -1,0 +1,58 @@
+{
+  "sidecar_schema_version": 1,
+  "catalog_schema_version": 4,
+  "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
+  "generator_version": "0.4.0",
+  "disc": {
+    "id": "pcg-2001-03",
+    "title": "PC Gamer March 2001",
+    "issue": null,
+    "issue_code": null,
+    "date": "2001-03",
+    "status": "owned",
+    "format": "bin-cue",
+    "multi_image": false,
+    "size_bytes": 776068344,
+    "volume_label": null,
+    "indexed": false,
+    "notes": null
+  },
+  "archive_file": "PC Gamer March 2001.7z",
+  "archive": {
+    "archive_bytes": 739589697,
+    "ratio_pct": 95.3,
+    "sha256": "8863511e4e2483fdc23f828906ec4b16724ddbcd12fb1449bd1c8d6fa8d6695e",
+    "test_result": "pass"
+  },
+  "image_files": [
+    {
+      "filename": "pcg6_5.bin",
+      "size_bytes": 776068272,
+      "crc32": "4A646A85",
+      "sha256": null,
+      "modified": "2024-03-12T14:50:28"
+    },
+    {
+      "filename": "pcg6_5.cue",
+      "size_bytes": 72,
+      "crc32": "DCA9CE59",
+      "sha256": null,
+      "modified": "2024-03-12T14:50:30"
+    }
+  ],
+  "track_layout": null,
+  "contents": {
+    "demos": [],
+    "extras": [],
+    "patches": [],
+    "files_indexed": null
+  },
+  "archive_org_status": {
+    "status": "unknown",
+    "identifier": null,
+    "url": null,
+    "checked": null
+  },
+  "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+  "scan_errors": []
+}

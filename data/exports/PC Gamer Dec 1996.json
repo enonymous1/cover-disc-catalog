@@ -1,0 +1,51 @@
+{
+  "sidecar_schema_version": 1,
+  "catalog_schema_version": 4,
+  "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
+  "generator_version": "0.4.0",
+  "disc": {
+    "id": "pcg-1996-12",
+    "title": "PC Gamer December 1996",
+    "issue": null,
+    "issue_code": null,
+    "date": "1996-12",
+    "status": "owned",
+    "format": "iso",
+    "multi_image": false,
+    "size_bytes": 669040640,
+    "volume_label": null,
+    "indexed": false,
+    "notes": null
+  },
+  "archive_file": "PC Gamer Dec 1996.7z",
+  "archive": {
+    "archive_bytes": 419364926,
+    "ratio_pct": 62.7,
+    "sha256": "ea4397de13dddf24edd255c9055bbb142189d6b4a2e70691cc4dfb5219138f75",
+    "test_result": "pass"
+  },
+  "image_files": [
+    {
+      "filename": "Image.iso",
+      "size_bytes": 669040640,
+      "crc32": "EFEC6A9E",
+      "sha256": null,
+      "modified": "2024-03-11T00:39:10"
+    }
+  ],
+  "track_layout": null,
+  "contents": {
+    "demos": [],
+    "extras": [],
+    "patches": [],
+    "files_indexed": null
+  },
+  "archive_org_status": {
+    "status": "unknown",
+    "identifier": null,
+    "url": null,
+    "checked": null
+  },
+  "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+  "scan_errors": []
+}

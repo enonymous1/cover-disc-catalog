@@ -1,0 +1,51 @@
+{
+  "sidecar_schema_version": 1,
+  "catalog_schema_version": 4,
+  "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
+  "generator_version": "0.4.0",
+  "disc": {
+    "id": "pcg-1997-04",
+    "title": "PC Gamer April 1997",
+    "issue": null,
+    "issue_code": null,
+    "date": "1997-04",
+    "status": "owned",
+    "format": "iso",
+    "multi_image": false,
+    "size_bytes": 678735872,
+    "volume_label": null,
+    "indexed": false,
+    "notes": null
+  },
+  "archive_file": "PC Gamer April 1997.7z",
+  "archive": {
+    "archive_bytes": 371507096,
+    "ratio_pct": 54.7,
+    "sha256": "93133af7c98cb7bf9bc4403b165c63d8a507daf5f5b161fe71430de2854ae7cb",
+    "test_result": "pass"
+  },
+  "image_files": [
+    {
+      "filename": "APRIL.ISO",
+      "size_bytes": 678735872,
+      "crc32": "0779C1B5",
+      "sha256": null,
+      "modified": "2024-03-12T13:44:10"
+    }
+  ],
+  "track_layout": null,
+  "contents": {
+    "demos": [],
+    "extras": [],
+    "patches": [],
+    "files_indexed": null
+  },
+  "archive_org_status": {
+    "status": "unknown",
+    "identifier": null,
+    "url": null,
+    "checked": null
+  },
+  "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+  "scan_errors": []
+}

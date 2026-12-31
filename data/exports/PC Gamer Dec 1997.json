@@ -1,0 +1,72 @@
+{
+  "sidecar_schema_version": 1,
+  "catalog_schema_version": 4,
+  "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
+  "generator_version": "0.4.0",
+  "disc": {
+    "id": "pcg-1997-12",
+    "title": "PC Gamer December 1997",
+    "issue": null,
+    "issue_code": "PCG3_9_1",
+    "date": "1997-12",
+    "status": "owned",
+    "format": "bin-cue",
+    "multi_image": true,
+    "size_bytes": 1514572898,
+    "volume_label": null,
+    "indexed": false,
+    "notes": "Archive folder is about 1.4 GB. Exact file makeup is not indexed yet."
+  },
+  "archive_file": "PC Gamer Dec 1997.7z",
+  "archive": {
+    "archive_bytes": 1062887843,
+    "ratio_pct": 70.2,
+    "sha256": "3ebb3fd2403c635b74752fa03b29dbb8915c9589169f617e0b3a4a3d7bf5a06d",
+    "test_result": "pass"
+  },
+  "image_files": [
+    {
+      "filename": "PCG3_9_1.BIN",
+      "size_bytes": 744946608,
+      "crc32": "AF90F85E",
+      "sha256": null,
+      "modified": "2024-03-11T01:27:14"
+    },
+    {
+      "filename": "PCG3_9_1.CUE",
+      "size_bytes": 74,
+      "crc32": "21D65530",
+      "sha256": null,
+      "modified": "2024-03-11T01:27:14"
+    },
+    {
+      "filename": "RBSII1.BIN",
+      "size_bytes": 769626144,
+      "crc32": "40607229",
+      "sha256": null,
+      "modified": "2024-03-11T12:24:48"
+    },
+    {
+      "filename": "RBSII1.CUE",
+      "size_bytes": 72,
+      "crc32": "867ADAB1",
+      "sha256": null,
+      "modified": "2024-03-11T12:24:48"
+    }
+  ],
+  "track_layout": null,
+  "contents": {
+    "demos": [],
+    "extras": [],
+    "patches": [],
+    "files_indexed": null
+  },
+  "archive_org_status": {
+    "status": "unknown",
+    "identifier": null,
+    "url": null,
+    "checked": null
+  },
+  "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+  "scan_errors": []
+}

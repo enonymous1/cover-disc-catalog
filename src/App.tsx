@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import {
+  archiveOrgStatusLabel,
   catalogStats,
   discSizeLabel,
   discTitle,
@@ -13,6 +14,7 @@ import {
   queryCatalog,
   timelineBarHeights,
   timelineGroups,
+  trackLayoutSummary,
   type Catalog,
   type ContentType,
   type Disc,
@@ -27,7 +29,7 @@ import {
   type ThemeMode,
 } from "./lib/theme";
 
-const CATALOG_URL = `${import.meta.env.BASE_URL}catalog.json?v=0.3.1`;
+const CATALOG_URL = `${import.meta.env.BASE_URL}catalog.json?v=0.4.0`;
 
 function ThemeIcon({ mode }: { mode: ThemeMode }) {
   if (mode === "light") {
@@ -255,12 +257,23 @@ function DiscDetail({ disc }: { disc: Disc }) {
             <dt>Files indexed</dt>
             <dd>{disc.indexed ? disc.files.length : "Not indexed yet"}</dd>
           </div>
+          <div>
+            <dt>Track layout</dt>
+            <dd>{trackLayoutSummary(disc) ?? (disc.format === "bin-cue" ? "Not indexed yet" : "Single data track (ISO)")}</dd>
+          </div>
+          <div>
+            <dt>Internet Archive match</dt>
+            <dd>{archiveOrgStatusLabel(disc) ?? "Not compared yet"}</dd>
+          </div>
         </dl>
         {disc.duplicate_hash && (
           <p className="warning-note">
             This disc has the same SHA-256 as another catalog entry. Both entries are kept;
             one of them is likely a duplicate rip.
           </p>
+        )}
+        {disc.scan_errors && disc.scan_errors.length > 0 && (
+          <p className="warning-note">Scan notes: {disc.scan_errors.join("; ")}</p>
         )}
         {disc.notes && <p className="disc-notes">{disc.notes}</p>}
         {disc.archive_url && (
@@ -290,6 +303,17 @@ function DiscDetail({ disc }: { disc: Disc }) {
                   {formatBytes(file.size_bytes)}
                   {file.crc32 ? ` · CRC32 ${file.crc32}` : ""}
                   {file.modified ? ` · ${file.modified.slice(0, 10)}` : ""}
+                  {file.accounting
+                    ? ` · ${formatBytes(file.accounting.file_bytes_on_disc)} of files, ${formatBytes(file.accounting.padding_bytes)} padding, ${file.accounting.sector_count.toLocaleString()} sectors`
+                    : ""}
+                  {file.sha256 ? (
+                    <>
+                      <br />
+                      <span className="mono">SHA-256 {file.sha256}</span>
+                    </>
+                  ) : (
+                    ""
+                  )}
                 </span>
               </li>
             ))}

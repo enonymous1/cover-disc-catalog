@@ -154,13 +154,13 @@ def test_duplicate_hash_flagged_not_merged() -> None:
 
 
 def test_schema_rejects_bad_date() -> None:
-    catalog = {"schema_version": 3, "discs": [{"id": "x", "date": "2001-13"}]}
+    catalog = {"schema_version": 4, "discs": [{"id": "x", "date": "2001-13"}]}
     with pytest.raises(CatalogError, match="invalid date"):
         validate_catalog(catalog)
 
 
 def test_schema_rejects_duplicate_ids() -> None:
-    catalog = {"schema_version": 3, "discs": [{"id": "x"}, {"id": "x"}]}
+    catalog = {"schema_version": 4, "discs": [{"id": "x"}, {"id": "x"}]}
     with pytest.raises(CatalogError, match="duplicate disc id"):
         validate_catalog(catalog)
 
@@ -195,11 +195,11 @@ def test_cli_scan_build_validate(tmp_path: Path, capsys: pytest.CaptureFixture) 
 
 def test_schema_rejects_bad_status_and_approx_size() -> None:
     with pytest.raises(CatalogError, match="status"):
-        validate_catalog({"schema_version": 3, "discs": [{"id": "x", "status": "lost"}]})
+        validate_catalog({"schema_version": 4, "discs": [{"id": "x", "status": "lost"}]})
     with pytest.raises(CatalogError, match="approx_size_mb"):
-        validate_catalog({"schema_version": 3, "discs": [{"id": "x", "approx_size_mb": 0}]})
+        validate_catalog({"schema_version": 4, "discs": [{"id": "x", "approx_size_mb": 0}]})
     with pytest.raises(CatalogError, match="approx_size_mb"):
-        validate_catalog({"schema_version": 3, "discs": [{"id": "x", "approx_size_mb": True}]})
+        validate_catalog({"schema_version": 4, "discs": [{"id": "x", "approx_size_mb": True}]})
 
 
 def test_merge_upgrades_approx_size_to_exact_and_keeps_status() -> None:
@@ -283,7 +283,7 @@ def test_issue_code_from_filename(filename: str, expected: str | None) -> None:
 
 def test_schema_rejects_bad_crc_and_archive_hash() -> None:
     bad_crc = {
-        "schema_version": 3,
+        "schema_version": 4,
         "discs": [
             {
                 "id": "x",
@@ -294,12 +294,12 @@ def test_schema_rejects_bad_crc_and_archive_hash() -> None:
     with pytest.raises(CatalogError, match="crc32"):
         validate_catalog(bad_crc)
     bad_hash = {
-        "schema_version": 3,
+        "schema_version": 4,
         "discs": [{"id": "x", "archive": {"archive_bytes": 1, "sha256": "A" * 64}}],
     }
     with pytest.raises(CatalogError, match="archive sha256"):
         validate_catalog(bad_hash)
-    bad_format = {"schema_version": 3, "discs": [{"id": "x", "format": "dvd"}]}
+    bad_format = {"schema_version": 4, "discs": [{"id": "x", "format": "dvd"}]}
     with pytest.raises(CatalogError, match="format"):
         validate_catalog(bad_format)
 

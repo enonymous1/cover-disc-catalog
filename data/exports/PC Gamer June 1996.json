@@ -1,0 +1,51 @@
+{
+  "sidecar_schema_version": 1,
+  "catalog_schema_version": 4,
+  "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
+  "generator_version": "0.4.0",
+  "disc": {
+    "id": "pcg-1996-06",
+    "title": "PC Gamer June 1996",
+    "issue": null,
+    "issue_code": null,
+    "date": "1996-06",
+    "status": "owned",
+    "format": "iso",
+    "multi_image": false,
+    "size_bytes": 534200320,
+    "volume_label": null,
+    "indexed": false,
+    "notes": null
+  },
+  "archive_file": "PC Gamer June 1996.7z",
+  "archive": {
+    "archive_bytes": 306858389,
+    "ratio_pct": 57.4,
+    "sha256": "f020ab5f3bb41747881e789e8e50f9b1ee3b134f978f3bac74d9688111049aaa",
+    "test_result": "pass"
+  },
+  "image_files": [
+    {
+      "filename": "Image.iso",
+      "size_bytes": 534200320,
+      "crc32": "1ED8C0B9",
+      "sha256": null,
+      "modified": "2024-03-12T16:50:28"
+    }
+  ],
+  "track_layout": null,
+  "contents": {
+    "demos": [],
+    "extras": [],
+    "patches": [],
+    "files_indexed": null
+  },
+  "archive_org_status": {
+    "status": "unknown",
+    "identifier": null,
+    "url": null,
+    "checked": null
+  },
+  "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+  "scan_errors": []
+}

@@ -70,7 +70,7 @@ result.
   folder title, and fills blanks only. Re-running a scan preserves every
   hand-typed field exactly. This is tested, not just intended.
 - **One data contract.** The indexer emits `public/catalog.json`
-  (schema_version 3, deterministic sorted output, validated before it
+  (schema_version 4, deterministic sorted output, validated before it
   is written: bad dates and duplicate ids fail loud, duplicate hashes
   are flagged as warnings and kept as separate entries). The viewer
   reads only that file.
@@ -96,13 +96,13 @@ result.
 
 ## Proof
 
-Numbers from the gate run that produced v0.3.1, not aspirations:
+Numbers from the gate run that produced v0.4.0, not aspirations:
 
-- Python: Ruff lint and format check clean, 40 pytest tests passing,
+- Python: Ruff lint and format check clean, 56 pytest tests passing,
   including synthetic ISO 9660 and raw BIN fixtures built in-test (no
   binary fixtures, no real disc images in the repo),
   merge-preservation, duplicate-hash, and schema validation tests.
-- Web: TypeScript strict typecheck clean, 27 Vitest tests passing
+- Web: TypeScript strict typecheck clean, 29 Vitest tests passing
   (search, filter, sort, stats, timeline, theme logic, external-link,
   app-shell, screenshot-manifest, and favicon guards), Vite production build
   with content-hashed JS and CSS assets. The app shell (frozen header
@@ -175,7 +175,15 @@ py -m pip install -e ".[dev]"
 disc-catalog scan "F:\xfer\pc-gamer-work\extracted\PC Gamer" --metadata data\discs.json --out public\catalog.json
 ```
 
-The scan prints each disc folder and image as it hashes and parses it. Loose ISO or BIN images in the scanned folder work too. To rebuild the
+The scan prints each disc folder and image as it hashes and parses it. Loose ISO or BIN images in the scanned folder work too. Each image file gets CRC32 (the archive.org comparison key), MD5 and SHA1 (carried because DAT files use them), and SHA-256 (the integrity record) in one streaming pass, plus cue track layout and sector/padding accounting. A malformed cue or unparseable tree is recorded per disc in `scan_errors` and never aborts the run.
+
+One-command Windows scan of the extracted stash, no install step (the script finds Python, verifies the repo, and writes `scan-output.json`, `scan.log`, and `scan-summary.txt` to the review folder; exit 0 clean, 1 setup error, 2 per-disc errors):
+
+```powershell
+powershell -ExecutionPolicy Bypass -File 'F:\xfer\scan-pc-gamer.ps1'
+```
+
+Save `scripts/scan-pc-gamer.ps1` to `F:\xfer\scan-pc-gamer.ps1` first; add `-RepoPath` if the repo is not at `F:\xfer\cover-disc-catalog`. Upload `scan-output.json` and `scan-summary.txt` for review. To rebuild the
 collection catalog from hand metadata only:
 
 ```powershell
@@ -193,6 +201,22 @@ scan with that hash; otherwise any recorded image filename matches;
 otherwise the disc folder name matches the hand title. Hand discs with no scan stay in the catalog as not indexed yet.
 Scanned discs with no hand record are added with their volume label as
 the title, ready for hand metadata to be written for them.
+
+## Sidecars, manifest, and DAT
+
+Original disc images are never normalized or converted: BIN/CUE preserves audio tracks, pregaps, and raw sector data an ISO conversion drops, and any conversion destroys the checksum identity that makes a rip verifiable. Access copies, if ever wanted, are derivatives; originals stay bit-perfect.
+
+Instead, metadata travels with the backup. One export from the catalog data generates, deterministically (same catalog in, byte-identical files out, guard-tested):
+
+- One JSON sidecar per disc archive in `data/exports/`, same basename as the per-disc `.7z`, carrying the full disc record so a single restored disc is self-describing without this website. Copy each sidecar next to its archive in private backup storage.
+- `manifest.csv` and `manifest.json`: the whole collection in one table.
+- `cover-discs.dat`: a clrmamepro-style DAT with per-image size and CRC32, plus MD5 and SHA1 once a scan has supplied them. Unknown hashes are omitted, never fabricated, so the current DAT carries CRC32 only until the scan run lands.
+
+```powershell
+disc-catalog export-sidecars --catalog public\catalog.json --out-dir data\exports
+```
+
+The generated exports are committed (40 small JSON files) with a guard test that regenerates them byte-identically, so sidecars, DAT, manifest, and site cannot drift.
 
 ## Run the viewer
 
@@ -214,7 +238,7 @@ npm run build
 npm run preview
 ```
 
-## Catalog schema (version 3)
+## Catalog schema (version 4)
 
 Top level: `schema_version`, `source` (`collection` or `indexer`), `discs`,
 and `warnings`. Each disc:
@@ -231,12 +255,18 @@ and `warnings`. Each disc:
 | `source_filename` | Primary image file name for this disc |
 | `format`, `multi_image` | `iso` or `bin-cue`; true when a folder holds two discs |
 | `issue_code` | Volume/issue code derived from the image filename, where it plainly encodes one |
-| `image_files` | Exact image inventory: `filename`, `size_bytes`, `crc32`, `sha256`, `modified` |
+| `image_files` | Exact image inventory: `filename`, `size_bytes`, `crc32`, `sha256`, `md5`, `sha1`, `modified`, `accounting` (image bytes, file bytes on disc, padding, sector count and size; hashes beyond CRC32 arrive with a scan) |
+| `archive_file` | Per-disc backup archive filename, matching the recompress script naming |
+| `track_layout` | Cue sheet layout per cue file: track count, data/audio split, pregaps, index frames; null until scanned |
+| `archive_org_status` | Internet Archive comparison result: `unknown`, `exact-match`, `different-rip`, or `not-found`, with identifier, URL, and checked date; unknown until the CRC comparison is folded in |
+| `scan_errors` | Per-disc scan problems (malformed cue, unparseable tree), recorded instead of aborting the scan |
 | `archive` | Per-disc backup archive record: `archive_bytes`, `ratio_pct`, `sha256`, `test_result` |
 | `sha256`, `size_bytes`, `volume_label` | Exact size from the listing or a scan; hash and label from the indexer |
 | `indexed` | Whether an ISO scan backs this entry |
 | `duplicate_hash` | Present and true when another entry has the same hash |
-| `files` | Indexed file listing: `path`, `size_bytes`, `modified`, `category` (heuristic), `is_directory` |
+| `files` | Indexed file listing: `path`, `size_bytes`, `modified`, `category` (heuristic), `is_directory`, `source_image`, `sha256` where duplicate-checked |
+
+Top level also carries `duplicate_files` and `duplicate_method` from a scan (same-size candidates across discs content-hashed up to a 64 MiB per-file cap; candidates over the cap are counted as not hashed, so the result never claims completeness the method does not have) and `scan_errors` for folders that failed outright.
 
 ## Tests and gates
 

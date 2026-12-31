@@ -1,0 +1,51 @@
+{
+  "sidecar_schema_version": 1,
+  "catalog_schema_version": 4,
+  "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
+  "generator_version": "0.4.0",
+  "disc": {
+    "id": "pcg-1995-10",
+    "title": "PC Gamer October 1995",
+    "issue": null,
+    "issue_code": null,
+    "date": "1995-10",
+    "status": "owned",
+    "format": "iso",
+    "multi_image": false,
+    "size_bytes": 452126720,
+    "volume_label": null,
+    "indexed": false,
+    "notes": null
+  },
+  "archive_file": "PC Gamer Oct 1995.7z",
+  "archive": {
+    "archive_bytes": 251151271,
+    "ratio_pct": 55.5,
+    "sha256": "fa51b8d3baa593e3bed64a418f013ffb674926066d0816cfdda3413010718f87",
+    "test_result": "pass"
+  },
+  "image_files": [
+    {
+      "filename": "PC_GAMER.ISO",
+      "size_bytes": 452126720,
+      "crc32": "8383BF18",
+      "sha256": null,
+      "modified": "2024-03-11T23:01:28"
+    }
+  ],
+  "track_layout": null,
+  "contents": {
+    "demos": [],
+    "extras": [],
+    "patches": [],
+    "files_indexed": null
+  },
+  "archive_org_status": {
+    "status": "unknown",
+    "identifier": null,
+    "url": null,
+    "checked": null
+  },
+  "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+  "scan_errors": []
+}

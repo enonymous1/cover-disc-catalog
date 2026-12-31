@@ -32,6 +32,7 @@ class IsoFile:
     size_bytes: int
     modified: str | None
     is_directory: bool = False
+    extent: int = 0
 
 
 @dataclass
@@ -40,6 +41,8 @@ class IsoImage:
     volume_size_bytes: int
     joliet: bool
     files: list[IsoFile] = field(default_factory=list)
+    raw_sector_size: int = SECTOR_SIZE
+    sector_count: int = 0
 
 
 def _both_endian_32(raw: bytes, offset: int) -> int:
@@ -170,6 +173,7 @@ def _walk(
                 size_bytes=entry.size,
                 modified=entry.modified,
                 is_directory=entry.is_directory,
+                extent=entry.extent,
             )
         )
         if entry.is_directory:
@@ -231,9 +235,31 @@ def parse_iso(path: str | Path) -> IsoImage:
         files: list[IsoFile] = []
         _walk(reader, root, "", joliet is not None, files)
         files.sort(key=lambda item: item.path.lower())
+        handle.seek(0, 2)
+        image_bytes = handle.tell()
         return IsoImage(
             volume_label=label,
             volume_size_bytes=volume_blocks * block_size,
             joliet=joliet is not None,
             files=files,
+            raw_sector_size=reader._raw_sector_size,
+            sector_count=image_bytes // reader._raw_sector_size,
         )
+
+
+def hash_iso_file(path: str | Path, extent: int, size_bytes: int) -> str:
+    """SHA-256 of one file's bytes inside an ISO or raw BIN image."""
+    import hashlib
+
+    digest = hashlib.sha256()
+    remaining = size_bytes
+    sector = extent
+    with open(path, "rb") as handle:
+        reader = _detect_reader(handle, path)
+        while remaining > 0:
+            chunk = reader.read_sector(sector)
+            take = min(remaining, SECTOR_SIZE)
+            digest.update(chunk[:take])
+            remaining -= take
+            sector += 1
+    return digest.hexdigest()

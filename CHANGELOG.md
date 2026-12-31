@@ -1,5 +1,38 @@
 # Changelog
 
+## 0.4.0 (2026-12-31)
+
+- Indexer scan extracts preservation metadata in one pass per image:
+  CRC32, MD5, SHA1, and SHA-256 hashes, cue sheet track layout (track
+  count, data/audio split, pregaps, index frames), and sector/padding
+  accounting (image bytes versus file bytes on disc). Malformed cue
+  sheets and unparseable trees are recorded per disc in `scan_errors`
+  instead of aborting the scan.
+- Duplicate file detection across discs: same-size candidates are
+  content-hashed up to a 64 MiB per-file cap, with the rule and the
+  over-cap count recorded in the catalog. No completeness is claimed
+  beyond the method.
+- Schema version 4: `archive_file`, `track_layout`,
+  `archive_org_status` (unknown until the archive.org CRC comparison
+  is folded in), `scan_errors`, per-image `md5`/`sha1`/`accounting`,
+  and top-level duplicate reporting. Merge fills blank per-image
+  hashes by filename and never overwrites recorded values or exact
+  archive records.
+- One-command Windows scan script `scripts/scan-pc-gamer.ps1`:
+  finds Python, verifies the repo, scans the extracted stash with
+  progress, writes scan output, log, and summary to the review
+  folder, deletes nothing, documented exit codes.
+- Sidecar export (`disc-catalog export-sidecars`): one JSON sidecar
+  per disc archive, collection manifest CSV and JSON, and a
+  clrmamepro DAT, generated deterministically into `data/exports/`
+  and guard-tested byte-identical. Unknown hashes are omitted from
+  the DAT until a scan supplies them. Originals are never
+  normalized; metadata travels with the backup instead.
+- Viewer detail page shows track layout, Internet Archive match
+  status, per-image SHA-256, and padding accounting when present,
+  with honest not-indexed states when absent. Search covers volume
+  labels.
+
 ## 0.3.1 (2026-12-31)
 
 - Timeline bars now encode the data: height strictly proportional to

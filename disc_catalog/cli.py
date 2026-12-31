@@ -12,10 +12,12 @@ from .catalog import (
     IMAGE_SUFFIXES,
     CatalogError,
     build_catalog,
+    find_duplicate_files,
     scan_disc_folder,
     scan_iso,
     validate_catalog,
 )
+from .export import export_sidecars
 from .iso9660 import IsoError
 
 
@@ -72,12 +74,14 @@ def cmd_scan(args: argparse.Namespace) -> int:
     )
     scanned: list[dict[str, Any]] = []
     failures = 0
+    scan_errors: list[str] = []
     for index, target in enumerate(targets, start=1):
         print(f"[{index}/{len(targets)}] {target.name}")
         try:
             record = scan_disc_folder(target, print) if target.is_dir() else scan_iso(target, print)
         except (IsoError, OSError) as exc:
             failures += 1
+            scan_errors.append(f"{target.name}: {exc}")
             print(f"    error: {exc}", file=sys.stderr)
             continue
         print(
@@ -85,8 +89,23 @@ def cmd_scan(args: argparse.Namespace) -> int:
             f"{len(record['files'])} entries, {record['size_bytes']} bytes"
         )
         scanned.append(record)
+    print("checking for duplicate files across discs (same-size candidates only)...")
+    duplicates, method = find_duplicate_files(scanned, print)
+    print(
+        f"duplicates: {len(duplicates)} shared file(s), {method['files_hashed']} hashed, "
+        f"{method['candidates_skipped_over_cap']} candidate(s) over the size cap not hashed"
+    )
+    for disc in scanned:
+        disc.pop("_image_paths", None)
     hand = _load_metadata(Path(args.metadata) if args.metadata else None)
-    catalog, warnings = build_catalog(hand, scanned, source="indexer")
+    catalog, warnings = build_catalog(
+        hand,
+        scanned,
+        source="indexer",
+        duplicate_files=duplicates,
+        duplicate_method=method,
+        scan_errors=scan_errors,
+    )
     out = Path(args.out)
     _write_catalog(catalog, out)
     _report(catalog, warnings, out)
@@ -99,6 +118,17 @@ def cmd_build(args: argparse.Namespace) -> int:
     out = Path(args.out)
     _write_catalog(catalog, out)
     _report(catalog, warnings, out)
+    return 0
+
+
+def cmd_export_sidecars(args: argparse.Namespace) -> int:
+    catalog = json.loads(Path(args.catalog).read_text(encoding="utf-8"))
+    validate_catalog(catalog)
+    counts = export_sidecars(catalog, Path(args.out_dir))
+    print(
+        f"wrote {counts['sidecars']} sidecar(s), manifest ({counts['manifest_rows']} rows), "
+        f"and cover-discs.dat to {args.out_dir}"
+    )
     return 0
 
 
@@ -129,6 +159,13 @@ def main(argv: list[str] | None = None) -> int:
     build.add_argument("--out", default="public/catalog.json", help="catalog JSON to write")
     build.add_argument("--source", default="collection", help="catalog source label")
     build.set_defaults(func=cmd_build)
+
+    export = subparsers.add_parser(
+        "export-sidecars", help="export per-disc sidecars, manifest, and DAT from a catalog"
+    )
+    export.add_argument("--catalog", default="public/catalog.json", help="catalog JSON to export")
+    export.add_argument("--out-dir", default="data/exports", help="folder to write exports into")
+    export.set_defaults(func=cmd_export_sidecars)
 
     validate = subparsers.add_parser("validate", help="validate an existing catalog JSON")
     validate.add_argument("catalog", help="catalog JSON to validate")

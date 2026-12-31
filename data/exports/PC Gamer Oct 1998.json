@@ -1,0 +1,58 @@
+{
+  "sidecar_schema_version": 1,
+  "catalog_schema_version": 4,
+  "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
+  "generator_version": "0.4.0",
+  "disc": {
+    "id": "pcg-1998-10",
+    "title": "PC Gamer October 1998",
+    "issue": null,
+    "issue_code": "PCGAMER4_4",
+    "date": "1998-10",
+    "status": "owned",
+    "format": "iso",
+    "multi_image": true,
+    "size_bytes": 1123946496,
+    "volume_label": null,
+    "indexed": false,
+    "notes": "Archive folder is about 1.0 GB. Exact file makeup is not indexed yet."
+  },
+  "archive_file": "PC Gamer Oct 1998.7z",
+  "archive": {
+    "archive_bytes": 941581953,
+    "ratio_pct": 83.8,
+    "sha256": "1b4d98de37deece02484895672ca049888b0df6c7c48920f094eb2760b8cd164",
+    "test_result": "pass"
+  },
+  "image_files": [
+    {
+      "filename": "PCGAMER4_4.ISO",
+      "size_bytes": 653570048,
+      "crc32": "6E411EE4",
+      "sha256": null,
+      "modified": "2024-03-11T00:45:20"
+    },
+    {
+      "filename": "PCGAMER4_4B.ISO",
+      "size_bytes": 470376448,
+      "crc32": "ED291567",
+      "sha256": null,
+      "modified": "2024-03-10T20:00:44"
+    }
+  ],
+  "track_layout": null,
+  "contents": {
+    "demos": [],
+    "extras": [],
+    "patches": [],
+    "files_indexed": null
+  },
+  "archive_org_status": {
+    "status": "unknown",
+    "identifier": null,
+    "url": null,
+    "checked": null
+  },
+  "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+  "scan_errors": []
+}

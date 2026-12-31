@@ -1,0 +1,77 @@
+{
+  "sidecar_schema_version": 1,
+  "catalog_schema_version": 4,
+  "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
+  "generator_version": "0.4.0",
+  "disc": {
+    "id": "pcg-1996-11",
+    "title": "PC Gamer November 1996",
+    "issue": "2.10",
+    "issue_code": null,
+    "date": "1996-11",
+    "status": "owned",
+    "format": "iso",
+    "multi_image": false,
+    "size_bytes": 667828224,
+    "volume_label": null,
+    "indexed": false,
+    "notes": null
+  },
+  "archive_file": "PC Gamer Nov 1996.7z",
+  "archive": {
+    "archive_bytes": 367651793,
+    "ratio_pct": 55.1,
+    "sha256": "fe4a25c890967d651cc87c24ab023526f3d5d3c1f46acd9db489d78f31305e10",
+    "test_result": "pass"
+  },
+  "image_files": [
+    {
+      "filename": "Image.iso",
+      "size_bytes": 667828224,
+      "crc32": "27F2ABF6",
+      "sha256": null,
+      "modified": "2024-03-11T11:48:10"
+    }
+  ],
+  "track_layout": null,
+  "contents": {
+    "demos": [
+      "M.A.X",
+      "Z",
+      "Hind",
+      "American Civil War",
+      "Battleground: Shiloh",
+      "Diablo",
+      "Marathon 2: Durandal",
+      "Virtua Fighter",
+      "Monster Trucks",
+      "Decathlon",
+      "Necrodome",
+      "G-Nome",
+      "War Wind",
+      "Lords of the Realm II",
+      "HyperBlade",
+      "Gubble",
+      "DeathDrome",
+      "Smart Games Challenge #1",
+      "Race the Monkey",
+      "Game Guru",
+      "Fantasy General Add-On Scenarios",
+      "Doom 2 (WADS)",
+      "WarCraft II (PUDS)",
+      "Hexen (WADS)",
+      "Duke Nukem 3D (MAPS)"
+    ],
+    "extras": [],
+    "patches": [],
+    "files_indexed": null
+  },
+  "archive_org_status": {
+    "status": "unknown",
+    "identifier": null,
+    "url": null,
+    "checked": null
+  },
+  "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+  "scan_errors": []
+}

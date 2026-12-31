@@ -3,6 +3,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { describe, expect, it } from "vitest";
 import {
+  archiveOrgStatusLabel,
   catalogStats,
   discSizeLabel,
   formatApproxMb,
@@ -13,6 +14,7 @@ import {
   queryCatalog,
   timelineBarHeights,
   timelineGroups,
+  trackLayoutSummary,
   type Disc,
 } from "../../src/lib/catalog";
 import { isThemeMode, loadThemeMode, resolveTheme } from "../../src/lib/theme";
@@ -284,7 +286,7 @@ describe("repo guards", () => {
   });
 });
 
-describe("exact image data (schema v3)", () => {
+describe("exact image data (schema v4)", () => {
   const exact = disc({
     id: "pcg-2001-04",
     title: "PC Gamer April 2001",
@@ -360,7 +362,7 @@ describe("timeline bars and polish guards (v0.3.1)", () => {
   it("favicon links are present, versioned, and the files exist", () => {
     const html = readFileSync(join(ROOT, "index.html"), "utf8");
     for (const file of ["favicon.svg", "favicon-32.png", "apple-touch-icon.png"]) {
-      expect(html, file).toContain(`${file}?v=0.3.1`);
+      expect(html, file).toContain(`${file}?v=0.4.0`);
       expect(existsSync(join(ROOT, "public", file)), file).toBe(true);
     }
     expect(html).toContain('rel="apple-touch-icon"');
@@ -369,5 +371,31 @@ describe("timeline bars and polish guards (v0.3.1)", () => {
     // No external references (the xmlns namespace URI is not a fetch).
     expect(svg).not.toContain("href=");
     expect(svg).not.toContain("<image");
+  });
+});
+
+describe("scan fields (v0.4.0)", () => {
+  it("summarizes track layout and archive.org status, null when unknown", () => {
+    const withLayout = disc({
+      track_layout: [
+        { track_count: 3, data_tracks: 1, audio_tracks: 2, files: [] },
+      ],
+      archive_org_status: { status: "exact-match", identifier: "x", url: "https://archive.org/details/x", checked: "2026-12-31" },
+    });
+    expect(trackLayoutSummary(withLayout)).toBe("3 tracks, 1 data, 2 audio");
+    expect(archiveOrgStatusLabel(withLayout)).toContain("Exact CRC match");
+    expect(trackLayoutSummary(disc({}))).toBeNull();
+    expect(archiveOrgStatusLabel(disc({}))).toBeNull();
+    expect(
+      archiveOrgStatusLabel(
+        disc({ archive_org_status: { status: "unknown", identifier: null, url: null, checked: null } }),
+      ),
+    ).toBeNull();
+  });
+
+  it("searches volume labels", () => {
+    const labeled = disc({ id: "labeled", volume_label: "PCG_TEST_DISC" });
+    const base = { year: "all", contentType: "all" as const, status: "all" as const, sort: "date-asc" as const };
+    expect(queryCatalog([labeled], { ...base, search: "pcg_test_disc" }).map((d) => d.id)).toEqual(["labeled"]);
   });
 });

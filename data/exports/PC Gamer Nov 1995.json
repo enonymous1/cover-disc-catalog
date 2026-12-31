@@ -1,0 +1,51 @@
+{
+  "sidecar_schema_version": 1,
+  "catalog_schema_version": 4,
+  "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
+  "generator_version": "0.4.0",
+  "disc": {
+    "id": "pcg-1995-11",
+    "title": "PC Gamer November 1995",
+    "issue": null,
+    "issue_code": null,
+    "date": "1995-11",
+    "status": "owned",
+    "format": "iso",
+    "multi_image": false,
+    "size_bytes": 284104704,
+    "volume_label": null,
+    "indexed": false,
+    "notes": null
+  },
+  "archive_file": "PC Gamer Nov 1995.7z",
+  "archive": {
+    "archive_bytes": 183560500,
+    "ratio_pct": 64.6,
+    "sha256": "7f822b71d887554b3929c0f9fc164a859223fed2b834e8870aa547f8d8d87835",
+    "test_result": "pass"
+  },
+  "image_files": [
+    {
+      "filename": "PC_GAMER.ISO",
+      "size_bytes": 284104704,
+      "crc32": "37619B67",
+      "sha256": null,
+      "modified": "2024-03-11T14:22:38"
+    }
+  ],
+  "track_layout": null,
+  "contents": {
+    "demos": [],
+    "extras": [],
+    "patches": [],
+    "files_indexed": null
+  },
+  "archive_org_status": {
+    "status": "unknown",
+    "identifier": null,
+    "url": null,
+    "checked": null
+  },
+  "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+  "scan_errors": []
+}

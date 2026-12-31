@@ -1,5 +1,5 @@
 /**
- * Catalog data contract (schema_version 3) and the pure search, filter,
+ * Catalog data contract (schema_version 4) and the pure search, filter,
  * and sort logic the viewer runs over it. The Python indexer emits this
  * shape; the UI never invents fields the indexer did not provide.
  */
@@ -10,6 +10,41 @@ export interface CatalogFile {
   modified: string | null;
   category: string;
   is_directory: boolean;
+  source_image?: string;
+  sha256?: string | null;
+}
+
+export interface ImageAccounting {
+  image_bytes: number;
+  file_bytes_on_disc: number;
+  padding_bytes: number;
+  sector_count: number;
+  sector_size: number;
+}
+
+export interface CueTrack {
+  number: number;
+  mode: string;
+  kind: "data" | "audio";
+  pregap_frames: number | null;
+  index_frames: Record<string, number>;
+}
+
+export interface TrackLayout {
+  cue_filename?: string;
+  files: { filename: string; file_type: string; tracks: CueTrack[] }[];
+  track_count: number;
+  data_tracks: number;
+  audio_tracks: number;
+}
+
+export type ArchiveOrgStatusKind = "unknown" | "exact-match" | "different-rip" | "not-found";
+
+export interface ArchiveOrgStatus {
+  status: ArchiveOrgStatusKind;
+  identifier: string | null;
+  url: string | null;
+  checked: string | null;
 }
 
 export type DiscStatus = "owned" | "missing";
@@ -20,7 +55,10 @@ export interface ImageFile {
   size_bytes: number;
   crc32: string | null;
   sha256: string | null;
+  md5?: string | null;
+  sha1?: string | null;
   modified: string | null;
+  accounting?: ImageAccounting | null;
 }
 
 export interface DiscArchive {
@@ -50,7 +88,11 @@ export interface Disc {
   image_files: ImageFile[];
   multi_image: boolean;
   archive: DiscArchive | null;
+  archive_file?: string | null;
   volume_label: string | null;
+  track_layout?: TrackLayout[] | null;
+  archive_org_status?: ArchiveOrgStatus | null;
+  scan_errors?: string[];
   indexed: boolean;
   duplicate_hash?: boolean;
   files: CatalogFile[];
@@ -61,6 +103,9 @@ export interface Catalog {
   source: string;
   discs: Disc[];
   warnings?: string[];
+  duplicate_files?: unknown[];
+  duplicate_method?: unknown;
+  scan_errors?: string[];
 }
 
 export type ContentType = "all" | "demos" | "extras" | "patches" | "files";
@@ -133,6 +178,7 @@ function searchableText(disc: Disc, contentType: ContentType): string {
     disc.date ?? "",
     disc.status,
     disc.format ?? "",
+    disc.volume_label ?? "",
     ...disc.image_files.map((file) => file.filename),
   ];
   if (contentType === "all" || contentType === "demos") parts.push(...disc.demos);
@@ -334,4 +380,30 @@ export function formatLabel(disc: Disc): string {
   if (disc.format === "iso") return disc.multi_image ? "ISO, two images" : "ISO";
   if (disc.format === "bin-cue") return disc.multi_image ? "BIN/CUE, two pairs" : "BIN/CUE";
   return "Unknown";
+}
+
+export function trackLayoutSummary(disc: Disc): string | null {
+  if (!disc.track_layout || disc.track_layout.length === 0) return null;
+  return disc.track_layout
+    .map((layout) => {
+      const parts = [`${layout.track_count} track${layout.track_count === 1 ? "" : "s"}`];
+      if (layout.data_tracks) parts.push(`${layout.data_tracks} data`);
+      if (layout.audio_tracks) parts.push(`${layout.audio_tracks} audio`);
+      return parts.join(", ");
+    })
+    .join("; ");
+}
+
+export function archiveOrgStatusLabel(disc: Disc): string | null {
+  const status = disc.archive_org_status?.status;
+  switch (status) {
+    case "exact-match":
+      return "Exact CRC match on the Internet Archive";
+    case "different-rip":
+      return "On the Internet Archive as a different rip";
+    case "not-found":
+      return "Not found on the Internet Archive";
+    default:
+      return null;
+  }
 }

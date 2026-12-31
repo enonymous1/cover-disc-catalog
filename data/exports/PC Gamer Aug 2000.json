@@ -1,0 +1,58 @@
+{
+  "sidecar_schema_version": 1,
+  "catalog_schema_version": 4,
+  "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
+  "generator_version": "0.4.0",
+  "disc": {
+    "id": "pcg-2000-08",
+    "title": "PC Gamer August 2000",
+    "issue": null,
+    "issue_code": "PCG5_11",
+    "date": "2000-08",
+    "status": "owned",
+    "format": "bin-cue",
+    "multi_image": false,
+    "size_bytes": 774297289,
+    "volume_label": null,
+    "indexed": false,
+    "notes": null
+  },
+  "archive_file": "PC Gamer Aug 2000.7z",
+  "archive": {
+    "archive_bytes": 730367735,
+    "ratio_pct": 94.3,
+    "sha256": "8fed6f664e171be4c86556ab9fd7740cbfa3589eb2bfdd13d13f1ba5b6a79e96",
+    "test_result": "pass"
+  },
+  "image_files": [
+    {
+      "filename": "PCG5_11.BIN",
+      "size_bytes": 774297216,
+      "crc32": "D4C37BBD",
+      "sha256": null,
+      "modified": "2024-03-12T12:24:54"
+    },
+    {
+      "filename": "PCG5_11.CUE",
+      "size_bytes": 73,
+      "crc32": "631FF018",
+      "sha256": null,
+      "modified": "2024-03-12T12:24:54"
+    }
+  ],
+  "track_layout": null,
+  "contents": {
+    "demos": [],
+    "extras": [],
+    "patches": [],
+    "files_indexed": null
+  },
+  "archive_org_status": {
+    "status": "unknown",
+    "identifier": null,
+    "url": null,
+    "checked": null
+  },
+  "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+  "scan_errors": []
+}

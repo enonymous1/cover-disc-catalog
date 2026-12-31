@@ -1,0 +1,51 @@
+{
+  "sidecar_schema_version": 1,
+  "catalog_schema_version": 4,
+  "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
+  "generator_version": "0.4.0",
+  "disc": {
+    "id": "pcg-1995-12",
+    "title": "PC Gamer December 1995",
+    "issue": null,
+    "issue_code": null,
+    "date": "1995-12",
+    "status": "owned",
+    "format": "iso",
+    "multi_image": false,
+    "size_bytes": 477865984,
+    "volume_label": null,
+    "indexed": false,
+    "notes": null
+  },
+  "archive_file": "PC Gamer Dec 1995.7z",
+  "archive": {
+    "archive_bytes": 271360682,
+    "ratio_pct": 56.8,
+    "sha256": "e35d490ec2ba6df4ad978ab49eb9b55c32cf5d3ae679c9bf5f736801f76c6f18",
+    "test_result": "pass"
+  },
+  "image_files": [
+    {
+      "filename": "PC_GAMER.ISO",
+      "size_bytes": 477865984,
+      "crc32": "C2F70D7A",
+      "sha256": null,
+      "modified": "2024-03-11T00:32:22"
+    }
+  ],
+  "track_layout": null,
+  "contents": {
+    "demos": [],
+    "extras": [],
+    "patches": [],
+    "files_indexed": null
+  },
+  "archive_org_status": {
+    "status": "unknown",
+    "identifier": null,
+    "url": null,
+    "checked": null
+  },
+  "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+  "scan_errors": []
+}

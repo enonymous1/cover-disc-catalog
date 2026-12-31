@@ -1,0 +1,58 @@
+{
+  "sidecar_schema_version": 1,
+  "catalog_schema_version": 4,
+  "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
+  "generator_version": "0.4.0",
+  "disc": {
+    "id": "pcg-1997-11",
+    "title": "PC Gamer November 1997",
+    "issue": null,
+    "issue_code": "PCGAMER3_8",
+    "date": "1997-11",
+    "status": "owned",
+    "format": "bin-cue",
+    "multi_image": false,
+    "size_bytes": 770886892,
+    "volume_label": null,
+    "indexed": false,
+    "notes": null
+  },
+  "archive_file": "PC Gamer Nov 1997.7z",
+  "archive": {
+    "archive_bytes": 518810282,
+    "ratio_pct": 67.3,
+    "sha256": "1509d0b7fb73d53e96c2835e07e5e7f395b21b88025547efd3ac3f6f0f4d2e64",
+    "test_result": "pass"
+  },
+  "image_files": [
+    {
+      "filename": "PCGAMER3_8.BIN",
+      "size_bytes": 770886816,
+      "crc32": "C6A90A56",
+      "sha256": null,
+      "modified": "2024-03-11T12:13:08"
+    },
+    {
+      "filename": "PCGAMER3_8.CUE",
+      "size_bytes": 76,
+      "crc32": "A0F59FED",
+      "sha256": null,
+      "modified": "2024-03-11T12:13:10"
+    }
+  ],
+  "track_layout": null,
+  "contents": {
+    "demos": [],
+    "extras": [],
+    "patches": [],
+    "files_indexed": null
+  },
+  "archive_org_status": {
+    "status": "unknown",
+    "identifier": null,
+    "url": null,
+    "checked": null
+  },
+  "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+  "scan_errors": []
+}

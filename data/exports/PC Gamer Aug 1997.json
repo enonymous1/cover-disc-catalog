@@ -1,0 +1,51 @@
+{
+  "sidecar_schema_version": 1,
+  "catalog_schema_version": 4,
+  "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
+  "generator_version": "0.4.0",
+  "disc": {
+    "id": "pcg-1997-08",
+    "title": "PC Gamer August 1997",
+    "issue": null,
+    "issue_code": null,
+    "date": "1997-08",
+    "status": "owned",
+    "format": "iso",
+    "multi_image": false,
+    "size_bytes": 648634368,
+    "volume_label": null,
+    "indexed": false,
+    "notes": null
+  },
+  "archive_file": "PC Gamer Aug 1997.7z",
+  "archive": {
+    "archive_bytes": 392297361,
+    "ratio_pct": 60.5,
+    "sha256": "26ef5c9d6065164ba5b95400a8ba6e3ae5b8500e7fe64393f730d0ff8045f460",
+    "test_result": "pass"
+  },
+  "image_files": [
+    {
+      "filename": "SENT14D.ISO",
+      "size_bytes": 648634368,
+      "crc32": "3481CC33",
+      "sha256": null,
+      "modified": "2024-03-11T22:11:00"
+    }
+  ],
+  "track_layout": null,
+  "contents": {
+    "demos": [],
+    "extras": [],
+    "patches": [],
+    "files_indexed": null
+  },
+  "archive_org_status": {
+    "status": "unknown",
+    "identifier": null,
+    "url": null,
+    "checked": null
+  },
+  "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+  "scan_errors": []
+}

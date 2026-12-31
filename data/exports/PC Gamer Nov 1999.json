@@ -1,0 +1,58 @@
+{
+  "sidecar_schema_version": 1,
+  "catalog_schema_version": 4,
+  "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
+  "generator_version": "0.4.0",
+  "disc": {
+    "id": "pcg-1999-11",
+    "title": "PC Gamer November 1999",
+    "issue": null,
+    "issue_code": "PCG5_2",
+    "date": "1999-11",
+    "status": "owned",
+    "format": "bin-cue",
+    "multi_image": false,
+    "size_bytes": 748498200,
+    "volume_label": null,
+    "indexed": false,
+    "notes": null
+  },
+  "archive_file": "PC Gamer Nov 1999.7z",
+  "archive": {
+    "archive_bytes": 686225538,
+    "ratio_pct": 91.7,
+    "sha256": "7706c4651892daf50d185a89f461cffc3801e48de2f85a3a27160c34d07f261c",
+    "test_result": "pass"
+  },
+  "image_files": [
+    {
+      "filename": "PCG5_2.BIN",
+      "size_bytes": 748498128,
+      "crc32": "91727704",
+      "sha256": null,
+      "modified": "2024-03-11T01:49:04"
+    },
+    {
+      "filename": "PCG5_2.CUE",
+      "size_bytes": 72,
+      "crc32": "2577EDC8",
+      "sha256": null,
+      "modified": "2024-03-11T01:49:04"
+    }
+  ],
+  "track_layout": null,
+  "contents": {
+    "demos": [],
+    "extras": [],
+    "patches": [],
+    "files_indexed": null
+  },
+  "archive_org_status": {
+    "status": "unknown",
+    "identifier": null,
+    "url": null,
+    "checked": null
+  },
+  "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+  "scan_errors": []
+}

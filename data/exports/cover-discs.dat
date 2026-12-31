@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<datafile>
+	<header>
+		<name>PC Gamer Cover Discs (personal collection)</name>
+		<description>Cover Disc Catalog export, schema 4</description>
+		<version>0.4.0</version>
+		<author>Justin Lyons</author>
+	</header>
+	<game name="PC Gamer July 1995">
+		<year>1995</year>
+		<rom name="PC_GAMER.ISO" size="478828544" crc="da110687"/>
+	</game>
+	<game name="PC Gamer October 1995">
+		<year>1995</year>
+		<rom name="PC_GAMER.ISO" size="452126720" crc="8383bf18"/>
+	</game>
+	<game name="PC Gamer November 1995">
+		<year>1995</year>
+		<rom name="PC_GAMER.ISO" size="284104704" crc="37619b67"/>
+	</game>
+	<game name="PC Gamer December 1995">
+		<year>1995</year>
+		<rom name="PC_GAMER.ISO" size="477865984" crc="c2f70d7a"/>
+	</game>
+	<game name="PC Gamer January 1996">
+		<year>1996</year>
+		<rom name="SP.ISO" size="641359872" crc="540ab031"/>
+	</game>
+	<game name="PC Gamer May 1996">
+		<year>1996</year>
+		<rom name="Image.bin" size="770235312" crc="7bed8de5"/>
+		<rom name="Image.cue" size="197" crc="1dd4db29"/>
+	</game>
+	<game name="PC Gamer June 1996">
+		<year>1996</year>
+		<rom name="Image.iso" size="534200320" crc="1ed8c0b9"/>
+	</game>
+	<game name="PC Gamer August 1996">
+		<year>1996</year>
+		<rom name="Image.iso" size="546240512" crc="ae5d652f"/>
+	</game>
+	<game name="PC Gamer October 1996">
+		<year>1996</year>
+		<rom name="Image.iso" size="621848576" crc="cdae3543"/>
+	</game>
+	<game name="PC Gamer November 1996">
+		<year>1996</year>
+		<rom name="Image.iso" size="667828224" crc="27f2abf6"/>
+	</game>
+	<game name="PC Gamer December 1996">
+		<year>1996</year>
+		<rom name="Image.iso" size="669040640" crc="efec6a9e"/>
+	</game>
+	<game name="PC Gamer February 1997">
+		<year>1997</year>
+		<rom name="PSDEMO.ISO" size="636827648" crc="dde4534a"/>
+	</game>
+	<game name="PC Gamer April 1997">
+		<year>1997</year>
+		<rom name="APRIL.ISO" size="678735872" crc="0779c1b5"/>
+	</game>
+	<game name="PC Gamer June 1997">
+		<year>1997</year>
+		<rom name="DEMO2FLAV1.ISO" size="582574080" crc="0a2c26ea"/>
+	</game>
+	<game name="PC Gamer July 1997">
+		<year>1997</year>
+		<rom name="XCOM DEMO.ISO" size="626614272" crc="0d1a1122"/>
+	</game>
+	<game name="PC Gamer August 1997">
+		<year>1997</year>
+		<rom name="SENT14D.ISO" size="648634368" crc="3481cc33"/>
+	</game>
+	<game name="PC Gamer September 1997">
+		<year>1997</year>
+		<rom name="PCGAMER.ISO" size="557408256" crc="0fd704da"/>
+	</game>
+	<game name="PC Gamer November 1997">
+		<year>1997</year>
+		<rom name="PCGAMER3_8.BIN" size="770886816" crc="c6a90a56"/>
+		<rom name="PCGAMER3_8.CUE" size="76" crc="a0f59fed"/>
+	</game>
+	<game name="PC Gamer December 1997">
+		<year>1997</year>
+		<rom name="PCG3_9_1.BIN" size="744946608" crc="af90f85e"/>
+		<rom name="PCG3_9_1.CUE" size="74" crc="21d65530"/>
+		<rom name="RBSII1.BIN" size="769626144" crc="40607229"/>
+		<rom name="RBSII1.CUE" size="72" crc="867adab1"/>
+	</game>
+	<game name="PC Gamer March 1998">
+		<year>1998</year>
+		<rom name="PCGAMER3_12.ISO" size="664983552" crc="ba8d58d2"/>
+	</game>
+	<game name="PC Gamer May 1998">
+		<year>1998</year>
+		<rom name="PCGAMER3_14.BIN" size="783138384" crc="f3313bf4"/>
+		<rom name="PCGAMER3_14.CUE" size="267" crc="87237e47"/>
+	</game>
+	<game name="PC Gamer June 1998">
+		<year>1998</year>
+		<rom name="PCGAMER3_15.ISO" size="654618624" crc="232b13b7"/>
+	</game>
+	<game name="PC Gamer July 1998">
+		<year>1998</year>
+		<rom name="PCGAMER4_1A.ISO" size="629760000" crc="4c7d852c"/>
+	</game>
+	<game name="PC Gamer October 1998">
+		<year>1998</year>
+		<rom name="PCGAMER4_4.ISO" size="653570048" crc="6e411ee4"/>
+		<rom name="PCGAMER4_4B.ISO" size="470376448" crc="ed291567"/>
+	</game>
+	<game name="PC Gamer November 1998">
+		<year>1998</year>
+		<rom name="PCGAMER4_5.BIN" size="686141904" crc="4cbc0abd"/>
+		<rom name="PCGAMER4_5.CUE" size="76" crc="c19d9740"/>
+	</game>
+	<game name="PC Gamer January 1999">
+		<year>1999</year>
+		<rom name="PCG4_7.BIN" size="782352816" crc="2a832939"/>
+		<rom name="PCG4_7.CUE" size="72" crc="244df896"/>
+	</game>
+	<game name="PC Gamer February 1999">
+		<year>1999</year>
+		<rom name="PCG4_8.BIN" size="782990208" crc="e0d2456c"/>
+		<rom name="PCG4_8.CUE" size="72" crc="d6d67810"/>
+	</game>
+	<game name="PC Gamer May 1999">
+		<year>1999</year>
+		<rom name="PCG4_11.BIN" size="758458848" crc="c1f40c24"/>
+		<rom name="PCG4_11.CUE" size="73" crc="ec2add8d"/>
+	</game>
+	<game name="PC Gamer June 1999">
+		<year>1999</year>
+		<rom name="PCG4_12.BIN" size="750998304" crc="70f83f72"/>
+		<rom name="PCG4_12.CUE" size="73" crc="6a7d0acc"/>
+	</game>
+	<game name="PC Gamer July 1999">
+		<year>1999</year>
+		<rom name="PCG4_13.BIN" size="763880208" crc="ff935cb1"/>
+		<rom name="PCG4_13.CUE" size="73" crc="17b047f3"/>
+	</game>
+	<game name="PC Gamer October 1999">
+		<year>1999</year>
+		<rom name="PCG5_1.BIN" size="768078528" crc="7e179886"/>
+		<rom name="PCG5_1.CUE" size="72" crc="a3203a89"/>
+	</game>
+	<game name="PC Gamer November 1999">
+		<year>1999</year>
+		<rom name="PCG5_2.BIN" size="748498128" crc="91727704"/>
+		<rom name="PCG5_2.CUE" size="72" crc="2577edc8"/>
+	</game>
+	<game name="PC Gamer December 1999">
+		<year>1999</year>
+		<rom name="PCG5_3.BIN" size="712049184" crc="21d89057"/>
+		<rom name="PCG5_3.CUE" size="72" crc="58baa0f7"/>
+	</game>
+	<game name="PC Gamer March 2000">
+		<year>2000</year>
+		<rom name="PCG5_6.BIN" size="662930016" crc="519f6dc1"/>
+		<rom name="PCG5_6.CUE" size="72" crc="0933df75"/>
+	</game>
+	<game name="PC Gamer April 2000">
+		<year>2000</year>
+		<rom name="PCG5_7.BIN" size="742808640" crc="8efcbc44"/>
+		<rom name="PCG5_7.CUE" size="72" crc="74fe924a"/>
+	</game>
+	<game name="PC Gamer August 2000">
+		<year>2000</year>
+		<rom name="PCG5_11.BIN" size="774297216" crc="d4c37bbd"/>
+		<rom name="PCG5_11.CUE" size="73" crc="631ff018"/>
+	</game>
+	<game name="PC Gamer September 2000">
+		<year>2000</year>
+		<rom name="PCG5_12.BIN" size="784074480" crc="10e26ca9"/>
+		<rom name="PCG5_12.CUE" size="73" crc="e5482759"/>
+	</game>
+	<game name="PC Gamer February 2001">
+		<year>2001</year>
+		<rom name="PCG6_4.BIN" size="782524512" crc="2c3a6b84"/>
+		<rom name="PCG6_4.CUE" size="72" crc="037cfa6f"/>
+	</game>
+	<game name="PC Gamer March 2001">
+		<year>2001</year>
+		<rom name="pcg6_5.bin" size="776068272" crc="4a646a85"/>
+		<rom name="pcg6_5.cue" size="72" crc="dca9ce59"/>
+	</game>
+	<game name="PC Gamer April 2001">
+		<year>2001</year>
+		<rom name="PCG7_1.BIN" size="780487680" crc="dcec3d26"/>
+		<rom name="PCG7_1.CUE" size="72" crc="0246ef31"/>
+	</game>
+</datafile>

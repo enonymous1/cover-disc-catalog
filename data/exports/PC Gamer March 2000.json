@@ -1,0 +1,58 @@
+{
+  "sidecar_schema_version": 1,
+  "catalog_schema_version": 4,
+  "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
+  "generator_version": "0.4.0",
+  "disc": {
+    "id": "pcg-2000-03",
+    "title": "PC Gamer March 2000",
+    "issue": null,
+    "issue_code": "PCG5_6",
+    "date": "2000-03",
+    "status": "owned",
+    "format": "bin-cue",
+    "multi_image": false,
+    "size_bytes": 662930088,
+    "volume_label": null,
+    "indexed": false,
+    "notes": null
+  },
+  "archive_file": "PC Gamer March 2000.7z",
+  "archive": {
+    "archive_bytes": 621683788,
+    "ratio_pct": 93.8,
+    "sha256": "06ec3eae1e8735b1e3b8b21569bb880524d13d07f667aa9003d9889188749be4",
+    "test_result": "pass"
+  },
+  "image_files": [
+    {
+      "filename": "PCG5_6.BIN",
+      "size_bytes": 662930016,
+      "crc32": "519F6DC1",
+      "sha256": null,
+      "modified": "2024-03-12T15:01:46"
+    },
+    {
+      "filename": "PCG5_6.CUE",
+      "size_bytes": 72,
+      "crc32": "0933DF75",
+      "sha256": null,
+      "modified": "2024-03-12T15:01:48"
+    }
+  ],
+  "track_layout": null,
+  "contents": {
+    "demos": [],
+    "extras": [],
+    "patches": [],
+    "files_indexed": null
+  },
+  "archive_org_status": {
+    "status": "unknown",
+    "identifier": null,
+    "url": null,
+    "checked": null
+  },
+  "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+  "scan_errors": []
+}

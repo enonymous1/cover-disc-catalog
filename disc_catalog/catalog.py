@@ -10,15 +10,21 @@ from __future__ import annotations
 
 import hashlib
 import re
+import zlib
 from collections.abc import Callable
 from datetime import UTC, date, datetime
 from pathlib import Path
 from typing import Any
 
 from .classify import classify
-from .iso9660 import IsoError, parse_iso
+from .cue import CueError, parse_cue
+from .iso9660 import IsoError, hash_iso_file, parse_iso
 
-SCHEMA_VERSION = 3
+SCHEMA_VERSION = 4
+# Duplicate detection hashes file contents only for same-size candidates
+# across discs, up to this per-file cap. Larger files are reported as
+# not hashed, never silently treated as unique.
+DUPLICATE_HASH_CAP_BYTES = 64 * 1024 * 1024
 
 HAND_FIELDS = (
     "issue",
@@ -37,6 +43,9 @@ _ID_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 _DATE_RE = re.compile(r"^\d{4}-\d{2}(?:-\d{2})?$")
 _HASH_RE = re.compile(r"^[0-9a-f]{64}$")
 _CRC_RE = re.compile(r"^[0-9A-Fa-f]{8}$")
+_MD5_RE = re.compile(r"^[0-9a-f]{32}$")
+_SHA1_RE = re.compile(r"^[0-9a-f]{40}$")
+ARCHIVE_ORG_STATUSES = ("unknown", "exact-match", "different-rip", "not-found")
 # Filename stems that plainly encode volume and issue, for example
 # PCG5_7, PCGAMER3_12, PCGAMER4_1A (disc A), PCG3_9_1 (disc 1 of 2).
 _ISSUE_CODE_RE = re.compile(r"^PCG(?:AMER)?[0-9]+_[0-9]+[A-Za-z]?(?:_[0-9]+)?$")
@@ -128,6 +137,48 @@ def validate_disc(disc: dict[str, Any], where: str) -> None:
         item_hash = item.get("sha256")
         if item_hash is not None and not (isinstance(item_hash, str) and _HASH_RE.match(item_hash)):
             raise CatalogError(f"{where}: image file sha256 must be 64 lowercase hex characters")
+        for hash_field, pattern, length in (("md5", _MD5_RE, 32), ("sha1", _SHA1_RE, 40)):
+            value = item.get(hash_field)
+            if value is not None and not (isinstance(value, str) and pattern.match(value)):
+                raise CatalogError(
+                    f"{where}: image file {hash_field} must be {length} lowercase hex characters"
+                )
+        accounting = item.get("accounting")
+        if accounting is not None:
+            if not isinstance(accounting, dict):
+                raise CatalogError(f"{where}: image accounting must be an object or null")
+            for key in (
+                "image_bytes",
+                "file_bytes_on_disc",
+                "padding_bytes",
+                "sector_count",
+                "sector_size",
+            ):
+                value = accounting.get(key)
+                if value is not None and (
+                    not isinstance(value, int) or isinstance(value, bool) or value < 0
+                ):
+                    raise CatalogError(f"{where}: accounting {key} must be a non-negative integer")
+    track_layout = disc.get("track_layout")
+    if track_layout is not None and not isinstance(track_layout, list):
+        raise CatalogError(f"{where}: track_layout must be a list or null")
+    archive_org = disc.get("archive_org_status")
+    if archive_org is not None:
+        if (
+            not isinstance(archive_org, dict)
+            or archive_org.get("status") not in ARCHIVE_ORG_STATUSES
+        ):
+            raise CatalogError(
+                f"{where}: archive_org_status.status must be one of {ARCHIVE_ORG_STATUSES}"
+            )
+        url = archive_org.get("url")
+        if url is not None and not (isinstance(url, str) and url.startswith("https://")):
+            raise CatalogError(f"{where}: archive_org_status.url must be an https URL or null")
+    if disc.get("archive_file") is not None and not isinstance(disc["archive_file"], str):
+        raise CatalogError(f"{where}: archive_file must be a string or null")
+    scan_errors = disc.get("scan_errors", [])
+    if not isinstance(scan_errors, list) or not all(isinstance(e, str) for e in scan_errors):
+        raise CatalogError(f"{where}: scan_errors must be a list of strings")
     archive = disc.get("archive")
     if archive is not None:
         if not isinstance(archive, dict):
@@ -210,7 +261,16 @@ def normalize_disc(raw: dict[str, Any]) -> dict[str, Any]:
     disc["image_files"] = list(image_files) if isinstance(image_files, list) else []
     disc["multi_image"] = bool(raw.get("multi_image", False))
     disc["archive"] = raw.get("archive")
+    disc["archive_file"] = raw.get("archive_file")
     disc["volume_label"] = raw.get("volume_label")
+    disc["track_layout"] = raw.get("track_layout")
+    disc["archive_org_status"] = raw.get("archive_org_status") or {
+        "status": "unknown",
+        "identifier": None,
+        "url": None,
+        "checked": None,
+    }
+    disc["scan_errors"] = list(raw.get("scan_errors") or [])
     disc["indexed"] = bool(raw.get("indexed", False))
     if raw.get("duplicate_hash"):
         disc["duplicate_hash"] = True
@@ -219,21 +279,56 @@ def normalize_disc(raw: dict[str, Any]) -> dict[str, Any]:
     return disc
 
 
-def sha256_file(path: Path, progress: Callable[[int, int], None] | None = None) -> str:
-    digest = hashlib.sha256()
+def hash_file_multi(
+    path: Path, progress: Callable[[int, int], None] | None = None
+) -> dict[str, str]:
+    """All preservation hashes for one image file in a single streaming pass.
+
+    CRC32 is the archive.org comparison key. MD5 and SHA1 exist because
+    clrmamepro DAT files carry them; SHA-256 is the integrity record.
+    """
+    sha256 = hashlib.sha256()
+    md5 = hashlib.md5(usedforsecurity=False)
+    sha1 = hashlib.sha1(usedforsecurity=False)
+    crc = 0
     total = path.stat().st_size
     done = 0
     with open(path, "rb") as handle:
         while chunk := handle.read(1024 * 1024):
-            digest.update(chunk)
+            sha256.update(chunk)
+            md5.update(chunk)
+            sha1.update(chunk)
+            crc = zlib.crc32(chunk, crc)
             done += len(chunk)
             if progress is not None:
                 progress(done, total)
-    return digest.hexdigest()
+    return {
+        "sha256": sha256.hexdigest(),
+        "md5": md5.hexdigest(),
+        "sha1": sha1.hexdigest(),
+        "crc32": f"{crc & 0xFFFFFFFF:08X}",
+    }
 
 
-def scan_iso(path: Path, log: Callable[[str], None]) -> dict[str, Any]:
-    """Index one ISO file into a disc record (machine fields only)."""
+def sha256_file(path: Path, progress: Callable[[int, int], None] | None = None) -> str:
+    return hash_file_multi(path, progress)["sha256"]
+
+
+def _accounting(
+    image_bytes: int, files: list[dict[str, Any]], sector_size: int, sector_count: int
+) -> dict[str, Any]:
+    file_bytes = sum(item["size_bytes"] for item in files if not item["is_directory"])
+    return {
+        "image_bytes": image_bytes,
+        "file_bytes_on_disc": file_bytes,
+        "padding_bytes": image_bytes - file_bytes,
+        "sector_count": sector_count,
+        "sector_size": sector_size,
+    }
+
+
+def _image_record(path: Path, log: Callable[[str], None]) -> tuple[dict[str, Any], Any | None]:
+    """Hash one image file and parse its tree when it is a data image."""
     last_percent = -10
 
     def progress(done: int, total: int) -> None:
@@ -243,50 +338,82 @@ def scan_iso(path: Path, log: Callable[[str], None]) -> dict[str, Any]:
             last_percent = percent
             log(f"    hashing {path.name}: {percent}%")
 
-    sha256 = sha256_file(path, progress)
-    image = parse_iso(path)
-    files = [
+    hashes = hash_file_multi(path, progress)
+    stat = path.stat()
+    modified = datetime.fromtimestamp(stat.st_mtime, tz=UTC).strftime("%Y-%m-%dT%H:%M:%S")
+    record: dict[str, Any] = {
+        "filename": path.name,
+        "size_bytes": stat.st_size,
+        "crc32": hashes["crc32"],
+        "sha256": hashes["sha256"],
+        "md5": hashes["md5"],
+        "sha1": hashes["sha1"],
+        "modified": modified,
+        "accounting": None,
+    }
+    image = None
+    if path.suffix.lower() in (".iso", ".bin"):
+        try:
+            image = parse_iso(path)
+        except IsoError as exc:
+            log(f"    {path.name}: tree not parsed ({exc})")
+    return record, image
+
+
+def _files_from_image(image: Any, source_image: str) -> list[dict[str, Any]]:
+    return [
         {
             "path": item.path,
             "size_bytes": item.size_bytes,
             "modified": item.modified,
             "category": classify(item.path),
             "is_directory": item.is_directory,
+            "source_image": source_image,
+            "extent": item.extent,
+            "sha256": None,
         }
         for item in image.files
     ]
-    fmt = image_format([path.name])
+
+
+def scan_iso(path: Path, log: Callable[[str], None]) -> dict[str, Any]:
+    """Index one loose ISO/BIN file into a disc record (machine fields)."""
+    record, image = _image_record(path, log)
+    files: list[dict[str, Any]] = []
+    volume_label = None
+    if image is not None:
+        files = _files_from_image(image, path.name)
+        volume_label = image.volume_label or None
+        record["accounting"] = _accounting(
+            record["size_bytes"], files, image.raw_sector_size, image.sector_count
+        )
     return {
         "id": slugify(path.stem),
-        "title": image.volume_label or path.stem,
+        "title": volume_label or path.stem,
         "source_filename": path.name,
-        "sha256": sha256,
-        "size_bytes": path.stat().st_size,
-        "format": fmt,
+        "sha256": record["sha256"],
+        "size_bytes": record["size_bytes"],
+        "format": image_format([path.name]),
         "issue_code": issue_code_from_filename(path.name),
-        "image_files": [
-            {
-                "filename": path.name,
-                "size_bytes": path.stat().st_size,
-                "crc32": None,
-                "sha256": sha256,
-                "modified": None,
-            }
-        ],
+        "image_files": [record],
         "multi_image": False,
         "archive": None,
-        "volume_label": image.volume_label or None,
-        "indexed": True,
+        "volume_label": volume_label,
+        "track_layout": None,
+        "scan_errors": [],
+        "indexed": image is not None,
         "files": files,
+        "_image_paths": {path.name: str(path)},
     }
 
 
 def scan_disc_folder(folder: Path, log: Callable[[str], None]) -> dict[str, Any]:
     """Inventory one disc folder holding ISO or BIN/CUE image files.
 
-    Every image file is hashed. The directory tree is parsed from the
-    first parseable ISO or BIN image; if none parses, the record still
-    carries the exact inventory with indexed=False.
+    Every image file is hashed (CRC32, MD5, SHA1, SHA-256 in one pass).
+    Each data image's directory tree is parsed; cue sheets give the
+    track layout. A malformed cue or unparseable tree is recorded in
+    scan_errors for this disc and never aborts the wider scan.
     """
     images = sorted(
         (p for p in folder.iterdir() if p.is_file() and p.suffix.lower() in IMAGE_SUFFIXES),
@@ -294,52 +421,41 @@ def scan_disc_folder(folder: Path, log: Callable[[str], None]) -> dict[str, Any]
     )
     if not images:
         raise IsoError(f"{folder}: no disc image files")
-    image_files = []
-    for image_path in images:
-        digest = sha256_file(image_path)
-        stat = image_path.stat()
-
-        modified = datetime.fromtimestamp(stat.st_mtime, tz=UTC).strftime("%Y-%m-%dT%H:%M:%S")
-        image_files.append(
-            {
-                "filename": image_path.name,
-                "size_bytes": stat.st_size,
-                "crc32": None,
-                "sha256": digest,
-                "modified": modified,
-            }
-        )
-        log(f"    {image_path.name}: {stat.st_size} bytes, sha256 {digest[:12]}...")
-    data_images = [p for p in images if p.suffix.lower() in (".iso", ".bin")]
-    volume_label = None
+    image_files: list[dict[str, Any]] = []
     files: list[dict[str, Any]] = []
+    volume_label = None
     indexed = False
-    for image_path in data_images:
-        try:
-            image = parse_iso(image_path)
-        except IsoError as exc:
-            log(f"    {image_path.name}: tree not parsed ({exc})")
-            continue
-        volume_label = image.volume_label or None
-        files = [
-            {
-                "path": item.path,
-                "size_bytes": item.size_bytes,
-                "modified": item.modified,
-                "category": classify(item.path),
-                "is_directory": item.is_directory,
-            }
-            for item in image.files
-        ]
-        indexed = True
-        break
+    scan_errors: list[str] = []
+    track_layout: list[dict[str, Any]] = []
+    for image_path in images:
+        record, image = _image_record(image_path, log)
+        if image_path.suffix.lower() in (".iso", ".bin") and image is None:
+            scan_errors.append(f"{image_path.name}: directory tree not parsed")
+        if image is not None:
+            disc_files = _files_from_image(image, image_path.name)
+            record["accounting"] = _accounting(
+                record["size_bytes"], disc_files, image.raw_sector_size, image.sector_count
+            )
+            files.extend(disc_files)
+            volume_label = volume_label or (image.volume_label or None)
+            indexed = True
+        if image_path.suffix.lower() == ".cue":
+            try:
+                track_layout.append(parse_cue(image_path))
+            except CueError as exc:
+                scan_errors.append(str(exc))
+                log(f"    {image_path.name}: cue not parsed ({exc})")
+        image_files.append(record)
+        log(f"    {image_path.name}: {record['size_bytes']} bytes, crc32 {record['crc32']}")
+    data_images = [p for p in images if p.suffix.lower() in (".iso", ".bin")]
     issue_code = next((code for p in images if (code := issue_code_from_filename(p.name))), None)
     single = len(data_images) == 1
+    by_name = {item["filename"]: item for item in image_files}
     return {
         "id": slugify(folder.name),
         "title": folder.name,
         "source_filename": data_images[0].name if data_images else images[0].name,
-        "sha256": image_files[images.index(data_images[0])]["sha256"] if single else None,
+        "sha256": by_name[data_images[0].name]["sha256"] if single else None,
         "size_bytes": sum(item["size_bytes"] for item in image_files),
         "format": image_format([p.name for p in images]),
         "issue_code": issue_code,
@@ -347,9 +463,80 @@ def scan_disc_folder(folder: Path, log: Callable[[str], None]) -> dict[str, Any]
         "multi_image": len(data_images) > 1,
         "archive": None,
         "volume_label": volume_label,
+        "track_layout": track_layout or None,
+        "scan_errors": scan_errors,
         "indexed": indexed,
         "files": files,
+        "_image_paths": {p.name: str(p) for p in images},
     }
+
+
+def find_duplicate_files(
+    scanned_discs: list[dict[str, Any]], log: Callable[[str], None]
+) -> tuple[list[dict[str, Any]], dict[str, Any]]:
+    """Detect identical files across discs, honestly bounded.
+
+    Only same-size candidates in at least two discs are content-hashed,
+    and only up to DUPLICATE_HASH_CAP_BYTES per file. Files above the
+    cap are counted as not hashed, so the result never claims a
+    completeness the method does not have.
+    """
+    by_size: dict[int, list[tuple[int, dict[str, Any]]]] = {}
+    for disc_index, disc in enumerate(scanned_discs):
+        for item in disc.get("files", []):
+            if not item["is_directory"] and item["size_bytes"] > 0:
+                by_size.setdefault(item["size_bytes"], []).append((disc_index, item))
+    hashed = 0
+    skipped_over_cap = 0
+    by_hash: dict[str, list[dict[str, Any]]] = {}
+    for size, candidates in sorted(by_size.items()):
+        if len({disc_index for disc_index, _ in candidates}) < 2:
+            continue
+        if size > DUPLICATE_HASH_CAP_BYTES:
+            skipped_over_cap += len(candidates)
+            continue
+        for disc_index, item in candidates:
+            disc = scanned_discs[disc_index]
+            image_path = disc.get("_image_paths", {}).get(item.get("source_image"))
+            if image_path is None:
+                continue
+            try:
+                item["sha256"] = hash_iso_file(image_path, item["extent"], item["size_bytes"])
+            except IsoError as exc:
+                log(f"    duplicate check skipped {disc['id']}:{item['path']} ({exc})")
+                continue
+            hashed += 1
+            by_hash.setdefault(item["sha256"], []).append(
+                {
+                    "disc_id": disc["id"],
+                    "path": item["path"],
+                    "source_image": item.get("source_image"),
+                }
+            )
+    duplicates = [
+        {
+            "sha256": digest,
+            "size_bytes": next(
+                item["size_bytes"]
+                for disc in scanned_discs
+                for item in disc.get("files", [])
+                if item.get("sha256") == digest
+            ),
+            "occurrences": sorted(occurrences, key=lambda o: (o["disc_id"], o["path"])),
+        }
+        for digest, occurrences in sorted(by_hash.items())
+        if len({o["disc_id"] for o in occurrences}) >= 2
+    ]
+    method = {
+        "rule": (
+            "same-size candidates across discs, content-hashed up to "
+            f"{DUPLICATE_HASH_CAP_BYTES} bytes per file"
+        ),
+        "cap_bytes": DUPLICATE_HASH_CAP_BYTES,
+        "files_hashed": hashed,
+        "candidates_skipped_over_cap": skipped_over_cap,
+    }
+    return duplicates, method
 
 
 def merge_discs(
@@ -410,6 +597,23 @@ def merge_discs(
             if not disc.get("image_files"):
                 disc["image_files"] = scanned.get("image_files", [])
                 disc["multi_image"] = bool(scanned.get("multi_image", False))
+            else:
+                # Fill blank per-image fields (hashes, accounting) from
+                # the scan by filename; recorded values never change.
+                scanned_by_name = {
+                    item["filename"].lower(): item for item in scanned.get("image_files", [])
+                }
+                for item in disc["image_files"]:
+                    match = scanned_by_name.get(item["filename"].lower())
+                    if match is None:
+                        continue
+                    for key, value in match.items():
+                        if _is_blank(item.get(key)) and not _is_blank(value):
+                            item[key] = value
+            if _is_blank(disc.get("track_layout")):
+                disc["track_layout"] = scanned.get("track_layout")
+            if scanned.get("scan_errors"):
+                disc["scan_errors"] = scanned["scan_errors"]
             if scanned.get("indexed"):
                 disc["indexed"] = True
                 disc["files"] = scanned.get("files", [])
@@ -425,11 +629,17 @@ def build_catalog(
     hand_discs: list[dict[str, Any]],
     scanned_discs: list[dict[str, Any]],
     source: str,
+    duplicate_files: list[dict[str, Any]] | None = None,
+    duplicate_method: dict[str, Any] | None = None,
+    scan_errors: list[str] | None = None,
 ) -> tuple[dict[str, Any], list[str]]:
     catalog = {
         "schema_version": SCHEMA_VERSION,
         "source": source,
         "discs": merge_discs(hand_discs, scanned_discs),
+        "duplicate_files": duplicate_files or [],
+        "duplicate_method": duplicate_method,
+        "scan_errors": scan_errors or [],
     }
     warnings = validate_catalog(catalog)
     catalog["warnings"] = warnings

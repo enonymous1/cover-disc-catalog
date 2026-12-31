@@ -1,0 +1,51 @@
+{
+  "sidecar_schema_version": 1,
+  "catalog_schema_version": 4,
+  "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
+  "generator_version": "0.4.0",
+  "disc": {
+    "id": "pcg-1997-02",
+    "title": "PC Gamer February 1997",
+    "issue": null,
+    "issue_code": null,
+    "date": "1997-02",
+    "status": "owned",
+    "format": "iso",
+    "multi_image": false,
+    "size_bytes": 636827648,
+    "volume_label": null,
+    "indexed": false,
+    "notes": null
+  },
+  "archive_file": "PC Gamer Feb 1997.7z",
+  "archive": {
+    "archive_bytes": 332897606,
+    "ratio_pct": 52.3,
+    "sha256": "0d3ac5c2812fc6b5697d2b4b65203c86dd0d8aafa3dcd8df88170487fe554ae7",
+    "test_result": "pass"
+  },
+  "image_files": [
+    {
+      "filename": "PSDEMO.ISO",
+      "size_bytes": 636827648,
+      "crc32": "DDE4534A",
+      "sha256": null,
+      "modified": "2024-03-11T01:05:44"
+    }
+  ],
+  "track_layout": null,
+  "contents": {
+    "demos": [],
+    "extras": [],
+    "patches": [],
+    "files_indexed": null
+  },
+  "archive_org_status": {
+    "status": "unknown",
+    "identifier": null,
+    "url": null,
+    "checked": null
+  },
+  "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+  "scan_errors": []
+}

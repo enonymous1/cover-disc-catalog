@@ -1,0 +1,58 @@
+{
+  "sidecar_schema_version": 1,
+  "catalog_schema_version": 4,
+  "generated_from": "cover-disc-catalog export-sidecars; generated from catalog data, do not hand-edit (regenerate instead)",
+  "generator_version": "0.4.0",
+  "disc": {
+    "id": "pcg-1996-05",
+    "title": "PC Gamer May 1996",
+    "issue": null,
+    "issue_code": null,
+    "date": "1996-05",
+    "status": "owned",
+    "format": "bin-cue",
+    "multi_image": false,
+    "size_bytes": 770235509,
+    "volume_label": null,
+    "indexed": false,
+    "notes": null
+  },
+  "archive_file": "PC Gamer May 1996.7z",
+  "archive": {
+    "archive_bytes": 470576688,
+    "ratio_pct": 61.1,
+    "sha256": "6f31172e404220c56d8e48cf96918b1616849b6ab2547c45c0e5b371500fcce2",
+    "test_result": "pass"
+  },
+  "image_files": [
+    {
+      "filename": "Image.bin",
+      "size_bytes": 770235312,
+      "crc32": "7BED8DE5",
+      "sha256": null,
+      "modified": "2024-03-12T11:08:12"
+    },
+    {
+      "filename": "Image.cue",
+      "size_bytes": 197,
+      "crc32": "1DD4DB29",
+      "sha256": null,
+      "modified": "2024-03-12T11:08:14"
+    }
+  ],
+  "track_layout": null,
+  "contents": {
+    "demos": [],
+    "extras": [],
+    "patches": [],
+    "files_indexed": null
+  },
+  "archive_org_status": {
+    "status": "unknown",
+    "identifier": null,
+    "url": null,
+    "checked": null
+  },
+  "archive_url": "https://archive.org/details/pc-gamer-demo-disc-collection",
+  "scan_errors": []
+}
